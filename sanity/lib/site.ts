@@ -307,7 +307,7 @@ export function legacyHome(raw: RawSettings): Section[] {
           body:
             'The word translated “rooms” is qinnim, which elsewhere means nests. The ark was coated with pitch (kopher) inside and out, so the timber here is dark.',
           verse: {text: 'rooms shalt thou make in the ark, and shalt pitch it within and without with pitch.', reference: 'Genesis 6:14'},
-          note: 'The stall layout, the central aisle and the ramps are a reconstruction.',
+          note: 'The layout of the stalls, the central aisle and the ramps are reconstructed. Genesis does not describe them.',
         },
         {
           _key: 'creatures',
@@ -329,7 +329,7 @@ export function legacyHome(raw: RawSettings): Section[] {
           title: 'Eight souls.',
           body: 'Noah and his wife, his sons Shem, Ham and Japheth, and their three wives.',
           verse: {text: 'wherein few, that is, eight souls were saved by water.', reference: '1 Peter 3:20'},
-          note: 'Where in the ark they lived is not stated.',
+          note: 'Genesis does not say where in the ark they lived.',
         },
         {
           _key: 'window',

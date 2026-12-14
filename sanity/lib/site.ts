@@ -272,12 +272,12 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 6:15',
           title: 'Three hundred cubits.',
           body:
-            'Three hundred cubits long, fifty wide, thirty high: about 135 × 22.5 × 13.5 metres with a 45 cm cubit. The Hebrew tēvāh means a chest or box, the same word used for the basket of the infant Moses (Exodus 2:3). The text mentions no sail, mast or rudder.',
+            'The ark was 300 cubits long, 50 wide and 30 high. At 45 cm to the cubit that is about 135 × 22.5 × 13.5 metres. The Hebrew word, tēvāh, means a chest or box, and outside the Flood account it is used only for the basket of the infant Moses (Exodus 2:3). Genesis mentions no sail, mast or rudder.',
           verse: {
             text: 'The length of the ark shall be three hundred cubits, the breadth of it fifty cubits, and the height of it thirty cubits.',
             reference: 'Genesis 6:15',
           },
-          note: 'The text gives only the dimensions. The ship-like hull, the skeg under the stern and the skylight along the roof follow the Ark Encounter reconstruction (Answers in Genesis, Kentucky, 2016), one interpretation among many.',
+          note: 'Genesis gives only the dimensions. The shape of the hull, the skeg under the stern and the skylight along the roof are taken from the Ark Encounter reconstruction (Answers in Genesis, Kentucky, 2016).',
         },
         {
           _key: 'door',
@@ -285,9 +285,9 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 6:16 · 7:16',
           title: 'One door, and the LORD shut it.',
           body:
-            'The door (petach, “an opening”) is set in the side of the ark. When all had gone in, it was not Noah who closed it.',
+            'The door (Hebrew petach, an opening) was in the side of the ark. When everyone had gone in, the LORD shut the door behind Noah.',
           verse: {text: 'And they that went in, went in male and female of all flesh … and the LORD shut him in.', reference: 'Genesis 7:16'},
-          note: 'Which level the door opened onto is not stated; it is shown here on the top level, above the waterline.',
+          note: 'Genesis does not say which level the door opened onto. Here it is on the top level, above the waterline.',
         },
         {
           _key: 'decks',
@@ -295,9 +295,9 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 6:16',
           title: 'Lower, second and third.',
           body:
-            'The Hebrew gives only three adjectives, lower, seconds and thirds, with no noun. Translators supply “decks” or “stories”.',
+            'The Hebrew has three adjectives and no noun: lower, second and third. English translations add “stories” or “decks”.',
           verse: {text: 'with lower, second, and third stories shalt thou make it.', reference: 'Genesis 6:16'},
-          note: 'Rashi (11th c.) placed people above, animals in the middle and refuse below. That is later commentary, not the text.',
+          note: 'Rashi (11th century) put people on the top level, animals in the middle and refuse at the bottom. That comes from his commentary, not from Genesis.',
         },
         {
           _key: 'rooms',
@@ -305,7 +305,7 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 6:14',
           title: 'Rooms, literally “nests”.',
           body:
-            'Qinnim: nests, cells. And the whole vessel was coated with pitch (kopher) inside and out, which is why the timber here is dark and glossy.',
+            'The word translated “rooms” is qinnim, which elsewhere means nests. The ark was coated with pitch (kopher) inside and out, so the timber here is dark.',
           verse: {text: 'rooms shalt thou make in the ark, and shalt pitch it within and without with pitch.', reference: 'Genesis 6:14'},
           note: 'The stall layout, the central aisle and the ramps are a reconstruction.',
         },
@@ -315,12 +315,12 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 6:19–21 · 7:2–3',
           title: 'Two of every sort, and food.',
           body:
-            'Two of every kind, male and female, and of the clean beasts and the birds by sevens. Every life in the ark depended on the food gathered before the rain.',
+            'Two of every kind went in, male and female, and the clean animals and the birds by sevens. Noah also stored food for his family and for the animals.',
           verse: {
             text: 'And take thou unto thee of all food that is eaten, and thou shalt gather it to thee; and it shall be for food for thee, and for them.',
             reference: 'Genesis 6:21',
           },
-          note: 'The creatures are shown as points of light. The text gives no number of kinds.',
+          note: 'The animals are shown as points of light. Genesis does not say how many kinds there were.',
         },
         {
           _key: 'eight',
@@ -337,9 +337,9 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 8:6–12',
           title: 'The window, and the dove.',
           body:
-            'After forty days Noah opened the window (challon) and sent out a raven, then a dove. The second time she came back with an olive leaf; the third time she did not return.',
+            'After forty days Noah opened the window (challon) and sent out a raven, then a dove. The dove came back the first time with nothing and the second time with an olive leaf. The third time it did not come back.',
           verse: {text: 'and, lo, in her mouth was an olive leaf pluckt off.', reference: 'Genesis 8:11'},
-          note: 'Where the window was is not described; it is shown here in the roof.',
+          note: 'Genesis does not say where the window was. Here it is in the roof.',
         },
         {
           _key: 'ararat',
@@ -347,13 +347,13 @@ export function legacyHome(raw: RawSettings): Section[] {
           eyebrow: 'Genesis 8:4 · 9:13',
           title: 'Upon the mountains of Ararat.',
           body:
-            'The waters went down until the tops of the mountains were seen. After Noah came out, God set his bow in the cloud as the token of his covenant with the earth.',
+            'The water went down until the tops of the mountains could be seen. After Noah left the ark, God set his bow in the cloud as the sign of his covenant with the earth.',
           verse: {
             text: 'I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.',
             reference: 'Genesis 9:13',
           },
           note:
-            'The text says "the mountains of Ararat" (the land of Urartu), not one peak; the snow-capped volcano follows later tradition. The rainbow came after they left the ark, and is shown here together.',
+            'Genesis says “the mountains of Ararat”, which is a region (Urartu) and not a single peak. The snow-capped mountain shown here follows later tradition. The rainbow came after they left the ark, and the two are shown here in one scene.',
         },
       ],
       finaleTitle: 'BTTB MOVEMENT',

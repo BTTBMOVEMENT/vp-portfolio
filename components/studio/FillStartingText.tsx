@@ -6,6 +6,7 @@ import dailyVerses from '../../sanity/dailyVerseDefaults.json'
 import {apiVersion} from '../../sanity/env'
 import {DEFAULT_NAV, SETTINGS_DEFAULTS, legacyHome, type RawSettings, type Section} from '../../sanity/lib/site'
 import {SITE_TEXT_DEFAULTS} from '../../sanity/siteTextFields'
+import rewrites from '../../sanity/rewrites.json'
 import templeChapters from '../../sanity/templeDefaults.json'
 
 type Doc = Record<string, unknown> & {_id: string; _type: string}
@@ -26,6 +27,22 @@ function tidy(value: unknown, path = 'k'): unknown {
     for (const [k, v] of Object.entries(value as Plain)) if (v != null) out[k] = tidy(v, `${path}${k}`)
     return out
   }
+  return value
+}
+
+/** Starting text that has since been reworded: the old wording, and what replaced it. */
+const REWORDED = new Map(rewrites.map((r) => [r.from, r.to]))
+
+/** A copy of the value with every reworded starting text replaced; `hit.n` counts the replacements. */
+function reword(value: unknown, hit: {n: number}): unknown {
+  if (typeof value === 'string') {
+    const next = REWORDED.get(value)
+    if (next === undefined) return value
+    hit.n++
+    return next
+  }
+  if (Array.isArray(value)) return value.map((v) => reword(v, hit))
+  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value as Plain).map(([k, v]) => [k, reword(v, hit)]))
   return value
 }
 
@@ -115,6 +132,34 @@ export default function FillStartingText(props: LayoutProps) {
         changes++
       }
       if (changes && !stop) await tx.commit()
+
+      // Starting text that was reworded later: where a document still holds the old wording
+      // exactly (so the editor has not changed it), the new wording goes into its draft.
+      const again = await client.fetch<Doc[]>(`*[_id in $ids]`, {ids})
+      const tx2 = client.transaction()
+      let reworded = 0
+      for (const w of wanted) {
+        const published = again.find((d) => d._id === w.id)
+        const draft = again.find((d) => d._id === `drafts.${w.id}`)
+        const base = draft || published
+        if (!base) continue
+        const set: Plain = {}
+        for (const [k, v] of Object.entries(base)) {
+          if (k.startsWith('_')) continue
+          const hit = {n: 0}
+          const next = reword(v, hit)
+          if (hit.n) set[k] = next
+        }
+        if (!Object.keys(set).length) continue
+        if (!draft) {
+          const copy: Plain = {...published}
+          for (const k of ['_rev', '_updatedAt', '_createdAt']) delete copy[k]
+          tx2.createIfNotExists({...copy, _id: `drafts.${w.id}`, _type: w.type})
+        }
+        tx2.patch(`drafts.${w.id}`, (p) => p.set(set))
+        reworded++
+      }
+      if (reworded && !stop) await tx2.commit()
     })().catch((error) => console.error('[studio] could not fill the starting text', error))
     return () => {
       stop = true

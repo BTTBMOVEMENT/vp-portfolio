@@ -127,7 +127,7 @@ export default function ArkJourneySection({ data, notInText, counter, sound }: {
                     onView={false}
                     delay={0.4}
                     text={c.title || ""}
-                    className="mt-4 font-serif text-[10vw] leading-[1] tracking-[-0.02em] sm:mt-6 sm:text-[6.4vw] sm:leading-[0.98] lg:text-[5.2vw]"
+                    className="mt-4 text-balance font-serif text-[10vw] leading-[1] tracking-[-0.02em] sm:mt-6 sm:w-[9em] sm:max-w-[92vw] sm:text-[6.4vw] sm:leading-[0.98] lg:text-[5.2vw]"
                   />
                 ) : (
                   <h2 className="mt-4 font-serif text-[8vw] leading-[1.04] tracking-[-0.015em] sm:mt-6 sm:text-[5vw] sm:leading-[1] lg:text-[3.8vw]">{c.title}</h2>

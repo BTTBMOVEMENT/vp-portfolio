@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PreviewOnlyInStudio from "../components/site/PreviewOnlyInStudio";
 import PreviewTextFix from "../components/site/PreviewTextFix";
 import { EB_Garamond, Geist_Mono, Inter, Noto_Serif, Noto_Serif_Hebrew } from "next/font/google";
 import "./globals.css";
@@ -105,11 +106,11 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         </RouteGate>
         {/* Only inside the Studio's Preview: live drafts, and click-to-edit on the page */}
         {preview && (
-          <>
+          <PreviewOnlyInStudio>
             <SanityLive />
             <VisualEditing />
             <PreviewTextFix />
-          </>
+          </PreviewOnlyInStudio>
         )}
       </body>
     </html>

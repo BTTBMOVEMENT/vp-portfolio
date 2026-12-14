@@ -96,7 +96,7 @@ export default function BibleLibrary({ text, verses }: { text: SiteText; verses:
                 role="tab"
                 aria-selected={tab === t.id}
                 onClick={() => setTab(t.id)}
-                className={`rounded-full px-5 py-2 text-sm transition ${tab === t.id ? "bg-[var(--fg)] text-[var(--bg)]" : "border border-line text-muted hover:text-[var(--fg)]"}`}
+                className={`whitespace-nowrap rounded-full px-3 py-2 text-xs transition sm:px-5 sm:text-sm ${tab === t.id ? "bg-[var(--fg)] text-[var(--bg)]" : "border border-line text-muted hover:text-[var(--fg)]"}`}
               >
                 {text[`${t.id}Name`]} · <span lang="ko">{text[`${t.id}NameKo`]}</span> <span className="ml-1 font-mono text-[11px] opacity-60">{corpus[t.id].books}</span>
               </button>

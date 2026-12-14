@@ -89,6 +89,7 @@ body {
 .label::before {
   content: "";
   width: 2rem;
+  flex-shrink: 0;
   height: 1px;
   background: var(--color-rubric);
 }

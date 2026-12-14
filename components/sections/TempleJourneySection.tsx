@@ -57,7 +57,7 @@ export default function TempleJourneySection({
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-ink">
         <TempleJourney stops={stops} progress={progress} className="absolute inset-0" />
         {/* keeps the text column readable */}
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(11,11,13,0.8)_0%,rgba(11,11,13,0.42)_36%,transparent_60%)] max-md:bg-[linear-gradient(0deg,rgba(11,11,13,0.92)_0%,rgba(11,11,13,0.55)_48%,transparent_72%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(11,11,13,0.8)_0%,rgba(11,11,13,0.42)_36%,transparent_60%)] max-md:bg-[linear-gradient(0deg,rgba(11,11,13,0.94)_0%,rgba(11,11,13,0.8)_40%,rgba(11,11,13,0.35)_62%,transparent_80%)]" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-ink to-transparent" />
         <a
           href={skipHref}
@@ -79,7 +79,7 @@ export default function TempleJourneySection({
             >
               <div className="max-w-xl">
                 <p className="label flex items-center gap-3">
-                  <span className="font-mono text-gold">
+                  <span className="shrink-0 whitespace-nowrap font-mono text-gold">
                     {fillText(counter, { n: two(i + 1), total })}
                   </span>
                   {c.eyebrow && <span>{c.eyebrow}</span>}

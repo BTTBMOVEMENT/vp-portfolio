@@ -104,7 +104,7 @@ export default function ArkJourneySection({ data, notInText, counter, sound }: {
         {chapters.map((c, i) => (
           <article
             key={c._key}
-            className="flex h-[100svh] items-end px-6 pb-16 pt-28 sm:px-10 md:items-center md:pb-0"
+            className="flex h-[100svh] items-end px-6 pb-10 pt-24 sm:px-10 md:items-center md:pb-0 md:pt-28"
             aria-label={c.title || undefined}
           >
             <motion.div
@@ -116,10 +116,10 @@ export default function ArkJourneySection({ data, notInText, counter, sound }: {
             >
               <div className="max-w-xl">
                 <p className="label flex items-center gap-3">
-                  <span className="font-mono text-gold">
+                  <span className="shrink-0 whitespace-nowrap font-mono text-gold">
                     {fillText(counter, { n: two(i + 1), total })}
                   </span>
-                  {c.eyebrow && <span>{c.eyebrow}</span>}
+                  {c.eyebrow && <span className="min-w-0">{c.eyebrow}</span>}
                 </p>
                 {i === 0 ? (
                   <SplitReveal
@@ -127,28 +127,28 @@ export default function ArkJourneySection({ data, notInText, counter, sound }: {
                     onView={false}
                     delay={0.4}
                     text={c.title || ""}
-                    className="mt-6 font-serif text-[11vw] leading-[0.98] tracking-[-0.02em] sm:text-[6.4vw] lg:text-[5.2vw]"
+                    className="mt-4 font-serif text-[10vw] leading-[1] tracking-[-0.02em] sm:mt-6 sm:text-[6.4vw] sm:leading-[0.98] lg:text-[5.2vw]"
                   />
                 ) : (
-                  <h2 className="mt-6 font-serif text-[9vw] leading-[1] tracking-[-0.015em] sm:text-[5vw] lg:text-[3.8vw]">{c.title}</h2>
+                  <h2 className="mt-4 font-serif text-[8vw] leading-[1.04] tracking-[-0.015em] sm:mt-6 sm:text-[5vw] sm:leading-[1] lg:text-[3.8vw]">{c.title}</h2>
                 )}
-                {c.body && <p className="mt-6 max-w-lg text-base leading-8 text-muted sm:text-lg">{c.body}</p>}
+                {c.body && <p className="mt-4 max-w-lg text-[15px] leading-7 text-muted sm:mt-6 sm:text-lg sm:leading-8">{c.body}</p>}
                 {c.verse?.text && (
-                  <figure className="mt-8 max-w-md border-l border-rubric pl-5">
-                    <blockquote className="font-serif text-lg italic leading-7">“{c.verse.text}”</blockquote>
+                  <figure className="mt-5 max-w-md border-l border-rubric pl-4 sm:mt-8 sm:pl-5">
+                    <blockquote className="font-serif text-base italic leading-6 sm:text-lg sm:leading-7">“{c.verse.text}”</blockquote>
                     {c.verse.reference && (
-                      <figcaption className="mt-3 text-[10px] uppercase tracking-[0.3em] text-gold">{c.verse.reference}</figcaption>
+                      <figcaption className="mt-2 text-[10px] sm:mt-3 uppercase tracking-[0.3em] text-gold">{c.verse.reference}</figcaption>
                     )}
                   </figure>
                 )}
                 {c.note && (
-                  <p className="mt-6 max-w-md text-xs leading-6 text-muted/80">
+                  <p className="mt-4 max-w-md text-[11px] leading-5 text-muted/80 sm:mt-6 sm:text-xs sm:leading-6">
                     <span className="mr-2 font-mono uppercase tracking-[0.2em] text-gold/80">{notInText}</span>
                     {c.note}
                   </p>
                 )}
                 {!!c.buttons?.length && (
-                  <div className="mt-8 flex flex-wrap gap-3">
+                  <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
                     {c.buttons.map((b, k) =>
                       b?.href && b.label ? (
                         <Button key={b.href + k} href={b.href} variant={k === 0 ? "solid" : "ghost"}>
@@ -173,7 +173,7 @@ export default function ArkJourneySection({ data, notInText, counter, sound }: {
               onPointerDown={() => (wasPlaying.current = playing)}
               onKeyDown={() => (wasPlaying.current = playing)}
               onClick={() => audio.current?.setMuted(wasPlaying.current)}
-              className={`pointer-events-auto absolute bottom-8 right-6 flex items-center gap-3 rounded-full border px-5 py-3 text-[11px] uppercase tracking-[0.28em] backdrop-blur-sm transition-colors sm:right-10 sm:text-xs ${
+              className={`pointer-events-auto absolute right-5 top-[4.5rem] flex h-11 w-11 items-center justify-center gap-3 rounded-full border text-[11px] md:bottom-8 md:right-10 md:top-auto md:h-auto md:w-auto md:px-5 md:py-3 uppercase tracking-[0.28em] backdrop-blur-sm transition-colors md:text-xs ${
                 playing ? "border-gold/60 bg-ink/40 text-paper hover:border-gold" : "border-paper/40 bg-ink/40 text-paper/80 hover:border-gold hover:text-paper"
               }`}
             >
@@ -188,7 +188,7 @@ export default function ArkJourneySection({ data, notInText, counter, sound }: {
                   <path d="M16 9.5l5 5m0-5l-5 5" />
                 )}
               </svg>
-              {playing ? sound.on : sound.off}
+              <span className="max-md:sr-only">{playing ? sound.on : sound.off}</span>
             </button>
         </div>
       </div>

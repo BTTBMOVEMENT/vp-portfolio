@@ -18,7 +18,7 @@ export default function CardGridSection({ data }: { data: CardGridSectionData })
         <div className={`grid gap-6 sm:grid-cols-2 ${cards.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
           {cards.map((card, i) => {
             const body = (
-              <TiltCard className="group relative flex h-full min-h-[22rem] flex-col justify-between overflow-hidden border border-line bg-[var(--bg)] p-7 transition-colors duration-500 hover:border-rubric">
+              <TiltCard className="group relative flex h-full min-h-[13rem] sm:min-h-[22rem] flex-col justify-between overflow-hidden border border-line bg-[var(--bg)] p-7 transition-colors duration-500 hover:border-rubric">
                 {card.image?.url && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img

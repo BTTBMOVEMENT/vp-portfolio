@@ -1,6 +1,9 @@
 export type Lang = "ko" | "en";
 export type Text = Record<Lang, string>;
 
+/** A picture put in from the Studio. */
+export type Photo = { src: string; width: number; height: number; caption?: Text; credit?: string; tone?: "press" | "plain" };
+
 export type Film = { id: string; title: Text; channel: string };
 
 /** What stands in for a picture: the story's own figures, titles or lines, set large. */
@@ -16,7 +19,10 @@ export type Story = {
   body: Record<Lang, string[]>;
   source: { name: string; url: string; date: string };
   art?: Art;
+  /** The large type was put in from the Studio, so it is shown even where the page did not plan for any. */
+  ownArt?: boolean;
   video?: Film;
+  photo?: Photo;
 };
 
 /** How a story is set on its page. */
@@ -33,12 +39,12 @@ export type Edition = {
 };
 
 /** A passage from Calvin or Bavinck, with its place in their thought. */
-export type Voice = { who: Text; title: Text; quote: Text; text: Text; ref: Text; url: string };
+export type Voice = { who: Text; title: Text; quote: Text; text: Text; ref: Text; url: string; photo?: Photo };
 
 /** A group working in film, art or music, introduced without charge. */
 export type Group = {
   key: string; name: Text; place: Text; about: Text; give: Text; address: Text;
-  email?: string; phone?: string; url?: string; giveUrl?: string;
+  email?: string; phone?: string; url?: string; giveUrl?: string; photo?: Photo;
 };
 
 export type Ad = {
@@ -56,7 +62,8 @@ export type StudyWeek = {
   question: Text; answer: Text; proofs: Text; note: Text;
   /** Our commentary on the question, and on the section of the Confession. */
   guide: Text; terms: Term[];
-  confession: { chapter: number; section: number; title: Text; text: Text; guide: Text; terms: Term[] };
+  confession: { chapter: number; section: number; title: Text; text: Text; guide: Text; terms: Term[]; photo?: Photo };
+  photo?: Photo;
 };
 
 type Place = Text & { href: string };
@@ -72,7 +79,7 @@ export type StudyWord = {
   /** Greek words only: where the word comes from, and its relatives in other languages. */
   origin?: { kind: OriginKind; kin?: Text; text: Text };
 };
-export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place } };
+export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place }; photo?: Photo };
 export type StudyDay = { hebrew: Lesson; greek: Lesson };
 
 /** One line in the list of earlier papers. */
@@ -89,6 +96,8 @@ export type Paper = {
   ads: Ad[];
   weeks: StudyWeek[];
   days: StudyDay[];
+  /** On the last page, under the Bible. */
+  backPhoto?: Photo;
 };
 
 export type ColumnText = { title?: string; deck?: string; body?: unknown[] };

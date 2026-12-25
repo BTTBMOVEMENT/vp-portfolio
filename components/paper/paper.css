@@ -228,6 +228,14 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-film span, .bp-actions span[aria-hidden] { font-size: 0.72em; vertical-align: 0.1em; }
 .bp-film:hover { background: var(--ink); color: var(--sheet); }
 
+/* ---- Pictures put in from the Studio -------------------------------- */
+.bp-photo { margin-block: 1.6cqw; break-inside: avoid; }
+.bp-photo img { display: block; width: 100%; height: auto; max-height: 62cqw; object-fit: cover; }
+.bp-photo[data-tone="press"] img { filter: grayscale(1) sepia(0.32) contrast(1.12); mix-blend-mode: multiply; }
+.bp-photo figcaption { margin-top: 0.4em; font-size: max(13px, 1.75cqw); line-height: 1.4; color: var(--ink-soft); }
+.bp-groups .bp-photo img { max-height: 40cqw; object-fit: contain; object-position: left; }
+.bp-clipping .bp-photo { margin-block: 18px; }
+
 /* ---- Large type in the place of pictures --------------------------- */
 .bp-figure-art { display: flex; align-items: center; gap: 2cqw; break-inside: avoid; }
 .bp-figure-art b { font-family: var(--fat); font-weight: 400; font-size: 21cqw; line-height: 0.8; letter-spacing: -0.03em; }

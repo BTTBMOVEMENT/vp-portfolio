@@ -41,6 +41,76 @@ const hidden = (what: string) =>
 const webAddress = (name: string, title: string, description?: string) =>
   defineField({name, title, description, type: 'url', validation: (Rule) => Rule.uri({allowRelative: true, scheme: ['http', 'https', 'mailto', 'tel']})})
 
+/** A picture with its caption. It stands under the title. */
+const photo = (title = '사진 (없어도 됩니다)', extra: Extra = {}, name = 'photo') =>
+  defineField({
+    name,
+    title,
+    description: '직접 찍었거나 써도 된다고 허락받은 사진을 넣습니다. 끌어다 놓거나 Upload를 누릅니다.',
+    ...extra,
+    type: 'image',
+    options: {hotspot: true},
+    fields: [
+      both('caption', '사진 설명'),
+      defineField({name: 'credit', title: '사진 출처', type: 'string'}),
+      defineField({
+        name: 'tone',
+        title: '사진 색',
+        type: 'string',
+        options: {list: [{title: '옛날 신문처럼 흑백', value: 'press'}, {title: '원래 색 그대로', value: 'plain'}], layout: 'radio', direction: 'horizontal'},
+        initialValue: 'press',
+      }),
+    ],
+  })
+
+const isArt = (type: string) => ({parent}: {parent?: {type?: string}}) => parent?.type !== type
+
+/** The large figures, book lists and lines that stand where a picture would. */
+const art = defineField({
+  name: 'art',
+  title: '큰 숫자나 목록 (없어도 됩니다)',
+  type: 'object',
+  options: {collapsible: false},
+  fields: [
+    defineField({
+      name: 'type',
+      title: '무엇을 넣을까요',
+      type: 'string',
+      options: {list: [{title: '큰 숫자', value: 'figure'}, {title: '책 목록', value: 'books'}, {title: '연도와 글귀', value: 'lines'}], layout: 'radio', direction: 'horizontal'},
+    }),
+    defineField({name: 'value', title: '큰 숫자 (120 처럼)', type: 'string', hidden: isArt('figure')}),
+    {...both('label', '숫자 옆의 설명'), hidden: isArt('figure')},
+    defineField({
+      name: 'books',
+      title: '책',
+      type: 'array',
+      hidden: isArt('books'),
+      of: [
+        defineArrayMember({
+          type: 'object',
+          name: 'paperBook',
+          fields: [defineField({name: 'title', title: '책 이름', type: 'string'}), defineField({name: 'by', title: '지은이', type: 'string'}), both('note', '한 줄 설명')],
+          preview: {select: {title: 'title', subtitle: 'by'}},
+        }),
+      ],
+    }),
+    defineField({
+      name: 'lines',
+      title: '글귀',
+      type: 'array',
+      hidden: isArt('lines'),
+      of: [
+        defineArrayMember({
+          type: 'object',
+          name: 'paperLine',
+          fields: [defineField({name: 'year', title: '연도', type: 'string'}), defineField({name: 'text', title: '글귀', type: 'string'}), defineField({name: 'by', title: '누가', type: 'string'})],
+          preview: {select: {title: 'text', subtitle: 'year'}},
+        }),
+      ],
+    }),
+  ],
+})
+
 /** The fixed words of the newspaper. */
 export const paperText = defineType({
   name: 'paperText',
@@ -48,10 +118,13 @@ export const paperText = defineType({
   type: 'document',
   icon: TextIcon,
   groups: PAPER_TEXT_GROUPS.map((g, i) => ({name: g.name, title: g.title, default: i === 0})),
-  fields: PAPER_TEXT.map(([group, name, where, en, ko]) => ({
-    ...both(name, where, Math.max(en.length, ko.length) > 70 ? 3 : 0, {group}),
-    initialValue: {en, ko},
-  })),
+  fields: [
+    ...PAPER_TEXT.map(([group, name, where, en, ko]) => ({
+      ...both(name, where, Math.max(en.length, ko.length) > 70 ? 3 : 0, {group}),
+      initialValue: {en, ko},
+    })),
+    photo('마지막 면 사진 (없어도 됩니다)', {group: 'back'}, 'backPhoto'),
+  ],
   preview: {prepare: () => ({title: 'Newspaper wording · 신문의 고정 문구'})},
 })
 
@@ -65,6 +138,9 @@ export const paperStory = defineType({
     both('kicker', '제목 위 작은 글'),
     both('title', '제목'),
     both('deck', '부제 (없어도 됩니다)'),
+    photo(),
+    art,
+    defineField({name: 'hideArt', title: '큰 숫자나 목록 빼기', description: '켜면 큰 숫자나 목록이 신문에 나오지 않습니다.', type: 'boolean', initialValue: false}),
     defineField({
       name: 'body',
       title: '본문',
@@ -98,7 +174,7 @@ export const paperStory = defineType({
     }),
     defineField({name: 'edition', title: '실린 날', type: 'string', readOnly: true, hidden: true}),
   ],
-  preview: {select: {title: 'title.ko', subtitle: 'edition'}},
+  preview: {select: {title: 'title.ko', subtitle: 'edition', media: 'photo'}},
 })
 
 /** A passage from Calvin or Bavinck. */
@@ -114,6 +190,7 @@ export const paperVoice = defineType({
     both('text', '설명', 6),
     both('ref', '출처'),
     webAddress('url', '출처 주소'),
+    photo(),
   ],
   preview: {select: {title: 'title.ko', subtitle: 'who.ko'}},
 })
@@ -128,6 +205,7 @@ export const paperGroup = defineType({
     both('name', '단체 이름'),
     both('place', '있는 곳'),
     both('about', '무슨 일을 하는지', 4),
+    photo('단체 사진이나 로고 (없어도 됩니다)'),
     both('give', '후원 안내 (계좌 등)'),
     webAddress('giveUrl', '후원 페이지 주소'),
     webAddress('url', '누리집 주소'),
@@ -182,6 +260,7 @@ export const studyWeek = defineType({
     both('question', '소요리문답 물음', 2),
     both('answer', '소요리문답 답', 4),
     both('proofs', '성경 근거'),
+    photo('소요리문답 면의 사진 (없어도 됩니다)'),
     both('guide', '소요리문답 해설', 8),
     terms('소요리문답 낱말 풀이'),
     both('note', '함께 생각하기', 4),
@@ -195,6 +274,7 @@ export const studyWeek = defineType({
         defineField({name: 'section', title: '절', type: 'number'}),
         both('title', '장 제목'),
         both('text', '본문', 8),
+        photo('신앙고백서 면의 사진 (없어도 됩니다)'),
         both('guide', '신앙고백서 해설', 8),
         terms('신앙고백서 낱말 풀이'),
       ],
@@ -224,6 +304,7 @@ const lesson = (name: string, title: string) =>
     group: name,
     options: {collapsible: false},
     fields: [
+      photo('이 면의 사진 (없어도 됩니다)'),
       defineField({
         name: 'words',
         title: '세 단어',

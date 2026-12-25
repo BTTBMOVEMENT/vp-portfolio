@@ -6,7 +6,7 @@ import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
-import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Setting, Story, StudyWord, Term, VerseWording } from "./types";
+import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Photo, Setting, Story, StudyWord, Term, VerseWording } from "./types";
 import { fill, longDate, shortDate, type Words } from "./words";
 
 type Desk = Paper & {
@@ -44,6 +44,20 @@ function Source({ story }: { story: Story }) {
   );
 }
 
+/** A picture put in from the Studio, printed like the rest of the paper or in its own colours. */
+export function PhotoBlock({ photo }: { photo?: Photo }) {
+  const { lang } = useDesk();
+  if (!photo) return null;
+  const caption = photo.caption?.[lang] || photo.caption?.en || photo.caption?.ko;
+  return (
+    <figure className="bp-photo" data-tone={photo.tone ?? "press"}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={photo.src} width={photo.width} height={photo.height} alt={caption ?? ""} draggable={false} />
+      {(caption || photo.credit) && <figcaption>{caption} {photo.credit && <small>{photo.credit}</small>}</figcaption>}
+    </figure>
+  );
+}
+
 /** Large type in the place of a picture. */
 function ArtBlock({ id }: { id: string }) {
   const { edition, lang } = useDesk();
@@ -55,8 +69,8 @@ function ArtBlock({ id }: { id: string }) {
   if (art.type === "lines") {
     return (
       <dl className="bp-lines">
-        {art.items.map((line) => (
-          <div key={line.year}>
+        {art.items.map((line, i) => (
+          <div key={i}>
             <dt><b>{line.year}</b> {line.by}</dt>
             <dd lang="en">{line.text}</dd>
           </div>
@@ -66,8 +80,8 @@ function ArtBlock({ id }: { id: string }) {
   }
   return (
     <ul className="bp-books">
-      {art.items.map((book) => (
-        <li key={book.title}><b lang="en">{book.title}</b><i lang="en">{book.by}</i><span>{book.note[lang]}</span></li>
+      {art.items.map((book, i) => (
+        <li key={i}><b lang="en">{book.title}</b><i lang="en">{book.by}</i><span>{book.note[lang]}</span></li>
       ))}
     </ul>
   );
@@ -77,9 +91,10 @@ function Article({ id, size, columns = 1, art, film }: Setting) {
   const { edition, lang, words, open, play } = useDesk();
   const story = edition.stories[id];
   if (!story) return null;
+  const place = story.art && (art ?? (story.ownArt ? "above" : undefined));
   const body = (
     <div className="bp-body" data-columns={columns}>
-      {story.art?.type !== "books" && story.body[lang].map((p) => <p key={p}>{p}</p>)}
+      {!(art && story.art?.type === "books") && story.body[lang].map((p) => <p key={p}>{p}</p>)}
       {story.video && !film && (
         <button type="button" className="bp-film" onClick={() => play(story.video!)}>
           <span aria-hidden>▶</span> {words.film}
@@ -95,8 +110,9 @@ function Article({ id, size, columns = 1, art, film }: Setting) {
         <button type="button" onClick={() => open(id)}>{story.title[lang]}</button>
       </h2>
       {story.deck && <p className="bp-deck">{story.deck[lang]}</p>}
-      {art === "above" && <ArtBlock id={id} />}
-      {art === "beside" || film ? (
+      <PhotoBlock photo={story.photo} />
+      {place === "above" && <ArtBlock id={id} />}
+      {place === "beside" || (film && story.video) ? (
         <div className={film ? `bp-film-${film}` : "bp-with-art"}>
           {film && story.video ? <FilmFrame film={story.video} /> : <ArtBlock id={id} />}
           {body}
@@ -279,6 +295,7 @@ function Catechism() {
         <p className="bp-kicker">{fill(words.question, { n: week + 1 })}</p>
         <h2 style={setTo(item.question[lang], lang, 34, lang === "ko" ? 6.6 : 8)}>{item.question[lang]}</h2>
         <p className="bp-answer" style={setTo(item.answer[lang], lang, 38, 5)}><b>{words.answer}</b> {item.answer[lang]}</p>
+        <PhotoBlock photo={item.photo} />
         {lang === "ko" && <p className="bp-original" lang="en"><b lang="ko">{words.original}</b> {item.question.en} {item.answer.en}</p>}
       </section>
       <Guide text={item.guide[lang]} terms={item.terms} />
@@ -296,7 +313,7 @@ function Catechism() {
 function Confession() {
   const { weeks, lang, words } = useDesk();
   const { week } = useContext(WeekContext);
-  const { chapter, section, title, text, guide, terms } = weeks[week].confession;
+  const { chapter, section, title, text, guide, terms, photo } = weeks[week].confession;
   return (
     <>
       <RunningHead n={13} />
@@ -304,6 +321,7 @@ function Confession() {
         <p className="bp-kicker">{fill(words.chapter, { c: chapter, s: section })}</p>
         <h2>{title[lang]}</h2>
         <p className="bp-creed" style={setTo(text[lang], lang, lang === "ko" ? 66 : 92, lang === "ko" ? 3.4 : 4.8)}>{text[lang]}</p>
+        <PhotoBlock photo={photo} />
       </section>
       <Guide text={guide[lang]} terms={terms} />
       {lang === "ko" && (
@@ -351,10 +369,11 @@ function Word({ item, script }: { item: StudyWord; script: "hbo" | "grc" }) {
 function LessonPage({ n, script, pick }: { n: number; script: "hbo" | "grc"; pick: (day: Paper["days"][number]) => Lesson }) {
   const { days, lang, words } = useDesk();
   const { day, step } = useContext(LessonContext);
-  const { words: three, grammar } = pick(days[day]);
+  const { words: three, grammar, photo } = pick(days[day]);
   return (
     <>
       <RunningHead n={n} />
+      <PhotoBlock photo={photo} />
       <section className="bp-words">
         <h2>{words.wordsToday}</h2>
         <ul>{three.map((item) => <Word key={item.level} item={item} script={script} />)}</ul>
@@ -392,6 +411,7 @@ function Journals() {
         <p className="bp-voice-who">{voice.who[lang]}</p>
         <div>
           <h2>{voice.title[lang]}</h2>
+          <PhotoBlock photo={voice.photo} />
           <p>{voice.text[lang]}</p>
           <p className="bp-source"><a href={voice.url} target="_blank" rel="noopener noreferrer">{voice.ref[lang]}</a></p>
         </div>
@@ -455,6 +475,7 @@ function GroupEntry({ group }: { group: Group }) {
     <li>
       <h2>{group.name[lang]}</h2>
       <p className="bp-kicker">{group.place[lang]}</p>
+      <PhotoBlock photo={group.photo} />
       <p>{group.about[lang]}</p>
       <dl>
         {group.give[lang] && <div><dt>{words.giving}</dt><dd>{group.give[lang]}</dd></div>}
@@ -521,7 +542,7 @@ function Ads() {
 /* ---- The last page ---- */
 
 function Back() {
-  const { edition, today, lang, words, verses } = useDesk();
+  const { edition, today, lang, words, verses, backPhoto } = useDesk();
   const verse = DAILY[todayIndex(new Date(`${today}T12:00:00`))];
   const edit = verses.find((v) => vercelStegaSplit(v.ref).cleaned === verse.ref.en);
   const films = Object.entries(edition.stories).filter(([, s]) => s.video).slice(0, 3);
@@ -542,6 +563,7 @@ function Back() {
           <div><h3><Link href="/bible/matthew/1">{words.greekBible}</Link></h3><p>{words.greekAbout}</p></div>
         </div>
       </section>
+      <PhotoBlock photo={backPhoto} />
       {films.length > 0 && (
         <section className="bp-pictures">
           <h2>{words.pictures}</h2>

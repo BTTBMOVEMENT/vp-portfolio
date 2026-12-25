@@ -29,7 +29,7 @@ export const client = createClient({
     filter: (props) => {
       // the field's own name: the last name in the path (a list of plain words ends in a position)
       const last = props.sourcePath.findLast((part) => typeof part === 'string')
-      if (typeof last !== 'string' || last === 'stop' || last === 'ref') return false
+      if (typeof last !== 'string' || last === 'stop' || last === 'ref' || last === 'tone') return false
       if (PAPER_DOCUMENTS.has(props.sourceDocument._type)) return (last === 'en' || last === 'ko') && props.filterDefault(props)
       const wholeDoc = TEXT_DOCUMENTS.has(props.sourceDocument._type)
       return (wholeDoc || CLICK_TO_EDIT.has(last)) && props.filterDefault(props)

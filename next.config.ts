@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Hidden pages read their encrypted files at request time (lib/hidden.ts).
+  outputFileTracingIncludes: { "/p/*": ["./data/hidden/*"] },
   // The Greek letter game was removed (2026-12); old links go to the Bible instead.
   async redirects() {
     return [

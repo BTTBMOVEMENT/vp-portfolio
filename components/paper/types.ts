@@ -60,6 +60,8 @@ export type StudyWeek = {
 };
 
 type Place = Text & { href: string };
+/** Inherited from Indo-European, made inside Greek, probably older than Greek, borrowed, or not settled. */
+export type OriginKind = "root" | "greek" | "pre" | "loan" | "unknown";
 export type StudyWord = {
   level: "basic" | "intermediate" | "advanced";
   word: string; translit: string; read: string; en: string; ko: string; times: number;
@@ -67,6 +69,8 @@ export type StudyWord = {
   verse: Place; bond: Text; mate?: string;
   /** How the word is made, where it comes from and how its people used it. */
   note: Text;
+  /** Greek words only: where the word comes from, and its relatives in other languages. */
+  origin?: { kind: OriginKind; kin?: Text; text: Text };
 };
 export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place } };
 export type StudyDay = { hebrew: Lesson; greek: Lesson };

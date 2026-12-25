@@ -6,7 +6,8 @@ Output:  data/paper/study/days.json   (never edit by hand)
 
 The Hebrew and the Greek word of a level carry the same sense. Dictionary forms come from the
 Strong's data in the repo. Counts and the phrases in the grammar lessons are read from the repo's
-own Bible text (WLC, RP2018). A word or phrase that is not in the verse named stops the build.
+own Bible text (WLC, RP2018). Origins of the Greek words come from data/bible/origins-greek.json, built by
+scripts/bible/build_origins.py; run that first when they change. A word or phrase that is not in the verse named stops the build.
 
 Run:  python3 scripts/paper/build_days.py
 """
@@ -88,6 +89,7 @@ def words():
     rows = read_rows("words.txt")
     text = {"hebrew": survey("wlc"), "greek": survey("rp2018")}
     note = notes(text)
+    origins = json.loads((ROOT / "data/bible/origins-greek.json").read_text(encoding="utf-8"))
     lexicon = {n: json.loads((ROOT / f"data/bible/strongs-{n}.json").read_text(encoding="utf-8")) for n in text}
     for at in (1, 4):
         if len(rows) != 84 or len({r[at] for r in rows}) != 84:
@@ -111,6 +113,10 @@ def words():
                 "times": count[n], "verse": place(code, *cv.split(":"), shown),
                 "note": note[key],
             }
+            if name == "greek":
+                if n not in origins:
+                    sys.exit(f"{word} ({key}) is not in scripts/bible/origins_greek.txt")
+                pair[name]["origin"] = origins[n]
         h, g, rest = pair["hebrew"], pair["greek"], row[6:]
         if kind == "only":
             h["ko"], h["en"], g["ko"], g["en"], *rest = rest

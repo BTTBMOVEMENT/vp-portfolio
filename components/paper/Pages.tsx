@@ -313,6 +313,7 @@ function Confession() {
 
 function Word({ item, script }: { item: StudyWord; script: "hbo" | "grc" }) {
   const { lang, words } = useDesk();
+  const { origin } = item;
   return (
     <li>
       <div className="bp-word">
@@ -320,15 +321,22 @@ function Word({ item, script }: { item: StudyWord; script: "hbo" | "grc" }) {
         <b lang={script} dir={script === "hbo" ? "rtl" : "ltr"} data-long={item.word.length > 10 && script === "grc" ? "" : undefined}>{item.word}</b>
         <span className="bp-word-read">{lang === "ko" ? item.read : item.translit}</span>
         <strong>{item[lang]}</strong>
-      </div>
-      <div className="bp-word-note">
-        <p>{item.note[lang]}</p>
         <small>
           {fill(words.times, { n: item.times.toLocaleString("en-US") })} · <Link href={item.verse.href} prefetch={false}>{item.verse[lang]}</Link>
         </small>
         <small className="bp-bond">
           {item.bond[lang]}{item.mate && <> · <span lang={script === "hbo" ? "grc" : "hbo"}>{item.mate}</span></>}
         </small>
+      </div>
+      <div className="bp-word-note">
+        <p>{item.note[lang]}</p>
+        {origin && (
+          <div className="bp-origin">
+            <h3>{words[`origin_${origin.kind}`]}</h3>
+            {origin.kin?.[lang] && <p className="bp-origin-kin">{origin.kin[lang]}</p>}
+            <p>{origin.text[lang]}</p>
+          </div>
+        )}
       </div>
     </li>
   );
@@ -344,6 +352,7 @@ function LessonPage({ n, script, pick }: { n: number; script: "hbo" | "grc"; pic
       <section className="bp-words">
         <h2>{words.wordsToday}</h2>
         <ul>{three.map((item) => <Word key={item.level} item={item} script={script} />)}</ul>
+        {three.some((item) => item.origin) && <p className="bp-origin-source">{words.originSource}</p>}
       </section>
       <section className="bp-grammar">
         <p className="bp-kicker">{fill(words.grammar, { n: day + 1 })}</p>

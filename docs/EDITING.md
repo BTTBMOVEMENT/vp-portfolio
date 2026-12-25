@@ -68,6 +68,7 @@ Studio 맨 위에서 **Preview · 보면서 고치기**를 누르면 오른쪽�
 - 구약 39권은 히브리어 웨스트민스터 레닌그라드 사본(WLC 4.20, 퍼블릭 도메인)이고, 원형과 품사 분석은 Open Scriptures Hebrew Bible(CC BY 4.0), 사전은 OSHB가 교정한 Strong 히브리어 사전(CC BY 4.0)입니다. CC BY라서 출처 표시를 지워서는 안 됩니다. 장·절 번호는 히브리어 성경 기준이라 요엘, 말라기, 시편 표제 등에서 한글·영어 성경과 다릅니다. `python3 scripts/bible/build_wlc.py <morphhb 경로> <HebrewLexicon 경로>` 로 다시 만듭니다.
 - 목록 첫 화면은 "오늘의 말씀"입니다. 날마다 31개 구절 중 하나가 빛 글자로 나타나고, 구절은 `components/bible/daily.ts` 에서 고칩니다(그리스어 구절, KJV 영어, 한국어 직역, 하늘 번호 0~4).
 - 단어 카드의 "BTTB 해설"은 `data/lexicon/lemmas.ts` 의 한·영 해설을 원형(lemma)으로 찾아 붙입니다. 여기에 원형을 추가하면 신약 전체에서 그 단어에 해설이 붙습니다.
+- 헬라어 단어 카드의 "어원"은 `scripts/bible/origins_greek.txt` 에 있습니다 (265단어, 베이커스의 『헬라어 어원 사전』을 바탕으로 새로 쓴 글). 고친 뒤 `python3 scripts/bible/build_origins.py` 를 돌리면 성경에, 이어서 `python3 scripts/paper/build_days.py` 를 돌리면 신문에 반영됩니다. 이 어원이 있는 단어에서는 BTTB 해설의 옛 어원 줄이 보이지 않습니다. 제목과 출처 문구는 Studio 의 **Site wording** 에서 고칩니다.
 - 장별 한·영 번역은 `data/bible/notes/<책코드>-<장>.json` 에 넣으면 그 장 아래에 나옵니다(지금은 마태복음 1장).
 
 ## 신문 칼럼 (/paper 8면)

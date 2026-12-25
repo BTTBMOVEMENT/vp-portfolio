@@ -457,7 +457,14 @@
 .bp-word b[lang="grc"][data-long] { font-size: 4.9cqw; line-height: 1.7; }
 .bp-word-note { font-size: max(14px, 2.65cqw); line-height: 1.52; }
 .bp-word-note p { margin-bottom: 0.35em; }
-.bp-word-note small { display: block; }
+.bp-words li:has(.bp-origin) { padding: 1.1cqw 0; }
+.bp-words li:has(.bp-origin) .bp-word-note { font-size: max(14px, 2.36cqw); line-height: 1.46; }
+.bp-word small:first-of-type { margin-top: 0.5em; }
+.bp-origin { margin-top: 0.4em; padding-left: 0.8em; border-left: 2px solid var(--rule); font-size: 0.95em; line-height: 1.42; }
+.bp-origin h3 { font-family: var(--head); font-weight: 400; font-size: 1.04em; }
+.bp-origin p { margin-bottom: 0; }
+.bp-origin-kin { color: var(--ink-soft); }
+.bp-origin-source { padding-top: 0.9cqw; border-top: 1px solid var(--rule); font-size: max(12px, 1.6cqw); color: var(--ink-soft); }
 .bp-level { font-size: max(12.5px, 1.75cqw); color: #7c2c1a; }
 .bp-word-read { font-size: max(14px, 2.1cqw); font-style: italic; }
 .bp-desk[data-lang="ko"] .bp-word-read { font-style: normal; }
@@ -470,6 +477,10 @@
 .bp-grammar h2 { margin: 0.3cqw 0 0.8cqw; font-family: var(--head); font-weight: 400; font-size: max(24px, 6cqw); line-height: 1.12; word-break: keep-all; }
 .bp-grammar figure { margin-top: 1.4cqw; padding: 1.4cqw 2cqw 1.8cqw; border: 1px solid var(--hair); text-align: center; }
 .bp-grammar .bp-orig { font-size: max(27px, 6.4cqw); }
+.bp-words:has(.bp-origin) + .bp-grammar { padding-top: 1.2cqw; font-size: clamp(15px, 2.5cqw, 20px); }
+.bp-words:has(.bp-origin) + .bp-grammar h2 { font-size: max(24px, 5cqw); }
+.bp-words:has(.bp-origin) + .bp-grammar figure { margin-top: 1cqw; padding: 0.8cqw 2cqw 1.2cqw; }
+.bp-words:has(.bp-origin) + .bp-grammar .bp-orig { font-size: max(27px, 5.6cqw); }
 .bp-page > .bp-verse:first-of-type .bp-orig { font-size: max(27px, 6cqw); }
 
 /* ---- The Bible's door ------------------------------------------------ */
@@ -642,11 +653,13 @@
   .bp-word b { font-size: 14cqw; }
   .bp-word b[lang="grc"] { font-size: 10.5cqw; }
   .bp-word b[lang="grc"][data-long] { font-size: 9cqw; }
-  .bp-word-note { font-size: 17px; line-height: 1.6; }
+  .bp-word-note, .bp-words li:has(.bp-origin) .bp-word-note { font-size: 17px; line-height: 1.6; }
+  .bp-words li:has(.bp-origin) { padding: 18px 0; }
+  .bp-origin { font-size: 1em; line-height: 1.55; }
   .bp-words strong { font-size: 21px; }
   .bp-words small { font-size: 14px; }
   .bp-word-read { font-size: 17px; }
-  .bp-grammar { margin-top: 10px !important; padding-top: 16px; font-size: 17px; }
+  .bp-grammar, .bp-words:has(.bp-origin) + .bp-grammar { margin-top: 10px !important; padding-top: 16px; font-size: 17px; }
   .bp-grammar h2 { font-size: 28px; }
   .bp-grammar figure { margin-top: 14px; padding: 12px; }
   .bp-door { margin-top: 24px !important; padding-block: 0 20px; font-size: 16.5px; }

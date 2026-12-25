@@ -243,6 +243,17 @@ const lesson = (name: string, title: string) =>
               defineField({name: 'times', title: '성경에 나오는 횟수', type: 'number'}),
               reference('verse', '이 단어가 나오는 구절'),
               both('note', '주석: 단어의 짜임, 어원, 문화', 5),
+              defineField({
+                name: 'origin',
+                title: '어원 (헬라어 단어에만)',
+                type: 'object',
+                options: {collapsible: true, collapsed: true},
+                fields: [
+                  defineField({name: 'kind', title: '어디서 온 말인지', type: 'string', options: {list: [{title: '물려받은 말', value: 'root'}, {title: '헬라어 안에서 만든 말', value: 'greek'}, {title: '헬라어 이전의 말', value: 'pre'}, {title: '빌려 온 말', value: 'loan'}, {title: '밝혀지지 않음', value: 'unknown'}]}}),
+                  both('kin', '다른 언어의 친척'),
+                  both('text', '어원 이야기', 3),
+                ],
+              }),
               both('bond', '다른 언어의 단어와 어떻게 이어지는지'),
               defineField({name: 'mate', title: '짝이 되는 단어 (다른 언어)', type: 'string', description: '한쪽 언어에만 있는 단어면 비워 둡니다.'}),
             ],

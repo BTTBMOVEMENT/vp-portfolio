@@ -447,14 +447,15 @@ function WordCard({
                 <p className="text-[10px] uppercase tracking-[0.24em] text-rubric">{text.readerBttbNote}</p>
                 {showKo && <p lang="ko">{e.bttb.meaningKo}</p>}
                 {showEn && <p>{e.bttb.meaningEn}</p>}
-                {showKo && e.bttb.originKo && (
+                {showKo && !e.origin && e.bttb.originKo && (
                   <p lang="ko" className="mt-1 text-muted">
                     {e.bttb.originKo}
                   </p>
                 )}
-                {showEn && e.bttb.originEn && <p className="mt-1 text-muted">{e.bttb.originEn}</p>}
+                {showEn && !e.origin && e.bttb.originEn && <p className="mt-1 text-muted">{e.bttb.originEn}</p>}
               </div>
             )}
+            {e.origin && <Origin origin={e.origin} showEn={showEn} showKo={showKo} />}
             {e.full && (
               <p className="mt-3 font-serif text-lg leading-7">{e.full}</p>
             )}
@@ -523,6 +524,23 @@ function Initial({ letter }: { letter: string }) {
         {letter}
       </span>
     </span>
+  );
+}
+
+/** Where a Greek word comes from: what kind of word it is, its relatives, and the story. */
+function Origin({ origin, showEn, showKo }: { origin: NonNullable<ChapterData["lex"][number]["origin"]>; showEn: boolean; showKo: boolean }) {
+  const { text } = useContext(Orig);
+  const kind = { root: text.readerOriginRoot, greek: text.readerOriginGreek, pre: text.readerOriginPre, loan: text.readerOriginLoan, unknown: text.readerOriginUnknown }[origin.kind];
+  return (
+    <div className="mt-4 border-l-2 border-gold pl-3">
+      <p className="text-[10px] uppercase tracking-[0.24em] text-rubric">{text.readerOrigin}</p>
+      <p className="mt-1">{kind}</p>
+      {origin.kin && showKo && <p lang="ko" className="text-muted">{origin.kin.ko}</p>}
+      {origin.kin && showEn && <p className="text-muted">{origin.kin.en}</p>}
+      {showKo && <p lang="ko" className="mt-1">{origin.text.ko}</p>}
+      {showEn && <p className="mt-1">{origin.text.en}</p>}
+      <p className="mt-1 text-xs text-muted">{text.readerOriginSource}</p>
+    </div>
   );
 }
 

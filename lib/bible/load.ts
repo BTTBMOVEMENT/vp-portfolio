@@ -17,6 +17,8 @@ export type LexEntry = StrongsEntry & {
   gloss: string; // short English gloss for the interlinear line
   ko?: string; // BTTB Korean meaning, where written
   bttb?: { meaningEn: string; meaningKo: string; originEn: string; originKo: string };
+  /** Greek only: where the word comes from (scripts/bible/origins_greek.txt). */
+  origin?: { kind: "root" | "greek" | "pre" | "loan" | "unknown"; kin?: { en: string; ko: string }; text: { en: string; ko: string } };
   dist: number[]; // occurrences in each book of the same testament, in canonical order
 };
 export type ChapterData = {
@@ -104,6 +106,7 @@ export async function loadChapter(book: Book, chapter: number): Promise<ChapterD
   const raw = data.chapters[chapter - 1];
   if (!raw) return null;
   const strongs = ot ? hebrewLexicon(await json<Record<string, HebrewEntry>>("strongs-hebrew.json")) : await json<Record<string, StrongsEntry>>("strongs-greek.json");
+  const origins = ot ? {} : await json<Record<string, LexEntry["origin"]>>("origins-greek.json");
   const dist = await distribution(book.testament);
   const verses: Verse[] = raw
     .filter((v) => v.w.length)
@@ -120,7 +123,7 @@ export async function loadChapter(book: Book, chapter: number): Promise<ChapterD
         if (lex[n] || !strongs[n]) continue;
         const e = strongs[n];
         const b = ot ? undefined : bttbFor(e.lemma);
-        lex[n] = { ...e, gloss: ot ? hebrewGloss(e, n) : shortGloss(e, n), ko: shortKo(n, b?.meaningKo), bttb: b && n !== 3588 ? { meaningEn: b.meaningEn, meaningKo: b.meaningKo, originEn: b.originEn, originKo: clean(b.originKo) } : undefined, dist: dist.get(n) ?? [] };
+        lex[n] = { ...e, gloss: ot ? hebrewGloss(e, n) : shortGloss(e, n), ko: shortKo(n, b?.meaningKo), bttb: b && n !== 3588 ? { meaningEn: b.meaningEn, meaningKo: b.meaningKo, originEn: b.originEn, originKo: clean(b.originKo) } : undefined, origin: origins[n], dist: dist.get(n) ?? [] };
       }
     }
   let notes: ChapterData["notes"] = null;

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, useContext, useState, type CSSProperties, type ReactNode } from "react";
+import { createContext, memo, useContext, useState, type CSSProperties, type ReactNode } from "react";
 import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
@@ -552,10 +552,11 @@ function Back() {
   );
 }
 
-export const PAGES: Array<() => ReactNode> = [
+/** Memoised: a page is drawn again only when what it shows changes, not each time a sheet is taken up. */
+export const PAGES = [
   Front, news(2), news(3), news(4), news(5), news(6), Journals, ColumnPage,
   news(9), Groups, Ads, Catechism, Confession, Hebrew, Greek, Back,
-];
+].map((page) => memo(page));
 
 /** The names on the bar, and the page each part begins on. */
 export const PARTS: Array<{ name: keyof Words; page: number }> = [

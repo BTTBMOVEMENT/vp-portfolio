@@ -79,7 +79,7 @@
 /* The sheet being turned: strips of it, laid along the line where the paper rolls */
 .bp-stage { cursor: grab; user-select: none; -webkit-user-select: none; }
 .bp-stage:active { cursor: grabbing; }
-.bp-stage :is(a, img) { -webkit-user-drag: none; }
+.bp-stage :is(a, img) { -webkit-user-drag: none; -webkit-touch-callout: none; }
 .bp-leaf { position: absolute; z-index: 5; pointer-events: none; }
 .bp-ground { position: absolute; top: 0; overflow: hidden; }
 .bp-ground > i { position: absolute; top: 0; left: 0; width: 90px; height: 400vmax; transform-origin: 0 0; background: linear-gradient(to right, rgb(18 9 0 / 0.62), rgb(18 9 0 / 0.2) 35%, transparent); }

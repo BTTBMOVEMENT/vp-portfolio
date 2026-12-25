@@ -18,6 +18,9 @@ const subscribeWide = (cb: () => void) => {
   return () => mq.removeEventListener("change", cb);
 };
 
+/** On a touch screen a pull counts as sideways up to about 59° from level, because a corner is pulled up and across. */
+const STEEPEST_PULL = { touch: 1 / 0.6, mouse: 1.2 };
+
 const COUNT = PAGES.length;
 /** Which pages lie open. Spread: the front page alone, then 2–3, 4–5 and so on, then the back page alone. */
 const pagesOf = (view: number, wide: boolean): [number | null, number | null] => {
@@ -86,6 +89,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
 
   const today = useToday(paper.edition.date);
   const words = useMemo(() => wordsIn(text, lang), [lang, text]);
+  const stage = useRef<HTMLDivElement>(null);
   const book = useRef<HTMLDivElement>(null);
   const turn = useRef<Turn | null>(null);
   const hand = useRef<Hand | null>(null);
@@ -299,8 +303,26 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
    * pulled up or down with the mouse, the whole paper slides on the desk.
    */
 
+  // `touch-action: pan-y` hands every slanting pull to the browser, which scrolls and cancels the
+  // turn. Once the paper is held, the browser is told to leave the finger alone. React's own touch
+  // listeners are passive and cannot do that.
+  useEffect(() => {
+    const el = stage.current;
+    if (!el) return;
+    const keep = (e: TouchEvent) => {
+      const mode = hand.current?.mode;
+      if ((mode === "turn" || mode === "catch") && e.cancelable) e.preventDefault();
+    };
+    el.addEventListener("touchmove", keep, { passive: false });
+    return () => el.removeEventListener("touchmove", keep);
+  }, []);
+
   const drag = {
     onDragStart: (e: React.DragEvent) => e.preventDefault(),
+    // a finger resting on a link before it pulls would otherwise open the browser's link menu
+    onContextMenu: (e: React.MouseEvent) => {
+      if ((e.nativeEvent as PointerEvent).pointerType === "touch") e.preventDefault();
+    },
     onPointerDown: (e: React.PointerEvent) => {
       if (!e.isPrimary || e.button !== 0) return;
       cancelAnimationFrame(glide.current);
@@ -337,7 +359,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
 
       if (!h.mode) {
         if (Math.hypot(dx, dy) < 6) return;
-        if (Math.abs(dy) > Math.abs(dx) * 1.2) {
+        if (Math.abs(dy) > Math.abs(dx) * (e.pointerType === "mouse" ? STEEPEST_PULL.mouse : STEEPEST_PULL.touch)) {
           if (e.pointerType !== "mouse") return;
           h.mode = "scroll";
           h.speed = 0;
@@ -427,7 +449,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
           <Player list={films} id={film} docked={docked} held={Boolean(story || column)} book={book}
             onPick={(next) => setFilm(next.id)} onRemove={removeFilm} onClose={closePlayer} onHeight={setDockHeight} />
         )}
-        <div className="bp-stage" {...drag}>
+        <div ref={stage} className="bp-stage" {...drag}>
           <div ref={book} className="bp-book" data-wide={wide} data-lies={closed} data-turning={turning ? "" : undefined}>
             <StudyDesk>{PAGES.map((Page, i) => {
               const shown = i === shownLeft || i === shownRight;

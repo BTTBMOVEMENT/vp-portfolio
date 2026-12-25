@@ -601,6 +601,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
   .bp-cut { position: absolute; top: 0; left: 0; display: block; width: 100%; }
   .bp-cut.bp-back:not([data-turned]) { position: sticky; }
   .bp-cut[data-lies="under"]:not([data-turned]) { height: var(--least); overflow: hidden; }
+  .bp-book[data-turning] .bp-cut[data-lies="open"]:not([data-turned]) { height: var(--uncovered); overflow: hidden; box-shadow: 0 30px 60px -18px rgb(0 0 0 / 0.65); }
   .bp-page, .bp-creases { will-change: transform; }
   .bp-page[data-side="left"]::after { background: linear-gradient(to right, rgb(50 30 10 / 0.3), transparent 7%); }
 }

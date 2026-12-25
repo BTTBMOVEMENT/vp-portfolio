@@ -127,7 +127,8 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   const shownLeft = pagesOf(low, wide)[0];
   const shownRight = pagesOf(high, wide)[1];
   // The pages next to these wait underneath, already drawn, so that a turn never has to wait for them.
-  const [here, there] = pagesOf(view, wide);
+  // Under the last sheet there is only the desk, and nothing may wait there while it is being turned.
+  const [here, there] = turning ? [shownLeft, shownRight] : pagesOf(view, wide);
   const waiting = [view - 1, view + 1].filter((v) => v >= 0 && v <= last).flatMap((v) => {
     const [l, r] = pagesOf(v, wide);
     return [here === null ? null : l, there === null ? null : r];
@@ -159,6 +160,8 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
     const sheet: Sheet = { width, height, corner: { x: width, y: y > height * 0.4 ? height : 0 }, radius: Math.min(36, width * 0.055) };
     const side = mirror ? -1 : 1;
     const held = { x: handX === undefined ? width : Math.min(width, Math.max(width * 0.45, (handX - box.left - spine) * side)), y };
+    // before the sheet leaves the paper: a paper that closes up, even for a moment, makes the window scroll
+    el.style.minHeight = `${el.offsetHeight}px`;
     const fold = createFold({ book: el, up, down, spine, top, sheet, mirror, held });
     const pos = returning ? { x: -width, y: sheet.corner.y } : { ...sheet.corner };
     const slideOf = (v: number) => (!wide ? 0 : v === 0 ? -25 : v === last ? 25 : 0);
@@ -318,9 +321,16 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
     const el = book.current;
     if (!el) return;
     const fit = () => {
+      // a sheet that was taken this instant: the page counts below are still those of the paper at rest
+      if (!turning && turn.current && !turn.current.done) return;
       const heights = [shownLeft, shownRight].map((i) => pageNode(i)?.offsetHeight ?? 0);
-      if (turning) heights.push(pageNode(low)?.offsetHeight ?? 0);
-      const tallest = Math.max(...heights);
+      // the pages in the air have left the paper, which must not close up behind them
+      if (turning) el.querySelectorAll<HTMLElement>("[data-turned] [data-page]").forEach((n) => heights.push(n.offsetHeight));
+      // One page at a time, a longer page would look out under the foot of the sheet that is leaving.
+      // It shows its full length once the sheet is gone.
+      const leaving = !wide && turning && turning.to > turning.from ? pageNode(turning.from)?.offsetHeight : undefined;
+      el.style.setProperty("--uncovered", leaving ? `${Math.min(...heights.filter(Boolean))}px` : "auto");
+      const tallest = leaving ?? Math.max(...heights);
       el.style.minHeight = wide ? (turning ? `${tallest}px` : "") : `${tallest}px`;
       // a waiting page must not look out from under a shorter one
       el.style.setProperty("--least", `${Math.min(...heights.filter(Boolean), tallest)}px`);
@@ -329,7 +339,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
     const watch = new ResizeObserver(fit);
     el.querySelectorAll("[data-page]").forEach((n) => watch.observe(n));
     return () => watch.disconnect();
-  }, [low, shownLeft, shownRight, turning, wide]);
+  }, [shownLeft, shownRight, turning, wide]);
 
   /*
    * The paper can be taken anywhere. Pulled sideways, it turns from the place it was taken;

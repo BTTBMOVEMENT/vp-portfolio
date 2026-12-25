@@ -134,11 +134,16 @@ export function createFold(opts: {
   ground.append(cast);
   book.append(ground);
 
-  for (const [piece, z] of [[up, 4], [down, 5]] as const) {
+  // Lying in the paper, every page is as tall as the tallest. Lifted out of it, it has to keep that height,
+  // or its print would move up and the page beneath would look out under its foot.
+  const tall = [up, down].map(({ page }) => page.offsetHeight);
+  for (const [i, piece, z] of [[0, up, 4], [1, down, 5]] as const) {
     piece.cut.dataset.turned = "";
     piece.cut.style.cssText = `left:${spine}px;top:${top}px;width:${FAR}px;height:${FAR * 2}px;z-index:${z}`;
     piece.uncut.style.cssText = `width:${w}px;height:${h}px`;
-    if (top && !("bare" in piece.page.dataset)) piece.page.style.transform = `translateY(${-top}px)`;
+    if ("bare" in piece.page.dataset) continue;
+    piece.page.style.height = `${tall[i]}px`;
+    if (top) piece.page.style.transform = `translateY(${-top}px)`;
   }
   // the shading lies on the paper only, so it is cut off with it
   const bend = element("bp-bend", `width:${radius * 2.2}px;height:${FAR * 2}px`);
@@ -207,6 +212,7 @@ export function createFold(opts: {
         cut.removeAttribute("style");
         uncut.removeAttribute("style");
         page.style.removeProperty("transform");
+        page.style.removeProperty("height");
       }
       ground.remove();
       bend.remove();

@@ -111,8 +111,6 @@ export type Column = {
   titleSize?: "huge" | "large" | "quiet";
   setting?: "one" | "two";
   dropCap?: boolean;
-  /** Shown until the first real column is published. */
-  sample?: boolean;
 };
 export type ColumnWording = { name: string; byline: string; about: string; earlier: string; empty: string };
 export type ColumnDesk = Record<Lang, ColumnWording> & { portrait?: string };

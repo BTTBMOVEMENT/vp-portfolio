@@ -66,7 +66,7 @@ export const structure: StructureResolver = (S) =>
             .title('Newspaper · 신문의 지면')
             .items([
               paperList(S, 'paperStory', 'Stories · 오늘 신문의 기사 (1–7면, 9면)', DocumentTextIcon),
-              paperList(S, 'paperVoice', 'Calvin & Bavinck · 칼빈과 바빙크 (7면)', BulbOutlineIcon),
+              paperList(S, 'paperVoice', 'Calvin & Bavinck · 칼빈과 바빙크 (7면, 칼럼이 없는 날은 8면도)', BulbOutlineIcon),
               openList(S, 'paperGroup', 'Groups · 단체 소개 (10면)', '＋ 새 단체 넣기', UsersIcon),
               openList(S, 'paperAd', 'Ads · 광고 (11면)', '＋ 새 광고 넣기', TagIcon),
               paperList(S, 'studyWeek', 'Westminster · 매주 공부 (12–13면)', BookIcon),

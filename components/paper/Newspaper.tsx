@@ -11,7 +11,7 @@ import Player, { placeOf } from "./Player";
 import StoryDialog from "./StoryDialog";
 import type { PaperText } from "../../sanity/paperText";
 import type { ColumnDesk, Column, Film, Lang, Paper, VerseWording } from "./types";
-import { useToday } from "./useToday";
+import { dayWritten, useOnReader, useToday } from "./useToday";
 import { fill, wordsIn } from "./words";
 
 const WIDE = "(min-width: 1080px)";
@@ -78,8 +78,8 @@ type Hand = {
 /** Carried from one paper to the next. Every visit begins in English. */
 let chosenLang: Lang = "en";
 
-export default function Newspaper({ paper, text, columnDesk, columns, verses, startPage }: {
-  paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; verses: VerseWording[]; startPage: number;
+export default function Newspaper({ paper, text, columnDesk, columns, askedColumn, verses, startPage }: {
+  paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; askedColumn?: string; verses: VerseWording[]; startPage: number;
 }) {
   const wide = useSyncExternalStore(subscribeWide, () => window.matchMedia(WIDE).matches, () => true);
   const [lang, setLang] = useState<Lang>(chosenLang);
@@ -102,6 +102,10 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
   const now = useToday(paper.edition.date);
   const today = paper.archived ? paper.edition.date : now;
   const words = useMemo(() => wordsIn(text, lang), [lang, text]);
+  // A column is printed only in the paper of its own day, or when a link asks for it by name.
+  const onReader = useOnReader();
+  const dated = useMemo(() => columns.map((c) => (onReader ? { ...c, date: dayWritten(c.date) } : c)), [columns, onReader]);
+  const ownColumn = dated.find((c) => c.id === askedColumn) ?? (onReader ? dated.find((c) => c.date === today) : undefined);
   const stage = useRef<HTMLDivElement>(null);
   const book = useRef<HTMLDivElement>(null);
   const turn = useRef<Turn | null>(null);
@@ -461,20 +465,21 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
   const latestGo = useRef(go);
   useEffect(() => { latestGo.current = go; }, [go]);
   const desk = useMemo(() => ({
-    ...paper, today, lang, words, columnDesk, columns, verses, play, film: film ?? undefined,
+    ...paper, today, lang, words, columnDesk, columns: dated, ownColumn, verses, play, film: film ?? undefined,
     openColumn: (id: string) => setColumn(id),
     openArchive: () => setArchive(true),
     open: (id: string) => setStory(id),
     goTo: (n: number) => latestGo.current(viewOf(n - 1, wide)),
-  }), [columnDesk, columns, film, lang, paper, play, today, verses, wide, words]);
+  }), [columnDesk, dated, film, lang, ownColumn, paper, play, today, verses, wide, words]);
 
   const closed = wide ? (view === 0 ? "front" : view === last ? "back" : "open") : "open";
 
   const [left, right] = pagesOf(view, wide);
   const reading = right ?? left ?? 0;
+  const parts = PARTS.filter(({ name }) => ownColumn || name !== "barColumn");
   const inPart = (i: number) => {
-    const end = (PARTS[i + 1]?.page ?? COUNT + 1) - 1;
-    return [left, right].some((p) => p !== null && p + 1 >= PARTS[i].page && p + 1 <= end);
+    const end = (parts[i + 1]?.page ?? COUNT + 1) - 1;
+    return [left, right].some((p) => p !== null && p + 1 >= parts[i].page && p + 1 <= end);
   };
 
   return (
@@ -492,7 +497,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
                 <div key={i} className="bp-cut" data-side={i % 2 ? "left" : "right"} data-lies={shown ? "open" : waiting.includes(i) ? "under" : undefined}>
                   <div className="bp-uncut">
                     <section className="bp-page" data-page={i} data-side={i % 2 ? "left" : "right"} data-shown={shown ? "" : undefined}
-                      aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1)}`} inert={!shown}>
+                      aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1, Boolean(ownColumn))}`} inert={!shown}>
                       <Page />
                     </section>
                   </div>
@@ -519,7 +524,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
         <nav className="bp-bar" aria-label={words.contents}>
           <button type="button" onClick={() => go(view - 1)} disabled={view === 0} aria-label={words.prev}>←</button>
           <ol>
-            {PARTS.map(({ name, page: n }, i) => (
+            {parts.map(({ name, page: n }, i) => (
               <li key={name}>
                 <button type="button" aria-current={inPart(i) ? "page" : undefined} onClick={() => go(viewOf(n - 1, wide))}>{words[name]}</button>
               </li>
@@ -539,7 +544,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
               <li key={i}>
                 <button type="button" aria-current={i === left || i === right ? "page" : undefined}
                   onClick={() => { setContents(false); go(viewOf(i, wide)); }}>
-                  <b>{i + 1}</b> {pageName(words, i + 1)}
+                  <b>{i + 1}</b> {pageName(words, i + 1, Boolean(ownColumn))}
                 </button>
               </li>
             ))}

@@ -311,6 +311,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-c-body .bp-c-red { color: #97301a; }
 .bp-c-body .bp-c-large { font-size: 1.35em; }
 .bp-c-body small { font-size: 0.82em; }
+.bp-c-body p:has(> small:only-child) { line-height: 1.32; }
 .bp-c-body p.bp-c-lead { font-size: 1.28em; line-height: 1.42; text-align: left; }
 .bp-c-body .bp-c-h2 { margin-top: 1em; font-family: var(--head); font-size: 1.7em; line-height: 1.2; word-break: keep-all; break-after: avoid; }
 .bp-c-body .bp-c-h3 { margin-top: 0.9em; font-family: var(--head); font-size: 1.3em; line-height: 1.25; word-break: keep-all; break-after: avoid; }
@@ -585,6 +586,19 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-clipping .bp-c-body:lang(ko) { font-size: 17.5px; line-height: 1.85; }
 .bp-clipping .bp-c-film { max-width: 640px; margin-inline: auto; }
 .bp-clipping iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.bp-c-both { margin-top: 1em; }
+.bp-c-both button { min-height: 44px; padding: 0.4em 1.1em; border: 1px solid var(--ink); font-size: 15px; }
+.bp-c-both button:hover { background: var(--ink); color: var(--sheet); }
+.bp-c-other { margin-bottom: 0.4em; font-family: var(--head); font-size: clamp(20px, 4cqw, 28px); line-height: 1.25; color: var(--ink-soft); word-break: keep-all; }
+.bp-c-pairs { margin-top: 1.4em; }
+.bp-c-pairs > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.8em 2.2em; padding-block: 0.9em; border-top: 1px solid var(--hair); }
+.bp-clipping .bp-c-pairs .bp-c-body { margin-top: 0; font-size: 17px; }
+.bp-c-pairs .bp-c-body p { text-align: left; }
+.bp-c-pairs .bp-c-body:empty { display: none; }
+@container (max-width: 560px) {
+  .bp-c-pairs > div { grid-template-columns: minmax(0, 1fr); }
+  .bp-c-pairs > div > .bp-c-body + .bp-c-body > hr { display: none; }
+}
 .bp-clipping-body { font-size: 18px; line-height: 1.8; }
 .bp-clipping-body p + p { margin-top: 0.7em; }
 .bp-close { position: absolute; top: clamp(16px, 4vw, 40px); right: clamp(16px, 4vw, 44px); padding: 0.3em 0.9em; border: 1px solid var(--ink); font-size: 14px; }

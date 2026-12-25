@@ -62,6 +62,8 @@ export const PAPER_TEXT = [
   ["story", "film", "영상 버튼", "Watch the film", "영상 보기"],
   ["story", "close", "닫기 버튼", "Close", "닫기"],
   ["story", "readColumn", "긴 칼럼 끝 버튼", "Read the whole column", "칼럼 전체 읽기"],
+  ["story", "sideBySide", "칼럼: 두 언어 함께 보기 버튼", "Korean beside English", "원문과 영어 나란히 보기"],
+  ["story", "oneLanguage", "칼럼: 한 언어로 돌아가는 버튼", "One language", "한 언어로 보기"],
   ["player", "playlist", "재생 목록 제목", "Playlist", "재생 목록"],
   ["player", "play", "재생 버튼", "Play", "재생"],
   ["player", "pause", "일시정지 버튼", "Pause", "일시정지"],

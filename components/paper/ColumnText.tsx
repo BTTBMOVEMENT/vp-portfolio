@@ -88,6 +88,58 @@ export function ColumnBody({ column, lang, players = false }: { column: Column; 
   );
 }
 
+type Keyed = { _key?: string; listItem?: string };
+type Pair = Partial<Record<Lang, Keyed[]>>;
+
+/**
+ * The paragraphs of both languages in pairs, or nothing when they do not answer to one another.
+ * Columns from the newsroom carry the same key on a paragraph and its translation; a column
+ * written in the Studio is paired by position when both texts have the same number of parts.
+ */
+export function columnPairs(column: Column): Pair[] | null {
+  const ko = (column.ko?.body ?? []) as Keyed[];
+  const en = (column.en?.body ?? []) as Keyed[];
+  if (!ko.length || !en.length) return null;
+  const answers = new Map(en.map((b) => [b._key, b]));
+  const keyed = ko.every((b) => answers.has(b._key));
+  if (!keyed && ko.length !== en.length) return null;
+  const pairs: Pair[] = [];
+  ko.forEach((b, i) => {
+    const to = keyed ? answers.get(b._key)! : en[i];
+    const last = pairs.at(-1);
+    // a list stays one list, so its numbers run on
+    if (b.listItem && last?.ko?.[0].listItem === b.listItem) {
+      last.ko.push(b);
+      last.en?.push(to);
+    } else pairs.push({ ko: [b], en: [to] });
+  });
+  if (!keyed) return pairs;
+  // what only the translation has, such as the notice on Scripture quotations, stands at the end
+  const paired = new Set(ko.map((b) => b._key));
+  return [...pairs, ...en.filter((b) => !paired.has(b._key)).map((b) => ({ en: [b] }))];
+}
+
+export const isPaired = (column: Column) => Boolean(!column.sample && column.ko?.title && column.en?.title && columnPairs(column));
+
+/** The original and its translation, paragraph beside paragraph. */
+export function ColumnSideBySide({ column, lang }: { column: Column; lang: Lang }) {
+  const order: Lang[] = lang === "ko" ? ["ko", "en"] : ["en", "ko"];
+  return (
+    <div className="bp-c-pairs">
+      {(columnPairs(column) ?? []).map((pair, i) => (
+        <div key={i}>
+          {order.map((l) => (
+            <div key={l} className="bp-c-body" lang={l}>
+              {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
+              {pair[l] ? <PortableText value={pair[l] as any} components={withPlayers} /> : null}
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 /**
  * The column as printed, in columns of a fixed height. `onRun` tells how many pages it would
  * fill, so the page can offer the whole text. On a narrow page it is simply printed whole.

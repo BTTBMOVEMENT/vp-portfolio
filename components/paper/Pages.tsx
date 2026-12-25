@@ -4,7 +4,7 @@ import Link from "next/link";
 import { createContext, memo, useContext, useState, type CSSProperties, type ReactNode } from "react";
 import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
-import { ColumnFrame, columnText } from "./ColumnText";
+import { ColumnFrame, columnText, isPaired } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
 import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Photo, Setting, Story, StudyWord, Term, VerseWording } from "./types";
 import { fill, longDate, shortDate, type Words } from "./words";
@@ -20,7 +20,7 @@ type Desk = Paper & {
   /** The film in the player, if there is one. */
   film?: string;
   play: (film: Film) => void;
-  openColumn: (id: string) => void;
+  openColumn: (id: string, both?: boolean) => void;
   openArchive: () => void;
   open: (id: string) => void;
   goTo: (page: number) => void;
@@ -447,7 +447,12 @@ function ColumnPage() {
       </header>
       <ColumnFrame column={column} lang={lang} onRun={setRun}
         onFilm={(id, title) => play({ id, title: { en: title, ko: title }, channel: wording.name })} />
-      {run > 1 && <p className="bp-more"><button type="button" className="bp-film" onClick={() => openColumn(column.id)}>{words.readColumn}</button></p>}
+      {(run > 1 || isPaired(column)) && (
+        <p className="bp-more">
+          {run > 1 && <button type="button" className="bp-film" onClick={() => openColumn(column.id)}>{words.readColumn}</button>}
+          {isPaired(column) && <button type="button" className="bp-film" onClick={() => openColumn(column.id, true)}>{words.sideBySide}</button>}
+        </p>
+      )}
       <section className="bp-earlier">
         <h2>{wording.earlier}</h2>
         {earlier.length ? (

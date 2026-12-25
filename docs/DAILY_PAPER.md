@@ -2,6 +2,28 @@
 
 The paper prints `data/paper/latest.json`. Each day a new one is written, with its own `date`, and then `python3 scripts/paper/file_edition.py` files a copy in `data/paper/archive/` and adds it to the list that opens from the date on the front page. Never delete or rewrite a filed paper of an earlier day; a correction to the newest one is made in `latest.json` and filed again. `/?date=YYYY-MM-DD` opens a filed paper.
 
+## The newsroom
+The owner directs the paper from the newsroom page, "BTTB 편집국": https://claude.ai/artifact/FZe3uaryNwTqbhDz8QNzMp (its data is read and written with the artifact database tools, slug `75ee9327-a925-4bfd-aaf3-4f13dc9d2913`). Each department answers for its own pages:
+
+| `desks/` id | Department | Pages |
+| --- | --- | --- |
+| `editor` | Editor's office: the lead story, the whole paper, the preview | 1 |
+| `news` | News | 2–5 |
+| `theology` | Theology, journals, Calvin and Bavinck | 6–7 |
+| `column` | The owner's column and its translation (done in the newsroom page, not by the daily run) | 8 |
+| `culture` | Culture | 9 |
+| `groups` | Groups and advertisements | 10–11 |
+| `westminster` | Westminster Standards | 12–13 |
+| `languages` | Hebrew, Greek, the Word for today | 14–16 |
+
+1. Before reading any source, list `desks`. `standing` holds for every paper; `next` is for this one paper only. They are the owner's wishes for the content. The rules in this file still hold; where a wish breaks one, leave it undone and say so in the report.
+2. Work through the departments in the order of the table, then let the editor's office read the whole paper once more.
+3. When the preview is ready, write `editions/YYYY-MM-DD`: `{date, state: "ready", lead, preview, desks: {<id>: one Korean sentence on what it did}, missed: [sources that could not be read]}`. `lead` is the Korean title of the lead story and `preview` the https address of the preview.
+4. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`).
+5. After the owner's yes for that day and the merge, set the edition's `state` to `"live"`.
+
+Theological terms in both languages follow `settings/glossary` in the same database.
+
 ## Sources
 `data/paper/sources.json` lists them with the rule for what belongs. `daily` is read every day, `weekly` once a week (Mondays), `blocked` only through search. When a source outside the list is used, check it against the rule first. Correct the list when a source stops working.
 

@@ -76,6 +76,9 @@ const BLANK_WEEK: StudyWeek = {
 };
 const BLANK_LESSON = { words: [], grammar: { title: BLANK, body: BLANK, text: "", meaning: BLANK, ref: { ...BLANK, href: "/bible" } } };
 
+/** The day where the paper is made (US Central), as YYYY-MM-DD: notices begin and end by it. */
+const dayAtTheDesk = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
+
 /** The paper of an earlier day, or null when there is none of that date. */
 async function fromArchive(date?: string): Promise<Edition | null> {
   if (!date || !filed.some((f) => f.date === date)) return null;
@@ -96,7 +99,7 @@ export async function getPaper(date?: string): Promise<Paper & { text: PaperText
       query: PAPER_QUERY,
       params: {
         edition: edition.date,
-        today: earlier ? earlier.date : new Date().toISOString().slice(0, 10),
+        today: earlier ? earlier.date : dayAtTheDesk(),
         leads: filed.map((f) => storyId(f.date, f.lead)),
       },
       revalidate: 60,

@@ -34,6 +34,9 @@ Theological terms in both languages follow `settings/glossary` in the same datab
 ## Sources
 `data/paper/sources.json` lists them with the rule for what belongs. `daily` is read every day, `weekly` once a week (Mondays), `blocked` only through search. When a source outside the list is used, check it against the rule first. Correct the list when a source stops working.
 
+## The clock
+The owner reads the paper at 9:00 in the morning, US Central time. Work starts at 5:13 there (`America/Chicago`, so it follows summer time), and the paper should be on the site by 8:15. If time runs short, print fewer stories, all of them checked. The paper's `date`, and which day is a Monday, go by that clock: `TZ=America/Chicago date +%F`, never by UTC or Korea.
+
 ## Stories
 - Read the original before writing. Every fact in the summary must be in it. Leave a story out when the original cannot be read.
 - Write in our own words, 2 to 5 sentences in each language, English and Korean. Quote a short phrase at most. Never copy a paragraph, never use a source's photograph.

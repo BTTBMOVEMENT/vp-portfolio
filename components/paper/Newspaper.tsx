@@ -11,6 +11,7 @@ import Player, { placeOf } from "./Player";
 import StoryDialog from "./StoryDialog";
 import type { PaperText } from "../../sanity/paperText";
 import type { ColumnDesk, Column, Film, Lang, Paper, VerseWording } from "./types";
+import { useFresh } from "./useFresh";
 import { dayWritten, useOnReader, useToday } from "./useToday";
 import { fill, wordsIn } from "./words";
 
@@ -78,8 +79,8 @@ type Hand = {
 /** Carried from one paper to the next. Every visit begins in English. */
 let chosenLang: Lang = "en";
 
-export default function Newspaper({ paper, text, columnDesk, columns, askedColumn, verses, startPage }: {
-  paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; askedColumn?: string; verses: VerseWording[]; startPage: number;
+export default function Newspaper({ build, paper, text, columnDesk, columns, askedColumn, verses, startPage }: {
+  build: string; paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; askedColumn?: string; verses: VerseWording[]; startPage: number;
 }) {
   const wide = useSyncExternalStore(subscribeWide, () => window.matchMedia(WIDE).matches, () => true);
   const [lang, setLang] = useState<Lang>(chosenLang);
@@ -111,6 +112,9 @@ export default function Newspaper({ paper, text, columnDesk, columns, askedColum
   const turn = useRef<Turn | null>(null);
   const hand = useRef<Hand | null>(null);
   const glide = useRef(0);
+
+  // Reading matter held open or a film that plays is not taken out of the reader's hand.
+  useFresh(build, Boolean(film || story || column || archive));
 
   if (!turning && room !== dockHeight) setRoom(dockHeight);
 

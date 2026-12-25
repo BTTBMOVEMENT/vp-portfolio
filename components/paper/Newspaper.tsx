@@ -22,6 +22,9 @@ const subscribeWide = (cb: () => void) => {
 
 /** On a touch screen a pull counts as sideways up to about 59° from level, because a corner is pulled up and across. */
 const STEEPEST_PULL = { touch: 1 / 0.6, mouse: 1.2 };
+/** At the top of the page a downward pull has nothing to scroll, so nearly all of them (to about 74°) take the paper. */
+const STEEPEST_AT_TOP = 3.5;
+const downAtTop = (dy: number) => dy > 0 && window.scrollY <= 0;
 
 const COUNT = PAGES.length;
 /** Which pages lie open. Spread: the front page alone, then 2–3, 4–5 and so on, then the back page alone. */
@@ -331,8 +334,11 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
     const el = stage.current;
     if (!el) return;
     const keep = (e: TouchEvent) => {
-      const mode = hand.current?.mode;
-      if ((mode === "turn" || mode === "catch") && e.cancelable) e.preventDefault();
+      const h = hand.current;
+      if (!h || !e.cancelable) return;
+      const held = h.mode === "turn" || h.mode === "catch";
+      // or the browser answers a pull from the top corner with its own "pull to refresh"
+      if (held || (!h.mode && downAtTop(e.touches[0].clientY - h.y))) e.preventDefault();
     };
     el.addEventListener("touchmove", keep, { passive: false });
     return () => el.removeEventListener("touchmove", keep);
@@ -380,7 +386,8 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
 
       if (!h.mode) {
         if (Math.hypot(dx, dy) < 6) return;
-        if (Math.abs(dy) > Math.abs(dx) * (e.pointerType === "mouse" ? STEEPEST_PULL.mouse : STEEPEST_PULL.touch)) {
+        const steepest = e.pointerType === "mouse" ? STEEPEST_PULL.mouse : downAtTop(dy) ? STEEPEST_AT_TOP : STEEPEST_PULL.touch;
+        if (Math.abs(dy) > Math.abs(dx) * steepest) {
           if (e.pointerType !== "mouse") return;
           h.mode = "scroll";
           h.speed = 0;

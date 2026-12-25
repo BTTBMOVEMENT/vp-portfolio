@@ -4,16 +4,21 @@
    "words": [
     {
      "level": "basic",
-     "word": "אֱלֹהִים",
-     "translit": "ʼĕlôhîym",
-     "read": "엘로힘",
-     "ko": "하나님, 신",
-     "en": "God; gods",
-     "times": 2598,
-     "first": {
-      "en": "Genesis 1:1",
-      "ko": "창세기 1:1",
-      "href": "/bible/genesis/1"
+     "word": "טוֹב",
+     "translit": "ṭôwb",
+     "read": "토브",
+     "times": 564,
+     "verse": {
+      "en": "Psalm 34:12",
+      "ko": "시편 34:12",
+      "href": "/bible/psalms/34"
+     },
+     "ko": "좋은, 선한",
+     "en": "good",
+     "mate": "ἀγαθός",
+     "bond": {
+      "en": "Quoted in 1 Peter 3:10",
+      "ko": "베드로전서 3:10에 인용"
      }
     },
     {
@@ -21,27 +26,36 @@
      "word": "חֶסֶד",
      "translit": "cheçed",
      "read": "헤세드",
-     "ko": "인애, 변함없는 사랑",
-     "en": "steadfast love, kindness",
      "times": 247,
-     "first": {
-      "en": "Genesis 19:19",
-      "ko": "창세기 19:19",
-      "href": "/bible/genesis/19"
+     "verse": {
+      "en": "Hosea 6:6",
+      "ko": "호세아 6:6",
+      "href": "/bible/hosea/6"
+     },
+     "ko": "인애, 긍휼",
+     "en": "steadfast love, mercy",
+     "mate": "ἔλεος",
+     "bond": {
+      "en": "Quoted in Matthew 9:13",
+      "ko": "마태복음 9:13에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "יִרְאָה",
-     "translit": "yirʼâh",
-     "read": "이르아",
-     "ko": "두려움, 경외",
-     "en": "fear, reverence",
-     "times": 42,
-     "first": {
-      "en": "Genesis 20:11",
-      "ko": "창세기 20:11",
-      "href": "/bible/genesis/20"
+     "word": "רָקִיעַ",
+     "translit": "râqîyaʻ",
+     "read": "라키아",
+     "times": 17,
+     "verse": {
+      "en": "Genesis 1:6",
+      "ko": "창세기 1:6",
+      "href": "/bible/genesis/1"
+     },
+     "ko": "궁창",
+     "en": "expanse, firmament",
+     "bond": {
+      "en": "The New Testament has no word for it.",
+      "ko": "신약에는 궁창을 가리키는 낱말이 나오지 않습니다."
      }
     }
    ],
@@ -70,44 +84,58 @@
    "words": [
     {
      "level": "basic",
-     "word": "θεός",
-     "translit": "theós",
-     "read": "테오스",
-     "ko": "하나님, 신",
-     "en": "God, god",
-     "times": 1339,
-     "first": {
-      "en": "Matthew 1:23",
-      "ko": "마태복음 1:23",
-      "href": "/bible/matthew/1"
+     "word": "ἀγαθός",
+     "translit": "agathós",
+     "read": "아가토스",
+     "times": 102,
+     "verse": {
+      "en": "1 Peter 3:10",
+      "ko": "베드로전서 3:10",
+      "href": "/bible/1-peter/3"
+     },
+     "ko": "좋은, 선한",
+     "en": "good",
+     "mate": "טוֹב",
+     "bond": {
+      "en": "Quotes Psalm 34:12",
+      "ko": "시편 34:12 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "δικαιοσύνη",
-     "translit": "dikaiosýnē",
-     "read": "디카이오쉬네",
-     "ko": "의",
-     "en": "righteousness",
-     "times": 93,
-     "first": {
-      "en": "Matthew 3:15",
-      "ko": "마태복음 3:15",
-      "href": "/bible/matthew/3"
+     "word": "ἔλεος",
+     "translit": "éleos",
+     "read": "엘레오스",
+     "times": 28,
+     "verse": {
+      "en": "Matthew 9:13",
+      "ko": "마태복음 9:13",
+      "href": "/bible/matthew/9"
+     },
+     "ko": "인애, 긍휼",
+     "en": "steadfast love, mercy",
+     "mate": "חֶסֶד",
+     "bond": {
+      "en": "Quotes Hosea 6:6",
+      "ko": "호세아 6:6 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "μετάνοια",
-     "translit": "metánoia",
-     "read": "메타노이아",
-     "ko": "회개, 마음을 돌이킴",
-     "en": "repentance, change of mind",
-     "times": 24,
-     "first": {
-      "en": "Matthew 3:8",
-      "ko": "마태복음 3:8",
-      "href": "/bible/matthew/3"
+     "word": "τρυμαλιά",
+     "translit": "trymaliá",
+     "read": "트뤼말리아",
+     "times": 2,
+     "verse": {
+      "en": "Mark 10:25",
+      "ko": "마가복음 10:25",
+      "href": "/bible/mark/10"
+     },
+     "ko": "바늘귀",
+     "en": "eye of a needle",
+     "bond": {
+      "en": "The Old Testament has no word for a needle.",
+      "ko": "구약에는 바늘을 가리키는 낱말이 나오지 않습니다."
      }
     }
    ],
@@ -138,44 +166,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "יְהֹוָה",
-     "translit": "Yᵉhôvâh",
-     "read": "아도나이로 읽음",
-     "ko": "여호와, 하나님의 이름",
-     "en": "the LORD, the name of God",
-     "times": 6521,
-     "first": {
-      "en": "Genesis 2:4",
-      "ko": "창세기 2:4",
-      "href": "/bible/genesis/2"
+     "word": "אֱלֹהִים",
+     "translit": "ʼĕlôhîym",
+     "read": "엘로힘",
+     "times": 2598,
+     "verse": {
+      "en": "Deuteronomy 6:5",
+      "ko": "신명기 6:5",
+      "href": "/bible/deuteronomy/6"
+     },
+     "ko": "하나님, 신",
+     "en": "God, god",
+     "mate": "θεός",
+     "bond": {
+      "en": "Quoted in Matthew 22:37",
+      "ko": "마태복음 22:37에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "אֶמֶת",
-     "translit": "ʼemeth",
-     "read": "에메트",
-     "ko": "진실, 신실함",
-     "en": "truth, faithfulness",
-     "times": 127,
-     "first": {
-      "en": "Genesis 24:27",
-      "ko": "창세기 24:27",
-      "href": "/bible/genesis/24"
+     "word": "צְדָקָה",
+     "translit": "tsᵉdâqâh",
+     "read": "체다카",
+     "times": 157,
+     "verse": {
+      "en": "Genesis 15:6",
+      "ko": "창세기 15:6",
+      "href": "/bible/genesis/15"
+     },
+     "ko": "의",
+     "en": "righteousness",
+     "mate": "δικαιοσύνη",
+     "bond": {
+      "en": "Quoted in Romans 4:3",
+      "ko": "로마서 4:3에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "זָמַר",
-     "translit": "zâmar",
-     "read": "자마르",
-     "ko": "노래하다, 연주하다",
-     "en": "to sing, to make music",
-     "times": 45,
-     "first": {
-      "en": "Judges 5:3",
-      "ko": "사사기 5:3",
-      "href": "/bible/judges/5"
+     "word": "צֶלֶם",
+     "translit": "tselem",
+     "read": "첼렘",
+     "times": 17,
+     "verse": {
+      "en": "Genesis 1:27",
+      "ko": "창세기 1:27",
+      "href": "/bible/genesis/1"
+     },
+     "ko": "형상",
+     "en": "image",
+     "mate": "εἰκών",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -204,44 +247,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "κύριος",
-     "translit": "kýrios",
-     "read": "퀴리오스",
-     "ko": "주, 주인",
-     "en": "Lord, master",
-     "times": 747,
-     "first": {
-      "en": "Matthew 1:20",
-      "ko": "마태복음 1:20",
-      "href": "/bible/matthew/1"
+     "word": "θεός",
+     "translit": "theós",
+     "read": "테오스",
+     "times": 1339,
+     "verse": {
+      "en": "Matthew 22:37",
+      "ko": "마태복음 22:37",
+      "href": "/bible/matthew/22"
+     },
+     "ko": "하나님, 신",
+     "en": "God, god",
+     "mate": "אֱלֹהִים",
+     "bond": {
+      "en": "Quotes Deuteronomy 6:5",
+      "ko": "신명기 6:5 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "ἀλήθεια",
-     "translit": "alḗtheia",
-     "read": "알레테이아",
-     "ko": "진리",
-     "en": "truth",
-     "times": 110,
-     "first": {
-      "en": "Matthew 22:16",
-      "ko": "마태복음 22:16",
-      "href": "/bible/matthew/22"
+     "word": "δικαιοσύνη",
+     "translit": "dikaiosýnē",
+     "read": "디카이오쉬네",
+     "times": 93,
+     "verse": {
+      "en": "Romans 4:3",
+      "ko": "로마서 4:3",
+      "href": "/bible/romans/4"
+     },
+     "ko": "의",
+     "en": "righteousness",
+     "mate": "צְדָקָה",
+     "bond": {
+      "en": "Quotes Genesis 15:6",
+      "ko": "창세기 15:6 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "κοινωνία",
-     "translit": "koinōnía",
-     "read": "코이노니아",
-     "ko": "사귐, 함께 나눔",
-     "en": "fellowship, sharing",
-     "times": 19,
-     "first": {
-      "en": "Acts 2:42",
-      "ko": "사도행전 2:42",
-      "href": "/bible/acts/2"
+     "word": "εἰκών",
+     "translit": "eikṓn",
+     "read": "에이콘",
+     "times": 23,
+     "verse": {
+      "en": "Colossians 1:15",
+      "ko": "골로새서 1:15",
+      "href": "/bible/colossians/1"
+     },
+     "ko": "형상",
+     "en": "image",
+     "mate": "צֶלֶם",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -272,44 +330,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "אֶרֶץ",
-     "translit": "ʼerets",
-     "read": "에레츠",
-     "ko": "땅, 나라",
-     "en": "land, earth",
-     "times": 2504,
-     "first": {
-      "en": "Genesis 1:1",
-      "ko": "창세기 1:1",
-      "href": "/bible/genesis/1"
+     "word": "יְהוָה",
+     "translit": "YHWH, read as Adonai",
+     "read": "아도나이로 읽음",
+     "times": 6521,
+     "verse": {
+      "en": "Deuteronomy 6:4",
+      "ko": "신명기 6:4",
+      "href": "/bible/deuteronomy/6"
+     },
+     "ko": "여호와, 주",
+     "en": "the LORD, Lord",
+     "mate": "κύριος",
+     "bond": {
+      "en": "Quoted in Mark 12:29",
+      "ko": "마가복음 12:29에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "בְּרִית",
-     "translit": "bᵉrîyth",
-     "read": "베리트",
-     "ko": "언약",
-     "en": "covenant",
-     "times": 284,
-     "first": {
-      "en": "Genesis 6:18",
-      "ko": "창세기 6:18",
-      "href": "/bible/genesis/6"
+     "word": "אֶמֶת",
+     "translit": "ʼemeth",
+     "read": "에메트",
+     "times": 127,
+     "verse": {
+      "en": "Zechariah 8:16",
+      "ko": "스가랴 8:16",
+      "href": "/bible/zechariah/8"
+     },
+     "ko": "진리, 참됨",
+     "en": "truth",
+     "mate": "ἀλήθεια",
+     "bond": {
+      "en": "Quoted in Ephesians 4:25",
+      "ko": "에베소서 4:25에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "כַּפֹּרֶת",
-     "translit": "kappôreth",
-     "read": "카포레트",
-     "ko": "속죄소, 언약궤의 덮개",
-     "en": "mercy seat, the cover of the ark",
-     "times": 27,
-     "first": {
-      "en": "Exodus 25:17",
-      "ko": "출애굽기 25:17",
-      "href": "/bible/exodus/25"
+     "word": "יִרְאָה",
+     "translit": "yirʼâh",
+     "read": "이르아",
+     "times": 42,
+     "verse": {
+      "en": "Proverbs 1:7",
+      "ko": "잠언 1:7",
+      "href": "/bible/proverbs/1"
+     },
+     "ko": "두려움, 경외",
+     "en": "fear, reverence",
+     "mate": "φόβος",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -338,44 +411,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "Χριστός",
-     "translit": "Christós",
-     "read": "크리스토스",
-     "ko": "그리스도, 기름 부음 받은 자",
-     "en": "Christ, anointed one",
-     "times": 563,
-     "first": {
-      "en": "Matthew 1:1",
-      "ko": "마태복음 1:1",
-      "href": "/bible/matthew/1"
+     "word": "κύριος",
+     "translit": "kýrios",
+     "read": "퀴리오스",
+     "times": 747,
+     "verse": {
+      "en": "Mark 12:29",
+      "ko": "마가복음 12:29",
+      "href": "/bible/mark/12"
+     },
+     "ko": "여호와, 주",
+     "en": "the LORD, Lord",
+     "mate": "יְהוָה",
+     "bond": {
+      "en": "Quotes Deuteronomy 6:4",
+      "ko": "신명기 6:4 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "ἐλπίς",
-     "translit": "elpís",
-     "read": "엘피스",
-     "ko": "소망",
-     "en": "hope",
-     "times": 54,
-     "first": {
-      "en": "Acts 2:26",
-      "ko": "사도행전 2:26",
-      "href": "/bible/acts/2"
+     "word": "ἀλήθεια",
+     "translit": "alḗtheia",
+     "read": "알레테이아",
+     "times": 110,
+     "verse": {
+      "en": "Ephesians 4:25",
+      "ko": "에베소서 4:25",
+      "href": "/bible/ephesians/4"
+     },
+     "ko": "진리, 참됨",
+     "en": "truth",
+     "mate": "אֶמֶת",
+     "bond": {
+      "en": "Quotes Zechariah 8:16",
+      "ko": "스가랴 8:16 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἀπολύτρωσις",
-     "translit": "apolýtrōsis",
-     "read": "아폴뤼트로시스",
-     "ko": "속량, 구속",
-     "en": "redemption",
-     "times": 10,
-     "first": {
-      "en": "Luke 21:28",
-      "ko": "누가복음 21:28",
-      "href": "/bible/luke/21"
+     "word": "φόβος",
+     "translit": "phóbos",
+     "read": "포보스",
+     "times": 47,
+     "verse": {
+      "en": "Acts 9:31",
+      "ko": "사도행전 9:31",
+      "href": "/bible/acts/9"
+     },
+     "ko": "두려움, 경외",
+     "en": "fear, reverence",
+     "mate": "יִרְאָה",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -406,44 +494,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "יוֹם",
-     "translit": "yôwm",
-     "read": "욤",
-     "ko": "날, 하루",
-     "en": "day",
-     "times": 2303,
-     "first": {
-      "en": "Genesis 1:5",
-      "ko": "창세기 1:5",
-      "href": "/bible/genesis/1"
+     "word": "אֶרֶץ",
+     "translit": "ʼerets",
+     "read": "에레츠",
+     "times": 2504,
+     "verse": {
+      "en": "Exodus 9:16",
+      "ko": "출애굽기 9:16",
+      "href": "/bible/exodus/9"
+     },
+     "ko": "땅",
+     "en": "earth, land",
+     "mate": "γῆ",
+     "bond": {
+      "en": "Quoted in Romans 9:17",
+      "ko": "로마서 9:17에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "תּוֹרָה",
-     "translit": "tôwrâh",
-     "read": "토라",
-     "ko": "율법, 가르침",
-     "en": "law, instruction",
-     "times": 219,
-     "first": {
-      "en": "Genesis 26:5",
-      "ko": "창세기 26:5",
-      "href": "/bible/genesis/26"
+     "word": "בְּרִית",
+     "translit": "bᵉrîyth",
+     "read": "베리트",
+     "times": 284,
+     "verse": {
+      "en": "Exodus 24:8",
+      "ko": "출애굽기 24:8",
+      "href": "/bible/exodus/24"
+     },
+     "ko": "언약",
+     "en": "covenant",
+     "mate": "διαθήκη",
+     "bond": {
+      "en": "Quoted in Hebrews 9:20",
+      "ko": "히브리서 9:20에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "מָשִׁיחַ",
-     "translit": "mâshîyach",
-     "read": "마시아흐",
-     "ko": "기름 부음 받은 자",
-     "en": "anointed one, messiah",
-     "times": 39,
-     "first": {
-      "en": "Leviticus 4:3",
-      "ko": "레위기 4:3",
-      "href": "/bible/leviticus/4"
+     "word": "כַּפֹּרֶת",
+     "translit": "kappôreth",
+     "read": "카포레트",
+     "times": 27,
+     "verse": {
+      "en": "Exodus 25:17",
+      "ko": "출애굽기 25:17",
+      "href": "/bible/exodus/25"
+     },
+     "ko": "속죄소, 언약궤의 덮개",
+     "en": "mercy seat",
+     "mate": "ἱλαστήριον",
+     "bond": {
+      "en": "The cover named in Hebrews 9:5",
+      "ko": "히브리서 9:5가 말하는 그 덮개"
      }
     }
    ],
@@ -472,44 +575,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "λόγος",
-     "translit": "lógos",
-     "read": "로고스",
-     "ko": "말씀, 말",
-     "en": "word, message",
-     "times": 331,
-     "first": {
-      "en": "Matthew 5:32",
-      "ko": "마태복음 5:32",
-      "href": "/bible/matthew/5"
+     "word": "γῆ",
+     "translit": "gē",
+     "read": "게",
+     "times": 251,
+     "verse": {
+      "en": "Romans 9:17",
+      "ko": "로마서 9:17",
+      "href": "/bible/romans/9"
+     },
+     "ko": "땅",
+     "en": "earth, land",
+     "mate": "אֶרֶץ",
+     "bond": {
+      "en": "Quotes Exodus 9:16",
+      "ko": "출애굽기 9:16 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "εἰρήνη",
-     "translit": "eirḗnē",
-     "read": "에이레네",
-     "ko": "평안, 평화",
-     "en": "peace",
-     "times": 92,
-     "first": {
-      "en": "Matthew 10:13",
-      "ko": "마태복음 10:13",
-      "href": "/bible/matthew/10"
+     "word": "διαθήκη",
+     "translit": "diathḗkē",
+     "read": "디아테케",
+     "times": 33,
+     "verse": {
+      "en": "Hebrews 9:20",
+      "ko": "히브리서 9:20",
+      "href": "/bible/hebrews/9"
+     },
+     "ko": "언약",
+     "en": "covenant",
+     "mate": "בְּרִית",
+     "bond": {
+      "en": "Quotes Exodus 24:8",
+      "ko": "출애굽기 24:8 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἱλασμός",
-     "translit": "hilasmós",
-     "read": "힐라스모스",
-     "ko": "화목제물, 속죄",
-     "en": "propitiation, atoning sacrifice",
+     "word": "ἱλαστήριον",
+     "translit": "hilastḗrion",
+     "read": "힐라스테리온",
      "times": 2,
-     "first": {
-      "en": "1 John 2:2",
-      "ko": "요한일서 2:2",
-      "href": "/bible/1-john/2"
+     "verse": {
+      "en": "Hebrews 9:5",
+      "ko": "히브리서 9:5",
+      "href": "/bible/hebrews/9"
+     },
+     "ko": "속죄소, 언약궤의 덮개",
+     "en": "mercy seat",
+     "mate": "כַּפֹּרֶת",
+     "bond": {
+      "en": "Names the cover of the ark",
+      "ko": "언약궤의 덮개를 가리킴"
      }
     }
    ],
@@ -540,44 +658,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "בֵּן",
-     "translit": "bên",
-     "read": "벤",
-     "ko": "아들, 자손",
-     "en": "son, descendant",
-     "times": 4931,
-     "first": {
-      "en": "Genesis 3:16",
-      "ko": "창세기 3:16",
-      "href": "/bible/genesis/3"
+     "word": "יוֹם",
+     "translit": "yôwm",
+     "read": "욤",
+     "times": 2303,
+     "verse": {
+      "en": "Genesis 2:2",
+      "ko": "창세기 2:2",
+      "href": "/bible/genesis/2"
+     },
+     "ko": "날, 낮",
+     "en": "day",
+     "mate": "ἡμέρα",
+     "bond": {
+      "en": "Quoted in Hebrews 4:4",
+      "ko": "히브리서 4:4에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "צְדָקָה",
-     "translit": "tsᵉdâqâh",
-     "read": "체다카",
-     "ko": "의, 의로운 행위",
-     "en": "righteousness, righteous act",
-     "times": 157,
-     "first": {
-      "en": "Genesis 15:6",
-      "ko": "창세기 15:6",
-      "href": "/bible/genesis/15"
+     "word": "תּוֹרָה",
+     "translit": "tôwrâh",
+     "read": "토라",
+     "times": 219,
+     "verse": {
+      "en": "Jeremiah 31:33",
+      "ko": "예레미야 31:33",
+      "href": "/bible/jeremiah/31"
+     },
+     "ko": "율법",
+     "en": "law",
+     "mate": "νόμος",
+     "bond": {
+      "en": "Quoted in Hebrews 8:10",
+      "ko": "히브리서 8:10에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "רָחַם",
-     "translit": "râcham",
-     "read": "라함",
-     "ko": "긍휼히 여기다",
-     "en": "to have compassion",
-     "times": 47,
-     "first": {
-      "en": "Exodus 33:19",
-      "ko": "출애굽기 33:19",
-      "href": "/bible/exodus/33"
+     "word": "מָשִׁיחַ",
+     "translit": "mâshîyach",
+     "read": "마시아흐",
+     "times": 39,
+     "verse": {
+      "en": "Psalm 2:2",
+      "ko": "시편 2:2",
+      "href": "/bible/psalms/2"
+     },
+     "ko": "기름 부음 받은 자",
+     "en": "anointed one",
+     "mate": "Χριστός",
+     "bond": {
+      "en": "Translated in John 1:41",
+      "ko": "요한복음 1:41이 풀이한 말"
      }
     }
    ],
@@ -606,44 +739,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "πνεῦμα",
-     "translit": "pneûma",
-     "read": "프뉴마",
-     "ko": "영, 바람",
-     "en": "spirit, wind",
-     "times": 385,
-     "first": {
-      "en": "Matthew 1:18",
-      "ko": "마태복음 1:18",
-      "href": "/bible/matthew/1"
+     "word": "ἡμέρα",
+     "translit": "hēméra",
+     "read": "헤메라",
+     "times": 389,
+     "verse": {
+      "en": "Hebrews 4:4",
+      "ko": "히브리서 4:4",
+      "href": "/bible/hebrews/4"
+     },
+     "ko": "날, 낮",
+     "en": "day",
+     "mate": "יוֹם",
+     "bond": {
+      "en": "Quotes Genesis 2:2",
+      "ko": "창세기 2:2 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "χαρά",
-     "translit": "chará",
-     "read": "카라",
-     "ko": "기쁨",
-     "en": "joy",
-     "times": 59,
-     "first": {
-      "en": "Matthew 2:10",
-      "ko": "마태복음 2:10",
-      "href": "/bible/matthew/2"
+     "word": "νόμος",
+     "translit": "nómos",
+     "read": "노모스",
+     "times": 196,
+     "verse": {
+      "en": "Hebrews 8:10",
+      "ko": "히브리서 8:10",
+      "href": "/bible/hebrews/8"
+     },
+     "ko": "율법",
+     "en": "law",
+     "mate": "תּוֹרָה",
+     "bond": {
+      "en": "Quotes Jeremiah 31:33",
+      "ko": "예레미야 31:33 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "υἱοθεσία",
-     "translit": "huiothesía",
-     "read": "휘오테시아",
-     "ko": "양자로 삼음",
-     "en": "adoption as sons",
-     "times": 5,
-     "first": {
-      "en": "Romans 8:15",
-      "ko": "로마서 8:15",
-      "href": "/bible/romans/8"
+     "word": "Χριστός",
+     "translit": "Christós",
+     "read": "크리스토스",
+     "times": 563,
+     "verse": {
+      "en": "John 1:41",
+      "ko": "요한복음 1:41",
+      "href": "/bible/john/1"
+     },
+     "ko": "기름 부음 받은 자",
+     "en": "anointed one",
+     "mate": "מָשִׁיחַ",
+     "bond": {
+      "en": "John gives this translation himself",
+      "ko": "요한복음이 직접 밝힌 풀이"
      }
     }
    ],
@@ -674,44 +822,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "יָד",
-     "translit": "yâd",
-     "read": "야드",
-     "ko": "손, 힘",
-     "en": "hand, power",
-     "times": 1617,
-     "first": {
-      "en": "Genesis 3:22",
-      "ko": "창세기 3:22",
-      "href": "/bible/genesis/3"
+     "word": "בֵּן",
+     "translit": "bên",
+     "read": "벤",
+     "times": 4931,
+     "verse": {
+      "en": "Hosea 11:1",
+      "ko": "호세아 11:1",
+      "href": "/bible/hosea/11"
+     },
+     "ko": "아들",
+     "en": "son",
+     "mate": "υἱός",
+     "bond": {
+      "en": "Quoted in Matthew 2:15",
+      "ko": "마태복음 2:15에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "צֶדֶק",
-     "translit": "tsedeq",
-     "read": "체데크",
-     "ko": "의, 올바름",
-     "en": "righteousness, what is right",
-     "times": 119,
-     "first": {
-      "en": "Leviticus 19:15",
-      "ko": "레위기 19:15",
-      "href": "/bible/leviticus/19"
+     "word": "שָׁלוֹם",
+     "translit": "shâlôwm",
+     "read": "샬롬",
+     "times": 237,
+     "verse": {
+      "en": "Isaiah 52:7",
+      "ko": "이사야 52:7",
+      "href": "/bible/isaiah/52"
+     },
+     "ko": "평안, 평화",
+     "en": "peace",
+     "mate": "εἰρήνη",
+     "bond": {
+      "en": "Quoted in Romans 10:15",
+      "ko": "로마서 10:15에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "חַנּוּן",
-     "translit": "channûwn",
-     "read": "한눈",
-     "ko": "은혜로운",
-     "en": "gracious",
-     "times": 13,
-     "first": {
-      "en": "Exodus 22:26",
-      "ko": "출애굽기 22:26",
-      "href": "/bible/exodus/22"
+     "word": "רָחַם",
+     "translit": "râcham",
+     "read": "라함",
+     "times": 47,
+     "verse": {
+      "en": "Exodus 33:19",
+      "ko": "출애굽기 33:19",
+      "href": "/bible/exodus/33"
+     },
+     "ko": "긍휼히 여기다",
+     "en": "to have compassion",
+     "mate": "οἰκτείρω",
+     "bond": {
+      "en": "Quoted in Romans 9:15",
+      "ko": "로마서 9:15에 인용"
      }
     }
    ],
@@ -740,44 +903,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "πατήρ",
-     "translit": "patḗr",
-     "read": "파테르",
-     "ko": "아버지",
-     "en": "father",
-     "times": 417,
-     "first": {
-      "en": "Matthew 2:22",
-      "ko": "마태복음 2:22",
+     "word": "υἱός",
+     "translit": "huiós",
+     "read": "휘오스",
+     "times": 381,
+     "verse": {
+      "en": "Matthew 2:15",
+      "ko": "마태복음 2:15",
       "href": "/bible/matthew/2"
+     },
+     "ko": "아들",
+     "en": "son",
+     "mate": "בֵּן",
+     "bond": {
+      "en": "Quotes Hosea 11:1",
+      "ko": "호세아 11:1 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "διαθήκη",
-     "translit": "diathḗkē",
-     "read": "디아테케",
-     "ko": "언약, 유언",
-     "en": "covenant, will",
-     "times": 33,
-     "first": {
-      "en": "Matthew 26:28",
-      "ko": "마태복음 26:28",
-      "href": "/bible/matthew/26"
+     "word": "εἰρήνη",
+     "translit": "eirḗnē",
+     "read": "에이레네",
+     "times": 92,
+     "verse": {
+      "en": "Romans 10:15",
+      "ko": "로마서 10:15",
+      "href": "/bible/romans/10"
+     },
+     "ko": "평안, 평화",
+     "en": "peace",
+     "mate": "שָׁלוֹם",
+     "bond": {
+      "en": "Quotes Isaiah 52:7",
+      "ko": "이사야 52:7 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἐκλογή",
-     "translit": "eklogḗ",
-     "read": "에클로게",
-     "ko": "택하심",
-     "en": "election, choosing",
-     "times": 7,
-     "first": {
-      "en": "Acts 9:15",
-      "ko": "사도행전 9:15",
-      "href": "/bible/acts/9"
+     "word": "οἰκτείρω",
+     "translit": "oikteírō",
+     "read": "오이크테이로",
+     "times": 2,
+     "verse": {
+      "en": "Romans 9:15",
+      "ko": "로마서 9:15",
+      "href": "/bible/romans/9"
+     },
+     "ko": "긍휼히 여기다",
+     "en": "to have compassion",
+     "mate": "רָחַם",
+     "bond": {
+      "en": "Quotes Exodus 33:19",
+      "ko": "출애굽기 33:19 인용"
      }
     }
    ],
@@ -808,44 +986,58 @@
    "words": [
     {
      "level": "basic",
-     "word": "דָּבָר",
-     "translit": "dâbâr",
-     "read": "다바르",
-     "ko": "말씀, 일",
-     "en": "word, matter",
-     "times": 1442,
-     "first": {
-      "en": "Genesis 11:1",
-      "ko": "창세기 11:1",
-      "href": "/bible/genesis/11"
+     "word": "יָד",
+     "translit": "yâd",
+     "read": "야드",
+     "times": 1617,
+     "verse": {
+      "en": "Isaiah 65:2",
+      "ko": "이사야 65:2",
+      "href": "/bible/isaiah/65"
+     },
+     "ko": "손",
+     "en": "hand",
+     "mate": "χείρ",
+     "bond": {
+      "en": "Quoted in Romans 10:21",
+      "ko": "로마서 10:21에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "כָּבוֹד",
-     "translit": "kâbôwd",
-     "read": "카보드",
-     "ko": "영광, 무게",
-     "en": "glory, honour",
-     "times": 200,
-     "first": {
-      "en": "Genesis 31:1",
-      "ko": "창세기 31:1",
-      "href": "/bible/genesis/31"
+     "word": "חֵן",
+     "translit": "chên",
+     "read": "헨",
+     "times": 69,
+     "verse": {
+      "en": "Proverbs 3:34",
+      "ko": "잠언 3:34",
+      "href": "/bible/proverbs/3"
+     },
+     "ko": "은혜",
+     "en": "grace, favour",
+     "mate": "χάρις",
+     "bond": {
+      "en": "Quoted in James 4:6",
+      "ko": "야고보서 4:6에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "קָוָה",
-     "translit": "qâvâh",
-     "read": "카바",
-     "ko": "바라고 기다리다",
-     "en": "to wait for, to hope",
-     "times": 49,
-     "first": {
-      "en": "Genesis 1:9",
-      "ko": "창세기 1:9",
-      "href": "/bible/genesis/1"
+     "word": "יוֹבֵל",
+     "translit": "yôwbêl",
+     "read": "요벨",
+     "times": 27,
+     "verse": {
+      "en": "Leviticus 25:10",
+      "ko": "레위기 25:10",
+      "href": "/bible/leviticus/25"
+     },
+     "ko": "희년, 숫양 뿔",
+     "en": "jubilee, ram's horn",
+     "bond": {
+      "en": "The New Testament never uses a word for it.",
+      "ko": "신약에는 희년이라는 낱말이 나오지 않습니다."
      }
     }
    ],
@@ -874,44 +1066,58 @@
    "words": [
     {
      "level": "basic",
-     "word": "υἱός",
-     "translit": "huiós",
-     "read": "휘오스",
-     "ko": "아들",
-     "en": "son",
-     "times": 381,
-     "first": {
-      "en": "Matthew 1:1",
-      "ko": "마태복음 1:1",
-      "href": "/bible/matthew/1"
+     "word": "χείρ",
+     "translit": "cheír",
+     "read": "케이르",
+     "times": 176,
+     "verse": {
+      "en": "Romans 10:21",
+      "ko": "로마서 10:21",
+      "href": "/bible/romans/10"
+     },
+     "ko": "손",
+     "en": "hand",
+     "mate": "יָד",
+     "bond": {
+      "en": "Quotes Isaiah 65:2",
+      "ko": "이사야 65:2 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "εὐαγγέλιον",
-     "translit": "euangélion",
-     "read": "유앙겔리온",
-     "ko": "복음, 기쁜 소식",
-     "en": "gospel, good news",
-     "times": 77,
-     "first": {
-      "en": "Matthew 4:23",
-      "ko": "마태복음 4:23",
-      "href": "/bible/matthew/4"
+     "word": "χάρις",
+     "translit": "cháris",
+     "read": "카리스",
+     "times": 156,
+     "verse": {
+      "en": "James 4:6",
+      "ko": "야고보서 4:6",
+      "href": "/bible/james/4"
+     },
+     "ko": "은혜",
+     "en": "grace, favour",
+     "mate": "חֵן",
+     "bond": {
+      "en": "Quotes Proverbs 3:34",
+      "ko": "잠언 3:34 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "προορίζω",
-     "translit": "proorízō",
-     "read": "프로오리조",
-     "ko": "미리 정하다",
-     "en": "to foreordain, to predestine",
-     "times": 6,
-     "first": {
-      "en": "Acts 4:28",
-      "ko": "사도행전 4:28",
-      "href": "/bible/acts/4"
+     "word": "σταυρός",
+     "translit": "staurós",
+     "read": "스타우로스",
+     "times": 28,
+     "verse": {
+      "en": "Matthew 27:32",
+      "ko": "마태복음 27:32",
+      "href": "/bible/matthew/27"
+     },
+     "ko": "십자가",
+     "en": "cross",
+     "bond": {
+      "en": "The Old Testament has no word for the Roman cross.",
+      "ko": "구약에는 로마식 십자가를 가리키는 낱말이 없습니다."
      }
     }
    ],
@@ -942,44 +1148,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "אָב",
-     "translit": "ʼâb",
-     "read": "아브",
-     "ko": "아버지, 조상",
-     "en": "father, ancestor",
-     "times": 1213,
-     "first": {
-      "en": "Genesis 2:24",
-      "ko": "창세기 2:24",
-      "href": "/bible/genesis/2"
+     "word": "דָּבָר",
+     "translit": "dâbâr",
+     "read": "다바르",
+     "times": 1442,
+     "verse": {
+      "en": "Psalm 33:6",
+      "ko": "시편 33:6",
+      "href": "/bible/psalms/33"
+     },
+     "ko": "말씀, 말",
+     "en": "word",
+     "mate": "λόγος",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     },
     {
      "level": "intermediate",
-     "word": "שָׁלוֹם",
-     "translit": "shâlôwm",
-     "read": "샬롬",
-     "ko": "평안, 온전함",
-     "en": "peace, wholeness",
-     "times": 237,
-     "first": {
-      "en": "Genesis 15:15",
-      "ko": "창세기 15:15",
-      "href": "/bible/genesis/15"
+     "word": "חַטָּאת",
+     "translit": "chaṭṭâʼth",
+     "read": "하타아트",
+     "times": 294,
+     "verse": {
+      "en": "Jeremiah 31:34",
+      "ko": "예레미야 31:34",
+      "href": "/bible/jeremiah/31"
+     },
+     "ko": "죄",
+     "en": "sin",
+     "mate": "ἁμαρτία",
+     "bond": {
+      "en": "Quoted in Hebrews 8:12",
+      "ko": "히브리서 8:12에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "הָגָה",
-     "translit": "hâgâh",
-     "read": "하가",
-     "ko": "읊조리다, 묵상하다",
-     "en": "to murmur, to meditate",
-     "times": 25,
-     "first": {
-      "en": "Joshua 1:8",
-      "ko": "여호수아 1:8",
-      "href": "/bible/joshua/1"
+     "word": "סָלַח",
+     "translit": "çâlach",
+     "read": "살라흐",
+     "times": 47,
+     "verse": {
+      "en": "Numbers 14:20",
+      "ko": "민수기 14:20",
+      "href": "/bible/numbers/14"
+     },
+     "ko": "용서하다",
+     "en": "to forgive",
+     "mate": "ἀφίημι",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -1008,44 +1229,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "ἄνθρωπος",
-     "translit": "ánthrōpos",
-     "read": "안트로포스",
-     "ko": "사람",
-     "en": "human being, person",
-     "times": 559,
-     "first": {
-      "en": "Matthew 4:4",
-      "ko": "마태복음 4:4",
-      "href": "/bible/matthew/4"
+     "word": "λόγος",
+     "translit": "lógos",
+     "read": "로고스",
+     "times": 331,
+     "verse": {
+      "en": "John 1:1",
+      "ko": "요한복음 1:1",
+      "href": "/bible/john/1"
+     },
+     "ko": "말씀, 말",
+     "en": "word",
+     "mate": "דָּבָר",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     },
     {
      "level": "intermediate",
-     "word": "σώζω",
-     "translit": "sṓzō",
-     "read": "소조",
-     "ko": "구원하다, 낫게 하다",
-     "en": "to save, to heal",
-     "times": 109,
-     "first": {
-      "en": "Matthew 1:21",
-      "ko": "마태복음 1:21",
-      "href": "/bible/matthew/1"
+     "word": "ἁμαρτία",
+     "translit": "hamartía",
+     "read": "하마르티아",
+     "times": 174,
+     "verse": {
+      "en": "Hebrews 8:12",
+      "ko": "히브리서 8:12",
+      "href": "/bible/hebrews/8"
+     },
+     "ko": "죄",
+     "en": "sin",
+     "mate": "חַטָּאת",
+     "bond": {
+      "en": "Quotes Jeremiah 31:34",
+      "ko": "예레미야 31:34 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "καταλλαγή",
-     "translit": "katallagḗ",
-     "read": "카탈라게",
-     "ko": "화목, 화해",
-     "en": "reconciliation",
-     "times": 4,
-     "first": {
-      "en": "Romans 5:11",
-      "ko": "로마서 5:11",
-      "href": "/bible/romans/5"
+     "word": "ἀφίημι",
+     "translit": "aphíēmi",
+     "read": "아피에미",
+     "times": 146,
+     "verse": {
+      "en": "Mark 2:7",
+      "ko": "마가복음 2:7",
+      "href": "/bible/mark/2"
+     },
+     "ko": "용서하다",
+     "en": "to forgive",
+     "mate": "סָלַח",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -1076,44 +1312,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "עִיר",
-     "translit": "ʻîyr",
-     "read": "이르",
-     "ko": "성읍, 도시",
-     "en": "city, town",
-     "times": 1095,
-     "first": {
-      "en": "Genesis 4:17",
-      "ko": "창세기 4:17",
-      "href": "/bible/genesis/4"
+     "word": "אָב",
+     "translit": "ʼâb",
+     "read": "아브",
+     "times": 1213,
+     "verse": {
+      "en": "Exodus 20:12",
+      "ko": "출애굽기 20:12",
+      "href": "/bible/exodus/20"
+     },
+     "ko": "아버지",
+     "en": "father",
+     "mate": "πατήρ",
+     "bond": {
+      "en": "Quoted in Matthew 15:4",
+      "ko": "마태복음 15:4에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "חֵן",
-     "translit": "chên",
-     "read": "헨",
-     "ko": "은혜, 호의",
-     "en": "grace, favour",
-     "times": 69,
-     "first": {
-      "en": "Genesis 6:8",
-      "ko": "창세기 6:8",
-      "href": "/bible/genesis/6"
+     "word": "אָמַן",
+     "translit": "ʼâman",
+     "read": "아만",
+     "times": 108,
+     "verse": {
+      "en": "Genesis 15:6",
+      "ko": "창세기 15:6",
+      "href": "/bible/genesis/15"
+     },
+     "ko": "믿다",
+     "en": "to believe",
+     "mate": "πιστεύω",
+     "bond": {
+      "en": "Quoted in Romans 4:3",
+      "ko": "로마서 4:3에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "סָלַח",
-     "translit": "çâlach",
-     "read": "살라흐",
-     "ko": "용서하다",
-     "en": "to forgive",
-     "times": 47,
-     "first": {
-      "en": "Exodus 34:9",
-      "ko": "출애굽기 34:9",
-      "href": "/bible/exodus/34"
+     "word": "גְּאֻלָּה",
+     "translit": "gᵉʼullâh",
+     "read": "게울라",
+     "times": 14,
+     "verse": {
+      "en": "Leviticus 25:24",
+      "ko": "레위기 25:24",
+      "href": "/bible/leviticus/25"
+     },
+     "ko": "속량, 값을 치르고 되찾음",
+     "en": "redemption",
+     "mate": "ἀπολύτρωσις",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -1142,44 +1393,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "πίστις",
-     "translit": "pístis",
-     "read": "피스티스",
-     "ko": "믿음, 신실함",
-     "en": "faith, faithfulness",
-     "times": 244,
-     "first": {
-      "en": "Matthew 8:10",
-      "ko": "마태복음 8:10",
-      "href": "/bible/matthew/8"
+     "word": "πατήρ",
+     "translit": "patḗr",
+     "read": "파테르",
+     "times": 417,
+     "verse": {
+      "en": "Matthew 15:4",
+      "ko": "마태복음 15:4",
+      "href": "/bible/matthew/15"
+     },
+     "ko": "아버지",
+     "en": "father",
+     "mate": "אָב",
+     "bond": {
+      "en": "Quotes Exodus 20:12",
+      "ko": "출애굽기 20:12 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "σωτηρία",
-     "translit": "sōtēría",
-     "read": "소테리아",
-     "ko": "구원",
-     "en": "salvation",
-     "times": 46,
-     "first": {
-      "en": "Luke 1:69",
-      "ko": "누가복음 1:69",
-      "href": "/bible/luke/1"
+     "word": "πιστεύω",
+     "translit": "pisteúō",
+     "read": "피스튜오",
+     "times": 246,
+     "verse": {
+      "en": "Romans 4:3",
+      "ko": "로마서 4:3",
+      "href": "/bible/romans/4"
+     },
+     "ko": "믿다",
+     "en": "to believe",
+     "mate": "אָמַן",
+     "bond": {
+      "en": "Quotes Genesis 15:6",
+      "ko": "창세기 15:6 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἁγιασμός",
-     "translit": "hagiasmós",
-     "read": "하기아스모스",
-     "ko": "거룩함, 성화",
-     "en": "holiness, sanctification",
+     "word": "ἀπολύτρωσις",
+     "translit": "apolýtrōsis",
+     "read": "아폴뤼트로시스",
      "times": 10,
-     "first": {
-      "en": "Romans 6:19",
-      "ko": "로마서 6:19",
-      "href": "/bible/romans/6"
+     "verse": {
+      "en": "Ephesians 1:7",
+      "ko": "에베소서 1:7",
+      "href": "/bible/ephesians/1"
+     },
+     "ko": "속량, 값을 치르고 되찾음",
+     "en": "redemption",
+     "mate": "גְּאֻלָּה",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -1210,44 +1476,58 @@
    "words": [
     {
      "level": "basic",
-     "word": "אִישׁ",
-     "translit": "ʼîysh",
-     "read": "이쉬",
-     "ko": "사람, 남편",
-     "en": "man, husband",
-     "times": 2184,
-     "first": {
-      "en": "Genesis 2:23",
-      "ko": "창세기 2:23",
-      "href": "/bible/genesis/2"
+     "word": "אָדָם",
+     "translit": "ʼâdâm",
+     "read": "아담",
+     "times": 552,
+     "verse": {
+      "en": "Deuteronomy 8:3",
+      "ko": "신명기 8:3",
+      "href": "/bible/deuteronomy/8"
+     },
+     "ko": "사람",
+     "en": "human being, person",
+     "mate": "ἄνθρωπος",
+     "bond": {
+      "en": "Quoted in Matthew 4:4",
+      "ko": "마태복음 4:4에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "חַטָּאָה",
-     "translit": "chaṭṭâʼâh",
-     "read": "하타아트",
-     "ko": "죄, 속죄제",
-     "en": "sin, sin offering",
-     "times": 294,
-     "first": {
-      "en": "Genesis 4:7",
-      "ko": "창세기 4:7",
-      "href": "/bible/genesis/4"
+     "word": "אָהַב",
+     "translit": "ʼâhab",
+     "read": "아하브",
+     "times": 209,
+     "verse": {
+      "en": "Leviticus 19:18",
+      "ko": "레위기 19:18",
+      "href": "/bible/leviticus/19"
+     },
+     "ko": "사랑하다",
+     "en": "to love",
+     "mate": "ἀγαπάω",
+     "bond": {
+      "en": "Quoted in Matthew 22:39",
+      "ko": "마태복음 22:39에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "גְּאֻלָּה",
-     "translit": "gᵉʼullâh",
-     "read": "게울라",
-     "ko": "되찾음, 무를 권리",
-     "en": "redemption, right of redemption",
-     "times": 14,
-     "first": {
-      "en": "Leviticus 25:24",
-      "ko": "레위기 25:24",
-      "href": "/bible/leviticus/25"
+     "word": "נָזִיר",
+     "translit": "nâzîyr",
+     "read": "나지르",
+     "times": 16,
+     "verse": {
+      "en": "Numbers 6:2",
+      "ko": "민수기 6:2",
+      "href": "/bible/numbers/6"
+     },
+     "ko": "나실인, 구별된 사람",
+     "en": "Nazirite, one set apart",
+     "bond": {
+      "en": "The New Testament never uses a word for it.",
+      "ko": "신약에는 나실인이라는 낱말이 없습니다."
      }
     }
    ],
@@ -1276,44 +1556,58 @@
    "words": [
     {
      "level": "basic",
-     "word": "πιστεύω",
-     "translit": "pisteúō",
-     "read": "피스튜오",
-     "ko": "믿다",
-     "en": "to believe",
-     "times": 246,
-     "first": {
-      "en": "Matthew 8:13",
-      "ko": "마태복음 8:13",
-      "href": "/bible/matthew/8"
+     "word": "ἄνθρωπος",
+     "translit": "ánthrōpos",
+     "read": "안트로포스",
+     "times": 559,
+     "verse": {
+      "en": "Matthew 4:4",
+      "ko": "마태복음 4:4",
+      "href": "/bible/matthew/4"
+     },
+     "ko": "사람",
+     "en": "human being, person",
+     "mate": "אָדָם",
+     "bond": {
+      "en": "Quotes Deuteronomy 8:3",
+      "ko": "신명기 8:3 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "δικαιόω",
-     "translit": "dikaióō",
-     "read": "디카이오오",
-     "ko": "의롭다고 하다",
-     "en": "to justify, to declare righteous",
-     "times": 39,
-     "first": {
-      "en": "Matthew 11:19",
-      "ko": "마태복음 11:19",
-      "href": "/bible/matthew/11"
+     "word": "ἀγαπάω",
+     "translit": "agapáō",
+     "read": "아가파오",
+     "times": 142,
+     "verse": {
+      "en": "Matthew 22:39",
+      "ko": "마태복음 22:39",
+      "href": "/bible/matthew/22"
+     },
+     "ko": "사랑하다",
+     "en": "to love",
+     "mate": "אָהַב",
+     "bond": {
+      "en": "Quotes Leviticus 19:18",
+      "ko": "레위기 19:18 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "παράκλητος",
-     "translit": "paráklētos",
-     "read": "파라클레토스",
-     "ko": "돕는 이, 변호자",
-     "en": "helper, advocate",
+     "word": "υἱοθεσία",
+     "translit": "huiothesía",
+     "read": "휘오테시아",
      "times": 5,
-     "first": {
-      "en": "John 14:16",
-      "ko": "요한복음 14:16",
-      "href": "/bible/john/14"
+     "verse": {
+      "en": "Romans 8:15",
+      "ko": "로마서 8:15",
+      "href": "/bible/romans/8"
+     },
+     "ko": "양자로 삼음",
+     "en": "adoption as sons",
+     "bond": {
+      "en": "The Old Testament has no noun for adoption.",
+      "ko": "구약에는 입양을 뜻하는 명사가 나오지 않습니다."
      }
     }
    ],
@@ -1347,41 +1641,56 @@
      "word": "אִשָּׁה",
      "translit": "ʼishshâh",
      "read": "잇샤",
+     "times": 781,
+     "verse": {
+      "en": "Genesis 2:24",
+      "ko": "창세기 2:24",
+      "href": "/bible/genesis/2"
+     },
      "ko": "여자, 아내",
      "en": "woman, wife",
-     "times": 781,
-     "first": {
-      "en": "Genesis 2:22",
-      "ko": "창세기 2:22",
-      "href": "/bible/genesis/2"
+     "mate": "γυνή",
+     "bond": {
+      "en": "Quoted in Matthew 19:5",
+      "ko": "마태복음 19:5에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "עָוֺן",
-     "translit": "ʻâvôn",
-     "read": "아본",
-     "ko": "죄악, 그 책임",
-     "en": "iniquity, guilt",
-     "times": 232,
-     "first": {
-      "en": "Genesis 4:13",
-      "ko": "창세기 4:13",
-      "href": "/bible/genesis/4"
+     "word": "יְשׁוּעָה",
+     "translit": "yᵉshûwʻâh",
+     "read": "예슈아",
+     "times": 77,
+     "verse": {
+      "en": "Isaiah 49:6",
+      "ko": "이사야 49:6",
+      "href": "/bible/isaiah/49"
+     },
+     "ko": "구원",
+     "en": "salvation",
+     "mate": "σωτηρία",
+     "bond": {
+      "en": "Quoted in Acts 13:47",
+      "ko": "사도행전 13:47에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "צֶלֶם",
-     "translit": "tselem",
-     "read": "첼렘",
-     "ko": "형상",
-     "en": "image",
-     "times": 17,
-     "first": {
-      "en": "Genesis 1:26",
-      "ko": "창세기 1:26",
-      "href": "/bible/genesis/1"
+     "word": "עֵרָבוֹן",
+     "translit": "ʻêrâbôwn",
+     "read": "에라본",
+     "times": 3,
+     "verse": {
+      "en": "Genesis 38:17",
+      "ko": "창세기 38:17",
+      "href": "/bible/genesis/38"
+     },
+     "ko": "담보, 보증금",
+     "en": "pledge, down payment",
+     "mate": "ἀρραβών",
+     "bond": {
+      "en": "The word passed into Greek",
+      "ko": "헬라어로 건너간 말"
      }
     }
    ],
@@ -1410,44 +1719,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "ἀγάπη",
-     "translit": "agápē",
-     "read": "아가페",
-     "ko": "사랑",
-     "en": "love",
-     "times": 116,
-     "first": {
-      "en": "Matthew 24:12",
-      "ko": "마태복음 24:12",
-      "href": "/bible/matthew/24"
+     "word": "γυνή",
+     "translit": "gynḗ",
+     "read": "귀네",
+     "times": 220,
+     "verse": {
+      "en": "Matthew 19:5",
+      "ko": "마태복음 19:5",
+      "href": "/bible/matthew/19"
+     },
+     "ko": "여자, 아내",
+     "en": "woman, wife",
+     "mate": "אִשָּׁה",
+     "bond": {
+      "en": "Quotes Genesis 2:24",
+      "ko": "창세기 2:24 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "ἁγιάζω",
-     "translit": "hagiázō",
-     "read": "하기아조",
-     "ko": "거룩하게 하다",
-     "en": "to sanctify, to make holy",
-     "times": 29,
-     "first": {
-      "en": "Matthew 6:9",
-      "ko": "마태복음 6:9",
-      "href": "/bible/matthew/6"
+     "word": "σωτηρία",
+     "translit": "sōtēría",
+     "read": "소테리아",
+     "times": 46,
+     "verse": {
+      "en": "Acts 13:47",
+      "ko": "사도행전 13:47",
+      "href": "/bible/acts/13"
+     },
+     "ko": "구원",
+     "en": "salvation",
+     "mate": "יְשׁוּעָה",
+     "bond": {
+      "en": "Quotes Isaiah 49:6",
+      "ko": "이사야 49:6 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "μεσίτης",
-     "translit": "mesítēs",
-     "read": "메시테스",
-     "ko": "중보자",
-     "en": "mediator",
-     "times": 6,
-     "first": {
-      "en": "Galatians 3:19",
-      "ko": "갈라디아서 3:19",
-      "href": "/bible/galatians/3"
+     "word": "ἀρραβών",
+     "translit": "arrhabṓn",
+     "read": "아라본",
+     "times": 3,
+     "verse": {
+      "en": "2 Corinthians 1:22",
+      "ko": "고린도후서 1:22",
+      "href": "/bible/2-corinthians/1"
+     },
+     "ko": "담보, 보증금",
+     "en": "pledge, down payment",
+     "mate": "עֵרָבוֹן",
+     "bond": {
+      "en": "Borrowed from a Semitic language",
+      "ko": "셈어에서 들어온 말"
      }
     }
    ],
@@ -1481,41 +1805,56 @@
      "word": "עַם",
      "translit": "ʻam",
      "read": "암",
+     "times": 1868,
+     "verse": {
+      "en": "Hosea 2:23",
+      "ko": "호세아 2:23",
+      "href": "/bible/hosea/2"
+     },
      "ko": "백성",
      "en": "people",
-     "times": 1868,
-     "first": {
-      "en": "Genesis 11:6",
-      "ko": "창세기 11:6",
-      "href": "/bible/genesis/11"
+     "mate": "λαός",
+     "bond": {
+      "en": "Quoted in Romans 9:25",
+      "ko": "로마서 9:25에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "פֶּשַׁע",
-     "translit": "peshaʻ",
-     "read": "페샤",
-     "ko": "반역, 허물",
-     "en": "transgression, rebellion",
-     "times": 93,
-     "first": {
-      "en": "Genesis 31:36",
-      "ko": "창세기 31:36",
-      "href": "/bible/genesis/31"
+     "word": "חׇכְמָה",
+     "translit": "chokmâh",
+     "read": "호크마",
+     "times": 149,
+     "verse": {
+      "en": "Isaiah 29:14",
+      "ko": "이사야 29:14",
+      "href": "/bible/isaiah/29"
+     },
+     "ko": "지혜",
+     "en": "wisdom",
+     "mate": "σοφία",
+     "bond": {
+      "en": "Quoted in 1 Corinthians 1:19",
+      "ko": "고린도전서 1:19에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "דְּמוּת",
-     "translit": "dᵉmûwth",
-     "read": "데무트",
-     "ko": "모양, 닮음",
-     "en": "likeness",
-     "times": 25,
-     "first": {
-      "en": "Genesis 1:26",
-      "ko": "창세기 1:26",
-      "href": "/bible/genesis/1"
+     "word": "פֶּסַח",
+     "translit": "peçach",
+     "read": "페사흐",
+     "times": 49,
+     "verse": {
+      "en": "Exodus 12:11",
+      "ko": "출애굽기 12:11",
+      "href": "/bible/exodus/12"
+     },
+     "ko": "유월절",
+     "en": "Passover",
+     "mate": "πάσχα",
+     "bond": {
+      "en": "The word passed into Greek",
+      "ko": "헬라어로 건너간 말"
      }
     }
    ],
@@ -1544,44 +1883,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "χάρις",
-     "translit": "cháris",
-     "read": "카리스",
-     "ko": "은혜",
-     "en": "grace, favour",
-     "times": 156,
-     "first": {
-      "en": "Luke 1:30",
-      "ko": "누가복음 1:30",
-      "href": "/bible/luke/1"
+     "word": "λαός",
+     "translit": "laós",
+     "read": "라오스",
+     "times": 142,
+     "verse": {
+      "en": "Romans 9:25",
+      "ko": "로마서 9:25",
+      "href": "/bible/romans/9"
+     },
+     "ko": "백성",
+     "en": "people",
+     "mate": "עַם",
+     "bond": {
+      "en": "Quotes Hosea 2:23",
+      "ko": "호세아 2:23 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "μετανοέω",
-     "translit": "metanoéō",
-     "read": "메타노에오",
-     "ko": "회개하다",
-     "en": "to repent",
-     "times": 34,
-     "first": {
-      "en": "Matthew 3:2",
-      "ko": "마태복음 3:2",
-      "href": "/bible/matthew/3"
+     "word": "σοφία",
+     "translit": "sophía",
+     "read": "소피아",
+     "times": 51,
+     "verse": {
+      "en": "1 Corinthians 1:19",
+      "ko": "고린도전서 1:19",
+      "href": "/bible/1-corinthians/1"
+     },
+     "ko": "지혜",
+     "en": "wisdom",
+     "mate": "חׇכְמָה",
+     "bond": {
+      "en": "Quotes Isaiah 29:14",
+      "ko": "이사야 29:14 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἀῤῥαβών",
-     "translit": "arrhabṓn",
-     "read": "아라본",
-     "ko": "보증, 계약금",
-     "en": "pledge, down payment",
-     "times": 3,
-     "first": {
-      "en": "2 Corinthians 1:22",
-      "ko": "고린도후서 1:22",
-      "href": "/bible/2-corinthians/1"
+     "word": "πάσχα",
+     "translit": "páscha",
+     "read": "파스카",
+     "times": 29,
+     "verse": {
+      "en": "Matthew 26:2",
+      "ko": "마태복음 26:2",
+      "href": "/bible/matthew/26"
+     },
+     "ko": "유월절",
+     "en": "Passover",
+     "mate": "פֶּסַח",
+     "bond": {
+      "en": "Borrowed by way of Aramaic",
+      "ko": "아람어를 거쳐 들어온 말"
      }
     }
    ],
@@ -1615,41 +1969,56 @@
      "word": "מֶלֶךְ",
      "translit": "melek",
      "read": "멜렉",
+     "times": 2522,
+     "verse": {
+      "en": "Zechariah 9:9",
+      "ko": "스가랴 9:9",
+      "href": "/bible/zechariah/9"
+     },
      "ko": "왕",
      "en": "king",
-     "times": 2522,
-     "first": {
-      "en": "Genesis 14:1",
-      "ko": "창세기 14:1",
-      "href": "/bible/genesis/14"
+     "mate": "βασιλεύς",
+     "bond": {
+      "en": "Quoted in Matthew 21:5",
+      "ko": "마태복음 21:5에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "חׇכְמָה",
-     "translit": "chokmâh",
-     "read": "호크마",
-     "ko": "지혜",
-     "en": "wisdom",
-     "times": 149,
-     "first": {
-      "en": "Exodus 28:3",
-      "ko": "출애굽기 28:3",
-      "href": "/bible/exodus/28"
+     "word": "כָּבוֹד",
+     "translit": "kâbôwd",
+     "read": "카보드",
+     "times": 200,
+     "verse": {
+      "en": "Psalm 8:5",
+      "ko": "시편 8:5",
+      "href": "/bible/psalms/8"
+     },
+     "ko": "영광",
+     "en": "glory",
+     "mate": "δόξα",
+     "bond": {
+      "en": "Quoted in Hebrews 2:7",
+      "ko": "히브리서 2:7에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "תֹּהוּ",
-     "translit": "tôhûw",
-     "read": "토후",
-     "ko": "형태 없음, 공허",
-     "en": "formlessness, emptiness",
-     "times": 20,
-     "first": {
-      "en": "Genesis 1:2",
-      "ko": "창세기 1:2",
-      "href": "/bible/genesis/1"
+     "word": "אָמֵן",
+     "translit": "ʼâmên",
+     "read": "아멘",
+     "times": 30,
+     "verse": {
+      "en": "Deuteronomy 27:15",
+      "ko": "신명기 27:15",
+      "href": "/bible/deuteronomy/27"
+     },
+     "ko": "아멘, 참으로",
+     "en": "amen, truly",
+     "mate": "ἀμήν",
+     "bond": {
+      "en": "The word passed into Greek",
+      "ko": "헬라어로 건너간 말"
      }
     }
    ],
@@ -1678,44 +2047,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "ἁμαρτία",
-     "translit": "hamartía",
-     "read": "하마르티아",
-     "ko": "죄",
-     "en": "sin",
-     "times": 174,
-     "first": {
-      "en": "Matthew 1:21",
-      "ko": "마태복음 1:21",
-      "href": "/bible/matthew/1"
+     "word": "βασιλεύς",
+     "translit": "basileús",
+     "read": "바실레우스",
+     "times": 116,
+     "verse": {
+      "en": "Matthew 21:5",
+      "ko": "마태복음 21:5",
+      "href": "/bible/matthew/21"
+     },
+     "ko": "왕",
+     "en": "king",
+     "mate": "מֶלֶךְ",
+     "bond": {
+      "en": "Quotes Zechariah 9:9",
+      "ko": "스가랴 9:9 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "προσευχή",
-     "translit": "proseuchḗ",
-     "read": "프로슈케",
-     "ko": "기도",
-     "en": "prayer",
-     "times": 37,
-     "first": {
-      "en": "Matthew 17:21",
-      "ko": "마태복음 17:21",
-      "href": "/bible/matthew/17"
+     "word": "δόξα",
+     "translit": "dóxa",
+     "read": "독사",
+     "times": 168,
+     "verse": {
+      "en": "Hebrews 2:7",
+      "ko": "히브리서 2:7",
+      "href": "/bible/hebrews/2"
+     },
+     "ko": "영광",
+     "en": "glory",
+     "mate": "כָּבוֹד",
+     "bond": {
+      "en": "Quotes Psalm 8:5",
+      "ko": "시편 8:5 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "παρουσία",
-     "translit": "parousía",
-     "read": "파루시아",
-     "ko": "오심, 함께 있음",
-     "en": "coming, presence",
-     "times": 24,
-     "first": {
-      "en": "Matthew 24:3",
-      "ko": "마태복음 24:3",
-      "href": "/bible/matthew/24"
+     "word": "ἀμήν",
+     "translit": "amḗn",
+     "read": "아멘",
+     "times": 152,
+     "verse": {
+      "en": "1 Corinthians 14:16",
+      "ko": "고린도전서 14:16",
+      "href": "/bible/1-corinthians/14"
+     },
+     "ko": "아멘, 참으로",
+     "en": "amen, truly",
+     "mate": "אָמֵן",
+     "bond": {
+      "en": "The Hebrew word in Greek letters",
+      "ko": "히브리어를 그대로 옮긴 말"
      }
     }
    ],
@@ -1749,41 +2133,56 @@
      "word": "בַּיִת",
      "translit": "bayith",
      "read": "바이트",
-     "ko": "집, 가문",
-     "en": "house, household",
      "times": 2054,
-     "first": {
-      "en": "Genesis 6:14",
-      "ko": "창세기 6:14",
-      "href": "/bible/genesis/6"
+     "verse": {
+      "en": "Isaiah 56:7",
+      "ko": "이사야 56:7",
+      "href": "/bible/isaiah/56"
+     },
+     "ko": "집",
+     "en": "house",
+     "mate": "οἶκος",
+     "bond": {
+      "en": "Quoted in Matthew 21:13",
+      "ko": "마태복음 21:13에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "בָּטַח",
-     "translit": "bâṭach",
-     "read": "바타흐",
-     "ko": "신뢰하다",
-     "en": "to trust",
-     "times": 120,
-     "first": {
-      "en": "Deuteronomy 28:52",
-      "ko": "신명기 28:52",
-      "href": "/bible/deuteronomy/28"
+     "word": "קָדוֹשׁ",
+     "translit": "qâdôwsh",
+     "read": "카도쉬",
+     "times": 118,
+     "verse": {
+      "en": "Leviticus 19:2",
+      "ko": "레위기 19:2",
+      "href": "/bible/leviticus/19"
+     },
+     "ko": "거룩한",
+     "en": "holy",
+     "mate": "ἅγιος",
+     "bond": {
+      "en": "Quoted in 1 Peter 1:16",
+      "ko": "베드로전서 1:16에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "רָקִיעַ",
-     "translit": "râqîyaʻ",
-     "read": "라키아",
-     "ko": "궁창",
-     "en": "expanse, firmament",
-     "times": 17,
-     "first": {
-      "en": "Genesis 1:6",
-      "ko": "창세기 1:6",
-      "href": "/bible/genesis/1"
+     "word": "שַׁבָּת",
+     "translit": "shabbâth",
+     "read": "샤바트",
+     "times": 111,
+     "verse": {
+      "en": "Exodus 20:8",
+      "ko": "출애굽기 20:8",
+      "href": "/bible/exodus/20"
+     },
+     "ko": "안식일",
+     "en": "Sabbath",
+     "mate": "σάββατον",
+     "bond": {
+      "en": "The word passed into Greek",
+      "ko": "헬라어로 건너간 말"
      }
     }
    ],
@@ -1812,44 +2211,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "κόσμος",
-     "translit": "kósmos",
-     "read": "코스모스",
-     "ko": "세상",
-     "en": "world",
-     "times": 187,
-     "first": {
-      "en": "Matthew 4:8",
-      "ko": "마태복음 4:8",
-      "href": "/bible/matthew/4"
+     "word": "οἶκος",
+     "translit": "oîkos",
+     "read": "오이코스",
+     "times": 114,
+     "verse": {
+      "en": "Matthew 21:13",
+      "ko": "마태복음 21:13",
+      "href": "/bible/matthew/21"
+     },
+     "ko": "집",
+     "en": "house",
+     "mate": "בַּיִת",
+     "bond": {
+      "en": "Quotes Isaiah 56:7",
+      "ko": "이사야 56:7 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "προσκυνέω",
-     "translit": "proskynéō",
-     "read": "프로스퀴네오",
-     "ko": "엎드려 경배하다",
-     "en": "to worship, to bow down",
-     "times": 60,
-     "first": {
-      "en": "Matthew 2:2",
-      "ko": "마태복음 2:2",
-      "href": "/bible/matthew/2"
+     "word": "ἅγιος",
+     "translit": "hágios",
+     "read": "하기오스",
+     "times": 240,
+     "verse": {
+      "en": "1 Peter 1:16",
+      "ko": "베드로전서 1:16",
+      "href": "/bible/1-peter/1"
+     },
+     "ko": "거룩한",
+     "en": "holy",
+     "mate": "קָדוֹשׁ",
+     "bond": {
+      "en": "Quotes Leviticus 19:2",
+      "ko": "레위기 19:2 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἀποκάλυψις",
-     "translit": "apokálypsis",
-     "read": "아포칼륍시스",
-     "ko": "계시, 드러남",
-     "en": "revelation, unveiling",
-     "times": 18,
-     "first": {
-      "en": "Luke 2:32",
-      "ko": "누가복음 2:32",
-      "href": "/bible/luke/2"
+     "word": "σάββατον",
+     "translit": "sábbaton",
+     "read": "삽바톤",
+     "times": 68,
+     "verse": {
+      "en": "Mark 2:27",
+      "ko": "마가복음 2:27",
+      "href": "/bible/mark/2"
+     },
+     "ko": "안식일",
+     "en": "Sabbath",
+     "mate": "שַׁבָּת",
+     "bond": {
+      "en": "Borrowed from a Semitic language",
+      "ko": "셈어에서 들어온 말"
      }
     }
    ],
@@ -1883,41 +2297,56 @@
      "word": "לֵב",
      "translit": "lêb",
      "read": "레브",
-     "ko": "마음, 심장",
-     "en": "heart, mind",
      "times": 595,
-     "first": {
-      "en": "Genesis 6:5",
-      "ko": "창세기 6:5",
-      "href": "/bible/genesis/6"
+     "verse": {
+      "en": "Isaiah 6:10",
+      "ko": "이사야 6:10",
+      "href": "/bible/isaiah/6"
+     },
+     "ko": "마음",
+     "en": "heart",
+     "mate": "καρδία",
+     "bond": {
+      "en": "Quoted in Matthew 13:15",
+      "ko": "마태복음 13:15에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "אָמַן",
-     "translit": "ʼâman",
-     "read": "아만",
-     "ko": "굳건하다, 믿다",
-     "en": "to be firm; to believe",
-     "times": 108,
-     "first": {
-      "en": "Genesis 15:6",
-      "ko": "창세기 15:6",
-      "href": "/bible/genesis/15"
+     "word": "פֶּשַׁע",
+     "translit": "peshaʻ",
+     "read": "페샤",
+     "times": 93,
+     "verse": {
+      "en": "Psalm 32:1",
+      "ko": "시편 32:1",
+      "href": "/bible/psalms/32"
+     },
+     "ko": "허물, 불법",
+     "en": "transgression, lawlessness",
+     "mate": "ἀνομία",
+     "bond": {
+      "en": "Quoted in Romans 4:7",
+      "ko": "로마서 4:7에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "נְשָׁמָה",
-     "translit": "nᵉshâmâh",
-     "read": "네샤마",
-     "ko": "숨, 호흡",
-     "en": "breath",
-     "times": 24,
-     "first": {
-      "en": "Genesis 2:7",
-      "ko": "창세기 2:7",
-      "href": "/bible/genesis/2"
+     "word": "מְנוּחָה",
+     "translit": "mᵉnûwchâh",
+     "read": "메누하",
+     "times": 22,
+     "verse": {
+      "en": "Psalm 95:11",
+      "ko": "시편 95:11",
+      "href": "/bible/psalms/95"
+     },
+     "ko": "안식, 쉼",
+     "en": "rest",
+     "mate": "κατάπαυσις",
+     "bond": {
+      "en": "Quoted in Hebrews 3:11",
+      "ko": "히브리서 3:11에 인용"
      }
     }
    ],
@@ -1946,44 +2375,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "ζωή",
-     "translit": "zōḗ",
-     "read": "조에",
-     "ko": "생명",
-     "en": "life",
-     "times": 135,
-     "first": {
-      "en": "Matthew 7:14",
-      "ko": "마태복음 7:14",
-      "href": "/bible/matthew/7"
+     "word": "καρδία",
+     "translit": "kardía",
+     "read": "카르디아",
+     "times": 159,
+     "verse": {
+      "en": "Matthew 13:15",
+      "ko": "마태복음 13:15",
+      "href": "/bible/matthew/13"
+     },
+     "ko": "마음",
+     "en": "heart",
+     "mate": "לֵב",
+     "bond": {
+      "en": "Quotes Isaiah 6:10",
+      "ko": "이사야 6:10 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "ἀπόστολος",
-     "translit": "apóstolos",
-     "read": "아포스톨로스",
-     "ko": "사도, 보냄 받은 자",
-     "en": "apostle, one sent",
-     "times": 81,
-     "first": {
-      "en": "Matthew 10:2",
-      "ko": "마태복음 10:2",
-      "href": "/bible/matthew/10"
+     "word": "ἀνομία",
+     "translit": "anomía",
+     "read": "아노미아",
+     "times": 15,
+     "verse": {
+      "en": "Romans 4:7",
+      "ko": "로마서 4:7",
+      "href": "/bible/romans/4"
+     },
+     "ko": "허물, 불법",
+     "en": "transgression, lawlessness",
+     "mate": "פֶּשַׁע",
+     "bond": {
+      "en": "Quotes Psalm 32:1",
+      "ko": "시편 32:1 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "μυστήριον",
-     "translit": "mystḗrion",
-     "read": "뮈스테리온",
-     "ko": "비밀",
-     "en": "mystery",
-     "times": 27,
-     "first": {
-      "en": "Matthew 13:11",
-      "ko": "마태복음 13:11",
-      "href": "/bible/matthew/13"
+     "word": "κατάπαυσις",
+     "translit": "katápausis",
+     "read": "카타파우시스",
+     "times": 9,
+     "verse": {
+      "en": "Hebrews 3:11",
+      "ko": "히브리서 3:11",
+      "href": "/bible/hebrews/3"
+     },
+     "ko": "안식, 쉼",
+     "en": "rest",
+     "mate": "מְנוּחָה",
+     "bond": {
+      "en": "Quotes Psalm 95:11",
+      "ko": "시편 95:11 인용"
      }
     }
    ],
@@ -2017,41 +2461,56 @@
      "word": "נֶפֶשׁ",
      "translit": "nephesh",
      "read": "네페쉬",
-     "ko": "목숨, 영혼, 사람",
-     "en": "life, soul, person",
      "times": 754,
-     "first": {
-      "en": "Genesis 1:20",
-      "ko": "창세기 1:20",
-      "href": "/bible/genesis/1"
+     "verse": {
+      "en": "Psalm 16:10",
+      "ko": "시편 16:10",
+      "href": "/bible/psalms/16"
+     },
+     "ko": "목숨, 영혼",
+     "en": "soul, life",
+     "mate": "ψυχή",
+     "bond": {
+      "en": "Quoted in Acts 2:27",
+      "ko": "사도행전 2:27에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "כָּפַר",
-     "translit": "kâphar",
-     "read": "카파르",
-     "ko": "속죄하다",
-     "en": "to make atonement",
-     "times": 103,
-     "first": {
-      "en": "Genesis 6:14",
-      "ko": "창세기 6:14",
-      "href": "/bible/genesis/6"
+     "word": "עָוֺן",
+     "translit": "ʻâvôn",
+     "read": "아본",
+     "times": 232,
+     "verse": {
+      "en": "Jeremiah 31:34",
+      "ko": "예레미야 31:34",
+      "href": "/bible/jeremiah/31"
+     },
+     "ko": "불의, 죄악",
+     "en": "iniquity",
+     "mate": "ἀδικία",
+     "bond": {
+      "en": "Quoted in Hebrews 8:12",
+      "ko": "히브리서 8:12에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "שְׁבוּעָה",
-     "translit": "shᵉbûwʻâh",
-     "read": "셰부아",
-     "ko": "맹세",
-     "en": "oath",
-     "times": 30,
-     "first": {
-      "en": "Genesis 24:8",
-      "ko": "창세기 24:8",
-      "href": "/bible/genesis/24"
+     "word": "נָסָה",
+     "translit": "nâçâh",
+     "read": "나사",
+     "times": 36,
+     "verse": {
+      "en": "Deuteronomy 6:16",
+      "ko": "신명기 6:16",
+      "href": "/bible/deuteronomy/6"
+     },
+     "ko": "시험하다",
+     "en": "to put to the test",
+     "mate": "ἐκπειράζω",
+     "bond": {
+      "en": "Quoted in Matthew 4:7",
+      "ko": "마태복음 4:7에 인용"
      }
     }
    ],
@@ -2080,44 +2539,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "θάνατος",
-     "translit": "thánatos",
-     "read": "타나토스",
-     "ko": "죽음",
-     "en": "death",
-     "times": 119,
-     "first": {
-      "en": "Matthew 4:16",
-      "ko": "마태복음 4:16",
-      "href": "/bible/matthew/4"
+     "word": "ψυχή",
+     "translit": "psychḗ",
+     "read": "프쉬케",
+     "times": 105,
+     "verse": {
+      "en": "Acts 2:27",
+      "ko": "사도행전 2:27",
+      "href": "/bible/acts/2"
+     },
+     "ko": "목숨, 영혼",
+     "en": "soul, life",
+     "mate": "נֶפֶשׁ",
+     "bond": {
+      "en": "Quotes Psalm 16:10",
+      "ko": "시편 16:10 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "μάρτυς",
-     "translit": "mártys",
-     "read": "마르튀스",
-     "ko": "증인",
-     "en": "witness",
-     "times": 34,
-     "first": {
-      "en": "Matthew 18:16",
-      "ko": "마태복음 18:16",
-      "href": "/bible/matthew/18"
+     "word": "ἀδικία",
+     "translit": "adikía",
+     "read": "아디키아",
+     "times": 26,
+     "verse": {
+      "en": "Hebrews 8:12",
+      "ko": "히브리서 8:12",
+      "href": "/bible/hebrews/8"
+     },
+     "ko": "불의, 죄악",
+     "en": "iniquity",
+     "mate": "עָוֺן",
+     "bond": {
+      "en": "Quotes Jeremiah 31:34",
+      "ko": "예레미야 31:34 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ὑπόστασις",
-     "translit": "hypóstasis",
-     "read": "휘포스타시스",
-     "ko": "본체, 확신, 바탕",
-     "en": "substance, assurance",
-     "times": 5,
-     "first": {
-      "en": "2 Corinthians 9:4",
-      "ko": "고린도후서 9:4",
-      "href": "/bible/2-corinthians/9"
+     "word": "ἐκπειράζω",
+     "translit": "ekpeirázō",
+     "read": "에크페이라조",
+     "times": 4,
+     "verse": {
+      "en": "Matthew 4:7",
+      "ko": "마태복음 4:7",
+      "href": "/bible/matthew/4"
+     },
+     "ko": "시험하다",
+     "en": "to put to the test",
+     "mate": "נָסָה",
+     "bond": {
+      "en": "Quotes Deuteronomy 6:16",
+      "ko": "신명기 6:16 인용"
      }
     }
    ],
@@ -2151,41 +2625,56 @@
      "word": "רוּחַ",
      "translit": "rûwach",
      "read": "루아흐",
-     "ko": "영, 바람, 숨",
-     "en": "spirit, wind, breath",
      "times": 378,
-     "first": {
-      "en": "Genesis 1:2",
-      "ko": "창세기 1:2",
-      "href": "/bible/genesis/1"
+     "verse": {
+      "en": "Isaiah 61:1",
+      "ko": "이사야 61:1",
+      "href": "/bible/isaiah/61"
+     },
+     "ko": "영, 바람",
+     "en": "spirit, wind",
+     "mate": "πνεῦμα",
+     "bond": {
+      "en": "Quoted in Luke 4:18",
+      "ko": "누가복음 4:18에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "גָּאַל",
-     "translit": "gâʼal",
-     "read": "가알",
-     "ko": "되찾다, 구속하다",
-     "en": "to redeem, to act as kinsman",
-     "times": 104,
-     "first": {
-      "en": "Genesis 48:16",
-      "ko": "창세기 48:16",
-      "href": "/bible/genesis/48"
+     "word": "אוֹר",
+     "translit": "ʼôwr",
+     "read": "오르",
+     "times": 121,
+     "verse": {
+      "en": "Isaiah 9:2",
+      "ko": "이사야 9:2",
+      "href": "/bible/isaiah/9"
+     },
+     "ko": "빛",
+     "en": "light",
+     "mate": "φῶς",
+     "bond": {
+      "en": "Quoted in Matthew 4:16",
+      "ko": "마태복음 4:16에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "נָזִיר",
-     "translit": "nâzîyr",
-     "read": "나지르",
-     "ko": "나실인, 구별된 사람",
-     "en": "Nazirite, one set apart",
-     "times": 16,
-     "first": {
-      "en": "Genesis 49:26",
-      "ko": "창세기 49:26",
-      "href": "/bible/genesis/49"
+     "word": "בְּכוֹר",
+     "translit": "bᵉkôwr",
+     "read": "베코르",
+     "times": 118,
+     "verse": {
+      "en": "Exodus 4:22",
+      "ko": "출애굽기 4:22",
+      "href": "/bible/exodus/4"
+     },
+     "ko": "맏아들, 먼저 난",
+     "en": "firstborn",
+     "mate": "πρωτότοκος",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -2214,44 +2703,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "νόμος",
-     "translit": "nómos",
-     "read": "노모스",
-     "ko": "율법, 법",
-     "en": "law",
-     "times": 196,
-     "first": {
-      "en": "Matthew 5:17",
-      "ko": "마태복음 5:17",
-      "href": "/bible/matthew/5"
+     "word": "πνεῦμα",
+     "translit": "pneûma",
+     "read": "프뉴마",
+     "times": 385,
+     "verse": {
+      "en": "Luke 4:18",
+      "ko": "누가복음 4:18",
+      "href": "/bible/luke/4"
+     },
+     "ko": "영, 바람",
+     "en": "spirit, wind",
+     "mate": "רוּחַ",
+     "bond": {
+      "en": "Quotes Isaiah 61:1",
+      "ko": "이사야 61:1 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "μαρτυρέω",
-     "translit": "martyréō",
-     "read": "마르튀레오",
-     "ko": "증언하다",
-     "en": "to bear witness",
-     "times": 77,
-     "first": {
-      "en": "Matthew 23:31",
-      "ko": "마태복음 23:31",
-      "href": "/bible/matthew/23"
+     "word": "φῶς",
+     "translit": "phōs",
+     "read": "포스",
+     "times": 70,
+     "verse": {
+      "en": "Matthew 4:16",
+      "ko": "마태복음 4:16",
+      "href": "/bible/matthew/4"
+     },
+     "ko": "빛",
+     "en": "light",
+     "mate": "אוֹר",
+     "bond": {
+      "en": "Quotes Isaiah 9:2",
+      "ko": "이사야 9:2 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "χαρακτήρ",
-     "translit": "charaktḗr",
-     "read": "카락테르",
-     "ko": "새긴 자국, 그대로의 형상",
-     "en": "exact imprint",
-     "times": 1,
-     "first": {
-      "en": "Hebrews 1:3",
-      "ko": "히브리서 1:3",
-      "href": "/bible/hebrews/1"
+     "word": "πρωτότοκος",
+     "translit": "prōtótokos",
+     "read": "프로토토코스",
+     "times": 9,
+     "verse": {
+      "en": "Colossians 1:15",
+      "ko": "골로새서 1:15",
+      "href": "/bible/colossians/1"
+     },
+     "ko": "맏아들, 먼저 난",
+     "en": "firstborn",
+     "mate": "בְּכוֹר",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -2285,41 +2789,56 @@
      "word": "מַיִם",
      "translit": "mayim",
      "read": "마임",
+     "times": 579,
+     "verse": {
+      "en": "Isaiah 55:1",
+      "ko": "이사야 55:1",
+      "href": "/bible/isaiah/55"
+     },
      "ko": "물",
      "en": "water",
-     "times": 579,
-     "first": {
-      "en": "Genesis 1:2",
-      "ko": "창세기 1:2",
-      "href": "/bible/genesis/1"
+     "mate": "ὕδωρ",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     },
     {
      "level": "intermediate",
-     "word": "יָשַׁע",
-     "translit": "yâshaʻ",
-     "read": "야샤",
-     "ko": "구원하다",
-     "en": "to save, to deliver",
-     "times": 206,
-     "first": {
-      "en": "Exodus 2:17",
-      "ko": "출애굽기 2:17",
-      "href": "/bible/exodus/2"
+     "word": "חֹשֶׁךְ",
+     "translit": "chôshek",
+     "read": "호셰크",
+     "times": 80,
+     "verse": {
+      "en": "Isaiah 9:2",
+      "ko": "이사야 9:2",
+      "href": "/bible/isaiah/9"
+     },
+     "ko": "어둠",
+     "en": "darkness",
+     "mate": "σκότος",
+     "bond": {
+      "en": "Quoted in Matthew 4:16",
+      "ko": "마태복음 4:16에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "פֶּסַח",
-     "translit": "peçach",
-     "read": "페사흐",
-     "ko": "유월절, 유월절 제물",
-     "en": "Passover, Passover offering",
-     "times": 49,
-     "first": {
-      "en": "Exodus 12:11",
-      "ko": "출애굽기 12:11",
-      "href": "/bible/exodus/12"
+     "word": "פִּנָּה",
+     "translit": "pinnâh",
+     "read": "핀나",
+     "times": 29,
+     "verse": {
+      "en": "Psalm 118:22",
+      "ko": "시편 118:22",
+      "href": "/bible/psalms/118"
+     },
+     "ko": "모퉁이",
+     "en": "corner",
+     "mate": "γωνία",
+     "bond": {
+      "en": "Quoted in Matthew 21:42",
+      "ko": "마태복음 21:42에 인용"
      }
     }
    ],
@@ -2348,44 +2867,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "δόξα",
-     "translit": "dóxa",
-     "read": "독사",
-     "ko": "영광",
-     "en": "glory",
-     "times": 168,
-     "first": {
-      "en": "Matthew 4:8",
-      "ko": "마태복음 4:8",
-      "href": "/bible/matthew/4"
+     "word": "ὕδωρ",
+     "translit": "hýdōr",
+     "read": "휘도르",
+     "times": 79,
+     "verse": {
+      "en": "Revelation 22:17",
+      "ko": "요한계시록 22:17",
+      "href": "/bible/revelation/22"
+     },
+     "ko": "물",
+     "en": "water",
+     "mate": "מַיִם",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     },
     {
      "level": "intermediate",
-     "word": "σοφία",
-     "translit": "sophía",
-     "read": "소피아",
-     "ko": "지혜",
-     "en": "wisdom",
-     "times": 51,
-     "first": {
-      "en": "Matthew 11:19",
-      "ko": "마태복음 11:19",
-      "href": "/bible/matthew/11"
+     "word": "σκότος",
+     "translit": "skótos",
+     "read": "스코토스",
+     "times": 32,
+     "verse": {
+      "en": "Matthew 4:16",
+      "ko": "마태복음 4:16",
+      "href": "/bible/matthew/4"
+     },
+     "ko": "어둠",
+     "en": "darkness",
+     "mate": "חֹשֶׁךְ",
+     "bond": {
+      "en": "Quotes Isaiah 9:2",
+      "ko": "이사야 9:2 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "εἰκών",
-     "translit": "eikṓn",
-     "read": "에이콘",
-     "ko": "형상",
-     "en": "image",
-     "times": 23,
-     "first": {
-      "en": "Matthew 22:20",
-      "ko": "마태복음 22:20",
-      "href": "/bible/matthew/22"
+     "word": "γωνία",
+     "translit": "gōnía",
+     "read": "고니아",
+     "times": 9,
+     "verse": {
+      "en": "Matthew 21:42",
+      "ko": "마태복음 21:42",
+      "href": "/bible/matthew/21"
+     },
+     "ko": "모퉁이",
+     "en": "corner",
+     "mate": "פִּנָּה",
+     "bond": {
+      "en": "Quotes Psalm 118:22",
+      "ko": "시편 118:22 인용"
      }
     }
    ],
@@ -2419,41 +2953,56 @@
      "word": "שָׁמַיִם",
      "translit": "shâmayim",
      "read": "샤마임",
+     "times": 421,
+     "verse": {
+      "en": "Isaiah 66:1",
+      "ko": "이사야 66:1",
+      "href": "/bible/isaiah/66"
+     },
      "ko": "하늘",
      "en": "heaven, sky",
-     "times": 421,
-     "first": {
-      "en": "Genesis 1:1",
-      "ko": "창세기 1:1",
-      "href": "/bible/genesis/1"
+     "mate": "οὐρανός",
+     "bond": {
+      "en": "Quoted in Acts 7:49",
+      "ko": "사도행전 7:49에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "שָׂמַח",
-     "translit": "sâmach",
-     "read": "사마흐",
-     "ko": "기뻐하다",
-     "en": "to rejoice",
-     "times": 156,
-     "first": {
-      "en": "Exodus 4:14",
-      "ko": "출애굽기 4:14",
-      "href": "/bible/exodus/4"
+     "word": "תְּפִלָּה",
+     "translit": "tᵉphillâh",
+     "read": "테필라",
+     "times": 77,
+     "verse": {
+      "en": "Isaiah 56:7",
+      "ko": "이사야 56:7",
+      "href": "/bible/isaiah/56"
+     },
+     "ko": "기도",
+     "en": "prayer",
+     "mate": "προσευχή",
+     "bond": {
+      "en": "Quoted in Matthew 21:13",
+      "ko": "마태복음 21:13에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "יוֹבֵל",
-     "translit": "yôwbêl",
-     "read": "요벨",
-     "ko": "숫양 뿔, 희년",
-     "en": "ram's horn, jubilee",
-     "times": 27,
-     "first": {
-      "en": "Exodus 19:13",
-      "ko": "출애굽기 19:13",
-      "href": "/bible/exodus/19"
+     "word": "רֵעַ",
+     "translit": "rêaʻ",
+     "read": "레아",
+     "times": 187,
+     "verse": {
+      "en": "Leviticus 19:18",
+      "ko": "레위기 19:18",
+      "href": "/bible/leviticus/19"
+     },
+     "ko": "이웃",
+     "en": "neighbour",
+     "mate": "πλησίον",
+     "bond": {
+      "en": "Quoted in Matthew 22:39",
+      "ko": "마태복음 22:39에 인용"
      }
     }
    ],
@@ -2482,44 +3031,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "βασιλεία",
-     "translit": "basileía",
-     "read": "바실레이아",
-     "ko": "나라, 왕의 다스림",
-     "en": "kingdom, reign",
-     "times": 162,
-     "first": {
-      "en": "Matthew 3:2",
-      "ko": "마태복음 3:2",
-      "href": "/bible/matthew/3"
+     "word": "οὐρανός",
+     "translit": "ouranós",
+     "read": "우라노스",
+     "times": 281,
+     "verse": {
+      "en": "Acts 7:49",
+      "ko": "사도행전 7:49",
+      "href": "/bible/acts/7"
+     },
+     "ko": "하늘",
+     "en": "heaven, sky",
+     "mate": "שָׁמַיִם",
+     "bond": {
+      "en": "Quotes Isaiah 66:1",
+      "ko": "이사야 66:1 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "γνῶσις",
-     "translit": "gnōsis",
-     "read": "그노시스",
-     "ko": "지식",
-     "en": "knowledge",
-     "times": 29,
-     "first": {
-      "en": "Luke 1:77",
-      "ko": "누가복음 1:77",
-      "href": "/bible/luke/1"
+     "word": "προσευχή",
+     "translit": "proseuchḗ",
+     "read": "프로슈케",
+     "times": 37,
+     "verse": {
+      "en": "Matthew 21:13",
+      "ko": "마태복음 21:13",
+      "href": "/bible/matthew/21"
+     },
+     "ko": "기도",
+     "en": "prayer",
+     "mate": "תְּפִלָּה",
+     "bond": {
+      "en": "Quotes Isaiah 56:7",
+      "ko": "이사야 56:7 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "πρωτότοκος",
-     "translit": "prōtótokos",
-     "read": "프로토토코스",
-     "ko": "먼저 나신, 맏이",
-     "en": "firstborn",
-     "times": 9,
-     "first": {
-      "en": "Matthew 1:25",
-      "ko": "마태복음 1:25",
-      "href": "/bible/matthew/1"
+     "word": "πλησίον",
+     "translit": "plēsíon",
+     "read": "플레시온",
+     "times": 16,
+     "verse": {
+      "en": "Matthew 22:39",
+      "ko": "마태복음 22:39",
+      "href": "/bible/matthew/22"
+     },
+     "ko": "이웃",
+     "en": "neighbour",
+     "mate": "רֵעַ",
+     "bond": {
+      "en": "Quotes Leviticus 19:18",
+      "ko": "레위기 19:18 인용"
      }
     }
    ],
@@ -2553,41 +3117,56 @@
      "word": "כֹּהֵן",
      "translit": "kôhên",
      "read": "코헨",
+     "times": 750,
+     "verse": {
+      "en": "Psalm 110:4",
+      "ko": "시편 110:4",
+      "href": "/bible/psalms/110"
+     },
      "ko": "제사장",
      "en": "priest",
-     "times": 750,
-     "first": {
-      "en": "Genesis 14:18",
-      "ko": "창세기 14:18",
-      "href": "/bible/genesis/14"
+     "mate": "ἱερεύς",
+     "bond": {
+      "en": "Quoted in Hebrews 5:6",
+      "ko": "히브리서 5:6에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "הָלַל",
-     "translit": "hâlal",
-     "read": "할랄",
-     "ko": "찬양하다",
-     "en": "to praise",
-     "times": 165,
-     "first": {
-      "en": "Genesis 12:15",
-      "ko": "창세기 12:15",
-      "href": "/bible/genesis/12"
+     "word": "שָׁחָה",
+     "translit": "shâchâh",
+     "read": "샤하",
+     "times": 172,
+     "verse": {
+      "en": "Psalm 95:6",
+      "ko": "시편 95:6",
+      "href": "/bible/psalms/95"
+     },
+     "ko": "엎드려 경배하다",
+     "en": "to bow down, to worship",
+     "mate": "προσκυνέω",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     },
     {
      "level": "advanced",
-     "word": "רָפָה",
-     "translit": "râphâh",
-     "read": "라파",
-     "ko": "늦추다, 손을 놓다",
-     "en": "to let go, to slacken",
-     "times": 46,
-     "first": {
-      "en": "Exodus 4:26",
-      "ko": "출애굽기 4:26",
-      "href": "/bible/exodus/4"
+     "word": "תּוֹדָה",
+     "translit": "tôwdâh",
+     "read": "토다",
+     "times": 32,
+     "verse": {
+      "en": "Psalm 100:4",
+      "ko": "시편 100:4",
+      "href": "/bible/psalms/100"
+     },
+     "ko": "감사",
+     "en": "thanksgiving",
+     "mate": "εὐχαριστία",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -2616,44 +3195,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "ἐκκλησία",
-     "translit": "ekklēsía",
-     "read": "에클레시아",
-     "ko": "교회, 모임",
-     "en": "church, assembly",
-     "times": 115,
-     "first": {
-      "en": "Matthew 16:18",
-      "ko": "마태복음 16:18",
-      "href": "/bible/matthew/16"
+     "word": "ἱερεύς",
+     "translit": "hiereús",
+     "read": "히에레우스",
+     "times": 33,
+     "verse": {
+      "en": "Hebrews 5:6",
+      "ko": "히브리서 5:6",
+      "href": "/bible/hebrews/5"
+     },
+     "ko": "제사장",
+     "en": "priest",
+     "mate": "כֹּהֵן",
+     "bond": {
+      "en": "Quotes Psalm 110:4",
+      "ko": "시편 110:4 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "ὑπομονή",
-     "translit": "hypomonḗ",
-     "read": "휘포모네",
-     "ko": "인내",
-     "en": "endurance, perseverance",
-     "times": 32,
-     "first": {
-      "en": "Luke 8:15",
-      "ko": "누가복음 8:15",
-      "href": "/bible/luke/8"
+     "word": "προσκυνέω",
+     "translit": "proskynéō",
+     "read": "프로스퀴네오",
+     "times": 60,
+     "verse": {
+      "en": "John 4:23",
+      "ko": "요한복음 4:23",
+      "href": "/bible/john/4"
+     },
+     "ko": "엎드려 경배하다",
+     "en": "to bow down, to worship",
+     "mate": "שָׁחָה",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     },
     {
      "level": "advanced",
-     "word": "πλήρωμα",
-     "translit": "plḗrōma",
-     "read": "플레로마",
-     "ko": "충만",
-     "en": "fullness",
-     "times": 17,
-     "first": {
-      "en": "Matthew 9:16",
-      "ko": "마태복음 9:16",
-      "href": "/bible/matthew/9"
+     "word": "εὐχαριστία",
+     "translit": "eucharistía",
+     "read": "유카리스티아",
+     "times": 15,
+     "verse": {
+      "en": "Philippians 4:6",
+      "ko": "빌립보서 4:6",
+      "href": "/bible/philippians/4"
+     },
+     "ko": "감사",
+     "en": "thanksgiving",
+     "mate": "תּוֹדָה",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -2687,41 +3281,56 @@
      "word": "עֶבֶד",
      "translit": "ʻebed",
      "read": "에베드",
-     "ko": "종, 신하",
-     "en": "servant, slave",
      "times": 800,
-     "first": {
-      "en": "Genesis 9:25",
-      "ko": "창세기 9:25",
-      "href": "/bible/genesis/9"
+     "verse": {
+      "en": "Joel 2:29",
+      "ko": "요엘 2:29",
+      "href": "/bible/joel/3"
+     },
+     "ko": "종",
+     "en": "servant, slave",
+     "mate": "δοῦλος",
+     "bond": {
+      "en": "Quoted in Acts 2:18",
+      "ko": "사도행전 2:18에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "שָׁחָה",
-     "translit": "shâchâh",
-     "read": "샤하",
-     "ko": "엎드려 절하다, 예배하다",
-     "en": "to bow down, to worship",
-     "times": 172,
-     "first": {
-      "en": "Genesis 18:2",
-      "ko": "창세기 18:2",
-      "href": "/bible/genesis/18"
+     "word": "הָלַל",
+     "translit": "hâlal",
+     "read": "할랄",
+     "times": 165,
+     "verse": {
+      "en": "Psalm 117:1",
+      "ko": "시편 117:1",
+      "href": "/bible/psalms/117"
+     },
+     "ko": "찬양하다",
+     "en": "to praise",
+     "mate": "αἰνέω",
+     "bond": {
+      "en": "Quoted in Romans 15:11",
+      "ko": "로마서 15:11에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "מְנוּחָה",
-     "translit": "mᵉnûwchâh",
-     "read": "메누하",
-     "ko": "쉼, 안식처",
-     "en": "rest, resting place",
-     "times": 22,
-     "first": {
-      "en": "Genesis 49:15",
-      "ko": "창세기 49:15",
-      "href": "/bible/genesis/49"
+     "word": "הֶבֶל",
+     "translit": "hebel",
+     "read": "헤벨",
+     "times": 73,
+     "verse": {
+      "en": "Ecclesiastes 1:2",
+      "ko": "전도서 1:2",
+      "href": "/bible/ecclesiastes/1"
+     },
+     "ko": "헛됨",
+     "en": "vanity, futility",
+     "mate": "ματαιότης",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -2750,44 +3359,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "οὐρανός",
-     "translit": "ouranós",
-     "read": "우라노스",
-     "ko": "하늘",
-     "en": "heaven, sky",
-     "times": 281,
-     "first": {
-      "en": "Matthew 3:2",
-      "ko": "마태복음 3:2",
-      "href": "/bible/matthew/3"
+     "word": "δοῦλος",
+     "translit": "doûlos",
+     "read": "둘로스",
+     "times": 127,
+     "verse": {
+      "en": "Acts 2:18",
+      "ko": "사도행전 2:18",
+      "href": "/bible/acts/2"
+     },
+     "ko": "종",
+     "en": "servant, slave",
+     "mate": "עֶבֶד",
+     "bond": {
+      "en": "Quotes Joel 2:29",
+      "ko": "요엘 2:29 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "θλῖψις",
-     "translit": "thlîpsis",
-     "read": "틀립시스",
-     "ko": "환난, 눌림",
-     "en": "affliction, tribulation",
-     "times": 45,
-     "first": {
-      "en": "Matthew 13:21",
-      "ko": "마태복음 13:21",
-      "href": "/bible/matthew/13"
+     "word": "αἰνέω",
+     "translit": "ainéō",
+     "read": "아이네오",
+     "times": 9,
+     "verse": {
+      "en": "Romans 15:11",
+      "ko": "로마서 15:11",
+      "href": "/bible/romans/15"
+     },
+     "ko": "찬양하다",
+     "en": "to praise",
+     "mate": "הָלַל",
+     "bond": {
+      "en": "Quotes Psalm 117:1",
+      "ko": "시편 117:1 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "μονογενής",
-     "translit": "monogenḗs",
-     "read": "모노게네스",
-     "ko": "하나뿐인, 독생한",
-     "en": "only, one of a kind",
-     "times": 9,
-     "first": {
-      "en": "Luke 7:12",
-      "ko": "누가복음 7:12",
-      "href": "/bible/luke/7"
+     "word": "ματαιότης",
+     "translit": "mataiótēs",
+     "read": "마타이오테스",
+     "times": 3,
+     "verse": {
+      "en": "Romans 8:20",
+      "ko": "로마서 8:20",
+      "href": "/bible/romans/8"
+     },
+     "ko": "헛됨",
+     "en": "vanity, futility",
+     "mate": "הֶבֶל",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],
@@ -2821,41 +3445,56 @@
      "word": "אָמַר",
      "translit": "ʼâmar",
      "read": "아마르",
-     "ko": "말하다",
-     "en": "to say",
      "times": 5308,
-     "first": {
+     "verse": {
       "en": "Genesis 1:3",
       "ko": "창세기 1:3",
       "href": "/bible/genesis/1"
+     },
+     "ko": "말하다",
+     "en": "to say",
+     "mate": "λέγω",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     },
     {
      "level": "intermediate",
-     "word": "קָדַשׁ",
-     "translit": "qâdash",
-     "read": "카다쉬",
-     "ko": "거룩하다, 거룩하게 하다",
-     "en": "to be holy, to consecrate",
-     "times": 173,
-     "first": {
-      "en": "Genesis 2:3",
-      "ko": "창세기 2:3",
-      "href": "/bible/genesis/2"
+     "word": "זֶרַע",
+     "translit": "zeraʻ",
+     "read": "제라",
+     "times": 229,
+     "verse": {
+      "en": "Genesis 15:5",
+      "ko": "창세기 15:5",
+      "href": "/bible/genesis/15"
+     },
+     "ko": "씨, 자손",
+     "en": "seed, offspring",
+     "mate": "σπέρμα",
+     "bond": {
+      "en": "Quoted in Romans 4:18",
+      "ko": "로마서 4:18에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "נָסָה",
-     "translit": "nâçâh",
-     "read": "나사",
-     "ko": "시험하다",
-     "en": "to test, to try",
-     "times": 36,
-     "first": {
-      "en": "Genesis 22:1",
-      "ko": "창세기 22:1",
-      "href": "/bible/genesis/22"
+     "word": "פָּרֹכֶת",
+     "translit": "pârôketh",
+     "read": "파로케트",
+     "times": 25,
+     "verse": {
+      "en": "Exodus 26:33",
+      "ko": "출애굽기 26:33",
+      "href": "/bible/exodus/26"
+     },
+     "ko": "성소의 휘장",
+     "en": "veil of the sanctuary",
+     "mate": "καταπέτασμα",
+     "bond": {
+      "en": "The veil of Matthew 27:51",
+      "ko": "마태복음 27:51의 휘장"
      }
     }
    ],
@@ -2884,44 +3523,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "γῆ",
-     "translit": "gē",
-     "read": "게",
-     "ko": "땅",
-     "en": "earth, land",
-     "times": 251,
-     "first": {
-      "en": "Matthew 2:6",
-      "ko": "마태복음 2:6",
-      "href": "/bible/matthew/2"
+     "word": "λέγω",
+     "translit": "légō",
+     "read": "레고",
+     "times": 2315,
+     "verse": {
+      "en": "Matthew 5:22",
+      "ko": "마태복음 5:22",
+      "href": "/bible/matthew/5"
+     },
+     "ko": "말하다",
+     "en": "to say",
+     "mate": "אָמַר",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     },
     {
      "level": "intermediate",
-     "word": "σταυρός",
-     "translit": "staurós",
-     "read": "스타우로스",
-     "ko": "십자가",
-     "en": "cross",
-     "times": 28,
-     "first": {
-      "en": "Matthew 10:38",
-      "ko": "마태복음 10:38",
-      "href": "/bible/matthew/10"
+     "word": "σπέρμα",
+     "translit": "spérma",
+     "read": "스페르마",
+     "times": 44,
+     "verse": {
+      "en": "Romans 4:18",
+      "ko": "로마서 4:18",
+      "href": "/bible/romans/4"
+     },
+     "ko": "씨, 자손",
+     "en": "seed, offspring",
+     "mate": "זֶרַע",
+     "bond": {
+      "en": "Quotes Genesis 15:5",
+      "ko": "창세기 15:5 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "παλιγγενεσία",
-     "translit": "palingenesía",
-     "read": "팔링게네시아",
-     "ko": "거듭남, 새로워짐",
-     "en": "regeneration, renewal",
-     "times": 2,
-     "first": {
-      "en": "Matthew 19:28",
-      "ko": "마태복음 19:28",
-      "href": "/bible/matthew/19"
+     "word": "καταπέτασμα",
+     "translit": "katapétasma",
+     "read": "카타페타스마",
+     "times": 6,
+     "verse": {
+      "en": "Matthew 27:51",
+      "ko": "마태복음 27:51",
+      "href": "/bible/matthew/27"
+     },
+     "ko": "성소의 휘장",
+     "en": "veil of the sanctuary",
+     "mate": "פָּרֹכֶת",
+     "bond": {
+      "en": "Names the veil of the temple",
+      "ko": "성전의 휘장을 가리킴"
      }
     }
    ],
@@ -2955,41 +3609,56 @@
      "word": "הָיָה",
      "translit": "hâyâh",
      "read": "하야",
-     "ko": "있다, 되다",
-     "en": "to be, to become",
      "times": 3560,
-     "first": {
-      "en": "Genesis 1:2",
-      "ko": "창세기 1:2",
-      "href": "/bible/genesis/1"
+     "verse": {
+      "en": "Genesis 2:7",
+      "ko": "창세기 2:7",
+      "href": "/bible/genesis/2"
+     },
+     "ko": "되다, 있다",
+     "en": "to become, to be",
+     "mate": "γίνομαι",
+     "bond": {
+      "en": "Quoted in 1 Corinthians 15:45",
+      "ko": "고린도전서 15:45에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "תְּפִלָּה",
-     "translit": "tᵉphillâh",
-     "read": "테필라",
-     "ko": "기도",
-     "en": "prayer",
-     "times": 77,
-     "first": {
-      "en": "2 Samuel 7:27",
-      "ko": "사무엘하 7:27",
-      "href": "/bible/2-samuel/7"
+     "word": "בָּשָׂר",
+     "translit": "bâsâr",
+     "read": "바사르",
+     "times": 270,
+     "verse": {
+      "en": "Genesis 2:24",
+      "ko": "창세기 2:24",
+      "href": "/bible/genesis/2"
+     },
+     "ko": "살, 육신",
+     "en": "flesh",
+     "mate": "σάρξ",
+     "bond": {
+      "en": "Quoted in Matthew 19:5",
+      "ko": "마태복음 19:5에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "צָרַף",
-     "translit": "tsâraph",
-     "read": "차라프",
-     "ko": "녹여 정련하다",
-     "en": "to refine, to smelt",
-     "times": 33,
-     "first": {
-      "en": "Judges 7:4",
-      "ko": "사사기 7:4",
-      "href": "/bible/judges/7"
+     "word": "שֶׂה",
+     "translit": "seh",
+     "read": "세",
+     "times": 47,
+     "verse": {
+      "en": "Isaiah 53:7",
+      "ko": "이사야 53:7",
+      "href": "/bible/isaiah/53"
+     },
+     "ko": "양",
+     "en": "sheep",
+     "mate": "πρόβατον",
+     "bond": {
+      "en": "Quoted in Acts 8:32",
+      "ko": "사도행전 8:32에 인용"
      }
     }
    ],
@@ -3018,44 +3687,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "καρδία",
-     "translit": "kardía",
-     "read": "카르디아",
-     "ko": "마음",
-     "en": "heart",
-     "times": 159,
-     "first": {
-      "en": "Matthew 5:8",
-      "ko": "마태복음 5:8",
-      "href": "/bible/matthew/5"
+     "word": "γίνομαι",
+     "translit": "gínomai",
+     "read": "기노마이",
+     "times": 676,
+     "verse": {
+      "en": "1 Corinthians 15:45",
+      "ko": "고린도전서 15:45",
+      "href": "/bible/1-corinthians/15"
+     },
+     "ko": "되다, 있다",
+     "en": "to become, to be",
+     "mate": "הָיָה",
+     "bond": {
+      "en": "Quotes Genesis 2:7",
+      "ko": "창세기 2:7 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "αἷμα",
-     "translit": "haîma",
-     "read": "하이마",
-     "ko": "피",
-     "en": "blood",
-     "times": 98,
-     "first": {
-      "en": "Matthew 16:17",
-      "ko": "마태복음 16:17",
-      "href": "/bible/matthew/16"
+     "word": "σάρξ",
+     "translit": "sárx",
+     "read": "사르크스",
+     "times": 150,
+     "verse": {
+      "en": "Matthew 19:5",
+      "ko": "마태복음 19:5",
+      "href": "/bible/matthew/19"
+     },
+     "ko": "살, 육신",
+     "en": "flesh",
+     "mate": "בָּשָׂר",
+     "bond": {
+      "en": "Quotes Genesis 2:24",
+      "ko": "창세기 2:24 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἀνακαίνωσις",
-     "translit": "anakaínōsis",
-     "read": "아나카이노시스",
-     "ko": "새롭게 함",
-     "en": "renewal",
-     "times": 2,
-     "first": {
-      "en": "Romans 12:2",
-      "ko": "로마서 12:2",
-      "href": "/bible/romans/12"
+     "word": "πρόβατον",
+     "translit": "próbaton",
+     "read": "프로바톤",
+     "times": 41,
+     "verse": {
+      "en": "Acts 8:32",
+      "ko": "사도행전 8:32",
+      "href": "/bible/acts/8"
+     },
+     "ko": "양",
+     "en": "sheep",
+     "mate": "שֶׂה",
+     "bond": {
+      "en": "Quotes Isaiah 53:7",
+      "ko": "이사야 53:7 인용"
      }
     }
    ],
@@ -3089,41 +3773,56 @@
      "word": "עָשָׂה",
      "translit": "ʻâsâh",
      "read": "아사",
-     "ko": "만들다, 행하다",
-     "en": "to make, to do",
      "times": 2629,
-     "first": {
-      "en": "Genesis 1:7",
-      "ko": "창세기 1:7",
-      "href": "/bible/genesis/1"
+     "verse": {
+      "en": "Leviticus 18:5",
+      "ko": "레위기 18:5",
+      "href": "/bible/leviticus/18"
+     },
+     "ko": "행하다, 만들다",
+     "en": "to do, to make",
+     "mate": "ποιέω",
+     "bond": {
+      "en": "Quoted in Romans 10:5",
+      "ko": "로마서 10:5에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "זֶרַע",
-     "translit": "zeraʻ",
-     "read": "제라",
-     "ko": "씨, 자손",
-     "en": "seed, offspring",
-     "times": 229,
-     "first": {
-      "en": "Genesis 1:11",
-      "ko": "창세기 1:11",
-      "href": "/bible/genesis/1"
+     "word": "דָּם",
+     "translit": "dâm",
+     "read": "담",
+     "times": 360,
+     "verse": {
+      "en": "Exodus 24:8",
+      "ko": "출애굽기 24:8",
+      "href": "/bible/exodus/24"
+     },
+     "ko": "피",
+     "en": "blood",
+     "mate": "αἷμα",
+     "bond": {
+      "en": "Quoted in Hebrews 9:20",
+      "ko": "히브리서 9:20에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "בָּחַן",
-     "translit": "bâchan",
-     "read": "바한",
-     "ko": "살펴 시험하다",
-     "en": "to examine, to try",
-     "times": 29,
-     "first": {
-      "en": "Genesis 42:15",
-      "ko": "창세기 42:15",
-      "href": "/bible/genesis/42"
+     "word": "אֱמוּנָה",
+     "translit": "ʼĕmûwnâh",
+     "read": "에무나",
+     "times": 49,
+     "verse": {
+      "en": "Habakkuk 2:4",
+      "ko": "하박국 2:4",
+      "href": "/bible/habakkuk/2"
+     },
+     "ko": "믿음, 신실함",
+     "en": "faith, faithfulness",
+     "mate": "πίστις",
+     "bond": {
+      "en": "Quoted in Romans 1:17",
+      "ko": "로마서 1:17에 인용"
      }
     }
    ],
@@ -3152,44 +3851,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "σάρξ",
-     "translit": "sárx",
-     "read": "사르크스",
-     "ko": "육신, 살",
-     "en": "flesh",
-     "times": 150,
-     "first": {
-      "en": "Matthew 16:17",
-      "ko": "마태복음 16:17",
-      "href": "/bible/matthew/16"
+     "word": "ποιέω",
+     "translit": "poiéō",
+     "read": "포이에오",
+     "times": 575,
+     "verse": {
+      "en": "Romans 10:5",
+      "ko": "로마서 10:5",
+      "href": "/bible/romans/10"
+     },
+     "ko": "행하다, 만들다",
+     "en": "to do, to make",
+     "mate": "עָשָׂה",
+     "bond": {
+      "en": "Quotes Leviticus 18:5",
+      "ko": "레위기 18:5 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "ἀνάστασις",
-     "translit": "anástasis",
-     "read": "아나스타시스",
-     "ko": "부활",
-     "en": "resurrection",
-     "times": 42,
-     "first": {
-      "en": "Matthew 22:23",
-      "ko": "마태복음 22:23",
-      "href": "/bible/matthew/22"
+     "word": "αἷμα",
+     "translit": "haîma",
+     "read": "하이마",
+     "times": 98,
+     "verse": {
+      "en": "Hebrews 9:20",
+      "ko": "히브리서 9:20",
+      "href": "/bible/hebrews/9"
+     },
+     "ko": "피",
+     "en": "blood",
+     "mate": "דָּם",
+     "bond": {
+      "en": "Quotes Exodus 24:8",
+      "ko": "출애굽기 24:8 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "οἰκονομία",
-     "translit": "oikonomía",
-     "read": "오이코노미아",
-     "ko": "청지기 직분, 경륜",
-     "en": "stewardship, administration",
-     "times": 9,
-     "first": {
-      "en": "Luke 16:2",
-      "ko": "누가복음 16:2",
-      "href": "/bible/luke/16"
+     "word": "πίστις",
+     "translit": "pístis",
+     "read": "피스티스",
+     "times": 244,
+     "verse": {
+      "en": "Romans 1:17",
+      "ko": "로마서 1:17",
+      "href": "/bible/romans/1"
+     },
+     "ko": "믿음, 신실함",
+     "en": "faith, faithfulness",
+     "mate": "אֱמוּנָה",
+     "bond": {
+      "en": "Quotes Habakkuk 2:4",
+      "ko": "하박국 2:4 인용"
      }
     }
    ],
@@ -3223,41 +3937,56 @@
      "word": "שָׁמַע",
      "translit": "shâmaʻ",
      "read": "샤마",
-     "ko": "듣다, 순종하다",
-     "en": "to hear, to obey",
      "times": 1159,
-     "first": {
-      "en": "Genesis 3:8",
-      "ko": "창세기 3:8",
-      "href": "/bible/genesis/3"
+     "verse": {
+      "en": "Deuteronomy 6:4",
+      "ko": "신명기 6:4",
+      "href": "/bible/deuteronomy/6"
+     },
+     "ko": "듣다",
+     "en": "to hear",
+     "mate": "ἀκούω",
+     "bond": {
+      "en": "Quoted in Mark 12:29",
+      "ko": "마가복음 12:29에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "בָּרָא",
-     "translit": "bârâʼ",
-     "read": "바라",
-     "ko": "창조하다",
-     "en": "to create",
-     "times": 54,
-     "first": {
-      "en": "Genesis 1:1",
-      "ko": "창세기 1:1",
-      "href": "/bible/genesis/1"
+     "word": "חַי",
+     "translit": "chay",
+     "read": "하이",
+     "times": 500,
+     "verse": {
+      "en": "Psalm 16:11",
+      "ko": "시편 16:11",
+      "href": "/bible/psalms/16"
+     },
+     "ko": "생명",
+     "en": "life",
+     "mate": "ζωή",
+     "bond": {
+      "en": "Quoted in Acts 2:28",
+      "ko": "사도행전 2:28에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "אֱמוּנָה",
-     "translit": "ʼĕmûwnâh",
-     "read": "에무나",
-     "ko": "신실함, 굳건함",
-     "en": "faithfulness, steadiness",
-     "times": 49,
-     "first": {
-      "en": "Exodus 17:12",
-      "ko": "출애굽기 17:12",
-      "href": "/bible/exodus/17"
+     "word": "שֶׁרֶשׁ",
+     "translit": "sheresh",
+     "read": "쇼레쉬",
+     "times": 33,
+     "verse": {
+      "en": "Isaiah 11:10",
+      "ko": "이사야 11:10",
+      "href": "/bible/isaiah/11"
+     },
+     "ko": "뿌리",
+     "en": "root",
+     "mate": "ῥίζα",
+     "bond": {
+      "en": "Quoted in Romans 15:12",
+      "ko": "로마서 15:12에 인용"
      }
     }
    ],
@@ -3286,44 +4015,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "σῶμα",
-     "translit": "sōma",
-     "read": "소마",
-     "ko": "몸",
-     "en": "body",
-     "times": 146,
-     "first": {
-      "en": "Matthew 5:29",
-      "ko": "마태복음 5:29",
-      "href": "/bible/matthew/5"
+     "word": "ἀκούω",
+     "translit": "akoúō",
+     "read": "아쿠오",
+     "times": 436,
+     "verse": {
+      "en": "Mark 12:29",
+      "ko": "마가복음 12:29",
+      "href": "/bible/mark/12"
+     },
+     "ko": "듣다",
+     "en": "to hear",
+     "mate": "שָׁמַע",
+     "bond": {
+      "en": "Quotes Deuteronomy 6:4",
+      "ko": "신명기 6:4 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "βαπτίζω",
-     "translit": "baptízō",
-     "read": "밥티조",
-     "ko": "세례를 주다, 물에 담그다",
-     "en": "to baptize, to immerse",
-     "times": 80,
-     "first": {
-      "en": "Matthew 3:6",
-      "ko": "마태복음 3:6",
-      "href": "/bible/matthew/3"
+     "word": "ζωή",
+     "translit": "zōḗ",
+     "read": "조에",
+     "times": 135,
+     "verse": {
+      "en": "Acts 2:28",
+      "ko": "사도행전 2:28",
+      "href": "/bible/acts/2"
+     },
+     "ko": "생명",
+     "en": "life",
+     "mate": "חַי",
+     "bond": {
+      "en": "Quotes Psalm 16:11",
+      "ko": "시편 16:11 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "ἔλεος",
-     "translit": "éleos",
-     "read": "엘레오스",
-     "ko": "긍휼, 자비",
-     "en": "mercy",
-     "times": 28,
-     "first": {
-      "en": "Matthew 9:13",
-      "ko": "마태복음 9:13",
-      "href": "/bible/matthew/9"
+     "word": "ῥίζα",
+     "translit": "rhíza",
+     "read": "리자",
+     "times": 17,
+     "verse": {
+      "en": "Romans 15:12",
+      "ko": "로마서 15:12",
+      "href": "/bible/romans/15"
+     },
+     "ko": "뿌리",
+     "en": "root",
+     "mate": "שֶׁרֶשׁ",
+     "bond": {
+      "en": "Quotes Isaiah 11:10",
+      "ko": "이사야 11:10 인용"
      }
     }
    ],
@@ -3357,41 +4101,55 @@
      "word": "רָאָה",
      "translit": "râʼâh",
      "read": "라아",
+     "times": 1305,
+     "verse": {
+      "en": "Isaiah 52:15",
+      "ko": "이사야 52:15",
+      "href": "/bible/isaiah/52"
+     },
      "ko": "보다",
      "en": "to see",
-     "times": 1305,
-     "first": {
-      "en": "Genesis 1:4",
-      "ko": "창세기 1:4",
-      "href": "/bible/genesis/1"
+     "mate": "ὁράω",
+     "bond": {
+      "en": "Quoted in Romans 15:21",
+      "ko": "로마서 15:21에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "מִצְוָה",
-     "translit": "mitsvâh",
-     "read": "미츠바",
-     "ko": "계명, 명령",
-     "en": "commandment",
-     "times": 181,
-     "first": {
-      "en": "Genesis 26:5",
-      "ko": "창세기 26:5",
-      "href": "/bible/genesis/26"
+     "word": "מָוֶת",
+     "translit": "mâveth",
+     "read": "마베트",
+     "times": 157,
+     "verse": {
+      "en": "Isaiah 25:8",
+      "ko": "이사야 25:8",
+      "href": "/bible/isaiah/25"
+     },
+     "ko": "죽음",
+     "en": "death",
+     "mate": "θάνατος",
+     "bond": {
+      "en": "Quoted in 1 Corinthians 15:54",
+      "ko": "고린도전서 15:54에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "תֹּם",
-     "translit": "tôm",
-     "read": "톰",
-     "ko": "온전함, 흠 없음",
-     "en": "integrity, completeness",
-     "times": 24,
-     "first": {
-      "en": "Genesis 20:5",
-      "ko": "창세기 20:5",
-      "href": "/bible/genesis/20"
+     "word": "אֵפוֹד",
+     "translit": "ʼêphôwd",
+     "read": "에포드",
+     "times": 49,
+     "verse": {
+      "en": "Exodus 28:6",
+      "ko": "출애굽기 28:6",
+      "href": "/bible/exodus/28"
+     },
+     "ko": "에봇, 제사장의 겉옷",
+     "en": "ephod, a priestly garment",
+     "bond": {
+      "en": "The New Testament has no word for it.",
+      "ko": "신약에는 에봇을 가리키는 낱말이 나오지 않습니다."
      }
     }
    ],
@@ -3420,44 +4178,58 @@
    "words": [
     {
      "level": "basic",
-     "word": "ὄνομα",
-     "translit": "ónoma",
-     "read": "오노마",
-     "ko": "이름",
-     "en": "name",
-     "times": 232,
-     "first": {
-      "en": "Matthew 1:21",
-      "ko": "마태복음 1:21",
-      "href": "/bible/matthew/1"
+     "word": "ὁράω",
+     "translit": "horáō",
+     "read": "호라오",
+     "times": 660,
+     "verse": {
+      "en": "Romans 15:21",
+      "ko": "로마서 15:21",
+      "href": "/bible/romans/15"
+     },
+     "ko": "보다",
+     "en": "to see",
+     "mate": "רָאָה",
+     "bond": {
+      "en": "Quotes Isaiah 52:15",
+      "ko": "이사야 52:15 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "αἰώνιος",
-     "translit": "aiṓnios",
-     "read": "아이오니오스",
-     "ko": "영원한",
-     "en": "eternal",
-     "times": 71,
-     "first": {
-      "en": "Matthew 18:8",
-      "ko": "마태복음 18:8",
-      "href": "/bible/matthew/18"
+     "word": "θάνατος",
+     "translit": "thánatos",
+     "read": "타나토스",
+     "times": 119,
+     "verse": {
+      "en": "1 Corinthians 15:54",
+      "ko": "고린도전서 15:54",
+      "href": "/bible/1-corinthians/15"
+     },
+     "ko": "죽음",
+     "en": "death",
+     "mate": "מָוֶת",
+     "bond": {
+      "en": "Quotes Isaiah 25:8",
+      "ko": "이사야 25:8 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "μακροθυμία",
-     "translit": "makrothymía",
-     "read": "마크로튀미아",
-     "ko": "오래 참음",
-     "en": "patience, longsuffering",
-     "times": 14,
-     "first": {
-      "en": "Romans 2:4",
-      "ko": "로마서 2:4",
+     "word": "συνείδησις",
+     "translit": "syneídēsis",
+     "read": "쉰에이데시스",
+     "times": 32,
+     "verse": {
+      "en": "Romans 2:15",
+      "ko": "로마서 2:15",
       "href": "/bible/romans/2"
+     },
+     "ko": "양심",
+     "en": "conscience",
+     "bond": {
+      "en": "The Old Testament has no separate word and says \"heart\".",
+      "ko": "구약에는 양심만 따로 가리키는 낱말이 없어 '마음'을 씁니다."
      }
     }
    ],
@@ -3491,41 +4263,56 @@
      "word": "יָדַע",
      "translit": "yâdaʻ",
      "read": "야다",
+     "times": 945,
+     "verse": {
+      "en": "Jeremiah 31:34",
+      "ko": "예레미야 31:34",
+      "href": "/bible/jeremiah/31"
+     },
      "ko": "알다",
      "en": "to know",
-     "times": 945,
-     "first": {
-      "en": "Genesis 3:5",
-      "ko": "창세기 3:5",
-      "href": "/bible/genesis/3"
+     "mate": "γινώσκω",
+     "bond": {
+      "en": "Quoted in Hebrews 8:11",
+      "ko": "히브리서 8:11에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "אוֹר",
-     "translit": "ʼôwr",
-     "read": "오르",
-     "ko": "빛",
-     "en": "light",
-     "times": 121,
-     "first": {
-      "en": "Genesis 1:3",
-      "ko": "창세기 1:3",
+     "word": "בָּרָא",
+     "translit": "bârâʼ",
+     "read": "바라",
+     "times": 54,
+     "verse": {
+      "en": "Genesis 1:1",
+      "ko": "창세기 1:1",
       "href": "/bible/genesis/1"
+     },
+     "ko": "창조하다",
+     "en": "to create",
+     "mate": "κτίζω",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     },
     {
      "level": "advanced",
-     "word": "שָׁכֵן",
-     "translit": "shâkên",
-     "read": "샤켄",
-     "ko": "이웃",
-     "en": "neighbour",
-     "times": 20,
-     "first": {
-      "en": "Exodus 3:22",
-      "ko": "출애굽기 3:22",
-      "href": "/bible/exodus/3"
+     "word": "חָדָשׁ",
+     "translit": "châdâsh",
+     "read": "하다쉬",
+     "times": 53,
+     "verse": {
+      "en": "Jeremiah 31:31",
+      "ko": "예레미야 31:31",
+      "href": "/bible/jeremiah/31"
+     },
+     "ko": "새로운",
+     "en": "new",
+     "mate": "καινός",
+     "bond": {
+      "en": "Quoted in Hebrews 8:8",
+      "ko": "히브리서 8:8에 인용"
      }
     }
    ],
@@ -3554,44 +4341,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "ἡμέρα",
-     "translit": "hēméra",
-     "read": "헤메라",
-     "ko": "날, 낮",
-     "en": "day",
-     "times": 389,
-     "first": {
-      "en": "Matthew 2:1",
-      "ko": "마태복음 2:1",
-      "href": "/bible/matthew/2"
+     "word": "γινώσκω",
+     "translit": "ginṓskō",
+     "read": "기노스코",
+     "times": 222,
+     "verse": {
+      "en": "Hebrews 8:11",
+      "ko": "히브리서 8:11",
+      "href": "/bible/hebrews/8"
+     },
+     "ko": "알다",
+     "en": "to know",
+     "mate": "יָדַע",
+     "bond": {
+      "en": "Quotes Jeremiah 31:34",
+      "ko": "예레미야 31:34 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "πληρόω",
-     "translit": "plēróō",
-     "read": "플레로오",
-     "ko": "채우다, 이루다",
-     "en": "to fill, to fulfil",
-     "times": 88,
-     "first": {
-      "en": "Matthew 1:22",
-      "ko": "마태복음 1:22",
-      "href": "/bible/matthew/1"
+     "word": "κτίζω",
+     "translit": "ktízō",
+     "read": "크티조",
+     "times": 14,
+     "verse": {
+      "en": "Revelation 4:11",
+      "ko": "요한계시록 4:11",
+      "href": "/bible/revelation/4"
+     },
+     "ko": "창조하다",
+     "en": "to create",
+     "mate": "בָּרָא",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     },
     {
      "level": "advanced",
-     "word": "ἐγκράτεια",
-     "translit": "enkráteia",
-     "read": "엥크라테이아",
-     "ko": "절제",
-     "en": "self-control",
-     "times": 4,
-     "first": {
-      "en": "Acts 24:25",
-      "ko": "사도행전 24:25",
-      "href": "/bible/acts/24"
+     "word": "καινός",
+     "translit": "kainós",
+     "read": "카이노스",
+     "times": 44,
+     "verse": {
+      "en": "Hebrews 8:8",
+      "ko": "히브리서 8:8",
+      "href": "/bible/hebrews/8"
+     },
+     "ko": "새로운",
+     "en": "new",
+     "mate": "חָדָשׁ",
+     "bond": {
+      "en": "Quotes Jeremiah 31:31",
+      "ko": "예레미야 31:31 인용"
      }
     }
    ],
@@ -3622,44 +4424,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "טוֹב",
-     "translit": "ṭôwb",
-     "read": "토브",
-     "ko": "좋은, 선한",
-     "en": "good",
-     "times": 564,
-     "first": {
-      "en": "Genesis 1:4",
-      "ko": "창세기 1:4",
-      "href": "/bible/genesis/1"
+     "word": "שֵׁם",
+     "translit": "shêm",
+     "read": "솀",
+     "times": 864,
+     "verse": {
+      "en": "Joel 2:32",
+      "ko": "요엘 2:32",
+      "href": "/bible/joel/3"
+     },
+     "ko": "이름",
+     "en": "name",
+     "mate": "ὄνομα",
+     "bond": {
+      "en": "Quoted in Romans 10:13",
+      "ko": "로마서 10:13에 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "חֹשֶׁךְ",
-     "translit": "chôshek",
-     "read": "호셰크",
-     "ko": "어둠",
-     "en": "darkness",
-     "times": 80,
-     "first": {
-      "en": "Genesis 1:2",
-      "ko": "창세기 1:2",
-      "href": "/bible/genesis/1"
+     "word": "אֶבֶן",
+     "translit": "ʼeben",
+     "read": "에벤",
+     "times": 273,
+     "verse": {
+      "en": "Psalm 118:22",
+      "ko": "시편 118:22",
+      "href": "/bible/psalms/118"
+     },
+     "ko": "돌",
+     "en": "stone",
+     "mate": "λίθος",
+     "bond": {
+      "en": "Quoted in Matthew 21:42",
+      "ko": "마태복음 21:42에 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "תּוֹדָה",
-     "translit": "tôwdâh",
-     "read": "토다",
-     "ko": "감사, 감사제",
-     "en": "thanksgiving, thank offering",
-     "times": 32,
-     "first": {
-      "en": "Leviticus 7:12",
-      "ko": "레위기 7:12",
-      "href": "/bible/leviticus/7"
+     "word": "תִּקְוָה",
+     "translit": "tiqvâh",
+     "read": "티크바",
+     "times": 34,
+     "verse": {
+      "en": "Jeremiah 29:11",
+      "ko": "예레미야 29:11",
+      "href": "/bible/jeremiah/29"
+     },
+     "ko": "소망, 희망",
+     "en": "hope",
+     "mate": "ἐλπίς",
+     "bond": {
+      "en": "Same sense in Greek",
+      "ko": "같은 뜻의 헬라어"
      }
     }
    ],
@@ -3688,44 +4505,59 @@
    "words": [
     {
      "level": "basic",
-     "word": "λέγω",
-     "translit": "légō",
-     "read": "레고",
-     "ko": "말하다",
-     "en": "to say, to speak",
-     "times": 2315,
-     "first": {
-      "en": "Matthew 1:16",
-      "ko": "마태복음 1:16",
-      "href": "/bible/matthew/1"
+     "word": "ὄνομα",
+     "translit": "ónoma",
+     "read": "오노마",
+     "times": 232,
+     "verse": {
+      "en": "Romans 10:13",
+      "ko": "로마서 10:13",
+      "href": "/bible/romans/10"
+     },
+     "ko": "이름",
+     "en": "name",
+     "mate": "שֵׁם",
+     "bond": {
+      "en": "Quotes Joel 2:32",
+      "ko": "요엘 2:32 인용"
      }
     },
     {
      "level": "intermediate",
-     "word": "κηρύσσω",
-     "translit": "kērýssō",
-     "read": "케뤼소",
-     "ko": "선포하다, 전파하다",
-     "en": "to proclaim, to preach",
-     "times": 61,
-     "first": {
-      "en": "Matthew 3:1",
-      "ko": "마태복음 3:1",
-      "href": "/bible/matthew/3"
+     "word": "λίθος",
+     "translit": "líthos",
+     "read": "리토스",
+     "times": 60,
+     "verse": {
+      "en": "Matthew 21:42",
+      "ko": "마태복음 21:42",
+      "href": "/bible/matthew/21"
+     },
+     "ko": "돌",
+     "en": "stone",
+     "mate": "אֶבֶן",
+     "bond": {
+      "en": "Quotes Psalm 118:22",
+      "ko": "시편 118:22 인용"
      }
     },
     {
      "level": "advanced",
-     "word": "εὐχαριστία",
-     "translit": "eucharistía",
-     "read": "유카리스티아",
-     "ko": "감사",
-     "en": "thanksgiving",
-     "times": 15,
-     "first": {
-      "en": "Acts 24:3",
-      "ko": "사도행전 24:3",
-      "href": "/bible/acts/24"
+     "word": "ἐλπίς",
+     "translit": "elpís",
+     "read": "엘피스",
+     "times": 54,
+     "verse": {
+      "en": "Romans 15:13",
+      "ko": "로마서 15:13",
+      "href": "/bible/romans/15"
+     },
+     "ko": "소망, 희망",
+     "en": "hope",
+     "mate": "תִּקְוָה",
+     "bond": {
+      "en": "Same sense in Hebrew",
+      "ko": "같은 뜻의 히브리어"
      }
     }
    ],

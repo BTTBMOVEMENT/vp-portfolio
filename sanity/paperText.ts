@@ -96,7 +96,6 @@ export const PAPER_TEXT = [
   ["study", "intermediate", "중급 표시", "Intermediate", "중급"],
   ["study", "advanced", "고급 표시", "Advanced", "고급"],
   ["study", "times", "나오는 횟수 ({n} 자리에 숫자)", "{n} times", "성경에 {n}번"],
-  ["study", "firstAt", "처음 나오는 곳 앞", "First in", "처음 나오는 곳"],
   ["study", "grammar", "문법 묶음 제목 ({n} 자리에 숫자)", "Grammar, lesson {n}", "문법 {n}과"],
   ["study", "prevDay", "어제 버튼", "Previous lesson", "앞 공부"],
   ["study", "nextDay", "내일 버튼", "Next lesson", "다음 공부"],

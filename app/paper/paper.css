@@ -440,7 +440,7 @@
 
 .bp-words { margin-top: 1.8cqw; }
 .bp-words h2 { text-align: center; font-family: var(--head); font-weight: 400; font-size: max(20px, 3.2cqw); }
-.bp-words li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto; align-items: center; gap: 0 3.4cqw; padding: 1.4cqw 0; border-top: 1px solid var(--rule); }
+.bp-words li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto auto; align-items: center; gap: 0 3.4cqw; padding: 1.4cqw 0; border-top: 1px solid var(--rule); }
 .bp-words li b { grid-row: 1 / -1; font-weight: 400; font-size: 15cqw; line-height: 1.32; text-align: center; }
 :is(.bp-words b, .bp-orig)[lang="hbo"] { font-family: var(--font-hebrew), serif; }
 :is(.bp-words b, .bp-orig)[lang="grc"] { font-family: var(--font-display), serif; }
@@ -452,6 +452,8 @@
 .bp-desk[data-lang="ko"] .bp-word-read { font-style: normal; }
 .bp-words strong { font-family: var(--head); font-weight: 400; font-size: max(20px, 4cqw); line-height: 1.2; word-break: keep-all; }
 .bp-words small { font-size: max(12.5px, 1.7cqw); color: var(--ink-soft); }
+.bp-bond [lang] { font-size: 1.25em; line-height: 1; }
+.bp-bond [lang="hbo"] { font-family: var(--font-hebrew), serif; }
 :is(.bp-words, .bp-grammar) a { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 .bp-grammar { padding-top: 1.8cqw; border-top: 3px double var(--rule); font-size: clamp(15px, 2.7cqw, 21px); line-height: 1.52; }
 .bp-grammar h2 { margin: 0.3cqw 0 0.8cqw; font-family: var(--head); font-weight: 400; font-size: max(24px, 6cqw); line-height: 1.12; word-break: keep-all; }

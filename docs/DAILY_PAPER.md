@@ -21,7 +21,7 @@ The paper prints `data/paper/latest.json`. Each day the old file is moved to `da
 Keep the id of a story that stays from one day to the next only if its text stays the same.
 
 ## Study pages
-Weeks (`data/paper/study/weeks.json`) and days (`days.json`) are written ahead. When fewer than four weeks are left, add the next questions of the Shorter Catechism and sections of the Confession, checked against the text at opc.org. Days are built by `scripts/paper/build_days.py`.
+Weeks (`data/paper/study/weeks.json`) and days (`days.json`) are written ahead. When fewer than four weeks are left, add the next questions of the Shorter Catechism and sections of the Confession, checked against the text at opc.org. Days are built by `scripts/paper/build_days.py` from `words.txt`, where the Hebrew and the Greek word of a line carry the same sense. Tie them by a New Testament verse that quotes the Hebrew one, never by the Septuagint. A word with no partner in the other Testament shares its line with one that has none either.
 
 ## Before finishing
 `npx tsc --noEmit`, then open `/paper` at 1440px and at 390px in both languages: no text cut off, nothing overflowing. Commit to the working branch and check the preview. Nothing goes to the live site without the owner's yes.

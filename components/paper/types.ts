@@ -58,7 +58,9 @@ export type StudyWeek = {
 type Place = Text & { href: string };
 export type StudyWord = {
   level: "basic" | "intermediate" | "advanced";
-  word: string; translit: string; read: string; en: string; ko: string; times: number; first: Place;
+  word: string; translit: string; read: string; en: string; ko: string; times: number;
+  /** A verse where it stands, and how it is tied to the word of the same level in the other language. */
+  verse: Place; bond: Text; mate?: string;
 };
 export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place } };
 export type StudyDay = { hebrew: Lesson; greek: Lesson };

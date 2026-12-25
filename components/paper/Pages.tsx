@@ -302,7 +302,10 @@ function Word({ item, script }: { item: StudyWord; script: "hbo" | "grc" }) {
       <span className="bp-word-read">{lang === "ko" ? item.read : item.translit}</span>
       <strong>{item[lang]}</strong>
       <small>
-        {fill(words.times, { n: item.times.toLocaleString("en-US") })} · {words.firstAt} <Link href={item.first.href} prefetch={false}>{item.first[lang]}</Link>
+        {fill(words.times, { n: item.times.toLocaleString("en-US") })} · <Link href={item.verse.href} prefetch={false}>{item.verse[lang]}</Link>
+      </small>
+      <small className="bp-bond">
+        {item.bond[lang]}{item.mate && <> · <span lang={script === "hbo" ? "grc" : "hbo"}>{item.mate}</span></>}
       </small>
     </li>
   );

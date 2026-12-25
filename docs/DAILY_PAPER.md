@@ -7,7 +7,7 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 
 | `desks/` id | Department | Pages |
 | --- | --- | --- |
-| `editor` | Editor's office: the lead story, the whole paper, the preview | 1 |
+| `editor` | Editor's office: the lead story, the whole paper, putting it on the site | 1 |
 | `news` | News | 2–5 |
 | `theology` | Theology, journals, Calvin and Bavinck | 6–7 |
 | `column` | The owner's column and its translation (done in the newsroom page, not by the daily run) | 8 |
@@ -20,7 +20,7 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 2. Work through the departments in the order of the table, then let the editor's office read the whole paper once more.
 3. When the preview is ready, write `editions/YYYY-MM-DD`: `{date, state: "ready", lead, preview, desks: {<id>: one Korean sentence on what it did}, missed: [sources that could not be read]}`. `lead` is the Korean title of the lead story and `preview` the https address of the preview.
 4. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`).
-5. After the owner's yes for that day and the merge, set the edition's `state` to `"live"`.
+5. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
 
 Theological terms in both languages follow `settings/glossary` in the same database.
 
@@ -46,4 +46,10 @@ Keep the id of a story that stays from one day to the next only if its text stay
 Weeks (`data/paper/study/weeks.json`) and days (`days.json`) are written ahead. When fewer than four weeks are left, add the next questions of the Shorter Catechism and sections of the Confession, checked against the text at opc.org. Each week needs a commentary (`guide`, about 100 words) and an account of its words (`terms`: three for the question, two for the section). Read an old commentary first (Vincent on the Catechism, Shaw on the Confession), name it where it is followed, and give both sides where Reformed churches differ. Days are built by `scripts/paper/build_days.py` from `words.txt`, where the Hebrew and the Greek word of a line carry the same sense. Tie them by a New Testament verse that quotes the Hebrew one, never by the Septuagint. Every word also needs a line in `notes_basic.txt`, `notes_intermediate.txt` or `notes_advanced.txt`: how it is made, where it comes from, how its people used it. Say so where the origin is unknown or disputed. Greek words also need an entry in `scripts/bible/origins_greek.txt` (origin after Beekes, *Etymological Dictionary of Greek*, 2010, always in our own words because the dictionary is under copyright). Run `scripts/bible/build_origins.py` first, then `build_days.py`; the second stops if a Greek word has no origin. Do not repeat the origin in the note. A word with no partner in the other Testament shares its line with one that has none either.
 
 ## Before finishing
-`npx tsc --noEmit`, then open `/` at 1440px and at 390px in both languages: no text cut off, nothing overflowing. Commit to the working branch and check the preview. Nothing goes to the live site without the owner's yes.
+`npx tsc --noEmit`, then open `/` at 1440px and at 390px in both languages: no text cut off, nothing overflowing. Commit to the working branch and check the preview.
+
+## Going live
+The owner reads the paper on the site over his morning coffee, so each day's paper goes live without waiting for his yes (his rule of 2026-12-25).
+- Only when every check above has passed and the preview build has succeeded, merge the paper to `main`, wait for the production build, and open the live front page to see the new date.
+- This holds for the day's paper only: `data/paper/` and what the scripts build from it. A change to the design, the code or the Studio still waits for his yes.
+- If a check fails, leave yesterday's paper on the site and tell him what failed.

@@ -1,42 +1,69 @@
 {
-  "date": "2026-12-24",
-  "number": 0,
+  "date": "2026-12-25",
+  "number": 1,
   "pages": {
     "front": {
       "lead": {
-        "id": "scotland",
+        "id": "migrants",
         "size": "xl",
-        "columns": 3,
-        "film": "above"
+        "film": "above",
+        "columns": 3
       },
       "teasers": [
-        "plantinga",
-        "cgk",
-        "canvases"
+        "keepxmas",
+        "bethlehem",
+        "creation"
       ]
     },
     "korea": [
       {
-        "id": "hapdong",
+        "id": "parkhc",
         "size": "l",
+        "art": "above",
         "columns": 2
       },
       {
-        "id": "icrc",
+        "id": "hapdong",
         "size": "m",
-        "film": "beside"
+        "columns": 2
       },
       {
-        "id": "sfc",
-        "size": "s",
-        "columns": 2
+        "row": 2,
+        "items": [
+          {
+            "id": "gms",
+            "size": "s"
+          },
+          {
+            "id": "standardbible",
+            "size": "s"
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "sfc",
+            "size": "s"
+          },
+          {
+            "id": "kuyper",
+            "size": "s"
+          }
+        ]
       }
     ],
     "northAmerica": [
       {
-        "id": "mna",
+        "id": "thielman",
         "size": "l",
         "art": "beside"
+      },
+      {
+        "id": "plantinga",
+        "size": "m",
+        "columns": 2
       },
       {
         "id": "books",
@@ -51,7 +78,7 @@
             "size": "s"
           },
           {
-            "id": "leestreet",
+            "id": "safechurch",
             "size": "s"
           }
         ]
@@ -59,9 +86,13 @@
     ],
     "europe": [
       {
-        "id": "cgk",
+        "id": "scotland",
         "size": "l",
-        "art": "above",
+        "film": "beside"
+      },
+      {
+        "id": "cgk",
+        "size": "m",
         "columns": 2
       },
       {
@@ -81,25 +112,43 @@
     ],
     "world": [
       {
-        "id": "brora",
+        "id": "bethlehem",
         "size": "l",
+        "columns": 2
+      },
+      {
+        "id": "harbin",
+        "size": "m",
         "art": "above",
         "columns": 2
       },
       {
+        "row": 2,
+        "items": [
+          {
+            "id": "japan",
+            "size": "s"
+          },
+          {
+            "id": "bannerau",
+            "size": "s"
+          }
+        ]
+      },
+      {
         "id": "nigeria",
-        "size": "l",
+        "size": "m",
         "columns": 2
       }
     ],
     "theology": [
       {
-        "id": "plantinga",
+        "id": "keepxmas",
         "size": "l",
         "columns": 2
       },
       {
-        "id": "kuyper",
+        "id": "hessen",
         "size": "m",
         "columns": 2
       },
@@ -107,30 +156,27 @@
         "row": 2,
         "items": [
           {
-            "id": "rtswcf",
+            "id": "aixmas",
             "size": "s"
           },
           {
-            "id": "epc",
+            "id": "purvis",
             "size": "s"
           }
         ]
       },
       {
-        "row": 2,
-        "items": [
-          {
-            "id": "vos",
-            "size": "s"
-          },
-          {
-            "id": "krts",
-            "size": "s"
-          }
-        ]
+        "id": "epc",
+        "size": "s",
+        "columns": 2
       }
     ],
     "journals": [
+      {
+        "id": "osfarewell",
+        "size": "m",
+        "art": "beside"
+      },
       {
         "row": 2,
         "items": [
@@ -165,14 +211,9 @@
     ],
     "culture": [
       {
-        "id": "canvases",
+        "id": "creation",
         "size": "l",
         "art": "above",
-        "columns": 2
-      },
-      {
-        "id": "fujimura",
-        "size": "m",
         "columns": 2
       },
       {
@@ -180,10 +221,536 @@
         "size": "m",
         "art": "above",
         "columns": 2
+      },
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "jipdeuri",
+            "size": "s"
+          },
+          {
+            "id": "gwangya",
+            "size": "s"
+          }
+        ]
       }
     ]
   },
   "stories": {
+    "migrants": {
+      "kicker": {
+        "ko": "성탄절 · 한국",
+        "en": "Christmas Day · Korea"
+      },
+      "title": {
+        "ko": "성탄절에도 공장은 돌아간다",
+        "en": "Christmas After the Shift"
+      },
+      "deck": {
+        "ko": "이주민 교회들은 저녁에 모이고, 기숙사로 찾아간다",
+        "en": "Migrant churches meet after dark and carry carols to the dormitories"
+      },
+      "body": {
+        "ko": [
+          "외국인 노동자가 많이 일하는 공장들은 성탄절에도 쉬지 않는다. 그래서 경기 남양주와 포천에서 이주민을 섬기는 암미선교회는 해가 진 뒤에 모인다. 함께 저녁을 먹고 예배하며 나라마다 자기 말로 찬양한다. 이 선교회는 1995년 성탄 전날 방글라데시 사람 세 명, 필리핀 사람 두 명과 드린 예배에서 시작됐다. ‘암미’는 호세아서에 나오는 말로 ‘내 백성’이라는 뜻이다.",
+          "꽃동산캄보디아교회의 박요한 선교사는 성탄 예배를 마치면 교인들과 승합차를 타고 공장 기숙사와 농장 여덟아홉 곳을 찾아간다. 찬양을 부르고 양말을 선물한다. 27일 주일에는 캄보디아어와 한국어로 성탄 발표회를 연다.",
+          "이 교회의 포 리다 씨는 2019년 한국에 와서 오징어 상자를 나르다 허리를 다쳤다. 지금은 자동차 부품 공장에서 일하며 예배를 통역한다. 4년 동안 주말마다 공부해 최근 신학교 과정도 마쳤다. 2025년 5월 조사에서 국내 외국인 취업자는 약 110만 9천 명이었다."
+        ],
+        "en": [
+          "Many factories that employ foreign workers in Korea do not stop for Christmas. So Ammi Mission, which serves migrants in Namyangju and Pocheon near Seoul, meets after dark. They eat together, worship, and each nation sings in its own language. The mission began on Christmas Eve 1995, when three workers from Bangladesh and two from the Philippines came to a service. Ammi is Hosea’s word for “my people.”",
+          "Park Yo-han, missionary of a Cambodian congregation, will load a van after the Christmas service and visit eight or nine factory dormitories and farms with carols and gifts of socks. On Sunday the 27th his people will hold a Christmas programme in Khmer and Korean.",
+          "One member came to Korea in 2019 and was injured carrying crates of squid. Now a worker in a car parts factory, this believer interprets at worship and has just finished a seminary course after four years of weekend classes. A survey in May 2025 counted about 1,109,000 foreigners at work in Korea."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509800",
+        "date": "2026-12-22"
+      },
+      "reporter": "korea",
+      "video": {
+        "id": "aegsLZ5a5x4",
+        "title": {
+          "ko": "암미선교회를 찾아간 뉴스 (2019년 10월)",
+          "en": "A visit to Ammi Mission (October 2019, Korean)"
+        },
+        "channel": "GOODTV NEWS"
+      }
+    },
+    "parkhc": {
+      "kicker": {
+        "ko": "예장합동 · 원로목사",
+        "en": "Korea · Hapdong"
+      },
+      "title": {
+        "ko": "아흔아홉 살, 지금도 날마다 성경을 편다",
+        "en": "At Ninety-Nine, He Still Reads His Bible"
+      },
+      "deck": {
+        "ko": "총신에서 28년을 가르친 박희천 목사",
+        "en": "Rev. Park Hee-cheon taught at Chongshin for 28 years"
+      },
+      "body": {
+        "ko": [
+          "박희천 목사가 12월 24일 아흔아홉 번째 생일을 맞았다. 이틀 전 서울 사랑의교회에서 제자들과 가족이 감사예배와 잔치를 열었다. 다리가 불편하고 귀도 어두워졌지만, 그는 “집에서 늘 성경을 읽지요”라고 말했다.",
+          "박 목사는 1927년 평안남도 대동군에서 태어났다. 평양신학교에 다니던 때 공산당이 학교 문을 닫는 것을 보았고, 전쟁 중에 남으로 내려와 고려신학교를 졸업했다. 미국 웨스트민스터신학교와 칼빈신학교에서도 공부했다. 1968년부터 1995년까지 총신대 신학대학원에서 가르쳤고, 1975년부터 1998년까지 내수동교회를 목회했다. 총신대는 2025년 11월 그에게 이 학교의 첫 명예신학박사 학위를 주었다."
+        ],
+        "en": [
+          "Rev. Park Hee-cheon turned 99 on 24 December. Two days earlier his former students and family held a thanksgiving service and a feast for him at SaRang Church in Seoul. His legs are weak and his hearing is poor, but, he says, “I am always reading the Bible at home.”",
+          "He was born in 1927 near Pyongyang. As a student he saw the Communists close the seminary there, and he came south during the war. He graduated from Korea Theological Seminary and studied at Westminster and Calvin seminaries in America. He taught at Chongshin from 1968 to 1995 and was pastor of Naesudong Church in Seoul from 1975 to 1998. In November 2025 Chongshin gave him the first honorary doctorate of theology in its history."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509926",
+        "date": "2026-12-24"
+      },
+      "art": {
+        "type": "figure",
+        "value": "99",
+        "label": {
+          "ko": "번째 생일",
+          "en": "years old on Christmas Eve"
+        }
+      }
+    },
+    "gms": {
+      "kicker": {
+        "ko": "예장합동 · 선교",
+        "en": "Korea · Mission"
+      },
+      "title": {
+        "ko": "기도할 사람 칠천 명을 찾는다",
+        "en": "Seven Thousand to Pray"
+      },
+      "body": {
+        "ko": [
+          "예장합동 총회세계선교회(GMS)가 2027년 세계선교대회를 앞두고 기도할 사람 7,000명을 모은다. 이 일을 맡은 위원회가 12월 23일 용인제일교회에서 첫 모임을 열었다. 여섯 팀으로 나누고, 팀은 목사의 아내들이 이끈다. 대회는 내년 6월 30일부터 7월 3일까지 대전중앙교회에서 열린다."
+        ],
+        "en": [
+          "The Global Mission Society (GMS) of the Hapdong churches is looking for 7,000 people to pray for its 2027 world mission conference. The committee in charge first met on 23 December at Yongin Jeil Church. It has six teams, each led by a pastor’s wife. The conference will be held at Daejeon Central Church from 30 June to 3 July."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509932",
+        "date": "2026-12-24"
+      }
+    },
+    "standardbible": {
+      "kicker": {
+        "ko": "한국 · 성경 번역",
+        "en": "Korea · Bible translation"
+      },
+      "title": {
+        "ko": "『표준성경』 신구약 완역",
+        "en": "A New Korean Bible Is Complete"
+      },
+      "body": {
+        "ko": [
+          "생명의말씀사가 『표준성경』 신구약 완역본을 냈다. 구약은 BHS, 신약은 네스틀레-알란트 본문을 바탕으로 했고, 옛 말투를 오늘의 말로 바꾸었다. 1973년 최의원, 박희천, 최낙재 목사 등이 시작한 번역은 1983년 신약에서 멈추었고, 출판사가 2010년에 다시 시작해 2019년부터 원문과 대조하며 전면 다시 옮겼다. 기독교개혁신보는 앞으로도 꾸준한 검증이 필요하다고 덧붙였다."
+        ],
+        "en": [
+          "Word of Life Press in Seoul has published the whole Bible in a new Korean version, the Pyojun Seonggyeong (Standard Bible). It is based on the BHS for the Old Testament and Nestle-Aland for the New, and old forms of speech have been made modern. Pastors including Choi Ui-won and Park Hee-cheon began the work in 1973, but it stopped with the New Testament of 1983. The publisher took it up again in 2010 and retranslated it from 2019. The Hapshin paper that reported it says the text still needs steady testing."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33352",
+        "date": "2026-12-15"
+      }
+    },
+    "thielman": {
+      "kicker": {
+        "ko": "미국 PCA",
+        "en": "United States · PCA"
+      },
+      "title": {
+        "ko": "프랭크 틸먼, 37년 강의를 마치다",
+        "en": "Frank Thielman Retires After 37 Years"
+      },
+      "deck": {
+        "ko": "바울을 가르치며 목사들을 길러 낸 신약학자",
+        "en": "A scholar of Paul who trained pastors"
+      },
+      "body": {
+        "ko": [
+          "신약학자 프랭크 틸먼이 올해 말 비슨 신학교에서 은퇴한다. 그는 미국장로교회(PCA) 목사로, 학교가 문을 연 이듬해인 1989년부터 앨라배마주 버밍햄에서 헬라어와 신약을 가르쳤다. 바울의 율법 이해를 다룬 책 두 권과 빌립보서, 에베소서, 로마서 주석, 『신약신학』을 썼고, 최근에는 바울 전기 『Paul, Apostle of Grace』를 냈다.",
+          "글을 쓴 브래드 앨리슨 목사는 틸먼이 다닌 교회를 31년 동안 목회했다. 그는 틸먼이 헬라어 본문을 설교까지 이어 주려고 애썼으며, 겸손하고 온유한 사람이라고 적었다. 은퇴 뒤에도 설교하고 가르치고 글을 쓸 계획이다."
+        ],
+        "en": [
+          "The New Testament scholar Frank Thielman retires from Beeson Divinity School in Birmingham, Alabama, at the end of this year. A minister of the Presbyterian Church in America (PCA), he came in 1989, a year after the school opened. He has written two books on Paul and the law, commentaries on Philippians, Ephesians and Romans, and a theology of the New Testament. His latest work is a life of Paul, Paul, Apostle of Grace.",
+          "The tribute is by Brad Allison, who was pastor of Thielman’s church for 31 years. He recalls a humble and gentle man who wanted students to go from the Greek text all the way to the sermon. Thielman plans to keep preaching, teaching and writing."
+        ]
+      },
+      "source": {
+        "name": "byFaith",
+        "url": "https://byfaithonline.com/scholarship-in-service-of-the-church-a-tribute-to-frank-thielman/",
+        "date": "2026-12-21"
+      },
+      "art": {
+        "type": "figure",
+        "value": "37",
+        "label": {
+          "ko": "년 동안 비슨 신학교에서",
+          "en": "years at Beeson Divinity School"
+        }
+      }
+    },
+    "safechurch": {
+      "kicker": {
+        "ko": "캐나다 CRC",
+        "en": "Canada · CRC"
+      },
+      "title": {
+        "ko": "교회 안의 학대를 막아 온 30년",
+        "en": "Thirty Years of Keeping Churches Safe"
+      },
+      "body": {
+        "ko": [
+          "브리티시컬럼비아의 북미주개혁교회(CRC) 두 노회가 학대 예방 사역 30년을 감사했다. 1992년 CRC 총회는 교인들 사이의 학대 비율이 일반 사회와 비슷하다고 인정했고, 1996년 한 노회가 대응팀을 만들었다. 그동안 콘퍼런스 13회와 워크숍 500회 가까이를 열었다. 처음부터 함께한 페이 마틴이 은퇴하고 지윤 정(Jiyoun Jung) 씨가 뒤를 잇는다."
+        ],
+        "en": [
+          "Two Christian Reformed classes in British Columbia have given thanks for 30 years of work against abuse in the church. In 1992 the CRC synod acknowledged that abuse among its members was about as common as in society at large, and in 1996 one classis formed a response team. Since then it has held 13 conferences and nearly 500 workshops. Faye Martin, who served from the start, has retired; Jiyoun Jung succeeds her."
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/12/bc-classes-grateful-for-30-years-of-safe-church",
+        "date": "2026-12-14"
+      }
+    },
+    "bethlehem": {
+      "kicker": {
+        "ko": "베들레헴",
+        "en": "Bethlehem"
+      },
+      "title": {
+        "ko": "베들레헴, 평화를 빌며 성탄을 맞다",
+        "en": "Bethlehem Keeps Christmas"
+      },
+      "deck": {
+        "ko": "북소리와 백파이프, 그리고 평화를 바라는 마음",
+        "en": "Drums, bagpipes and a hope for peace"
+      },
+      "body": {
+        "ko": [
+          "성탄 전날 베들레헴 구유광장에서 팔레스타인 그리스도인 스카우트들이 북과 백파이프를 울리며 행진했다. 이른 시간부터 수백 명이 모였지만, 해외 순례객은 예전보다 적었다. 이웃 마을에서 온 마리아나 이샤크 씨는 평화가 이루어지고 진심으로 기뻐할 수 있기를 바란다고 AFP에 말했다.",
+          "올해 요르단강 서안에서는 폭력이 크게 늘었고, 이달 초에는 정착민들이 교회와 기독교 시설 세 곳을 훼손했다. 이츠하크 헤르초그 이스라엘 대통령은 그리스도인을 “우리 사회에 꼭 필요한 일부”라 부르며 보호하겠다고 했다. 하나 하나니아 베들레헴 시장은 새 이스라엘 정부에서도 큰 변화는 기대하지 않는다고 말했다. AFP에 따르면 그리스도인은 이스라엘에 많아야 18만 5천 명, 팔레스타인 지역에 4만 7천 명이다."
+        ],
+        "en": [
+          "On Christmas Eve, scouts from Palestinian Christian communities marched through Manger Square with drums and bagpipes. Hundreds gathered early, though fewer visitors came from abroad than in former years. Mariana Ishaq, from a neighbouring town, told AFP that she hoped for peace and for a joy that could truly be felt.",
+          "Violence in the West Bank rose sharply this year, and earlier this month settlers desecrated three churches or Christian sites. President Isaac Herzog of Israel called Christians “an essential part of our society” and promised to protect them. Bethlehem’s mayor, Hanna Hanania, said he expects no major change under the new Israeli government. AFP counts no more than 185,000 Christians in Israel and 47,000 in the Palestinian territories."
+        ]
+      },
+      "source": {
+        "name": "AFP · The Korea Times",
+        "url": "https://www.koreatimes.co.kr/world/20261225/bethlehem-celebrates-christmas-with-hopes-for-brighter-post-war-future",
+        "date": "2026-12-25"
+      },
+      "reporter": "mideast"
+    },
+    "harbin": {
+      "kicker": {
+        "ko": "88년 전 오늘",
+        "en": "Eighty-eight years ago today"
+      },
+      "title": {
+        "ko": "1938년 하얼빈의 성탄 예배",
+        "en": "Christmas in Harbin, 1938"
+      },
+      "body": {
+        "ko": [
+          "1938년 12월 25일 만주 하얼빈의 한 가정집에 어린이까지 마흔 명쯤 모였다. 미국 정통장로교회(OPC) 선교사 헨리 코레이가 그곳 신자들과 성탄 예배를 드렸다. 성탄 이야기를 읽고, 전도자가 기도하고, 「천사 찬송하기를」과 「고요한 밤」, 「기쁘다 구주 오셨네」를 중국어로 불렀다. 코레이는 누가복음 2장 29~30절을 설교했다.",
+          "그는 교단 신문에 보낸 글에서 초대교회 신자들처럼 소박한 집에서 모이는 것으로 지금은 만족한다고 했다."
+        ],
+        "en": [
+          "On 25 December 1938 about forty people, children among them, met in a private house in Harbin, Manchuria. Henry Coray, a missionary of the Orthodox Presbyterian Church, kept Christmas with the believers there. They read the Christmas story, his evangelist prayed, and they sang “Hark! the Herald Angels Sing,” “Silent Night” and “Joy to the World” in Chinese. Coray preached on Luke 2:29–30.",
+          "In the Presbyterian Guardian he wrote that they met in humble dwellings, like the first Christians, and were content with that for the time being."
+        ]
+      },
+      "source": {
+        "name": "OPC",
+        "url": "https://www.opc.org/today.html?history_id=701",
+        "date": "2026-12-25"
+      },
+      "art": {
+        "type": "figure",
+        "value": "40",
+        "label": {
+          "ko": "명쯤이 한 집에 모였다",
+          "en": "people or so, in one house"
+        }
+      },
+      "reporter": "asia"
+    },
+    "japan": {
+      "kicker": {
+        "ko": "일본",
+        "en": "Japan"
+      },
+      "title": {
+        "ko": "합신과 일본장로교회, 다음 세대를 함께 생각하다",
+        "en": "Korean and Japanese Presbyterians Meet"
+      },
+      "body": {
+        "ko": [
+          "예장합신 박찬식 총회장과 유영권 서기가 11월 23~24일 일본장로교회 정기대회에 참석했다. 두 교회는 2018년 선교협약을 맺었다. 박 총회장은 작은 교회와 다음 세대를 세우는 일에 힘을 모으자고 제안했다. 일본에서 일하는 합신 선교사 일곱 명도 만났다."
+        ],
+        "en": [
+          "The moderator and clerk of Korea’s Hapshin assembly, Park Chan-sik and Yoo Young-kwon, attended the general meeting of the Presbyterian Church in Japan on 23–24 November. The two churches have had a mission agreement since 2018. Rev. Park proposed that they work together for small churches and the next generation, and met seven Hapshin missionaries who serve in Japan."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33372",
+        "date": "2026-12-15"
+      },
+      "reporter": "asia"
+    },
+    "bannerau": {
+      "kicker": {
+        "ko": "호주",
+        "en": "Australia"
+      },
+      "title": {
+        "ko": "“그를 전파하여” 2월 콘퍼런스",
+        "en": "“Him We Proclaim” in February"
+      },
+      "body": {
+        "ko": [
+          "배너 오브 트루스 호주 콘퍼런스가 2027년 2월 2일부터 5일까지 뉴사우스웨일스주 콜라로이 센터에서 열린다. 주제는 성경 전체에서 그리스도를 설교하는 일이다. 존 포브스, 스티븐 커리, 앤디 영, 데이비드 로버트슨이 강의하고, 피터 반스가 청교도 토머스 왓슨의 설교를 다룬다. 목사와 아내를 위한 모임이다."
+        ],
+        "en": [
+          "The Banner of Truth Australian Conference meets at the Collaroy Centre, New South Wales, on 2–5 February 2027. Its theme is preaching Christ from all the Scriptures. John Forbes, Steven Curry, Andy Young and David Robertson will speak, and Peter Barnes will talk about the preaching of the Puritan Thomas Watson. It is for ministers and their wives."
+        ]
+      },
+      "source": {
+        "name": "AP (Australian Presbyterian)",
+        "url": "https://ap.org.au/2026/12/20/banner-of-truth-conference-australia-2027/",
+        "date": "2026-12-20"
+      },
+      "reporter": "oceania"
+    },
+    "keepxmas": {
+      "kicker": {
+        "ko": "논쟁 · 두 사람의 의견",
+        "en": "Debate · Two views"
+      },
+      "title": {
+        "ko": "개혁교회는 성탄절을 지켜야 하는가",
+        "en": "Should Reformed Churches Keep Christmas?"
+      },
+      "deck": {
+        "ko": "헴브드는 “명령이 없다”, 퍼거슨은 “자유가 있다”",
+        "en": "Hembd: Scripture does not command it. Ferguson: Christians are free to"
+      },
+      "body": {
+        "ko": [
+          "스코틀랜드 자유장로교회의 케일럽 헴브드 목사는 지키지 말아야 한다고 말한다. 성경 어디에도 그리스도의 탄생을 기념하는 날을 정하라는 명령이 없다는 것이다. 그는 1560년 스코틀랜드의 『제1치리서』가 성탄절을 사람이 만든 절기로 보았고, 1659년 매사추세츠가 성탄절을 법으로 금했다고 짚는다. 성경이 기념하라고 한 것은 성찬으로 기억하는 그리스도의 죽음과 주일로 기억하는 부활이라고 본다.",
+          "싱클레어 퍼거슨은 리고니어에 실린 글에서 지킬 자유가 있다고 말한다. 그도 어느 날이 다른 날보다 거룩하지 않다는 데는 동의한다. 그러나 교회가 선교 주일을 정할 수 있다면 성육신을 묵상하는 때도 정할 수 있으며, 이것으로 누구의 양심도 묶어서는 안 된다고 한다. 성탄절을 지키지 않는 교회가 오히려 그리스도의 탄생을 덜 설교하는 일이 많다고도 했다.",
+          "헴브드는 이 주장을 직접 반박한다. 날을 거룩하게 구별한다면 결국 거룩한 날이 된다는 것이다. 개혁교회의 신앙고백도 한목소리가 아니다. 1566년 제2스위스 신앙고백은 교회의 자유에 따라 탄생을 기념하는 것을 허용했지만, 스코틀랜드 교회는 그 대목을 받아들이지 않았다."
+        ],
+        "en": [
+          "Rev. Caleb Hembd of the Free Presbyterian Church of Scotland says no. Scripture, he writes, nowhere commands a day in memory of Christ’s birth. He points to Scotland’s First Book of Discipline of 1560, which counted Christmas among human inventions, and to the law against it in Massachusetts in 1659. What God has told us to remember, he argues, is Christ’s death, in the Lord’s Supper, and his resurrection, on the Lord’s Day.",
+          "Sinclair Ferguson, in an article for Ligonier, holds that Christians are free to keep it. He agrees that no day is holier than another. But if a church may set a Sunday aside for missions, it may set aside a season for the incarnation, so long as no conscience is bound. Churches that skip Christmas, he adds, often preach less on the birth of Christ.",
+          "Hembd replies to him by name: to sanctify a day is to make it a holy day. The Reformed confessions do not speak with one voice either. The Second Helvetic Confession of 1566 allowed churches to remember the nativity as a matter of Christian liberty; the Church of Scotland declined that point."
+        ]
+      },
+      "source": {
+        "name": "Free Presbyterian Church of Scotland",
+        "url": "https://www.fpchurch.org.uk/2026/12/increasing-christmas-observance-in-reformed-churches/",
+        "date": "2026-12-02"
+      }
+    },
+    "hessen": {
+      "kicker": {
+        "ko": "교회사 · 1526년",
+        "en": "Church history · 1526"
+      },
+      "title": {
+        "ko": "500년 전 헤센의 성탄절",
+        "en": "Christmas in Hesse, Five Hundred Years Ago"
+      },
+      "body": {
+        "ko": [
+          "합동신학대학원대학교 박상봉 교수가 1526년 『헤센 교회 규범』에서 성탄절을 다룬 대목을 소개했다. 헤센의 영주 필립의 부탁을 받아 프랑수아 랑베르가 기초한 문서다. 성인들의 축일은 없애고, 주일 밖의 절기는 그리스도의 구속에 관한 것만 남겼다. 초를 축성하는 관습도 금했다.",
+          "규범은 절기를 지키는 본질이 말씀을 듣고 자비를 베푸는 데 있다고 했고, 예배 시간이 아니면 일하는 것도 허용했다. 루터가 신중론을 펴 그대로 시행되지는 못했다. 박 교수는 오늘의 교회도 성탄절을 행사로 소비하지 말고 말씀과 이웃 사랑으로 지키자고 권했다."
+        ],
+        "en": [
+          "Prof. Park Sang-bong of Hapdong Theological Seminary writes on how the Hessian church order of 1526 treated Christmas. François Lambert drafted it for Philip of Hesse. The feasts of the saints were dropped, and apart from Sunday only days about Christ’s work of redemption remained. The blessing of candles was forbidden.",
+          "To keep a feast, the order says, is to hear the Word and do works of mercy, and people might work outside the hours of worship. Luther urged caution and it was never fully put into force. Prof. Park asks churches today to keep Christmas with the Word and love of neighbour, and not to use it up on events."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33381",
+        "date": "2026-12-22"
+      }
+    },
+    "aixmas": {
+      "kicker": {
+        "ko": "기고 · 조직신학",
+        "en": "Essay · Theology"
+      },
+      "title": {
+        "ko": "사람은 하나님처럼 되려 했고, 하나님은 사람이 되셨다",
+        "en": "Man Reached for Godhood; God Became Man"
+      },
+      "body": {
+        "ko": [
+          "합동신학대학원대학교 이남규 교수가 AI 시대의 성탄을 썼다. 기술은 형상대로 지음받은 사람이 감사히 쓸 선물이다. 그러나 사람의 비참은 유한해서가 아니라 죄 때문에 왔으니, 기술이 유한함을 넘게 해 주어도 비참은 끝나지 않는다. 하나님의 아들은 우리를 피조물의 자리에서가 아니라 죄와 죽음에서 건지려고 오셨다고 그는 말한다."
+        ],
+        "en": [
+          "Prof. Lee Nam-kyu of Hapdong Theological Seminary writes on Christmas in the age of AI. Technology is a gift for people made in God’s image to use with thanks. But our misery comes from sin and not from being finite, so no machine that stretches our limits can end it. The Son of God came, he says, to free us from sin and death and not from being creatures."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33382",
+        "date": "2026-12-22"
+      }
+    },
+    "purvis": {
+      "kicker": {
+        "ko": "새 책 · 방송",
+        "en": "New book · Podcast"
+      },
+      "title": {
+        "ko": "종교개혁은 어떻게 글로 남았는가",
+        "en": "How the Reformation Was Written Down"
+      },
+      "body": {
+        "ko": [
+          "재커리 퍼비스가 새 책 『Reading the Reformation』(베이커 아카데믹)을 두고 「크라이스트 더 센터」에서 이야기했다. 개혁자들이 어떻게 읽고 썼는지, 인쇄업자와 필사자가 무슨 일을 했는지, 칼빈의 설교가 어떻게 남았고 웨스트민스터 회의는 누가 기록했는지를 다룬다. 1시간 7분, 영어."
+        ],
+        "en": [
+          "Zachary Purvis talks about his new book, Reading the Reformation (Baker Academic), on Christ the Center. He describes how the reformers read and wrote, what printers and scribes did for them, how Calvin’s sermons survived and who took notes at the Westminster Assembly. The programme runs 67 minutes."
+        ]
+      },
+      "source": {
+        "name": "Reformed Forum",
+        "url": "https://reformedforum.org/podcasts/ctc991",
+        "date": "2026-12-25"
+      }
+    },
+    "osfarewell": {
+      "kicker": {
+        "ko": "미국 정통장로교회(OPC)",
+        "en": "Orthodox Presbyterian Church · U.S."
+      },
+      "title": {
+        "ko": "『오데인드 서번트』 편집자의 작별 인사",
+        "en": "An Editor Says Farewell"
+      },
+      "body": {
+        "ko": [
+          "그레고리 레이놀즈 목사가 21년 동안 맡아 온 OPC의 목회자 잡지 『오데인드 서번트』 편집을 올해 말로 마친다. 그는 마지막 글에서 섬기는 지도력은 십자가에 뿌리내린 마음가짐이며, 권위를 깎는 것이 아니라 세운다고 했다. 교회와 가정에서 거칠게 다스리는 태도를 경계하라고 당부했다.",
+          "11~12월호에는 J. 그레셤 메이첸의 「우리 주님의 동정녀 탄생」, 랜슬럿 앤드루스가 1616년 성탄절에 한 시편 85편 설교, 성찬에서 떡을 떼는 일을 다룬 T. 데이비드 고든의 글도 실렸다. 무료로 읽을 수 있다."
+        ],
+        "en": [
+          "Rev. Gregory Reynolds lays down the editorship of Ordained Servant, the OPC’s journal for church officers, at the end of the year after 21 years. In his last essay he writes that servant leadership is a mindset rooted in the cross, and that it strengthens authority and does not weaken it. He warns against harsh rule in church and home.",
+          "The November–December issue also prints J. Gresham Machen on the virgin birth, the sermon on Psalm 85 that Lancelot Andrewes preached on Christmas Day 1616, and T. David Gordon on the breaking of bread in the Lord’s Supper. It can be read free."
+        ]
+      },
+      "source": {
+        "name": "Ordained Servant",
+        "url": "https://www.opc.org/os.html?issue_id=221",
+        "date": "2026-11"
+      },
+      "art": {
+        "type": "figure",
+        "value": "21",
+        "label": {
+          "ko": "년의 편집",
+          "en": "years as editor"
+        }
+      }
+    },
+    "creation": {
+      "kicker": {
+        "ko": "음악 · 광주",
+        "en": "Music · Gwangju"
+      },
+      "title": {
+        "ko": "교회가 함께 부른 하이든의 「천지창조」",
+        "en": "A Congregation Sings Haydn’s Creation"
+      },
+      "deck": {
+        "ko": "네 찬양대가 모여 31년 만에 다시 무대에",
+        "en": "Four choirs, one oratorio, and 31 years of waiting"
+      },
+      "body": {
+        "ko": [
+          "광주동명교회가 12월 20일 설립 78주년을 맞아 하이든의 오라토리오 「천지창조」를 연주했다. 네 찬양대에서 모인 120여 명이 25명의 교회 오케스트라와 함께 섰고, 최재훈이 지휘했다. 7월부터 연습했으며, 자리는 모두 무료였다.",
+          "이 교회가 「천지창조」를 부른 것은 1995년 이후 31년 만이다. 이상복 목사는 구원의 목적이 창조의 완전한 회복에 있다고 말했다."
+        ],
+        "en": [
+          "Dongmyung Church in Gwangju, Korea, marked its 78th anniversary on 20 December with Haydn’s oratorio The Creation. About 120 singers from its four choirs stood with the church’s own orchestra of 25 under Choi Jae-hoon. They had rehearsed since July, and every seat was free.",
+          "The church last sang The Creation in 1995. Its pastor, Lee Sang-bok, said that salvation aims at the full restoration of creation."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509906",
+        "date": "2026-12-23"
+      },
+      "art": {
+        "type": "figure",
+        "value": "120",
+        "label": {
+          "ko": "명 남짓한 한 교회의 노래",
+          "en": "voices or so, from one church"
+        }
+      }
+    },
+    "gwangya": {
+      "kicker": {
+        "ko": "연극 · 서울",
+        "en": "Theatre · Seoul"
+      },
+      "title": {
+        "ko": "영어 성경을 전한 롤라드들의 이야기",
+        "en": "The People Who Became a Book"
+      },
+      "body": {
+        "ko": [
+          "기독교 공연장 광야아트센터가 내년 개관 10주년을 맞아 뮤지컬 「더 북: 성경이 된 사람들」을 2월 13일부터 6월 5일까지 서울 청담동에서 올린다. 루터보다 100여 년 앞서 영어 성경을 서민에게 전한 롤라드들의 이야기다. 2023년에는 267회 공연에 약 3만 2천 명이 보았다. 7월에는 새 작품 「빌레몬서」가 이어진다."
+        ],
+        "en": [
+          "Gwangya Art Center, a Christian theatre in Seoul, marks its tenth year in 2027 with The Book, a musical about the Lollards, who carried the Bible in English to ordinary people more than a century before Luther. It runs from 13 February to 5 June. In 2023 some 32,000 people saw it over 267 performances. A new work on the letter to Philemon follows in July."
+        ]
+      },
+      "source": {
+        "name": "고신뉴스",
+        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38600",
+        "date": "2026-12-23"
+      }
+    },
+    "jipdeuri": {
+      "kicker": {
+        "ko": "묵상 · 미국 PCA",
+        "en": "Reflection · PCA"
+      },
+      "title": {
+        "ko": "동방박사의 예물과 한국의 집들이",
+        "en": "The Magi and the Korean Housewarming"
+      },
+      "body": {
+        "ko": [
+          "미국장로교회(PCA) 한인북서노회의 대니얼 정 목사는 이사한 친구에게 세제 한 통을 들고 갔다. 한국에서 집들이에 세제를 가져가는 것은 거품처럼 살림이 일어나라는 뜻이고, 휴지는 일이 술술 풀리라는 뜻이다. 그는 동방박사의 예물도 쓸모와 뜻을 함께 지녔다고 말한다. 없던 분이 곁에 오셨을 때 가장 먼저 나올 응답은 기쁨이라는 것이다."
+        ],
+        "en": [
+          "Daniel Jung, a minister of the PCA’s Korean Northwest Presbytery, took a jug of laundry detergent to a friend who had moved house. At a Korean jipdeuri, or housewarming, the rising suds wish the home prosperity, and toilet paper wishes that troubles may unroll. The gifts of the Magi, he writes, were useful and full of meaning too. When someone comes who was not there before, the first answer is joy."
+        ]
+      },
+      "source": {
+        "name": "byFaith",
+        "url": "https://byfaithonline.com/joy-and-jipdeuri-reflecting-on-the-magis-gifts/",
+        "date": "2026-12-24"
+      }
+    },
     "scotland": {
       "kicker": {
         "ko": "스코틀랜드",
@@ -273,84 +840,6 @@
         "date": "2026-12-21"
       }
     },
-    "icrc": {
-      "kicker": {
-        "ko": "돌아보는 2026",
-        "en": "Looking back on 2026"
-      },
-      "title": {
-        "ko": "29년 만에 한국에 모인 세계 개혁교회",
-        "en": "World’s Reformed Churches Met in Korea"
-      },
-      "body": {
-        "ko": [
-          "올해 10월 제11차 국제개혁교회협의회(ICRC) 총회가 인천에서 열렸다. 1997년 서울 총회 이후 29년 만에 한국에서 열린 총회로, 고신총회가 주최했다. 영국, 네덜란드, 미국, 브라질, 남아프리카, 인도네시아, 인도 등에서 약 100명의 대표가 왔다.",
-          "남아프리카의 다우 브리드 목사에 이어 고신의 배아론 교수가 의장을 맡았다. 한국인 의장은 허순길 박사 이후 두 번째다. 이번 총회에서 Restored Reformed Church가 새로 가입했다."
-        ],
-        "en": [
-          "In October the 11th International Conference of Reformed Churches (ICRC) met in Incheon, hosted by the Kosin churches. It was the first in Korea since Seoul in 1997. About 100 delegates came from Britain, the Netherlands, the United States, Brazil, South Africa, Indonesia, India and elsewhere.",
-          "Prof. Bae Aron of Kosin took the chair from Douw Breed of South Africa, the second Korean to hold it after Dr Hur Soon-gil. The Restored Reformed Church was received as a new member."
-        ]
-      },
-      "source": {
-        "name": "개혁정론",
-        "url": "https://reformedjr.com/board01_01/2144145",
-        "date": "2026-10-20"
-      },
-      "video": {
-        "id": "5WhR-mgYZIo",
-        "title": {
-          "ko": "29년 만에 한국 찾은 ICRC 총회",
-          "en": "ICRC returns to Korea after 29 years (Korean)"
-        },
-        "channel": "GOODTV NEWS"
-      },
-      "art": {
-        "type": "figure",
-        "value": "29",
-        "label": {
-          "en": "years since the Conference last met in Korea",
-          "ko": "년 만에 다시 한국에서"
-        }
-      }
-    },
-    "mna": {
-      "kicker": {
-        "ko": "미국 PCA",
-        "en": "United States · PCA"
-      },
-      "title": {
-        "ko": "교회 개척에 500만 달러",
-        "en": "Five Million Dollars to Plant Churches"
-      },
-      "deck": {
-        "ko": "지난해 새 교회 54곳, 20년 만에 가장 많아",
-        "en": "54 new churches in 2025, the most in 20 years"
-      },
-      "body": {
-        "ko": [
-          "미국장로교회(PCA)의 국내선교부(MNA)가 릴리 재단에서 499만 9,980달러를 지원받는다. 5년 동안 노회와 지역 교회가 새 교회를 세우고 돌보는 일을 돕는 데 쓴다.",
-          "PCA는 2025년에 교회 54곳을 개척했다. 20년 사이 가장 많은 수다. 지원금은 개척자 훈련과 상담, 다른 직업을 가진 목회자 준비, 회전 대출 기금, 가난한 지역의 새 교회 지원에 들어간다."
-        ],
-        "en": [
-          "Mission to North America (MNA), a committee of the Presbyterian Church in America, will receive $4,999,980 from Lilly Endowment. Over five years the grant will help presbyteries and churches start and sustain new congregations.",
-          "The PCA planted 54 churches in 2025, its highest number in 20 years. The money will pay for coaching and training planters, preparing bivocational pastors, a revolving loan fund and new churches in poorer communities."
-        ]
-      },
-      "source": {
-        "name": "byFaith",
-        "url": "https://byfaithonline.com/mission-to-north-america-awarded-5-million-grant-to-advance-church-planting/",
-        "date": "2026-11-25"
-      },
-      "art": {
-        "type": "figure",
-        "value": "54",
-        "label": {
-          "en": "churches planted in 2025",
-          "ko": "2025년에 개척한 교회"
-        }
-      }
-    },
     "books": {
       "kicker": {
         "ko": "책",
@@ -432,37 +921,6 @@
         "name": "The Banner",
         "url": "https://www.thebanner.org/news/2026/12/redeemer-reaches-out-for-prayer-student-support-amid-student-loan-freeze",
         "date": "2026-12-18"
-      }
-    },
-    "leestreet": {
-      "kicker": {
-        "ko": "미국 CRC",
-        "en": "United States · CRC"
-      },
-      "title": {
-        "ko": "두 언어로 맞은 백 년",
-        "en": "A Hundred Years, in Two Languages"
-      },
-      "body": {
-        "ko": [
-          "미시간주 와이오밍의 리스트리트 기독개혁교회가 창립 100년을 맞았다. 9월 27일 기념 예배에는 450명이 모여 영어와 스페인어로 함께 예배했다. 스페인어권 개척교회와 합친 뒤 지금은 교인의 40%가량이 스페인어를 쓴다. 주제는 “우리는 십자가에 못 박힌 그리스도를 전한다”였다."
-        ],
-        "en": [
-          "Lee Street Christian Reformed Church in Wyoming, Michigan, has turned 100. On 27 September, 450 people worshipped together in English and Spanish. Since a merger with a Spanish-speaking church plant, about 40 percent of the congregation speaks Spanish. The theme was “We Preach Christ Crucified.”"
-        ]
-      },
-      "source": {
-        "name": "The Banner",
-        "url": "https://www.thebanner.org/news/2026/12/iglesia-lee-street-church-turns-100",
-        "date": "2026-12-18"
-      },
-      "art": {
-        "type": "figure",
-        "value": "100",
-        "label": {
-          "en": "years",
-          "ko": "년"
-        }
       }
     },
     "cgk": {
@@ -548,39 +1006,6 @@
         "date": "2026-12-14"
       }
     },
-    "brora": {
-      "kicker": {
-        "ko": "스코틀랜드 하일랜드",
-        "en": "The Highlands"
-      },
-      "title": {
-        "ko": "18년 비어 있던 강단에 목사가 오다",
-        "en": "A Pulpit Empty for 18 Years Is Filled"
-      },
-      "body": {
-        "ko": [
-          "앵거스 라몬트 목사가 12월 5일 브로라·헬름스데일·킨브레이스 자유교회의 담임목사로 부임했다. 브로라 교회는 2008년 여름 케네스 헌터 목사가 은퇴한 뒤 줄곧 담임목사가 없었다.",
-          "두 교회는 지난해 3월 하나로 묶여 함께 목사를 청할 수 있게 됐다. 라몬트 목사는 자동차 업계에서 일하다 목회의 길에 들어섰고, 페루 리마에서도 교회를 섬겼다. 부임식에서는 노회장 제리 테일러 목사가 고린도후서 4장 1~6절을 설교했다."
-        ],
-        "en": [
-          "Rev Angus Lamont was inducted on 5 December as minister of Brora, Helmsdale and Kinbrace Free Church. Brora had been without a minister since Rev Kenneth Hunter retired in the summer of 2008.",
-          "The two congregations were linked in March 2025 so that they could call a minister together. Mr Lamont worked in the motor trade before training for ministry and has served in Lima, Peru. Rev Jerry Taylor, moderator of the presbytery, preached from 2 Corinthians 4:1–6."
-        ]
-      },
-      "source": {
-        "name": "Free Church of Scotland",
-        "url": "https://freechurch.org/induction-rev-angus-lamont-brora-clyne-helmsdale-kinbrace-free-church/",
-        "date": "2026-12-07"
-      },
-      "art": {
-        "type": "figure",
-        "value": "18",
-        "label": {
-          "en": "years without a minister",
-          "ko": "년 동안 비어 있던 강단"
-        }
-      }
-    },
     "nigeria": {
       "kicker": {
         "ko": "고난받는 교회",
@@ -627,77 +1052,6 @@
         "name": "The Aquila Report",
         "url": "https://theaquilareport.com/leaving-the-gate-open/",
         "date": "2026-12-21"
-      }
-    },
-    "hymn": {
-      "kicker": {
-        "ko": "찬송 이야기",
-        "en": "The story of a hymn"
-      },
-      "title": {
-        "ko": "「천사 찬송하기를」의 첫 줄은 달랐다",
-        "en": "“Hark!” Once Began with Another Line"
-      },
-      "body": {
-        "ko": [
-          "찰스 웨슬리가 1739년에 낸 「성탄절 찬송」은 짧은 열 절로 된 시였다. 첫머리에는 하늘을 뜻하는 옛말 ‘웰킨(welkin)’이 있었다. 1753년 조지 휫필드가 그 첫 줄을 지금의 “들으라, 천사들이 노래한다”로 고쳤다. 웨슬리는 달가워하지 않았다고 전해지지만, 고친 가사가 남았다.",
-          "캐서린 매켄지는 웨슬리가 1738년 봄 병상에서 루터의 갈라디아서 강해를 읽고 하나님과의 평화를 얻었다고 적었다. 이 찬송은 그 이듬해에 나왔다."
-        ],
-        "en": [
-          "Charles Wesley published his “Hymn for Christmas-Day” in 1739 as ten short verses. It opened with “welkin,” an old word for the sky. In 1753 George Whitefield changed the first line to the angels we sing of today. Wesley is said to have disliked it, but the new line stayed.",
-          "Catherine Mackenzie recalls that in the spring of 1738 Wesley, ill in bed, read Luther on Galatians and found peace with God. The hymn came out the year after."
-        ]
-      },
-      "source": {
-        "name": "The Aquila Report",
-        "url": "https://theaquilareport.com/hark-the-herald-angels-sing/",
-        "date": "2026-12-23"
-      },
-      "art": {
-        "type": "lines",
-        "items": [
-          {
-            "year": "1739",
-            "text": "Hark, how all the welkin rings,",
-            "by": "Wesley"
-          },
-          {
-            "year": "1753",
-            "text": "Hark! the herald angels sing,",
-            "by": "Whitefield"
-          }
-        ]
-      }
-    },
-    "ferguson": {
-      "kicker": {
-        "ko": "강단",
-        "en": "From the lectern"
-      },
-      "title": {
-        "ko": "싱클레어 퍼거슨, 성육신을 말하다",
-        "en": "Sinclair Ferguson on the Incarnation"
-      },
-      "body": {
-        "ko": [
-          "영원하신 하나님의 아들이 왜 사람의 몸을 입으셨는가. 리고니어 미니스트리가 싱클레어 퍼거슨의 강의 「모두를 위한 신학」 가운데 성육신 편을 공개했다. 24분 분량이며 영어로 되어 있다."
-        ],
-        "en": [
-          "Why did the eternal Son of God take on flesh? Ligonier Ministries has released the message on the incarnation from Sinclair Ferguson’s series Theology for All. It runs 24 minutes."
-        ]
-      },
-      "source": {
-        "name": "Ligonier Ministries",
-        "url": "https://www.youtube.com/watch?v=ezeqNyE6_As",
-        "date": "2026-12-19"
-      },
-      "video": {
-        "id": "ezeqNyE6_As",
-        "title": {
-          "ko": "성육신 (싱클레어 퍼거슨)",
-          "en": "The Incarnation (Sinclair Ferguson)"
-        },
-        "channel": "Ligonier Ministries"
       }
     },
     "plantinga": {
@@ -752,75 +1106,6 @@
         "name": "기독신문",
         "url": "https://www.kidok.com/news/articleView.html?idxno=509842",
         "date": "2026-12-17"
-      }
-    },
-    "rtswcf": {
-      "kicker": {
-        "en": "Book review · the reviewer’s view",
-        "ko": "서평 · 서평자의 의견"
-      },
-      "title": {
-        "en": "RTS Professors Write on the Westminster Confession",
-        "ko": "RTS 교수들이 쓴 웨스트민스터 신앙고백서 주석"
-      },
-      "body": {
-        "en": [
-          "Crossway has published a commentary on the Westminster Confession by teachers of Reformed Theological Seminary, edited by J. V. Fesko, John Muether and D. Blair Smith. Zachary Garris calls it an “accessible and welcome resource.” He also finds the chapters uneven and disputes some of their claims."
-        ],
-        "ko": [
-          "리폼드신학교(RTS) 교수들이 쓴 웨스트민스터 신앙고백서 주석이 크로스웨이에서 나왔다. J. V. 페스코, 존 뮤더, D. 블레어 스미스가 엮었다. 서평자 재커리 개리스는 읽기 쉽고 반가운 책이라고 평하면서도, 장마다 수준이 고르지 않고 몇몇 주장에는 동의하기 어렵다고 썼다."
-        ]
-      },
-      "source": {
-        "name": "Knowing Scripture",
-        "url": "https://knowingscripture.com/articles/review-rts-commentary-westminster-confession",
-        "date": "2026-12-01"
-      }
-    },
-    "vos": {
-      "kicker": {
-        "en": "Reading group",
-        "ko": "함께 읽기"
-      },
-      "title": {
-        "en": "Reading Vos on the Kingdom",
-        "ko": "게할더스 보스의 하나님 나라 읽기"
-      },
-      "body": {
-        "en": [
-          "Camden Bucey and Lane Tipton of Reformed Forum have begun a series on Geerhardus Vos’s 1903 book The Teaching of Jesus Concerning the Kingdom of God and the Church. The book is offered free as PDF and EPUB."
-        ],
-        "ko": [
-          "리폼드 포럼의 캠던 뷰시와 레인 팁턴이 게할더스 보스가 1903년에 낸 『하나님의 나라와 교회에 관한 예수의 가르침』을 읽는 방송을 시작했다. 책은 PDF와 EPUB으로 무료로 받을 수 있다."
-        ]
-      },
-      "source": {
-        "name": "Reformed Forum",
-        "url": "https://reformedforum.org/ctc990/",
-        "date": "2026-12-18"
-      }
-    },
-    "krts": {
-      "kicker": {
-        "en": "Korea · Conference",
-        "ko": "한국 · 학회"
-      },
-      "title": {
-        "en": "Word, Spirit and Spirituality",
-        "ko": "말씀과 성령, 그리고 영성"
-      },
-      "body": {
-        "en": [
-          "The Korea Reformed Theological Society held its 62nd conference on 7 November at Shinbanpo Central Church in Seoul. Its theme was the Word, the Holy Spirit and spirituality."
-        ],
-        "ko": [
-          "한국개혁신학회가 11월 7일 서울 신반포중앙교회에서 제62차 학술대회를 열었다. 주제는 말씀, 성령, 영성이었다."
-        ]
-      },
-      "source": {
-        "name": "크리스천투데이",
-        "url": "https://www.christiantoday.co.kr/news/378504",
-        "date": "2026-11-09"
       }
     },
     "hapshin": {
@@ -915,60 +1200,75 @@
         "date": "2026-12-16"
       }
     },
-    "canvases": {
+    "ferguson": {
       "kicker": {
-        "en": "Ontario, Canada · CRC",
-        "ko": "캐나다 온타리오 · CRC"
+        "ko": "강단",
+        "en": "From the lectern"
       },
       "title": {
-        "en": "One Hundred and Twenty Canvases for Advent",
-        "ko": "캔버스 120점으로 기다리는 대림절"
+        "ko": "싱클레어 퍼거슨, 성육신을 말하다",
+        "en": "Sinclair Ferguson on the Incarnation"
       },
       "body": {
-        "en": [
-          "Members of Bethel Church in Waterdown, children among them, have made one small canvas for every week of the church year: 55 in all, each five inches square, in the colours of the season. They used wood, cloth, paint, clay and dried flowers.",
-          "Grace Church in Chatham saw it and is now making its own for Advent, with 120 canvases of six inches. They follow four themes, hope, peace, joy and love, and a new set goes up before each Sunday."
-        ],
         "ko": [
-          "온타리오 워터다운의 베델교회 교인들은 어린이까지 함께 교회력의 한 주마다 작은 캔버스를 하나씩 만들었다. 가로세로 5인치 캔버스가 모두 55점이며, 절기의 색에 맞추어 나무와 천, 물감, 점토, 말린 꽃을 썼다.",
-          "이를 본 채텀의 그레이스교회는 6인치 캔버스 120점으로 대림절 작품을 만들고 있다. 소망, 평화, 기쁨, 사랑의 네 주제를 따라 주일마다 한 묶음씩 더해 간다."
+          "영원하신 하나님의 아들이 왜 사람의 몸을 입으셨는가. 리고니어 미니스트리가 싱클레어 퍼거슨의 강의 「모두를 위한 신학」 가운데 성육신 편을 공개했다. 24분 분량이며 영어로 되어 있다."
+        ],
+        "en": [
+          "Why did the eternal Son of God take on flesh? Ligonier Ministries has released the message on the incarnation from Sinclair Ferguson’s series Theology for All. It runs 24 minutes."
         ]
       },
       "source": {
-        "name": "The Banner",
-        "url": "https://www.thebanner.org/news/2026/11/ontario-churches-collaborate-on-church-year-displays",
-        "date": "2026-11-27"
+        "name": "Ligonier Ministries",
+        "url": "https://www.youtube.com/watch?v=ezeqNyE6_As",
+        "date": "2026-12-19"
       },
-      "art": {
-        "type": "figure",
-        "value": "120",
-        "label": {
-          "en": "small canvases for one Advent",
-          "ko": "점의 작은 캔버스로 만드는 대림절"
-        }
+      "video": {
+        "id": "ezeqNyE6_As",
+        "title": {
+          "ko": "성육신 (싱클레어 퍼거슨)",
+          "en": "The Incarnation (Sinclair Ferguson)"
+        },
+        "channel": "Ligonier Ministries"
       }
     },
-    "fujimura": {
+    "hymn": {
       "kicker": {
-        "en": "Painting and film",
-        "ko": "미술과 영화"
+        "ko": "찬송 이야기",
+        "en": "The story of a hymn"
       },
       "title": {
-        "en": "Fujimura’s Film Opens in January",
-        "ko": "후지무라가 공동 제작한 영화, 1월 첫 상영"
+        "ko": "「천사 찬송하기를」의 첫 줄은 달랐다",
+        "en": "“Hark!” Once Began with Another Line"
       },
       "body": {
-        "en": [
-          "Slum Pastor, a film co-produced by the painter Makoto Fujimura, will be shown for the first time at the Windrider Summit in Louisville, Colorado, on 24–29 January 2027. In November his Qu4rtets paintings, made in answer to T. S. Eliot, stood in Tremont Temple in Boston while a string quartet from the Boston Symphony Orchestra played."
-        ],
         "ko": [
-          "화가 마코토 후지무라가 공동 제작한 영화 「슬럼 패스터」가 2027년 1월 24일부터 29일까지 미국 콜로라도주 루이빌에서 열리는 윈드라이더 서밋에서 처음 상영된다. 지난 11월에는 보스턴 트레몬트 템플에서 그의 「콰르텟」 연작을 세워 두고 보스턴 심포니 오케스트라 현악 사중주단이 연주했다."
+          "찰스 웨슬리가 1739년에 낸 「성탄절 찬송」은 짧은 열 절로 된 시였다. 첫머리에는 하늘을 뜻하는 옛말 ‘웰킨(welkin)’이 있었다. 1753년 조지 휫필드가 그 첫 줄을 지금의 “들으라, 천사들이 노래한다”로 고쳤다. 웨슬리는 달가워하지 않았다고 전해지지만, 고친 가사가 남았다.",
+          "캐서린 매켄지는 웨슬리가 1738년 봄 병상에서 루터의 갈라디아서 강해를 읽고 하나님과의 평화를 얻었다고 적었다. 이 찬송은 그 이듬해에 나왔다."
+        ],
+        "en": [
+          "Charles Wesley published his “Hymn for Christmas-Day” in 1739 as ten short verses. It opened with “welkin,” an old word for the sky. In 1753 George Whitefield changed the first line to the angels we sing of today. Wesley is said to have disliked it, but the new line stayed.",
+          "Catherine Mackenzie recalls that in the spring of 1738 Wesley, ill in bed, read Luther on Galatians and found peace with God. The hymn came out the year after."
         ]
       },
       "source": {
-        "name": "Culture Care",
-        "url": "https://iamculturecare.com/news/december-2026-culture-care-newsletter.html",
-        "date": "2026-12-10"
+        "name": "The Aquila Report",
+        "url": "https://theaquilareport.com/hark-the-herald-angels-sing/",
+        "date": "2026-12-23"
+      },
+      "art": {
+        "type": "lines",
+        "items": [
+          {
+            "year": "1739",
+            "text": "Hark, how all the welkin rings,",
+            "by": "Wesley"
+          },
+          {
+            "year": "1753",
+            "text": "Hark! the herald angels sing,",
+            "by": "Whitefield"
+          }
+        ]
       }
     }
   }

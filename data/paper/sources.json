@@ -420,7 +420,7 @@
    "kind": "교회 연합",
    "confession": "Westminster Standards, Three Forms of Unity",
    "tie": "",
-   "url": "",
+   "url": "https://icrconline.com/news/",
    "read": "weekly",
    "note": ""
   },
@@ -433,6 +433,86 @@
    "url": "https://naparc.org",
    "read": "daily",
    "note": ""
+  },
+  {
+   "name": "Reformed Churches in South Africa (GKSA)",
+   "region": "남아프리카",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "ICRC",
+   "url": "https://eng.gksa.org.za/news_from_admin_bureau/",
+   "read": "weekly",
+   "note": "현지 신문 보도와 함께 확인"
+  },
+  {
+   "name": "Mission to the World",
+   "region": "세계(중남미·아프리카·아시아)",
+   "kind": "선교 단체",
+   "confession": "Westminster Standards",
+   "tie": "PCA 선교부",
+   "url": "https://www.mtw.org/stories/read",
+   "read": "weekly",
+   "note": "지역별 현장 글. 날짜를 꼭 확인"
+  },
+  {
+   "name": "OPC Foreign Missions",
+   "region": "세계(우간다 등)",
+   "kind": "선교 단체",
+   "confession": "Westminster Standards",
+   "tie": "OPC (NAPARC, ICRC)",
+   "url": "https://opc.org/committee_fm.html",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Igreja Presbiteriana do Brasil",
+   "region": "브라질",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "WRF 회원, 2006년 세계개혁교회연맹 탈퇴",
+   "url": "https://www.ipb.org.br",
+   "read": "blocked",
+   "note": "소식 목록이 자동으로 읽히지 않아 검색과 현지 보도로 확인. 포르투갈어"
+  },
+  {
+   "name": "Middle East Reformed Fellowship",
+   "region": "중동",
+   "kind": "선교 단체",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "키프로스 라르나카",
+   "url": "https://www.merf.org",
+   "read": "weekly",
+   "note": "첫 화면에 날짜 있는 소식이 없어 MERF News로 확인"
+  },
+  {
+   "name": "Reformed Church in Japan (日本キリスト改革派教会)",
+   "region": "일본",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "",
+   "url": "https://rcj.gr.jp/",
+   "read": "weekly",
+   "note": "일본어"
+  },
+  {
+   "name": "AP (Australian Presbyterian)",
+   "region": "호주",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards",
+   "tie": "호주장로교회",
+   "url": "https://ap.org.au/",
+   "read": "daily",
+   "note": "소식보다 글과 논평이 많음"
+  },
+  {
+   "name": "Faith in Focus",
+   "region": "뉴질랜드",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "뉴질랜드 개혁교회 (ICRC)",
+   "url": "https://faithinfocus.org.nz/",
+   "read": "weekly",
+   "note": "월간, 1월 휴간"
   }
  ]
 }

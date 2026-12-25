@@ -7,6 +7,7 @@ import ArchiveDialog from "./ArchiveDialog";
 import ColumnDialog from "./ColumnDialog";
 import { cornerFor, createFold, pieceOf, reachable, type Fold, type Point, type Sheet } from "./pageTurn";
 import { DeskContext, pageName, PAGES, PARTS, StudyDesk } from "./Pages";
+import PageSlider from "./PageSlider";
 import Player, { placeOf } from "./Player";
 import StoryDialog from "./StoryDialog";
 import type { PaperText } from "../../sanity/paperText";
@@ -55,6 +56,8 @@ type Turn = {
   /** Where the paper lay on the screen when it was taken. */
   left: number;
   frame: number;
+  /** The page that was asked for, when it was one of the two on a spread. */
+  goal?: number;
   done?: boolean;
 };
 
@@ -86,7 +89,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   const [lang, setLang] = useState<Lang>(chosenLang);
   /** The page the reader is on. It survives a change between one page and a spread. */
   const [page, setPage] = useState(startPage);
-  const [turning, setTurning] = useState<{ from: number; to: number } | null>(null);
+  const [turning, setTurning] = useState<{ from: number; to: number; /** The page the slider names meanwhile, when one was asked for. */ goal?: number } | null>(null);
   const [story, setStory] = useState<string | null>(null);
   const [column, setColumn] = useState<string | null>(null);
   /** The films played so far, the one in the player, and whether the player has moved above the paper. */
@@ -112,6 +115,8 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   const turn = useRef<Turn | null>(null);
   const hand = useRef<Hand | null>(null);
   const glide = useRef(0);
+  /** A page asked for while a sheet was still in the air. */
+  const asked = useRef<number | null>(null);
 
   // Reading matter held open or a film that plays is not taken out of the reader's hand.
   useFresh(build, Boolean(film || story || column || archive));
@@ -253,7 +258,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
       state.done = true;
       flushSync(() => {
         setTurning(null);
-        if (finish) setPage(wide ? Math.max(0, state.to * 2 - 1) : state.to);
+        if (finish) setPage(state.goal ?? (wide ? Math.max(0, state.to * 2 - 1) : state.to));
       });
       state.fold.remove();
       book.current?.style.removeProperty("translate");
@@ -266,16 +271,38 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
     state.frame = requestAnimationFrame(step);
   }, [dockHeight, place, wide]);
 
-  const go = useCallback((to: number) => {
+  /** Opens the paper at a view. The slider also says which page it was, and does not wait as long. */
+  const go = useCallback((to: number, goal?: number) => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       if (to >= 0 && to <= last && !turn.current) {
-        setPage(wide ? Math.max(0, to * 2 - 1) : to);
+        setPage(goal ?? (wide ? Math.max(0, to * 2 - 1) : to));
         setDocked(true);
       }
       return;
     }
-    if (begin(to)) settle(true, 1150);
-  }, [begin, last, settle, wide]);
+    if (goal !== undefined && turn.current) {
+      asked.current = goal;
+      setTurning((t) => t && { ...t, goal });
+      return;
+    }
+    if (goal !== undefined && to === view) return setPage(goal);
+    const state = begin(to);
+    if (!state) return;
+    state.goal = goal;
+    setTurning({ from: view, to, goal: goal ?? (wide ? Math.max(0, to * 2 - 1) : to) });
+    settle(true, goal === undefined ? 1150 : 750);
+  }, [begin, last, settle, view, wide]);
+
+  // the page asked for in the meantime, once the sheet has landed
+  useEffect(() => {
+    if (turning || asked.current === null) return;
+    const frame = requestAnimationFrame(() => {
+      const next = asked.current;
+      asked.current = null;
+      if (next !== null) go(viewOf(next, wide), next);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [go, turning, wide]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -489,7 +516,6 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   const closed = wide ? (view === 0 ? "front" : view === last ? "back" : "open") : "open";
 
   const [left, right] = pagesOf(view, wide);
-  const reading = right ?? left ?? 0;
   const parts = PARTS.filter(({ name }) => ownColumn || name !== "barColumn");
   const inPart = (i: number) => {
     const end = (parts[i + 1]?.page ?? COUNT + 1) - 1;
@@ -536,7 +562,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
         <p className="bp-desk-foot"><Link href="/studio/structure" prefetch={false}>{words.editor}</Link></p>
 
         <nav className="bp-bar" aria-label={words.contents}>
-          <button type="button" onClick={() => go(view - 1)} disabled={view === 0} aria-label={words.prev}>←</button>
+          <button type="button" className="bp-step" onClick={() => go(view - 1)} disabled={view === 0} aria-label={words.prev}>←</button>
           <ol>
             {parts.map(({ name, page: n }, i) => (
               <li key={name}>
@@ -544,10 +570,13 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
               </li>
             ))}
           </ol>
+          <PageSlider page={(turning?.goal ?? page) + 1} count={COUNT} name={words.slider}
+            label={(n) => `${fill(words.pageLabel, { n })} · ${pageName(words, n, Boolean(ownColumn))}`}
+            onPick={(n) => go(viewOf(n - 1, wide), n - 1)} />
           <button type="button" className="bp-contents-button" aria-expanded={contents} onClick={() => setContents(!contents)}>
-            <b>{reading + 1} / {COUNT}</b> <span>{contents ? words.close : words.contents}</span>
+            {contents ? words.close : words.contents}
           </button>
-          <button type="button" onClick={() => go(view + 1)} disabled={view === last} aria-label={words.next}>→</button>
+          <button type="button" className="bp-step" onClick={() => go(view + 1)} disabled={view === last} aria-label={words.next}>→</button>
           <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={() => setLang(chosenLang = lang === "ko" ? "en" : "ko")}>
             {lang === "ko" ? "English" : "한국어"}
           </button>

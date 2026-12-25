@@ -199,7 +199,7 @@ export const DEFAULT_NAV = [
   {label: 'Works', href: '/works'},
   {label: 'Journal', href: '/journal'},
   {label: 'About', href: '/about'},
-  {label: 'Contact', href: '/#contact'},
+  {label: 'Contact', href: '/about#contact'},
 ]
 
 /** What the site shows where Site Settings was left empty. */
@@ -225,6 +225,8 @@ export async function getSettings(): Promise<Settings> {
   const raw = await getRawSettings()
   const navigation = (raw?.navigation || [])
     .filter((item): item is {label: string; href: string} => Boolean(item?.label && item?.href))
+    // the front page is the newspaper now; its old sections are read on About
+    .map((item) => ({...item, href: item.href === '/#contact' ? '/about#contact' : item.href}))
   return {
     siteTitle: clean(raw?.siteTitle) || SETTINGS_DEFAULTS.siteTitle,
     tagline: clean(raw?.tagline) || SETTINGS_DEFAULTS.tagline,

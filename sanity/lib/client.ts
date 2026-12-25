@@ -10,11 +10,14 @@ const CLICK_TO_EDIT = new Set([
   'title', 'subtitle', 'eyebrow', 'heading', 'label', 'body', 'text', 'intro', 'lead', 'description',
   'summary', 'excerpt', 'quote', 'caption', 'note', 'tagline', 'footerNote', 'siteTitle', 'finaleTitle',
   'finaleText', 'reference', 'overview', 'contribution', 'approach', 'role', 'format', 'pipeline',
-  'boardCaption', 'boardLabel', 'kicker', 'buttonLabel', 'tags',
+  'boardCaption', 'boardLabel', 'kicker', 'buttonLabel', 'tags', 'deck', 'credit',
 ])
 
 // Documents that hold nothing but wording: every field is click-to-edit
-const TEXT_DOCUMENTS = new Set(['siteText', 'templeJourney', 'dailyVerses'])
+const TEXT_DOCUMENTS = new Set(['siteText', 'templeJourney', 'dailyVerses', 'columnDesk', 'paperText'])
+
+// The pieces of the newspaper: their words are kept as an English and a Korean text
+const PAPER_DOCUMENTS = new Set(['paperStory', 'paperVoice', 'paperGroup', 'paperAd', 'studyWeek', 'studyDay'])
 
 export const client = createClient({
   projectId,
@@ -27,6 +30,7 @@ export const client = createClient({
       // the field's own name: the last name in the path (a list of plain words ends in a position)
       const last = props.sourcePath.findLast((part) => typeof part === 'string')
       if (typeof last !== 'string' || last === 'stop' || last === 'ref') return false
+      if (PAPER_DOCUMENTS.has(props.sourceDocument._type)) return (last === 'en' || last === 'ko') && props.filterDefault(props)
       const wholeDoc = TEXT_DOCUMENTS.has(props.sourceDocument._type)
       return (wholeDoc || CLICK_TO_EDIT.has(last)) && props.filterDefault(props)
     },

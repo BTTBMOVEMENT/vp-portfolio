@@ -1,0 +1,137 @@
+[
+  {
+    "key": "labri",
+    "name": {
+      "en": "L’Abri Korea",
+      "ko": "라브리 한국"
+    },
+    "place": {
+      "en": "Yangyang, Korea",
+      "ko": "강원 양양"
+    },
+    "about": {
+      "en": "The Korean branch of L’Abri, begun in Switzerland by Francis Schaeffer, a Presbyterian minister, and his wife Edith. The name is French for “shelter.” Anyone may come to study with honest questions. L’Abri calls its own heritage Protestant and evangelical, and it holds no Reformed confession.",
+      "ko": "장로교 목사 프랜시스 쉐퍼와 아내 이디스가 스위스에서 시작한 라브리의 한국 지부입니다. 라브리는 프랑스어로 ‘피난처’라는 뜻이며, 누구나 정직한 질문을 들고 찾아가 공부할 수 있습니다. 라브리는 스스로를 개신교 복음주의 공동체로 소개하며, 개혁주의 신앙고백을 따로 내걸지는 않습니다."
+    },
+    "give": {
+      "en": "Nonghyup Bank 249-01-205546, account name 라브리선교회",
+      "ko": "농협중앙회 249-01-205546 라브리선교회"
+    },
+    "email": "yangyang@labri.kr",
+    "phone": "033-673-0037",
+    "address": {
+      "en": "3025 Guryongnyeong-ro, Seo-myeon, Yangyang, Gangwon",
+      "ko": "강원 양양군 서면 구룡령로 3025"
+    },
+    "url": "https://labri.kr",
+    "giveUrl": "https://labri.kr/etc/donations"
+  },
+  {
+    "key": "mediagratiae",
+    "name": {
+      "en": "Media Gratiae",
+      "ko": "미디어 그라티에"
+    },
+    "place": {
+      "en": "United States",
+      "ko": "미국"
+    },
+    "about": {
+      "en": "Makes films, books and podcasts for the church, among them documentaries on the Puritans and on the church. The name is Latin for “the means of grace.”",
+      "ko": "청교도와 교회를 다룬 다큐멘터리를 비롯해 교회를 위한 영화, 책, 팟캐스트를 만듭니다. 이름은 라틴어로 ‘은혜의 방편’이라는 뜻입니다."
+    },
+    "give": {
+      "en": "A registered charity in the United States, 501(c)(3)",
+      "ko": "미국의 세금 공제 대상 비영리단체 501(c)(3)"
+    },
+    "email": "info@mediagratiae.org",
+    "phone": "",
+    "address": {
+      "en": "",
+      "ko": ""
+    },
+    "url": "https://www.mediagratiae.org",
+    "giveUrl": "https://www.mediagratiae.org/give"
+  },
+  {
+    "key": "culturecare",
+    "name": {
+      "en": "IAMCultureCare",
+      "ko": "아이엠컬처케어"
+    },
+    "place": {
+      "en": "New York, United States",
+      "ko": "미국 뉴욕"
+    },
+    "about": {
+      "en": "Founded by the painter Makoto Fujimura. It supports artists and calls the church to tend culture as one tends a garden, instead of fighting over it.",
+      "ko": "화가 마코토 후지무라가 세운 단체입니다. 예술가를 돕고, 문화를 두고 싸우기보다 정원을 가꾸듯 돌보자고 교회에 권합니다."
+    },
+    "give": {
+      "en": "Gifts are taken on its Givebutter page",
+      "ko": "Givebutter 모금 페이지에서 후원할 수 있습니다"
+    },
+    "email": "hello@makotofujimura.com",
+    "phone": "",
+    "address": {
+      "en": "150 W 83rd St, New York",
+      "ko": "150 W 83rd St, New York"
+    },
+    "url": "https://iamculturecare.com",
+    "giveUrl": "https://givebutter.com/KJn0Nz"
+  },
+  {
+    "key": "artway",
+    "name": {
+      "en": "ArtWay",
+      "ko": "아트웨이"
+    },
+    "place": {
+      "en": "The Netherlands and Britain",
+      "ko": "네덜란드 · 영국"
+    },
+    "about": {
+      "en": "A website on art and faith begun in 2009 by Marleen Hengelaar-Rookmaaker, daughter of the Reformed art historian Hans Rookmaaker. It is now part of the Kirby Laing Centre.",
+      "ko": "개혁주의 미술사가 한스 로크마커의 딸 마를레인 헹엘라르로크마커가 2009년에 시작한 미술과 신앙 누리집입니다. 지금은 커비 랭 센터에 속해 있습니다."
+    },
+    "give": {
+      "en": "A Dutch foundation with public-benefit status (ANBI)",
+      "ko": "네덜란드의 공익 재단(ANBI)입니다"
+    },
+    "email": "",
+    "phone": "",
+    "address": {
+      "en": "",
+      "ko": ""
+    },
+    "url": "https://www.artway.eu",
+    "giveUrl": "https://www.artway.eu/donate"
+  },
+  {
+    "key": "crowncovenant",
+    "name": {
+      "en": "Crown & Covenant",
+      "ko": "크라운 앤 커버넌트"
+    },
+    "place": {
+      "en": "Pittsburgh, United States",
+      "ko": "미국 피츠버그"
+    },
+    "about": {
+      "en": "The publishing house of the Reformed Presbyterian Church of North America. It prints psalters and records psalm singing.",
+      "ko": "북미개혁장로교회(RPCNA)의 출판사입니다. 시편 찬송가를 펴내고 시편 찬송 음반을 만듭니다."
+    },
+    "give": {
+      "en": "Supported through its books and recordings",
+      "ko": "책과 음반을 사는 것이 곧 후원입니다"
+    },
+    "email": "info@crownandcovenant.com",
+    "phone": "+1 412-241-0436",
+    "address": {
+      "en": "7408 Penn Ave, Pittsburgh",
+      "ko": "7408 Penn Ave, Pittsburgh"
+    },
+    "url": "https://www.crownandcovenant.com",
+    "giveUrl": ""
+  }
+]

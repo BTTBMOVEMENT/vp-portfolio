@@ -1,0 +1,16 @@
+{
+  "en": {
+    "name": "Adam’s Column",
+    "byline": "Adam",
+    "about": "The editor of this paper writes here.",
+    "earlier": "Earlier columns",
+    "empty": "Earlier columns will be listed here."
+  },
+  "ko": {
+    "name": "아담 칼럼",
+    "byline": "Adam",
+    "about": "발행인이 직접 쓰는 글입니다.",
+    "earlier": "지난 칼럼",
+    "empty": "지난 칼럼이 여기에 쌓입니다."
+  }
+}

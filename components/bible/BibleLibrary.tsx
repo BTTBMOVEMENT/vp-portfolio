@@ -6,7 +6,6 @@ import { useEffect, useRef, useState } from "react";
 import corpus from "../../data/bible/corpus.json";
 import { BOOK_GROUPS, OT_GROUPS, booksOf } from "../../lib/bible/books";
 import SplitReveal from "../motion/SplitReveal";
-import SeaHero, { type VerseWording } from "./SeaHero";
 import { fillText, two, type SiteText } from "../../sanity/siteTextFields";
 
 const STATS = [
@@ -34,8 +33,8 @@ function CountUp({ to, delay = 0 }: { to: number; delay?: number }) {
 }
 
 
-/** Library of the 27 books: a typographic index, each book opening into the reader. */
-export default function BibleLibrary({ text, verses }: { text: SiteText; verses: VerseWording[] }) {
+/** Library of the 66 books: a typographic index, each book opening into the reader. */
+export default function BibleLibrary({ text }: { text: SiteText }) {
   const tx = text as Record<string, string>;
   const [last, setLast] = useState<{ href: string; label: string } | null>(null);
   const [tab, setTab] = useState<"ot" | "nt">("ot");
@@ -48,46 +47,24 @@ export default function BibleLibrary({ text, verses }: { text: SiteText; verses:
 
   return (
     <main>
-      <SeaHero text={text} verses={verses} />
-
-      <section id="books" data-tone="paper" className="scroll-mt-0 px-6 pt-28 sm:px-10 sm:pt-36" aria-label="Read">
-        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+      <section id="books" data-tone="paper" className="px-6 pt-28 sm:px-10 sm:pt-32" aria-label="Read">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-end justify-between gap-x-12 gap-y-7">
           <div>
             <p className="label">{text.bibleLabel}</p>
-            <SplitReveal as="h2" delay={0.1} text={text.bibleTitle} className="mt-6 font-serif text-[18vw] leading-[0.9] tracking-[-0.02em] sm:text-[11vw] lg:text-[8.5rem]" />
+            <SplitReveal as="h1" onView={false} text={text.bibleTitle} className="mt-4 font-serif text-[15vw] leading-[0.95] tracking-[-0.02em] sm:text-[9vw] lg:text-[6.5rem]" />
           </div>
-          <div className="max-w-md space-y-5">
-            <dl className="grid grid-cols-4 gap-4 border-t border-line pt-4">
-              {STATS.map((s, k) => (
-                <div key={s.id}>
-                  <dt className="text-[10px] uppercase tracking-[0.22em] text-muted">
-                    {tx[`stat${s.id}`]} <span lang="ko" className="block normal-case tracking-normal">{tx[`stat${s.id}Ko`]}</span>
-                  </dt>
-                  <dd className="mt-1 font-mono text-sm sm:text-base">
-                    <CountUp to={s.n} delay={0.2 + k * 0.15} />
-                  </dd>
-                </div>
-              ))}
-            </dl>
-            <p className="leading-7 text-muted">
-              {text.bibleIntro}
-            </p>
-            <p lang="ko" className="text-sm leading-7 text-muted">
-              {text.bibleIntroKo}
-            </p>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <Link href={last?.href || "/bible/matthew/1"} className="rounded-full bg-[var(--fg)] px-6 py-3 text-sm text-[var(--bg)] transition hover:bg-rubric hover:text-paper">
-                {last ? <>{text.bibleContinue} · {last.label}</> : text.bibleBegin}
-              </Link>
-              <Link href="/bible/john/1" className="rounded-full border border-line px-6 py-3 text-sm transition hover:border-rubric">
-                {text.bibleJohn}
-              </Link>
-            </div>
+          <div className="flex flex-wrap gap-3">
+            <Link href={last?.href || "/bible/matthew/1"} className="rounded-full bg-[var(--fg)] px-6 py-3 text-sm text-[var(--bg)] transition hover:bg-rubric hover:text-paper">
+              {last ? <>{text.bibleContinue} · {last.label}</> : text.bibleBegin}
+            </Link>
+            <Link href="/bible/john/1" className="rounded-full border border-line px-6 py-3 text-sm transition hover:border-rubric">
+              {text.bibleJohn}
+            </Link>
           </div>
         </div>
       </section>
 
-      <section data-tone="paper" className="px-6 pb-32 pt-20 sm:px-10 sm:pt-28" aria-label="Books of the Bible">
+      <section data-tone="paper" className="px-6 pb-32 pt-8 sm:px-10 sm:pt-10" aria-label="Books of the Bible">
         <div className="mx-auto max-w-7xl">
           <div role="tablist" aria-label="Testament" className="sticky top-16 z-20 -mx-6 flex gap-2 border-b border-line bg-[var(--bg)]/92 px-6 py-3 backdrop-blur sm:-mx-10 sm:px-10">
             {TESTAMENTS.map((t) => (
@@ -103,7 +80,7 @@ export default function BibleLibrary({ text, verses }: { text: SiteText; verses:
             ))}
           </div>
           {TESTAMENTS.filter((x) => x.id === tab).map((t) => (
-            <div key={t.id} className="mt-14 space-y-20">
+            <div key={t.id} className="mt-10 space-y-16 sm:space-y-20">
               <div className="flex flex-wrap items-baseline justify-between gap-4">
                 <p lang={t.lang} dir={t.id === "ot" ? "rtl" : "ltr"} style={{ fontFamily: t.font }} className="text-3xl text-muted sm:text-4xl">
                   {t.orig}
@@ -154,7 +131,29 @@ export default function BibleLibrary({ text, verses }: { text: SiteText; verses:
               ))}
             </div>
           ))}
-          <div className="mt-20 space-y-2 text-xs leading-6 text-muted">
+          <div className="mt-24 grid gap-8 border-t border-line pt-8 lg:grid-cols-2 lg:gap-16">
+            <dl className="grid grid-cols-4 gap-4">
+              {STATS.map((s, k) => (
+                <div key={s.id}>
+                  <dt className="text-[10px] uppercase tracking-[0.22em] text-muted">
+                    {tx[`stat${s.id}`]} <span lang="ko" className="block normal-case tracking-normal">{tx[`stat${s.id}Ko`]}</span>
+                  </dt>
+                  <dd className="mt-1 font-mono text-sm sm:text-base">
+                    <CountUp to={s.n} delay={0.2 + k * 0.15} />
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="space-y-4 break-keep">
+              <p className="leading-7 text-muted">
+                {text.bibleIntro}
+              </p>
+              <p lang="ko" className="text-sm leading-7 text-muted">
+                {text.bibleIntroKo}
+              </p>
+            </div>
+          </div>
+          <div className="mt-12 space-y-2 text-xs leading-6 text-muted">
             <p>
               {text.bibleCreditHebrew}
             </p>

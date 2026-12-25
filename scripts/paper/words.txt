@@ -1,0 +1,96 @@
+# One line a day for each level: 28 basic, 28 intermediate, 28 advanced.
+#
+# A pair carries the same sense in both languages:
+#   kind | Hebrew number | read | verse | Greek number | read | verse | Korean | English | Hebrew note ko | en | Greek note ko | en
+# kind   quote  the New Testament verse quotes the Hebrew verse, and the two words stand for each other there
+#        sense  no quotation joins them; each verse shows the sense by itself
+#        note   the tie is something else, told in the notes (the only kind that has notes)
+# Two words that have no partner in the other Testament:
+#   only | Hebrew number | read | verse | Greek number | read | verse | Hebrew ko | en | Greek ko | en | Hebrew note ko | en | Greek note ko | en
+#
+# Ties are made from the Hebrew text (WLC) and the New Testament (RP2018), never from the Septuagint.
+# "Ps 34:13=34:12" is the Hebrew number, then the number in English and Korean Bibles.
+quote|2896|토브|Ps 34:13=34:12|18|아가토스|1PE 3:10|좋은, 선한|good
+quote|430|엘로힘|Deut 6:5|2316|테오스|MAT 22:37|하나님, 신|God, god
+quote|3068|아도나이로 읽음|Deut 6:4|2962|퀴리오스|MAR 12:29|여호와, 주|the LORD, Lord
+quote|776|에레츠|Exod 9:16|1093|게|ROM 9:17|땅|earth, land
+quote|3117|욤|Gen 2:2|2250|헤메라|HEB 4:4|날, 낮|day
+quote|1121|벤|Hos 11:1|5207|휘오스|MAT 2:15|아들|son
+quote|3027|야드|Isa 65:2|5495|케이르|ROM 10:21|손|hand
+sense|1697|다바르|Ps 33:6|3056|로고스|JOH 1:1|말씀, 말|word
+quote|1|아브|Exod 20:12|3962|파테르|MAT 15:4|아버지|father
+quote|120|아담|Deut 8:3|444|안트로포스|MAT 4:4|사람|human being, person
+quote|802|잇샤|Gen 2:24|1135|귀네|MAT 19:5|여자, 아내|woman, wife
+quote|5971|암|Hos 2:25=2:23|2992|라오스|ROM 9:25|백성|people
+quote|4428|멜렉|Zech 9:9|935|바실레우스|MAT 21:5|왕|king
+quote|1004|바이트|Isa 56:7|3624|오이코스|MAT 21:13|집|house
+quote|3820|레브|Isa 6:10|2588|카르디아|MAT 13:15|마음|heart
+quote|5315|네페쉬|Ps 16:10|5590|프쉬케|ACT 2:27|목숨, 영혼|soul, life
+quote|7307|루아흐|Isa 61:1|4151|프뉴마|LUK 4:18|영, 바람|spirit, wind
+sense|4325|마임|Isa 55:1|5204|휘도르|REV 22:17|물|water
+quote|8064|샤마임|Isa 66:1|3772|우라노스|ACT 7:49|하늘|heaven, sky
+quote|3548|코헨|Ps 110:4|2409|히에레우스|HEB 5:6|제사장|priest
+quote|5650|에베드|Joel 3:2=2:29|1401|둘로스|ACT 2:18|종|servant, slave
+sense|559|아마르|Gen 1:3|3004|레고|MAT 5:22|말하다|to say
+quote|1961|하야|Gen 2:7|1096|기노마이|1CO 15:45|되다, 있다|to become, to be
+quote|6213|아사|Lev 18:5|4160|포이에오|ROM 10:5|행하다, 만들다|to do, to make
+quote|8085|샤마|Deut 6:4|191|아쿠오|MAR 12:29|듣다|to hear
+quote|7200|라아|Isa 52:15|3708|호라오|ROM 15:21|보다|to see
+quote|3045|야다|Jer 31:34|1097|기노스코|HEB 8:11|알다|to know
+quote|8034|솀|Joel 3:5=2:32|3686|오노마|ROM 10:13|이름|name
+quote|2617|헤세드|Hos 6:6|1656|엘레오스|MAT 9:13|인애, 긍휼|steadfast love, mercy
+quote|6666|체다카|Gen 15:6|1343|디카이오쉬네|ROM 4:3|의|righteousness
+quote|571|에메트|Zech 8:16|225|알레테이아|EPH 4:25|진리, 참됨|truth
+quote|1285|베리트|Exod 24:8|1242|디아테케|HEB 9:20|언약|covenant
+quote|8451|토라|Jer 31:33|3551|노모스|HEB 8:10|율법|law
+quote|7965|샬롬|Isa 52:7|1515|에이레네|ROM 10:15|평안, 평화|peace
+quote|2580|헨|Prov 3:34|5485|카리스|JAM 4:6|은혜|grace, favour
+quote|2403|하타아트|Jer 31:34|266|하마르티아|HEB 8:12|죄|sin
+quote|539|아만|Gen 15:6|4100|피스튜오|ROM 4:3|믿다|to believe
+quote|157|아하브|Lev 19:18|25|아가파오|MAT 22:39|사랑하다|to love
+quote|3444|예슈아|Isa 49:6|4991|소테리아|ACT 13:47|구원|salvation
+quote|2451|호크마|Isa 29:14|4678|소피아|1CO 1:19|지혜|wisdom
+quote|3519|카보드|Ps 8:6=8:5|1391|독사|HEB 2:7|영광|glory
+quote|6918|카도쉬|Lev 19:2|40|하기오스|1PE 1:16|거룩한|holy
+quote|6588|페샤|Ps 32:1|458|아노미아|ROM 4:7|허물, 불법|transgression, lawlessness
+quote|5771|아본|Jer 31:34|93|아디키아|HEB 8:12|불의, 죄악|iniquity
+quote|216|오르|Isa 9:1=9:2|5457|포스|MAT 4:16|빛|light
+quote|2822|호셰크|Isa 9:1=9:2|4655|스코토스|MAT 4:16|어둠|darkness
+quote|8605|테필라|Isa 56:7|4335|프로슈케|MAT 21:13|기도|prayer
+sense|7812|샤하|Ps 95:6|4352|프로스퀴네오|JOH 4:23|엎드려 경배하다|to bow down, to worship
+quote|1984|할랄|Ps 117:1|134|아이네오|ROM 15:11|찬양하다|to praise
+quote|2233|제라|Gen 15:5|4690|스페르마|ROM 4:18|씨, 자손|seed, offspring
+quote|1320|바사르|Gen 2:24|4561|사르크스|MAT 19:5|살, 육신|flesh
+quote|1818|담|Exod 24:8|129|하이마|HEB 9:20|피|blood
+quote|2416|하이|Ps 16:11|2222|조에|ACT 2:28|생명|life
+quote|4194|마베트|Isa 25:8|2288|타나토스|1CO 15:54|죽음|death
+sense|1254|바라|Gen 1:1|2936|크티조|REV 4:11|창조하다|to create
+quote|68|에벤|Ps 118:22|3037|리토스|MAT 21:42|돌|stone
+only|7549|라키아|Gen 1:6|5168|트뤼말리아|MAR 10:25|궁창|expanse, firmament|바늘귀|eye of a needle|신약에는 궁창을 가리키는 낱말이 나오지 않습니다.|The New Testament has no word for it.|구약에는 바늘을 가리키는 낱말이 나오지 않습니다.|The Old Testament has no word for a needle.
+sense|6754|첼렘|Gen 1:27|1504|에이콘|COL 1:15|형상|image
+sense|3374|이르아|Prov 1:7|5401|포보스|ACT 9:31|두려움, 경외|fear, reverence
+note|3727|카포레트|Exod 25:17|2435|힐라스테리온|HEB 9:5|속죄소, 언약궤의 덮개|mercy seat|히브리서 9:5가 말하는 그 덮개|The cover named in Hebrews 9:5|언약궤의 덮개를 가리킴|Names the cover of the ark
+note|4899|마시아흐|Ps 2:2|5547|크리스토스|JOH 1:41|기름 부음 받은 자|anointed one|요한복음 1:41이 풀이한 말|Translated in John 1:41|요한복음이 직접 밝힌 풀이|John gives this translation himself
+quote|7355|라함|Exod 33:19|3627|오이크테이로|ROM 9:15|긍휼히 여기다|to have compassion
+only|3104|요벨|Lev 25:10|4716|스타우로스|MAT 27:32|희년, 숫양 뿔|jubilee, ram's horn|십자가|cross|신약에는 희년이라는 낱말이 나오지 않습니다.|The New Testament never uses a word for it.|구약에는 로마식 십자가를 가리키는 낱말이 없습니다.|The Old Testament has no word for the Roman cross.
+sense|5545|살라흐|Num 14:20|863|아피에미|MAR 2:7|용서하다|to forgive
+sense|1353|게울라|Lev 25:24|629|아폴뤼트로시스|EPH 1:7|속량, 값을 치르고 되찾음|redemption
+only|5139|나지르|Num 6:2|5206|휘오테시아|ROM 8:15|나실인, 구별된 사람|Nazirite, one set apart|양자로 삼음|adoption as sons|신약에는 나실인이라는 낱말이 없습니다.|The New Testament never uses a word for it.|구약에는 입양을 뜻하는 명사가 나오지 않습니다.|The Old Testament has no noun for adoption.
+note|6162|에라본|Gen 38:17|728|아라본|2CO 1:22|담보, 보증금|pledge, down payment|헬라어로 건너간 말|The word passed into Greek|셈어에서 들어온 말|Borrowed from a Semitic language
+note|6453|페사흐|Exod 12:11|3957|파스카|MAT 26:2|유월절|Passover|헬라어로 건너간 말|The word passed into Greek|아람어를 거쳐 들어온 말|Borrowed by way of Aramaic
+note|543|아멘|Deut 27:15|281|아멘|1CO 14:16|아멘, 참으로|amen, truly|헬라어로 건너간 말|The word passed into Greek|히브리어를 그대로 옮긴 말|The Hebrew word in Greek letters
+note|7676|샤바트|Exod 20:8|4521|삽바톤|MAR 2:27|안식일|Sabbath|헬라어로 건너간 말|The word passed into Greek|셈어에서 들어온 말|Borrowed from a Semitic language
+quote|4496|메누하|Ps 95:11|2663|카타파우시스|HEB 3:11|안식, 쉼|rest
+quote|5254|나사|Deut 6:16|1598|에크페이라조|MAT 4:7|시험하다|to put to the test
+sense|1060|베코르|Exod 4:22|4416|프로토토코스|COL 1:15|맏아들, 먼저 난|firstborn
+quote|6438|핀나|Ps 118:22|1137|고니아|MAT 21:42|모퉁이|corner
+quote|7453|레아|Lev 19:18|4139|플레시온|MAT 22:39|이웃|neighbour
+sense|8426|토다|Ps 100:4|2169|유카리스티아|PHP 4:6|감사|thanksgiving
+sense|1892|헤벨|Eccl 1:2|3153|마타이오테스|ROM 8:20|헛됨|vanity, futility
+note|6532|파로케트|Exod 26:33|2665|카타페타스마|MAT 27:51|성소의 휘장|veil of the sanctuary|마태복음 27:51의 휘장|The veil of Matthew 27:51|성전의 휘장을 가리킴|Names the veil of the temple
+quote|7716|세|Isa 53:7|4263|프로바톤|ACT 8:32|양|sheep
+quote|530|에무나|Hab 2:4|4102|피스티스|ROM 1:17|믿음, 신실함|faith, faithfulness
+quote|8328|쇼레쉬|Isa 11:10|4491|리자|ROM 15:12|뿌리|root
+only|646|에포드|Exod 28:6|4893|쉰에이데시스|ROM 2:15|에봇, 제사장의 겉옷|ephod, a priestly garment|양심|conscience|신약에는 에봇을 가리키는 낱말이 나오지 않습니다.|The New Testament has no word for it.|구약에는 양심만 따로 가리키는 낱말이 없어 '마음'을 씁니다.|The Old Testament has no separate word and says "heart".
+quote|2319|하다쉬|Jer 31:31|2537|카이노스|HEB 8:8|새로운|new
+sense|8615|티크바|Jer 29:11|1680|엘피스|ROM 15:13|소망, 희망|hope

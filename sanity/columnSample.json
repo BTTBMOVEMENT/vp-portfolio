@@ -1,0 +1,47 @@
+{
+ "id": "sample",
+ "date": "2026-12-25T00:00:00Z",
+ "sample": true,
+ "onFront": false,
+ "titleSize": "large",
+ "setting": "one",
+ "dropCap": true,
+ "en": {
+  "title": "The First Column Is on Its Way",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "e0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e0s",
+      "marks": [],
+      "text": "This page is kept for the editor of the paper. The first column will be printed here."
+     }
+    ]
+   }
+  ]
+ },
+ "ko": {
+  "title": "첫 칼럼을 준비하고 있습니다",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0s",
+      "marks": [],
+      "text": "이 면은 발행인이 직접 쓰는 칼럼의 자리입니다. 첫 칼럼이 여기에 실립니다."
+     }
+    ]
+   }
+  ]
+ }
+}

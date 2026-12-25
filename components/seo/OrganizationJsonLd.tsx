@@ -5,7 +5,7 @@ export default function OrganizationJsonLd() {
     name: "BTTB MOVEMENT",
     url: "https://bttbmovement.com",
     description:
-      "BTTB MOVEMENT is a cinematic portfolio focused on virtual production, cinematography, visual storytelling, works, journals, and image archives.",
+      "BTTB MOVEMENT is a daily newspaper of the Reformed churches, with the whole Bible in Hebrew and Greek.",
     email: "bttbmovement@gmail.com",
     sameAs: [
       "https://x.com/BTTBMovement",

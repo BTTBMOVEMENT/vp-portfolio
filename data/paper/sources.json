@@ -1,0 +1,438 @@
+{
+ "criterion": {
+  "en": "Churches, schools and outlets that hold the Westminster Standards or the Three Forms of Unity, shown by membership of ICRC or NAPARC, or by an official tie to such a church.",
+  "ko": "웨스트민스터 표준문서나 하나 되는 세 고백서(벨기에 신앙고백서, 하이델베르크 요리문답, 도르트 신조)를 고백하는 교회와 신학교와 매체. ICRC나 NAPARC 회원이거나, 그런 교회와 공식으로 이어져 있는지로 확인합니다."
+ },
+ "sources": [
+  {
+   "name": "byFaith",
+   "region": "미국",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards",
+   "tie": "PCA (NAPARC)",
+   "url": "https://byfaithonline.com/feed",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "New Horizons · Ordained Servant",
+   "region": "미국",
+   "kind": "교단 매체·학술지",
+   "confession": "Westminster Standards",
+   "tie": "OPC (NAPARC, ICRC)",
+   "url": "https://www.opc.org",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "Reformed Theological Seminary",
+   "region": "미국",
+   "kind": "신학교",
+   "confession": "Westminster Standards",
+   "tie": "PCA 등에서 목회자를 보내는 신학교",
+   "url": "https://rts.edu/news",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "Reformed Faith & Practice",
+   "region": "미국",
+   "kind": "학술지",
+   "confession": "Westminster Standards",
+   "tie": "RTS",
+   "url": "https://journal.rts.edu",
+   "read": "daily",
+   "note": "전문 무료"
+  },
+  {
+   "name": "Westminster Theological Seminary",
+   "region": "미국",
+   "kind": "신학교",
+   "confession": "Westminster Standards",
+   "tie": "필라델피아",
+   "url": "https://www.wts.edu/news",
+   "read": "blocked",
+   "note": "소식란이 자동으로 읽히지 않아 검색으로 확인"
+  },
+  {
+   "name": "Westminster Theological Journal",
+   "region": "미국",
+   "kind": "학술지",
+   "confession": "Westminster Standards",
+   "tie": "WTS",
+   "url": "https://wtj.wts.edu",
+   "read": "daily",
+   "note": "공개된 글만"
+  },
+  {
+   "name": "Westminster Seminary California",
+   "region": "미국",
+   "kind": "신학교",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "",
+   "url": "https://www.wscal.edu",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "Ligonier Ministries",
+   "region": "미국",
+   "kind": "선교 단체",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "고 R. C. 스프롤(PCA) 설립",
+   "url": "https://learn.ligonier.org/articles",
+   "read": "daily",
+   "note": "글에 날짜가 없음"
+  },
+  {
+   "name": "The Aquila Report",
+   "region": "미국",
+   "kind": "뉴스 모음",
+   "confession": "Westminster Standards",
+   "tie": "장로교·개혁교회 소식",
+   "url": "https://theaquilareport.com",
+   "read": "daily",
+   "note": "기고가 많아 의견으로 표시"
+  },
+  {
+   "name": "Reformed Forum",
+   "region": "미국",
+   "kind": "방송·출판",
+   "confession": "Westminster Standards",
+   "tie": "OPC 목회자들",
+   "url": "https://reformedforum.org",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "Knowing Scripture",
+   "region": "미국",
+   "kind": "서평",
+   "confession": "Westminster Standards",
+   "tie": "",
+   "url": "https://knowingscripture.com",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "The Banner",
+   "region": "미국·캐나다",
+   "kind": "교단 매체",
+   "confession": "Three Forms of Unity",
+   "tie": "CRCNA",
+   "url": "https://www.thebanner.org/news",
+   "read": "daily",
+   "note": "NAPARC 회원은 아님(아래 기준 참고)"
+  },
+  {
+   "name": "Calvin Theological Journal",
+   "region": "미국",
+   "kind": "학술지",
+   "confession": "Three Forms of Unity",
+   "tie": "칼빈신학교(CRCNA)",
+   "url": "https://digitalcommons.calvin.edu/ctj/",
+   "read": "daily",
+   "note": "최신호는 유료"
+  },
+  {
+   "name": "Bavinck Institute",
+   "region": "미국",
+   "kind": "연구소",
+   "confession": "Three Forms of Unity",
+   "tie": "칼빈신학교",
+   "url": "https://bavinckinstitute.org",
+   "read": "daily",
+   "note": "새 글이 드묾"
+  },
+  {
+   "name": "Protestant Reformed Theological Journal",
+   "region": "미국",
+   "kind": "학술지",
+   "confession": "Three Forms of Unity",
+   "tie": "PRCA 신학교",
+   "url": "https://www.prcts.org",
+   "read": "daily",
+   "note": "NAPARC 밖의 작은 교단"
+  },
+  {
+   "name": "URCNA",
+   "region": "미국·캐나다",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "NAPARC, ICRC",
+   "url": "https://www.urcna.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Canadian Reformed Churches",
+   "region": "캐나다",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "NAPARC, ICRC",
+   "url": "https://canrc.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "RPCNA",
+   "region": "미국",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "NAPARC, ICRC · 시편 찬송",
+   "url": "https://rpcna.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "ARP Church",
+   "region": "미국",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "NAPARC, ICRC",
+   "url": "https://arpchurch.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Heritage Reformed Congregations",
+   "region": "미국·캐나다",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "NAPARC, ICRC",
+   "url": "https://heritagereformed.com",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Free Reformed Churches of N.A.",
+   "region": "미국·캐나다",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "NAPARC, ICRC",
+   "url": "https://frcna.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "RCUS",
+   "region": "미국",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "NAPARC, ICRC",
+   "url": "https://rcus.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Presbyterian Reformed Church",
+   "region": "미국·캐나다",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "NAPARC",
+   "url": "https://presbyterianreformed.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Reformed Church of Quebec",
+   "region": "캐나다",
+   "kind": "교단",
+   "confession": "Westminster Standards, 하이델베르크 요리문답",
+   "tie": "NAPARC",
+   "url": "https://erq.qc.ca",
+   "read": "weekly",
+   "note": "프랑스어"
+  },
+  {
+   "name": "미주한인예수교장로회 KAPC",
+   "region": "미국",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "NAPARC",
+   "url": "https://kapc.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "재미고신 KPCA",
+   "region": "미국",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "NAPARC",
+   "url": "http://kosinusa.org",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "기독교보 · 고신뉴스",
+   "region": "한국",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards",
+   "tie": "예장고신 (ICRC)",
+   "url": "https://www.kosinnews.com",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "개혁정론",
+   "region": "한국",
+   "kind": "신학 매체",
+   "confession": "Westminster Standards",
+   "tie": "고신 계열",
+   "url": "https://www.reformedjr.com · https://repress.kr",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "기독신문",
+   "region": "한국",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards",
+   "tie": "예장합동(총신)",
+   "url": "https://www.kidok.com",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "신학정론",
+   "region": "한국",
+   "kind": "학술지",
+   "confession": "Westminster Standards",
+   "tie": "합동신학대학원대학교",
+   "url": "https://repress.kr",
+   "read": "daily",
+   "note": "본지는 유료, 목차 소개로 확인"
+  },
+  {
+   "name": "한국개혁신학회 · 한국카이퍼학회",
+   "region": "한국",
+   "kind": "학회",
+   "confession": "",
+   "tie": "학회(신앙고백 단체는 아님)",
+   "url": "https://www.christiantoday.co.kr",
+   "read": "daily",
+   "note": "일반 교계 신문의 보도로 확인"
+  },
+  {
+   "name": "개혁주의학술원",
+   "region": "한국",
+   "kind": "연구소",
+   "confession": "Westminster Standards",
+   "tie": "고신대학교",
+   "url": "https://kirs.kr",
+   "read": "blocked",
+   "note": "로봇 접근을 막음"
+  },
+  {
+   "name": "Christelijke Gereformeerde Kerken",
+   "region": "네덜란드",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "ICRC",
+   "url": "https://cgk.nl/nieuws",
+   "read": "daily",
+   "note": "네덜란드어"
+  },
+  {
+   "name": "Theologische Universiteit Utrecht",
+   "region": "네덜란드",
+   "kind": "신학교",
+   "confession": "Three Forms of Unity",
+   "tie": "네덜란드개혁교회(NGK)",
+   "url": "https://tuu.nl/nieuws",
+   "read": "daily",
+   "note": "NGK의 전신은 여성 안수 문제로 2022년 ICRC를 떠남"
+  },
+  {
+   "name": "Theologische Universiteit Apeldoorn",
+   "region": "네덜란드",
+   "kind": "신학교",
+   "confession": "Three Forms of Unity",
+   "tie": "CGK",
+   "url": "https://www.tua.nl",
+   "read": "blocked",
+   "note": "접근 거부"
+  },
+  {
+   "name": "Nederlands Dagblad · Reformatorisch Dagblad",
+   "region": "네덜란드",
+   "kind": "일간지",
+   "confession": "Three Forms of Unity",
+   "tie": "",
+   "url": "https://www.nd.nl · https://www.rd.nl",
+   "read": "blocked",
+   "note": "로봇 접근을 막음"
+  },
+  {
+   "name": "Free Church of Scotland",
+   "region": "스코틀랜드",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "ICRC",
+   "url": "https://freechurch.org/news",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "Edinburgh Theological Seminary",
+   "region": "스코틀랜드",
+   "kind": "신학교",
+   "confession": "Westminster Standards",
+   "tie": "스코틀랜드 자유교회",
+   "url": "https://ets.ac.uk/news",
+   "read": "daily",
+   "note": ""
+  },
+  {
+   "name": "Free Presbyterian Church of Scotland",
+   "region": "스코틀랜드",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "",
+   "url": "https://www.fpchurch.org.uk",
+   "read": "daily",
+   "note": "ICRC 밖의 보수 교단"
+  },
+  {
+   "name": "Free Church of Scotland (Continuing)",
+   "region": "스코틀랜드",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "ICRC",
+   "url": "",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "Evangelical Presbyterian Church in England & Wales",
+   "region": "영국",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "ICRC",
+   "url": "",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "ICRC",
+   "region": "세계",
+   "kind": "교회 연합",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "",
+   "url": "",
+   "read": "weekly",
+   "note": ""
+  },
+  {
+   "name": "NAPARC",
+   "region": "북미",
+   "kind": "교회 연합",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "",
+   "url": "https://naparc.org",
+   "read": "daily",
+   "note": ""
+  }
+ ]
+}

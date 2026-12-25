@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the newspaper's daily Hebrew and Greek lessons.
 
-Sources: words.txt, grammar_hebrew.txt, grammar_greek.txt (beside this file)
+Sources: words.txt, notes_basic.txt, notes_intermediate.txt, notes_advanced.txt, grammar_hebrew.txt, grammar_greek.txt (beside this file)
 Output:  data/paper/study/days.json   (never edit by hand)
 
 The Hebrew and the Greek word of a level carry the same sense. Dictionary forms come from the
@@ -69,10 +69,25 @@ def place(code, c, v, shown=None):
     return {"en": f"{en} {shown}", "ko": f"{b['ko']} {shown}", "href": f"/bible/{b['slug']}/{c}"}
 
 
+def notes(text):
+    """What each word can teach: how it is made, where it comes from, how its people used it."""
+    verses = {**text["hebrew"][1], **text["greek"][1]}
+    out = {}
+    for level in LEVELS:
+        for key, checks, ko, en in read_rows(f"notes_{level}.txt"):
+            for check in filter(None, checks.split(";")):
+                ref, n = check.rsplit(" ", 1)
+                if n not in verses.get(ref, ()):
+                    sys.exit(f"note on {key}: {n} is not in {ref}")
+            out[key] = {"en": en, "ko": ko}
+    return out
+
+
 def words():
     """84 pairs: 28 basic, 28 intermediate, 28 advanced."""
     rows = read_rows("words.txt")
     text = {"hebrew": survey("wlc"), "greek": survey("rp2018")}
+    note = notes(text)
     lexicon = {n: json.loads((ROOT / f"data/bible/strongs-{n}.json").read_text(encoding="utf-8")) for n in text}
     for at in (1, 4):
         if len(rows) != 84 or len({r[at] for r in rows}) != 84:
@@ -88,9 +103,13 @@ def words():
                 sys.exit(f"{lexicon[name][n]['lemma']} ({n}) is not in {ref}")
             word, translit = FORMS.get((name, n)) or (lexicon[name][n]["lemma"], lexicon[name][n]["translit"])
             code, cv = ref.split(" ")
+            key = name[0].upper() + n
+            if key not in note:
+                sys.exit(f"{word} ({key}) has no note")
             pair[name] = {
                 "level": LEVELS[i // 28], "word": word, "translit": translit, "read": read,
                 "times": count[n], "verse": place(code, *cv.split(":"), shown),
+                "note": note[key],
             }
         h, g, rest = pair["hebrew"], pair["greek"], row[6:]
         if kind == "only":

@@ -5,7 +5,7 @@ import { createContext, useContext, useState, type CSSProperties, type ReactNode
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
-import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Setting, Story, StudyWord } from "./types";
+import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Setting, Story, StudyWord, Term } from "./types";
 import { fill, longDate, shortDate, type Words } from "./words";
 
 type Desk = Paper & {
@@ -243,6 +243,24 @@ export function StudyDesk({ children }: { children: ReactNode }) {
   );
 }
 
+function Guide({ text, terms }: { text: string; terms: Term[] }) {
+  const { lang, words } = useDesk();
+  return (
+    <section className="bp-guide">
+      <h3>{words.guide}</h3>
+      <p>{text}</p>
+      {terms.length > 0 && (
+        <dl>
+          <dt className="bp-terms-head">{words.terms}</dt>
+          {terms.map((term) => (
+            <div key={term.word.en}><dt>{term.word[lang]}</dt> <dd>{term.text[lang]}</dd></div>
+          ))}
+        </dl>
+      )}
+    </section>
+  );
+}
+
 function Catechism() {
   const { weeks, lang, words } = useDesk();
   const { week, step } = useContext(WeekContext);
@@ -253,15 +271,14 @@ function Catechism() {
       <RunningHead n={12} />
       <section className="bp-catechism">
         <p className="bp-kicker">{fill(words.question, { n: week + 1 })}</p>
-        <h2 style={setTo(item.question[lang], lang, 80, lang === "ko" ? 11 : 14)}>{item.question[lang]}</h2>
-        <p className="bp-answer" style={setTo(item.answer[lang], lang, 74, 7.4)}><b>{words.answer}</b> {item.answer[lang]}</p>
+        <h2 style={setTo(item.question[lang], lang, 34, lang === "ko" ? 6.6 : 8)}>{item.question[lang]}</h2>
+        <p className="bp-answer" style={setTo(item.answer[lang], lang, 38, 5)}><b>{words.answer}</b> {item.answer[lang]}</p>
         {lang === "ko" && <p className="bp-original" lang="en"><b lang="ko">{words.original}</b> {item.question.en} {item.answer.en}</p>}
       </section>
+      <Guide text={item.guide[lang]} terms={item.terms} />
       <section className="bp-proofs">
-        <h3>{words.proofs}</h3>
-        <p>{item.proofs[lang]}</p>
-        <h3>{words.note}</h3>
-        <p>{item.note[lang]}</p>
+        <div><h3>{words.note}</h3><p>{item.note[lang]}</p></div>
+        <div><h3>{words.proofs}</h3><p>{item.proofs[lang]}</p></div>
       </section>
       <Steps onStep={step} first={week === 0} last={week === weeks.length - 1} prev={words.prevWeek} next={words.nextWeek}>
         {fill(words.weekOf, { d: shortDate(start, lang) })}
@@ -273,15 +290,16 @@ function Catechism() {
 function Confession() {
   const { weeks, lang, words } = useDesk();
   const { week } = useContext(WeekContext);
-  const { chapter, section, title, text } = weeks[week].confession;
+  const { chapter, section, title, text, guide, terms } = weeks[week].confession;
   return (
     <>
       <RunningHead n={13} />
       <section className="bp-confession">
         <p className="bp-kicker">{fill(words.chapter, { c: chapter, s: section })}</p>
         <h2>{title[lang]}</h2>
-        <p className="bp-creed" style={setTo(text[lang], lang, 124, lang === "ko" ? 5 : 6.4)}>{text[lang]}</p>
+        <p className="bp-creed" style={setTo(text[lang], lang, lang === "ko" ? 66 : 92, lang === "ko" ? 3.4 : 4.8)}>{text[lang]}</p>
       </section>
+      <Guide text={guide[lang]} terms={terms} />
       {lang === "ko" && (
         <section className="bp-creed-original">
           <h3>{words.original}</h3>
@@ -297,16 +315,21 @@ function Word({ item, script }: { item: StudyWord; script: "hbo" | "grc" }) {
   const { lang, words } = useDesk();
   return (
     <li>
-      <span className="bp-level">{words[item.level]}</span>
-      <b lang={script} dir={script === "hbo" ? "rtl" : "ltr"} data-long={item.word.length > 10 && script === "grc" ? "" : undefined}>{item.word}</b>
-      <span className="bp-word-read">{lang === "ko" ? item.read : item.translit}</span>
-      <strong>{item[lang]}</strong>
-      <small>
-        {fill(words.times, { n: item.times.toLocaleString("en-US") })} · <Link href={item.verse.href} prefetch={false}>{item.verse[lang]}</Link>
-      </small>
-      <small className="bp-bond">
-        {item.bond[lang]}{item.mate && <> · <span lang={script === "hbo" ? "grc" : "hbo"}>{item.mate}</span></>}
-      </small>
+      <div className="bp-word">
+        <span className="bp-level">{words[item.level]}</span>
+        <b lang={script} dir={script === "hbo" ? "rtl" : "ltr"} data-long={item.word.length > 10 && script === "grc" ? "" : undefined}>{item.word}</b>
+        <span className="bp-word-read">{lang === "ko" ? item.read : item.translit}</span>
+        <strong>{item[lang]}</strong>
+      </div>
+      <div className="bp-word-note">
+        <p>{item.note[lang]}</p>
+        <small>
+          {fill(words.times, { n: item.times.toLocaleString("en-US") })} · <Link href={item.verse.href} prefetch={false}>{item.verse[lang]}</Link>
+        </small>
+        <small className="bp-bond">
+          {item.bond[lang]}{item.mate && <> · <span lang={script === "hbo" ? "grc" : "hbo"}>{item.mate}</span></>}
+        </small>
+      </div>
     </li>
   );
 }
@@ -498,10 +521,10 @@ function Back() {
       <section className="bp-door">
         <h2><Link href="/bible">{words.bible}</Link></h2>
         <p>{words.bibleAbout}</p>
-        <p>
-          <Link href="/bible/genesis/1" className="bp-film">{words.hebrewBible}</Link>
-          <Link href="/bible/matthew/1" className="bp-film">{words.greekBible}</Link>
-        </p>
+        <div>
+          <div><h3><Link href="/bible/genesis/1">{words.hebrewBible}</Link></h3><p>{words.hebrewAbout}</p></div>
+          <div><h3><Link href="/bible/matthew/1">{words.greekBible}</Link></h3><p>{words.greekAbout}</p></div>
+        </div>
       </section>
       {films.length > 0 && (
         <section className="bp-pictures">

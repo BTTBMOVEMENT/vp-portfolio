@@ -18,6 +18,23 @@ const both = (name: string, title: string, rows = 0, extra: Extra = {}) =>
     ],
   })
 
+/** Words of a text explained one by one. */
+const terms = (title: string) =>
+  defineField({
+    name: 'terms',
+    title,
+    description: '두세 개가 지면에 알맞습니다.',
+    type: 'array',
+    of: [
+      defineArrayMember({
+        type: 'object',
+        name: 'term',
+        fields: [both('word', '낱말'), both('text', '풀이', 3)],
+        preview: {select: {title: 'word.ko', subtitle: 'text.ko'}},
+      }),
+    ],
+  })
+
 const hidden = (what: string) =>
   defineField({name: 'hidden', title: `신문에서 빼기`, description: `켜면 이 ${what}이 신문에 나오지 않습니다.`, type: 'boolean', initialValue: false})
 
@@ -165,6 +182,8 @@ export const studyWeek = defineType({
     both('question', '소요리문답 물음', 2),
     both('answer', '소요리문답 답', 4),
     both('proofs', '성경 근거'),
+    both('guide', '소요리문답 해설', 8),
+    terms('소요리문답 낱말 풀이'),
     both('note', '함께 생각하기', 4),
     defineField({
       name: 'confession',
@@ -176,6 +195,8 @@ export const studyWeek = defineType({
         defineField({name: 'section', title: '절', type: 'number'}),
         both('title', '장 제목'),
         both('text', '본문', 8),
+        both('guide', '신앙고백서 해설', 8),
+        terms('신앙고백서 낱말 풀이'),
       ],
     }),
   ],
@@ -221,6 +242,7 @@ const lesson = (name: string, title: string) =>
               defineField({name: 'ko', title: '뜻 (한국어)', type: 'string'}),
               defineField({name: 'times', title: '성경에 나오는 횟수', type: 'number'}),
               reference('verse', '이 단어가 나오는 구절'),
+              both('note', '주석: 단어의 짜임, 어원, 문화', 5),
               both('bond', '다른 언어의 단어와 어떻게 이어지는지'),
               defineField({name: 'mate', title: '짝이 되는 단어 (다른 언어)', type: 'string', description: '한쪽 언어에만 있는 단어면 비워 둡니다.'}),
             ],

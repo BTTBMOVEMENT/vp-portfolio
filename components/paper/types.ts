@@ -50,9 +50,13 @@ export type Ad = {
 };
 
 /** One week of the Westminster Standards. */
+/** A word of the text, with where it comes from. */
+export type Term = { word: Text; text: Text };
 export type StudyWeek = {
   question: Text; answer: Text; proofs: Text; note: Text;
-  confession: { chapter: number; section: number; title: Text; text: Text };
+  /** Our commentary on the question, and on the section of the Confession. */
+  guide: Text; terms: Term[];
+  confession: { chapter: number; section: number; title: Text; text: Text; guide: Text; terms: Term[] };
 };
 
 type Place = Text & { href: string };
@@ -61,6 +65,8 @@ export type StudyWord = {
   word: string; translit: string; read: string; en: string; ko: string; times: number;
   /** A verse where it stands, and how it is tied to the word of the same level in the other language. */
   verse: Place; bond: Text; mate?: string;
+  /** How the word is made, where it comes from and how its people used it. */
+  note: Text;
 };
 export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place } };
 export type StudyDay = { hebrew: Lesson; greek: Lesson };

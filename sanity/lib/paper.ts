@@ -33,6 +33,12 @@ function over<T>(base: T, own: unknown): T {
 const filmId = (id = "") => id.match(/(?:youtu\.be\/|v=|\/(?:embed|shorts|live)\/)([\w-]{11})/)?.[1] ?? id;
 
 const BLANK = { en: "", ko: "" };
+/** A week or a day added in the Studio starts from these, so that one half written still opens. */
+const BLANK_WEEK: StudyWeek = {
+  question: BLANK, answer: BLANK, proofs: BLANK, note: BLANK, guide: BLANK, terms: [],
+  confession: { chapter: 1, section: 1, title: BLANK, text: BLANK, guide: BLANK, terms: [] },
+};
+const BLANK_LESSON = { words: [], grammar: { title: BLANK, body: BLANK, text: "", meaning: BLANK, ref: { ...BLANK, href: "/bible" } } };
 
 export async function getPaper(): Promise<Paper & { text: PaperText }> {
   const { edition, voices, groups, ads, weeks, days } = PAPER_DEFAULTS;
@@ -54,9 +60,9 @@ export async function getPaper(): Promise<Paper & { text: PaperText }> {
   const byId = new Map(docs.map((d) => [d._id.replace(/^drafts\./, ""), d]));
 
   /** Pieces with a number: the Studio may change any of them, and add the ones that follow. */
-  const numbered = <T,>(type: string, base: T[]): T[] => {
+  const numbered = <T,>(type: string, base: T[], blank: T): T[] => {
     const list = base.map((item, i) => over(item, byId.get(`${type}-${i + 1}`)));
-    for (let n = base.length + 1; byId.has(`${type}-${n}`); n++) list.push(over({} as T, byId.get(`${type}-${n}`)));
+    for (let n = base.length + 1; byId.has(`${type}-${n}`); n++) list.push(over(blank, byId.get(`${type}-${n}`)));
     return list;
   };
   /** Pieces with a name, and after them the ones made in the Studio. */
@@ -75,13 +81,13 @@ export async function getPaper(): Promise<Paper & { text: PaperText }> {
 
   return {
     edition: { ...edition, stories } as Edition,
-    voices: numbered<Voice>("paperVoice", voices),
+    voices: numbered<Voice>("paperVoice", voices, { who: BLANK, title: BLANK, quote: BLANK, text: BLANK, ref: BLANK, url: "" }),
     groups: named<Group>("paperGroup", groups, { name: BLANK, place: BLANK, about: BLANK, give: BLANK, address: BLANK }),
     ads: named<Ad>("paperAd", ads, { size: "half", title: BLANK, text: BLANK, button: BLANK })
       .filter((ad) => !offAds.some((id) => id.endsWith(`paperAd-${ad.key}`)))
       .map((ad) => ({ ...ad, image: sizedImage(docs.find((d) => d._id.endsWith(ad.key))?.imageUrl, 1400) })),
-    weeks: numbered<StudyWeek>("studyWeek", weeks),
-    days: numbered<StudyDay>("studyDay", days),
+    weeks: numbered<StudyWeek>("studyWeek", weeks, BLANK_WEEK),
+    days: numbered<StudyDay>("studyDay", days, { hebrew: BLANK_LESSON, greek: BLANK_LESSON }),
     text: over(PAPER_TEXT_DEFAULTS, text),
   };
 }

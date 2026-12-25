@@ -545,8 +545,10 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
               );
             })}</StudyDesk>
             {!wide && (
-              <div className="bp-cut bp-back" aria-hidden="true">
-                <div className="bp-uncut"><div className="bp-page" data-bare="" /><i className="bp-creases" /></div>
+              <div className="bp-bed" aria-hidden="true">
+                <div className="bp-cut bp-back">
+                  <div className="bp-uncut"><div className="bp-page" data-bare="" /><i className="bp-creases" /></div>
+                </div>
               </div>
             )}
             {wide && view > 0 && !turning && <button type="button" className="bp-edge" data-edge="-1" aria-label={words.prev} onKeyDown={(e) => e.key === "Enter" && go(view - 1)} />}

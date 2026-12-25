@@ -1,6 +1,6 @@
 # Making one day's paper
 
-The paper prints `data/paper/latest.json`. Each day the old file is moved to `data/paper/archive/<date>.json` and a new one is written.
+The paper prints `data/paper/latest.json`. Each day a new one is written, with its own `date`, and then `python3 scripts/paper/file_edition.py` files a copy in `data/paper/archive/` and adds it to the list that opens from the date on the front page. Never delete or rewrite a filed paper of an earlier day; a correction to the newest one is made in `latest.json` and filed again. `/paper?date=YYYY-MM-DD` opens a filed paper.
 
 ## Sources
 `data/paper/sources.json` lists them with the rule for what belongs. `daily` is read every day, `weekly` once a week (Mondays), `blocked` only through search. When a source outside the list is used, check it against the rule first. Correct the list when a source stops working.

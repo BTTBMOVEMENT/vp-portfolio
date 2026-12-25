@@ -21,6 +21,7 @@ type Desk = Paper & {
   film?: string;
   play: (film: Film) => void;
   openColumn: (id: string) => void;
+  openArchive: () => void;
   open: (id: string) => void;
   goTo: (page: number) => void;
 };
@@ -162,7 +163,7 @@ function pageOf(edition: Paper["edition"], id: string) {
 }
 
 function Front() {
-  const { edition, today, lang, words } = useDesk();
+  const { archived, edition, today, lang, words, openArchive } = useDesk();
   const { lead, teasers } = edition.pages.front;
   return (
     <>
@@ -170,8 +171,10 @@ function Front() {
         <h1>BTTB Movement</h1>
         <p className="bp-tagline">{words.tagline}</p>
         <div className="bp-dateline">
-          <span>{words.trial}</span>
-          <time dateTime={today}>{longDate(today, lang)}</time>
+          <span>{archived ? <Link href="/paper" prefetch={false}>{words.toNewest}</Link> : words.trial}</span>
+          <button type="button" className="bp-date" title={words.archive} aria-haspopup="dialog" onClick={openArchive}>
+            <time dateTime={today}>{longDate(today, lang)}</time>
+          </button>
           <span>{words.gathered} {shortDate(edition.date, lang)}</span>
         </div>
       </header>

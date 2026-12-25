@@ -1,8 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { flushSync } from "react-dom";
+import ArchiveDialog from "./ArchiveDialog";
 import ColumnDialog from "./ColumnDialog";
-import { cornerFor, createFold, reachable, type Fold, type Point, type Sheet } from "./pageTurn";
+import { cornerFor, createFold, pieceOf, reachable, type Fold, type Point, type Sheet } from "./pageTurn";
 import { DeskContext, pageName, PAGES, PARTS, StudyDesk } from "./Pages";
 import Player, { placeOf } from "./Player";
 import StoryDialog from "./StoryDialog";
@@ -45,6 +47,8 @@ type Turn = {
   finish: boolean;
   /** How far the paper lies from the middle of the desk before and after, in % of its width. */
   slide: [number, number];
+  /** Where the paper lay on the screen when it was taken. */
+  left: number;
   frame: number;
   done?: boolean;
 };
@@ -67,11 +71,14 @@ type Hand = {
   offset: number;
 };
 
+/** Carried from one paper to the next. Every visit begins in English. */
+let chosenLang: Lang = "en";
+
 export default function Newspaper({ paper, text, columnDesk, columns, verses, startPage }: {
   paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; verses: VerseWording[]; startPage: number;
 }) {
   const wide = useSyncExternalStore(subscribeWide, () => window.matchMedia(WIDE).matches, () => true);
-  const [lang, setLang] = useState<Lang>("en");
+  const [lang, setLang] = useState<Lang>(chosenLang);
   /** The page the reader is on. It survives a change between one page and a spread. */
   const [page, setPage] = useState(startPage);
   const [turning, setTurning] = useState<{ from: number; to: number } | null>(null);
@@ -84,10 +91,12 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
   const [dockHeight, setDockHeight] = useState(0);
   /** Room kept for the player above the paper. It changes only while the paper lies still. */
   const [room, setRoom] = useState(0);
+  const [archive, setArchive] = useState(false);
   const [contents, setContents] = useState(false);
   const [touched, setTouched] = useState(false);
 
-  const today = useToday(paper.edition.date);
+  const now = useToday(paper.edition.date);
+  const today = paper.archived ? paper.edition.date : now;
   const words = useMemo(() => wordsIn(text, lang), [lang, text]);
   const stage = useRef<HTMLDivElement>(null);
   const book = useRef<HTMLDivElement>(null);
@@ -105,6 +114,12 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
   const high = turning ? Math.max(turning.from, turning.to) : view;
   const shownLeft = pagesOf(low, wide)[0];
   const shownRight = pagesOf(high, wide)[1];
+  // The pages next to these wait underneath, already drawn, so that a turn never has to wait for them.
+  const [here, there] = pagesOf(view, wide);
+  const waiting = [view - 1, view + 1].filter((v) => v >= 0 && v <= last).flatMap((v) => {
+    const [l, r] = pagesOf(v, wide);
+    return [here === null ? null : l, there === null ? null : r];
+  });
 
   const pageNode = (i: number | null) => (i === null ? null : book.current?.querySelector<HTMLElement>(`[data-page="${i}"]`) ?? null);
 
@@ -117,24 +132,25 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
     const returning = !wide && !forward;
     const a = Math.min(view, to);
     const b = Math.max(view, to);
-    const right = pageNode(pagesOf(a, wide)[1]);
-    const left = wide ? pageNode(pagesOf(b, wide)[0]) : null;
+    const right = pieceOf(pageNode(pagesOf(a, wide)[1]));
+    const left = pieceOf(wide ? pageNode(pagesOf(b, wide)[0]) : el.querySelector<HTMLElement>("[data-bare]"));
     const up = mirror ? left : right;
-    if (!up) return null;
+    const down = mirror ? right : left;
+    if (!up || !down) return null;
 
     const box = el.getBoundingClientRect();
-    const width = up.offsetWidth;
+    const width = up.page.offsetWidth;
     const top = Math.max(0, dockHeight - box.top); // what lies under the film player is out of reach
-    const height = Math.max(200, Math.min(up.offsetHeight, window.innerHeight - box.top) - top);
+    const height = Math.max(200, Math.min(up.page.offsetHeight, window.innerHeight - box.top) - top);
     const spine = wide ? width : 0;
     const y = handY === undefined ? height : handY - box.top - top;
     const sheet: Sheet = { width, height, corner: { x: width, y: y > height * 0.4 ? height : 0 }, radius: Math.min(36, width * 0.055) };
     const side = mirror ? -1 : 1;
     const held = { x: handX === undefined ? width : Math.min(width, Math.max(width * 0.45, (handX - box.left - spine) * side)), y };
-    const fold = createFold({ book: el, up, down: mirror ? right : left, spine, top, sheet, mirror, slices: wide ? 4 : 3, held });
+    const fold = createFold({ book: el, up, down, spine, top, sheet, mirror, held });
     const pos = returning ? { x: -width, y: sheet.corner.y } : { ...sheet.corner };
     const slideOf = (v: number) => (!wide ? 0 : v === 0 ? -25 : v === last ? 25 : 0);
-    const state: Turn = { from: view, to, fold, sheet, spine, mirror, returning, pos, target: pos, finish: true, slide: [slideOf(view), slideOf(to)], frame: 0 };
+    const state: Turn = { from: view, to, fold, sheet, spine, mirror, returning, pos, target: pos, finish: true, slide: [slideOf(view), slideOf(to)], left: box.left, frame: 0 };
     fold.set(pos);
     turn.current = state;
     setTurning({ from: view, to });
@@ -147,6 +163,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
   const place = useCallback((state: Turn, p: Point) => {
     state.pos = reachable(state.sheet, p);
     state.fold.set(state.pos);
+    if (state.slide[0] === state.slide[1]) return;
     const w = state.sheet.width;
     const part = (state.returning ? w + state.pos.x : w - state.pos.x) / (2 * w);
     if (book.current) book.current.style.translate = `${state.slide[0] + (state.slide[1] - state.slide[0]) * part}% 0`;
@@ -155,8 +172,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
   /** Where the hand wants the corner of the sheet to be. */
   const aim = useCallback((state: Turn) => {
     const h = hand.current;
-    const box = book.current?.getBoundingClientRect();
-    if (!h || !box) return;
+    if (!h || !book.current) return;
     const side = state.mirror ? -1 : 1;
     const { width, height, corner } = state.sheet;
     const dx = h.nowX - h.x;
@@ -169,7 +185,8 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
       state.target = { x, y: corner.y + (dy * 0.5 - (corner.y ? 1 : -1) * height * 0.24) * lift };
     } else {
       // measured against the paper itself, which may be sliding on the desk
-      const x = (h.nowX + h.offset - box.left - state.spine) * side;
+      const paperLeft = state.slide[0] === state.slide[1] ? state.left : book.current.getBoundingClientRect().left;
+      const x = (h.nowX + h.offset - paperLeft - state.spine) * side;
       state.target = cornerFor(state.sheet, h.from, { x, y: h.from.y + dy });
     }
     state.target = reachable(state.sheet, state.target);
@@ -217,15 +234,15 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
         state.frame = requestAnimationFrame(step);
         return;
       }
-      // The real page is shown first; the sheet is taken away once it has been painted.
+      // The new page and the end of the fold have to land in the same frame.
       state.done = true;
-      setTurning(null);
-      if (finish) setPage(wide ? Math.max(0, state.to * 2 - 1) : state.to);
-      requestAnimationFrame(() => requestAnimationFrame(() => {
-        state.fold.remove();
-        book.current?.style.removeProperty("translate");
-        if (turn.current === state) turn.current = null;
-      }));
+      flushSync(() => {
+        setTurning(null);
+        if (finish) setPage(wide ? Math.max(0, state.to * 2 - 1) : state.to);
+      });
+      state.fold.remove();
+      book.current?.style.removeProperty("translate");
+      turn.current = null;
       const el = book.current;
       if (finish && el && el.getBoundingClientRect().top < dockHeight - 40) {
         window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - dockHeight - 16, behavior: "smooth" });
@@ -247,13 +264,13 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (story || column) return;
+      if (story || column || archive) return;
       if (e.key === "ArrowRight") go(view + 1);
       if (e.key === "ArrowLeft") go(view - 1);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [column, go, story, view]);
+  }, [archive, column, go, story, view]);
 
   // A sheet in the air belongs to one layout: drop it when the window changes shape.
   useEffect(() => () => {
@@ -290,7 +307,11 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
     if (!el) return;
     const fit = () => {
       const heights = [shownLeft, shownRight].map((i) => pageNode(i)?.offsetHeight ?? 0);
-      el.style.minHeight = wide ? "" : `${Math.max(...heights, turning ? pageNode(low)?.offsetHeight ?? 0 : 0)}px`;
+      if (turning) heights.push(pageNode(low)?.offsetHeight ?? 0);
+      const tallest = Math.max(...heights);
+      el.style.minHeight = wide ? (turning ? `${tallest}px` : "") : `${tallest}px`;
+      // a waiting page must not look out from under a shorter one
+      el.style.setProperty("--least", `${Math.min(...heights.filter(Boolean), tallest)}px`);
     };
     fit();
     const watch = new ResizeObserver(fit);
@@ -414,7 +435,9 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
         const speed = idle ? 0 : h.speed * (state.to > state.from ? -1 : 1);
         const w = state.sheet.width;
         const done = (state.returning ? w + state.pos.x : w - state.pos.x) / (2 * w);
-        settle(speed > 0.3 || (speed > -0.3 && done > 0.36), 900);
+        // a thumb has a short reach: a small pull or a quick flick is enough
+        const [flick, far] = e.pointerType === "mouse" ? [0.3, 0.36] : [0.15, 0.18];
+        settle(speed > flick || (speed > -flick && done > far), 900);
         return;
       }
       if (h.edge) go(view + h.edge); // a plain click on the edge
@@ -426,12 +449,16 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
     },
   };
 
+  // Kept out of the pages' context: it changes at every turn, and would have all sixteen drawn again.
+  const latestGo = useRef(go);
+  useEffect(() => { latestGo.current = go; }, [go]);
   const desk = useMemo(() => ({
     ...paper, today, lang, words, columnDesk, columns, verses, play, film: film ?? undefined,
     openColumn: (id: string) => setColumn(id),
+    openArchive: () => setArchive(true),
     open: (id: string) => setStory(id),
-    goTo: (n: number) => go(viewOf(n - 1, wide)),
-  }), [columnDesk, columns, film, go, lang, paper, play, today, verses, wide, words]);
+    goTo: (n: number) => latestGo.current(viewOf(n - 1, wide)),
+  }), [columnDesk, columns, film, lang, paper, play, today, verses, wide, words]);
 
   const closed = wide ? (view === 0 ? "front" : view === last ? "back" : "open") : "open";
 
@@ -446,7 +473,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
     <DeskContext.Provider value={desk}>
       <main className="bp-desk" lang={lang} data-lang={lang} style={{ "--dock": `${room}px` } as React.CSSProperties}>
         {film && (
-          <Player list={films} id={film} docked={docked} held={Boolean(story || column)} book={book}
+          <Player list={films} id={film} docked={docked} held={Boolean(story || column || archive)} book={book}
             onPick={(next) => setFilm(next.id)} onRemove={removeFilm} onClose={closePlayer} onHeight={setDockHeight} />
         )}
         <div ref={stage} className="bp-stage" {...drag}>
@@ -454,15 +481,30 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
             <StudyDesk>{PAGES.map((Page, i) => {
               const shown = i === shownLeft || i === shownRight;
               return (
-                <section key={i} className="bp-page" data-page={i} data-side={i % 2 ? "left" : "right"} data-shown={shown ? "" : undefined}
-                  aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1)}`} inert={!shown}>
-                  <Page />
-                </section>
+                <div key={i} className="bp-cut" data-side={i % 2 ? "left" : "right"} data-lies={shown ? "open" : waiting.includes(i) ? "under" : undefined}>
+                  <div className="bp-uncut">
+                    <section className="bp-page" data-page={i} data-side={i % 2 ? "left" : "right"} data-shown={shown ? "" : undefined}
+                      aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1)}`} inert={!shown}>
+                      <Page />
+                    </section>
+                  </div>
+                </div>
               );
             })}</StudyDesk>
+            {!wide && (
+              <div className="bp-cut bp-back" aria-hidden="true">
+                <div className="bp-uncut"><div className="bp-page" data-bare="" /><i className="bp-creases" /></div>
+              </div>
+            )}
             {wide && view > 0 && !turning && <button type="button" className="bp-edge" data-edge="-1" aria-label={words.prev} onKeyDown={(e) => e.key === "Enter" && go(view - 1)} />}
             {wide && view < last && !turning && <button type="button" className="bp-edge" data-edge="1" aria-label={words.next} onKeyDown={(e) => e.key === "Enter" && go(view + 1)} />}
           </div>
+          {!wide && [-1, 1].map((by) => (
+            <button key={by} type="button" className="bp-turn" data-by={by} disabled={by < 0 ? view === 0 : view === last}
+              aria-label={by < 0 ? words.prev : words.next} onClick={() => go(view + by)}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d={by < 0 ? "M15 4 7 12l8 8" : "m9 4 8 8-8 8"} /></svg>
+            </button>
+          ))}
         </div>
 
         <nav className="bp-bar" aria-label={words.contents}>
@@ -478,7 +520,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
             <b>{reading + 1} / {COUNT}</b> <span>{contents ? words.close : words.contents}</span>
           </button>
           <button type="button" onClick={() => go(view + 1)} disabled={view === last} aria-label={words.next}>→</button>
-          <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={() => setLang(lang === "ko" ? "en" : "ko")}>
+          <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={() => setLang(chosenLang = lang === "ko" ? "en" : "ko")}>
             {lang === "ko" ? "English" : "한국어"}
           </button>
         </nav>
@@ -495,6 +537,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
           </ol>
         )}
         {!touched && <p className="bp-hint">{wide ? words.hint : words.swipe}</p>}
+        {archive && <ArchiveDialog onClose={() => setArchive(false)} />}
         {column && <ColumnDialog key={column} id={column} onClose={() => setColumn(null)} />}
         {story && <StoryDialog key={story} id={story} onClose={() => setStory(null)} />}
       </main>

@@ -1,4 +1,5 @@
 import type { Ad, Edition, Group, Paper, StudyDay, StudyWeek, Voice } from "../../components/paper/types";
+import filed from "../../data/paper/archive/index.json";
 import { PAPER_DEFAULTS, storyId } from "../paperDefaults";
 import { PAPER_TEXT_DEFAULTS, type PaperText } from "../paperText";
 import { sanityFetch } from "./client";
@@ -13,6 +14,7 @@ const PAPER_QUERY = `{
     (_type == "paperAd" && (!defined(from) || from <= $today) && (!defined(until) || until >= $today))
   ] | order(_createdAt asc){..., "imageUrl": image.asset->url},
   "offAds": *[_type == "paperAd" && ((defined(from) && from > $today) || (defined(until) && until < $today))]._id,
+  "leads": *[_type == "paperStory" && _id in $leads]{_id, title},
   "text": *[_type == "paperText"][0]
 }`;
 
@@ -40,19 +42,34 @@ const BLANK_WEEK: StudyWeek = {
 };
 const BLANK_LESSON = { words: [], grammar: { title: BLANK, body: BLANK, text: "", meaning: BLANK, ref: { ...BLANK, href: "/bible" } } };
 
-export async function getPaper(): Promise<Paper & { text: PaperText }> {
-  const { edition, voices, groups, ads, weeks, days } = PAPER_DEFAULTS;
+/** The paper of an earlier day, or null when there is none of that date. */
+async function fromArchive(date?: string): Promise<Edition | null> {
+  if (!date || !filed.some((f) => f.date === date)) return null;
+  return (await import(`../../data/paper/archive/${date}.json`)).default as Edition;
+}
+
+/** The newest paper, or the one of `date`. */
+export async function getPaper(date?: string): Promise<Paper & { text: PaperText }> {
+  const earlier = await fromArchive(date);
+  const edition = earlier ?? PAPER_DEFAULTS.edition;
+  const { voices, groups, ads, weeks, days } = PAPER_DEFAULTS;
   let docs: Doc[] = [];
   let offAds: string[] = [];
   let text: unknown = null;
+  let leads: { _id: string; title?: unknown }[] = [];
   try {
-    const reply = await sanityFetch<{ docs: Doc[]; offAds: string[]; text: unknown }>({
+    const reply = await sanityFetch<{ docs: Doc[]; offAds: string[]; leads: typeof leads; text: unknown }>({
       query: PAPER_QUERY,
-      params: { edition: edition.date, today: new Date().toISOString().slice(0, 10) },
+      params: {
+        edition: edition.date,
+        today: earlier ? earlier.date : new Date().toISOString().slice(0, 10),
+        leads: filed.map((f) => storyId(f.date, f.lead)),
+      },
       revalidate: 60,
     });
     docs = reply.docs ?? [];
     offAds = reply.offAds ?? [];
+    leads = reply.leads ?? [];
     text = reply.text;
   } catch (error) {
     console.error("[paper] could not read the Studio's text", error);
@@ -80,6 +97,8 @@ export async function getPaper(): Promise<Paper & { text: PaperText }> {
   }));
 
   return {
+    archived: Boolean(earlier),
+    archive: filed.map((f) => ({ ...f, title: over(f.title, leads.find((l) => l._id === storyId(f.date, f.lead))?.title) })),
     edition: { ...edition, stories } as Edition,
     voices: numbered<Voice>("paperVoice", voices, { who: BLANK, title: BLANK, quote: BLANK, text: BLANK, ref: BLANK, url: "" }),
     groups: named<Group>("paperGroup", groups, { name: BLANK, place: BLANK, about: BLANK, give: BLANK, address: BLANK }),

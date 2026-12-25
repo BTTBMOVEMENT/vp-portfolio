@@ -88,82 +88,68 @@ export type Fold = {
   remove: () => void;
 };
 
-type Strip = { outer: HTMLElement; inner: HTMLElement; shade: HTMLElement; back: boolean };
+/**
+ * A page in the two wrappers that fold it. While it turns, `cut` is a window laid along the line
+ * where the paper rolls, and `uncut` turns the page back upright inside it. The browser moves both
+ * without drawing the page again, so the print, the grain and the creases stay on the paper.
+ */
+type Piece = { cut: HTMLElement; uncut: HTMLElement; page: HTMLElement };
 
-function copyPage(page: HTMLElement | null, width: number, top: number) {
-  const copy = page ? (page.cloneNode(true) as HTMLElement) : document.createElement("div");
-  if (!page) copy.className = "bp-page bp-bare";
-  copy.removeAttribute("data-shown");
-  copy.classList.add("bp-copy");
-  copy.querySelectorAll("iframe").forEach((n) => n.remove());
-  copy.style.cssText = `width:${width}px;height:${page ? `${page.offsetHeight}px` : "100%"};top:${page ? -top : 0}px`;
-  return copy;
+export function pieceOf(page: HTMLElement | null): Piece | null {
+  const uncut = page?.parentElement;
+  const cut = uncut?.parentElement;
+  return page && uncut && cut ? { cut, uncut, page } : null;
 }
+
+const element = (className: string, css = "") => {
+  const el = document.createElement("i");
+  el.className = className;
+  el.setAttribute("aria-hidden", "true");
+  el.style.cssText = css;
+  return el;
+};
 
 export function createFold(opts: {
   book: HTMLElement;
-  /** The page facing the reader, and the one printed on its back. Without a back page the paper is bare. */
-  up: HTMLElement;
-  down: HTMLElement | null;
+  /** The page facing the reader, and the one printed on its back (bare paper when one page is shown at a time). */
+  up: Piece;
+  down: Piece;
   spine: number;
   /** The part of the page that is on screen. */
   top: number;
   sheet: Sheet;
   mirror: boolean;
-  slices: number;
   /** Where on the sheet the hand is, for the creases it leaves. */
   held: Point;
 }): Fold {
-  const { book, up, down, spine, top, sheet, mirror, slices, held } = opts;
+  const { book, up, down, spine, top, sheet, mirror, held } = opts;
   const { width: w, height: h, corner, radius } = sheet;
   const side = mirror ? -1 : 1;
   /** Longer than any line across the sheet. */
   const FAR = Math.ceil(Math.hypot(w, h)) + 60;
 
-  const leaf = document.createElement("div");
-  leaf.className = "bp-leaf";
-  leaf.setAttribute("aria-hidden", "true");
-  leaf.inert = true;
-  leaf.style.cssText = `left:${spine}px;top:${top}px`;
-
-  const ground = document.createElement("div");
-  ground.className = "bp-ground";
-  ground.style.cssText = `left:${mirror ? -w : 0}px;width:${w}px;height:${h}px`;
-  const cast = document.createElement("i");
+  // the shadow on the page underneath
+  const ground = element("bp-ground", `left:${spine + (mirror ? -w : 0)}px;top:${top}px;width:${w}px;height:${h}px`);
+  const cast = element("bp-cast", `height:${FAR * 2}px`);
   ground.append(cast);
-  leaf.append(ground);
+  book.append(ground);
 
-  const strips: Strip[] = [];
-  const add = (back: boolean) => {
-    const outer = document.createElement("div");
-    outer.className = "bp-strip";
-    outer.style.height = `${FAR * 2}px`;
-    const inner = document.createElement("div");
-    inner.className = "bp-inner";
-    inner.style.cssText = `width:${w}px;height:${h}px`;
-    const page = document.createElement("div");
-    page.className = "bp-window";
-    page.append(copyPage(back ? down : up, w, top));
-    inner.append(page);
-    // the shading lies on the paper only, so it is cut off with it
-    const shade = document.createElement("i");
-    shade.style.height = `${FAR * 2}px`;
-    page.append(shade);
-    outer.append(inner);
-    leaf.append(outer);
-    strips.push({ outer, inner, shade, back });
-    return page;
-  };
-  add(false);
-  for (let i = 0; i < slices * 2; i++) add(i >= slices);
-  const flap = add(true);
-  const creases = document.createElement("b");
-  creases.className = "bp-creases";
+  for (const [piece, z] of [[up, 4], [down, 5]] as const) {
+    piece.cut.dataset.turned = "";
+    piece.cut.style.cssText = `left:${spine}px;top:${top}px;width:${FAR}px;height:${FAR * 2}px;z-index:${z}`;
+    piece.uncut.style.cssText = `width:${w}px;height:${h}px`;
+    if (top && !("bare" in piece.page.dataset)) piece.page.style.transform = `translateY(${-top}px)`;
+  }
+  // the shading lies on the paper only, so it is cut off with it
+  const bend = element("bp-bend", `width:${radius * 2.2}px;height:${FAR * 2}px`);
+  up.uncut.append(bend);
+  const roll = element("bp-roll", `width:${radius * 7}px;height:${FAR * 2}px`);
+  down.uncut.append(roll);
+  const kept = down.uncut.querySelector<HTMLElement>(".bp-creases");
+  const creases = kept ?? element("bp-creases");
   // the back page is printed the other way round, so its left is the sheet's outer edge
-  creases.style.left = `${mirror ? held.x : w - held.x}px`;
-  creases.style.top = `${held.y}px`;
-  flap.append(creases);
-  book.append(leaf);
+  creases.style.transform = `translate(${mirror ? held.x : w - held.x}px, ${held.y}px)`;
+  if (!kept) down.uncut.append(creases);
 
   const matrix = (el: HTMLElement, a: number, b: number, c: number, d: number, e: number, f: number) => {
     el.style.transform = `matrix(${a.toFixed(5)},${b.toFixed(5)},${c.toFixed(5)},${d.toFixed(5)},${e.toFixed(2)},${f.toFixed(2)})`;
@@ -183,57 +169,49 @@ export function createFold(opts: {
       const qx = corner.x - nx * depth;
       const qy = corner.y - ny * depth;
 
-      const quarter = (Math.PI * r) / 2;
-      strips.forEach(({ outer, inner, shade, back }, i) => {
-        const lastOne = i === strips.length - 1;
-        const n0 = i === 0 ? -FAR : lastOne ? Math.PI * r : ((i - 1) * quarter) / slices;
-        const n1 = i === 0 ? 0 : lastOne ? Math.PI * r + FAR : (i * quarter) / slices;
-        const at = (n: number) => (n <= 0 ? n : n < Math.PI * r ? r * Math.sin(n / r) : Math.PI * r - n);
-        const m0 = at(n0);
-        const k = (at(n1) - m0) / (n1 - n0);
-        // half a pixel of overlap hides the joins
-        const lap = i === 0 || lastOne ? 0 : 0.6;
-        outer.style.width = `${n1 - n0 + lap}px`;
-
-        // strip → desk
-        const ox = qx + nx * m0 + ny * FAR;
-        const oy = qy + ny * m0 - nx * FAR;
-        matrix(outer, side * nx * k, ny * k, side * -ny, nx, side * ox, oy);
-
-        // printed page → strip (a page printed on the other side runs the other way)
+      /**
+       * Lays one piece. `n0` is the depth on the sheet where its window begins, `m0` where that lies
+       * on the desk, measured from the line of the roll; the back runs the other way (`k` = -1).
+       */
+      const lay = ({ cut, uncut }: Piece, back: boolean, n0: number, m0: number, shade: HTMLElement, sx: number, at: number) => {
+        const k = back ? -1 : 1;
+        matrix(cut, side * nx * k, ny * k, side * -ny, nx, side * (qx + nx * m0 + ny * FAR), qy + ny * m0 - nx * FAR);
+        // printed page → window (a page printed on the other side runs the other way)
         const flip = back !== mirror;
         const gx = flip ? -1 : 1;
         const x0 = flip ? w : 0;
         const ex = (x0 - qx) * nx - qy * ny - n0;
         const ey = (x0 - qx) * -ny - qy * nx + FAR;
-        matrix(inner, gx * nx, gx * -ny, ny, nx, ex, ey);
+        matrix(uncut, gx * nx, gx * -ny, ny, nx, ex, ey);
         // and back again, so that the shading follows the roll
-        shade.style.width = `${n1 - n0 + lap}px`;
-        matrix(shade, gx * nx, ny, gx * -ny, nx, -gx * (nx * ex - ny * ey), -(ny * ex + nx * ey));
+        const a = gx * nx;
+        const b = ny;
+        matrix(shade, a * sx, b * sx, gx * -ny, nx, a * at - gx * (nx * ex - ny * ey), b * at - (ny * ex + nx * ey));
+      };
+      // the page lies flat as far as the outline of the roll, and its back begins there
+      lay(up, false, r - FAR, r - FAR, bend, 1, FAR - radius * 2.2);
+      lay(down, true, Math.PI * r - r, r, roll, r / radius, 0);
+      bend.style.opacity = String(clamp(s / 60, 0, 1));
 
-        if (i === 0) {
-          shade.style.background = `linear-gradient(to left, rgb(28 16 5 / ${(0.2 * clamp(s / 60, 0, 1)).toFixed(3)}), transparent ${Math.round(r * 2.2)}px)`;
-        } else if (lastOne) {
-          shade.style.background = `linear-gradient(to right, rgb(28 16 5 / 0.2), rgb(255 246 222 / 0.16) ${Math.round(r * 1.1)}px, transparent ${Math.round(r * 5)}px)`;
-        } else {
-          const dark = (n: number) => {
-            const a = n / r;
-            return back ? 0.42 - 0.22 * Math.sin(a - Math.PI / 2) : 0.2 + 0.34 * (1 - Math.cos(a));
-          };
-          shade.style.background = `linear-gradient(to right, rgb(28 16 5 / ${dark(n0).toFixed(3)}), rgb(28 16 5 / ${dark(n1).toFixed(3)}))`;
-        }
-      });
-
-      // the shadow the roll throws on the page underneath
-      const outline = depth < quarter ? r * Math.sin(depth / r) : r;
-      const sx = qx + nx * outline + ny * FAR;
-      const sy = qy + ny * outline - nx * FAR;
-      matrix(cast, side * nx, ny, side * -ny, nx, side * sx + (mirror ? w : 0), sy);
+      const outline = Math.min(depth, r);
+      const px = qx + nx * outline + ny * FAR;
+      const py = qy + ny * outline - nx * FAR;
+      matrix(cast, side * nx, ny, side * -ny, nx, side * px + (mirror ? w : 0), py);
       cast.style.opacity = String(clamp(s / 90, 0, 1));
-      creases.style.opacity = String(clamp((s - 40) / 160, 0, 1) * clamp(room / radius, 0, 1));
+      // the paper is smooth again once it lies down
+      creases.style.opacity = String(clamp(room / radius, 0, 1));
     },
     remove() {
-      leaf.remove();
+      for (const { cut, uncut, page } of [up, down]) {
+        delete cut.dataset.turned;
+        cut.removeAttribute("style");
+        uncut.removeAttribute("style");
+        page.style.removeProperty("transform");
+      }
+      ground.remove();
+      bend.remove();
+      roll.remove();
+      if (!kept) creases.remove();
     },
   };
 }

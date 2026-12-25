@@ -75,7 +75,21 @@ export type StudyWord = {
 export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place } };
 export type StudyDay = { hebrew: Lesson; greek: Lesson };
 
-export type Paper = { edition: Edition; voices: Voice[]; groups: Group[]; ads: Ad[]; weeks: StudyWeek[]; days: StudyDay[] };
+/** One line in the list of earlier papers. */
+export type Filed = { date: string; lead: string; title: Text };
+
+export type Paper = {
+  /** Every paper so far, newest first. */
+  archive: Filed[];
+  /** An earlier paper, which keeps the date it was printed. */
+  archived: boolean;
+  edition: Edition;
+  voices: Voice[];
+  groups: Group[];
+  ads: Ad[];
+  weeks: StudyWeek[];
+  days: StudyDay[];
+};
 
 export type ColumnText = { title?: string; deck?: string; body?: unknown[] };
 /** A column by the owner of the paper, written in the Studio in one language or both. */

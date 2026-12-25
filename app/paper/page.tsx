@@ -20,15 +20,15 @@ const songMyung = Song_Myung({ variable: "--font-song", weight: "400" });
 const COLUMN_PAGE = 8;
 const LAST_PAGE = 16;
 
-/** `?page=6` opens the paper at that page, `?column=<id>` at that column. */
-export default async function PaperPage({ searchParams }: { searchParams: Promise<{ page?: string | string[]; column?: string | string[] }> }) {
-  const { page, column } = await searchParams;
+/** `?date=2026-12-24` opens the paper of that day, `?page=6` opens the paper at that page, `?column=<id>` at that column. */
+export default async function PaperPage({ searchParams }: { searchParams: Promise<{ page?: string | string[]; column?: string | string[]; date?: string | string[] }> }) {
+  const { page, column, date } = await searchParams;
   const id = typeof column === "string" ? column : "";
-  const [{ desk, columns }, { text, ...paper }, verses] = await Promise.all([getColumns(id), getPaper(), getDailyVerseWording()]);
+  const [{ desk, columns }, { text, ...paper }, verses] = await Promise.all([getColumns(id), getPaper(typeof date === "string" ? date : undefined), getDailyVerseWording()]);
   const asked = id ? COLUMN_PAGE : Number(page) || 1;
   return (
     <div className={`${fell.variable} ${fat.variable} ${myeongjo.variable} ${songMyung.variable}`}>
-      <Newspaper paper={paper} text={text} columnDesk={desk} columns={columns} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
+      <Newspaper key={paper.archived ? paper.edition.date : ""} paper={paper} text={text} columnDesk={desk} columns={columns} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
     </div>
   );
 }

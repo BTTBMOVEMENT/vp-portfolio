@@ -1,6 +1,6 @@
 import {TextIcon} from '@sanity/icons'
 import {defineField, defineType} from 'sanity'
-import {SITE_TEXT_GROUPS, SITE_TEXT_ROWS} from '../sanity/siteTextFields'
+import {RETIRED_TEXT, SITE_TEXT_GROUPS, SITE_TEXT_ROWS} from '../sanity/siteTextFields'
 
 /** "Site wording": the short fixed words of the site (menu, headings, labels, hints). */
 export default defineType({
@@ -18,6 +18,7 @@ export default defineType({
       type: value.length > 60 ? 'text' : 'string',
       ...(value.length > 60 ? {rows: 2} : {}),
       group,
+      hidden: RETIRED_TEXT.has(name),
       initialValue: value,
     }),
   ),

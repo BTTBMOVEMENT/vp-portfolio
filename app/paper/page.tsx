@@ -3,6 +3,7 @@ import { Abril_Fatface, IM_Fell_Double_Pica, Nanum_Myeongjo, Song_Myung } from "
 import Newspaper from "../../components/paper/Newspaper";
 import { getColumns } from "../../sanity/lib/columns";
 import { getPaper } from "../../sanity/lib/paper";
+import { getDailyVerseWording } from "../../sanity/lib/siteText";
 import "./paper.css";
 
 export const metadata: Metadata = {
@@ -23,11 +24,11 @@ const LAST_PAGE = 16;
 export default async function PaperPage({ searchParams }: { searchParams: Promise<{ page?: string | string[]; column?: string | string[] }> }) {
   const { page, column } = await searchParams;
   const id = typeof column === "string" ? column : "";
-  const [{ desk, columns }, { text, ...paper }] = await Promise.all([getColumns(id), getPaper()]);
+  const [{ desk, columns }, { text, ...paper }, verses] = await Promise.all([getColumns(id), getPaper(), getDailyVerseWording()]);
   const asked = id ? COLUMN_PAGE : Number(page) || 1;
   return (
     <div className={`${fell.variable} ${fat.variable} ${myeongjo.variable} ${songMyung.variable}`}>
-      <Newspaper paper={paper} text={text} columnDesk={desk} columns={columns} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
+      <Newspaper paper={paper} text={text} columnDesk={desk} columns={columns} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
     </div>
   );
 }

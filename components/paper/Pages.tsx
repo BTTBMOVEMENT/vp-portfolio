@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { createContext, useContext, useState, type CSSProperties, type ReactNode } from "react";
+import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
-import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Setting, Story, StudyWord, Term } from "./types";
+import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Setting, Story, StudyWord, Term, VerseWording } from "./types";
 import { fill, longDate, shortDate, type Words } from "./words";
 
 type Desk = Paper & {
@@ -14,6 +15,8 @@ type Desk = Paper & {
   words: Words;
   columnDesk: ColumnDesk;
   columns: Column[];
+  /** What the editor changed in "Word for today". */
+  verses: VerseWording[];
   /** The film in the player, if there is one. */
   film?: string;
   play: (film: Film) => void;
@@ -515,8 +518,9 @@ function Ads() {
 /* ---- The last page ---- */
 
 function Back() {
-  const { edition, today, lang, words } = useDesk();
+  const { edition, today, lang, words, verses } = useDesk();
   const verse = DAILY[todayIndex(new Date(`${today}T12:00:00`))];
+  const edit = verses.find((v) => vercelStegaSplit(v.ref).cleaned === verse.ref.en);
   const films = Object.entries(edition.stories).filter(([, s]) => s.video).slice(0, 3);
   return (
     <>
@@ -524,8 +528,8 @@ function Back() {
       <section className="bp-verse">
         <p className="bp-kicker">{words.verse}</p>
         <p className="bp-orig" lang={verse.lang} dir={verse.lang === "hbo" ? "rtl" : "ltr"}>{verse.orig}</p>
-        <p className="bp-translation">{lang === "ko" ? verse.ko : verse.kjv}</p>
-        <p className="bp-ref">{verse.ref[lang]}</p>
+        <p className="bp-translation">{lang === "ko" ? edit?.ko || verse.ko : edit?.kjv || verse.kjv}</p>
+        <p className="bp-ref">{(lang === "ko" && edit?.refKo) || verse.ref[lang]}</p>
       </section>
       <section className="bp-door">
         <h2><Link href="/bible">{words.bible}</Link></h2>

@@ -7,7 +7,7 @@ import { DeskContext, pageName, PAGES, PARTS, StudyDesk } from "./Pages";
 import Player, { placeOf } from "./Player";
 import StoryDialog from "./StoryDialog";
 import type { PaperText } from "../../sanity/paperText";
-import type { ColumnDesk, Column, Film, Lang, Paper } from "./types";
+import type { ColumnDesk, Column, Film, Lang, Paper, VerseWording } from "./types";
 import { useToday } from "./useToday";
 import { fill, wordsIn } from "./words";
 
@@ -64,8 +64,8 @@ type Hand = {
   offset: number;
 };
 
-export default function Newspaper({ paper, text, columnDesk, columns, startPage }: {
-  paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; startPage: number;
+export default function Newspaper({ paper, text, columnDesk, columns, verses, startPage }: {
+  paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; verses: VerseWording[]; startPage: number;
 }) {
   const wide = useSyncExternalStore(subscribeWide, () => window.matchMedia(WIDE).matches, () => true);
   const [lang, setLang] = useState<Lang>("en");
@@ -405,11 +405,11 @@ export default function Newspaper({ paper, text, columnDesk, columns, startPage 
   };
 
   const desk = useMemo(() => ({
-    ...paper, today, lang, words, columnDesk, columns, play, film: film ?? undefined,
+    ...paper, today, lang, words, columnDesk, columns, verses, play, film: film ?? undefined,
     openColumn: (id: string) => setColumn(id),
     open: (id: string) => setStory(id),
     goTo: (n: number) => go(viewOf(n - 1, wide)),
-  }), [columnDesk, columns, film, go, lang, paper, play, today, wide, words]);
+  }), [columnDesk, columns, film, go, lang, paper, play, today, verses, wide, words]);
 
   const closed = wide ? (view === 0 ? "front" : view === last ? "back" : "open") : "open";
 

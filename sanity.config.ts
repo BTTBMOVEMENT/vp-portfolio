@@ -59,7 +59,7 @@ const locations = {
     message: '사이트 곳곳의 짧은 문구입니다.',
     locations: [{title: 'Home', href: '/'}, {title: 'Works', href: '/works'}, {title: 'Journal', href: '/journal'}, {title: 'The Bible', href: '/bible'}, {title: 'The Bible · 읽기 화면', href: '/bible/john/1'}, {title: 'My Album', href: '/my-album'}],
   }),
-  dailyVerses: defineLocations({locations: [{title: 'The Bible · 오늘의 말씀', href: '/bible'}]}),
+  dailyVerses: defineLocations({locations: [{title: '신문 16면 · 오늘의 말씀', href: '/paper?page=16'}]}),
   templeJourney: defineLocations({locations: [{title: 'Works · 성전 여정', href: '/works'}]}),
   column: defineLocations({
     select: {id: '_id', en: 'en.title', ko: 'ko.title'},

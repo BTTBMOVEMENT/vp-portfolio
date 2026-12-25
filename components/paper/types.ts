@@ -93,3 +93,5 @@ export type Column = {
 };
 export type ColumnWording = { name: string; byline: string; about: string; earlier: string; empty: string };
 export type ColumnDesk = Record<Lang, ColumnWording> & { portrait?: string };
+
+export type { DailyVerseWording as VerseWording } from "../../sanity/lib/siteText";

@@ -240,6 +240,9 @@ export function fillText(template: string, values: Record<string, string | numbe
 /** 1 → "01" */
 export const two = (n: number) => String(n).padStart(2, '0')
 
+/** Wording of the Red Sea opening, which /bible no longer has. Published documents still hold it, so the fields stay, hidden. */
+export const RETIRED_TEXT = new Set(['seaCaption', 'seaHint', 'seaHintKo', 'todayLabel', 'todayLabelKo', 'seaRead', 'seaAllBooks', 'seaReset'])
+
 export const SITE_TEXT_ROWS: readonly Row[] = rows
 export type SiteTextKey = (typeof rows)[number][1]
 export type SiteText = Record<SiteTextKey, string>

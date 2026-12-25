@@ -32,6 +32,7 @@ export const PAPER_TEXT = [
   ["pages", "page6", "6면 이름", "Reformed Theology", "개혁주의 신학"],
   ["pages", "page7", "7면 이름", "Journals & Teachers", "학술지와 신학자"],
   ["pages", "page8", "8면 이름", "Column", "칼럼"],
+  ["pages", "page8Teachers", "8면 이름: 칼럼이 없는 날", "Calvin & Bavinck", "칼빈과 바빙크"],
   ["pages", "page9", "9면 이름", "Culture", "문화"],
   ["pages", "page10", "10면 이름", "Who They Are", "단체 소개"],
   ["pages", "page11", "11면 이름", "Advertisements", "광고"],

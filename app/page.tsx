@@ -27,13 +27,14 @@ const LAST_PAGE = 16;
 export default async function PaperPage({ searchParams }: { searchParams: Promise<{ page?: string | string[]; column?: string | string[]; date?: string | string[] }> }) {
   const { page, column, date } = await searchParams;
   const id = typeof column === "string" ? column : "";
-  const [{ desk, columns }, { text, ...paper }, verses] = await Promise.all([getColumns(id), getPaper(typeof date === "string" ? date : undefined), getDailyVerseWording()]);
+  const day = typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : undefined;
+  const [{ desk, columns }, { text, ...paper }, verses] = await Promise.all([getColumns(id, day), getPaper(day), getDailyVerseWording()]);
   const asked = id ? COLUMN_PAGE : Number(page) || 1;
   return (
     <div className={`${fell.variable} ${fat.variable} ${myeongjo.variable} ${songMyung.variable}`}>
       <OrganizationJsonLd />
       <WebSiteJsonLd />
-      <Newspaper key={paper.archived ? paper.edition.date : ""} paper={paper} text={text} columnDesk={desk} columns={columns} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
+      <Newspaper key={paper.archived ? paper.edition.date : ""} paper={paper} text={text} columnDesk={desk} columns={columns} askedColumn={id || undefined} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
     </div>
   );
 }

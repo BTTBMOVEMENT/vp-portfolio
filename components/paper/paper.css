@@ -95,6 +95,9 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-bend { background: linear-gradient(to left, rgb(28 16 5 / 0.34), transparent); }
 .bp-roll { background: linear-gradient(to right, rgb(28 16 5 / 0.5), rgb(28 16 5 / 0.3) 5%, rgb(28 16 5 / 0.14) 11%, rgb(255 246 222 / 0.2) 17%, rgb(255 246 222 / 0.12) 26%, rgb(28 16 5 / 0.07) 45%, transparent); }
 /* the bare back of the sheet, kept ready under the page */
+/* while it waits it ends where the page ends, or it would look out under the foot of the paper */
+.bp-bed { position: absolute; inset: 0; pointer-events: none; }
+.bp-bed:not(:has([data-turned])) { overflow: clip; }
 .bp-back { position: sticky; top: 0; z-index: 0; height: 0; }
 .bp-page[data-bare] { height: 100vh; visibility: visible; background-color: #ddd0b5; box-shadow: none; }
 /* creases running out from the fingers */
@@ -612,7 +615,8 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
   .bp-book { display: block; width: var(--w); translate: none !important; }
   .bp-cut { position: absolute; top: 0; left: 0; display: block; width: 100%; }
   .bp-cut.bp-back:not([data-turned]) { position: sticky; }
-  .bp-cut[data-lies="under"]:not([data-turned]) { height: var(--least); overflow: hidden; }
+  /* the pages that are not open, drawn or not, must not make the paper longer than the one that is */
+  .bp-cut[data-side]:not([data-lies="open"], [data-turned]) { height: var(--least); overflow: hidden; }
   .bp-book[data-turning] .bp-cut[data-lies="open"]:not([data-turned]) { height: var(--uncovered); overflow: hidden; box-shadow: 0 30px 60px -18px rgb(0 0 0 / 0.65); }
   .bp-page, .bp-creases { will-change: transform; }
   .bp-step { display: none !important; }

@@ -532,7 +532,7 @@ function Origin({ origin, showEn, showKo }: { origin: NonNullable<ChapterData["l
   const { text } = useContext(Orig);
   const kind = { root: text.readerOriginRoot, greek: text.readerOriginGreek, pre: text.readerOriginPre, loan: text.readerOriginLoan, unknown: text.readerOriginUnknown }[origin.kind];
   return (
-    <div className="mt-4 border-l-2 border-gold pl-3">
+    <div className="break-keep mt-4 border-l-2 border-gold pl-3">
       <p className="text-[10px] uppercase tracking-[0.24em] text-rubric">{text.readerOrigin}</p>
       <p className="mt-1">{kind}</p>
       {origin.kin && showKo && <p lang="ko" className="text-muted">{origin.kin.ko}</p>}

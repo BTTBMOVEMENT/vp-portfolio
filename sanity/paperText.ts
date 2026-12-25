@@ -52,6 +52,7 @@ export const PAPER_TEXT = [
   ["bar", "barLanguages", "아래 메뉴: 14–15면", "Hebrew & Greek", "히브리어·헬라어"],
   ["bar", "barBible", "아래 메뉴: 16면", "Bible", "성경"],
   ["bar", "contents", "휴대폰 차례 버튼", "Contents", "차례"],
+  ["bar", "slider", "휴대폰 아래의 면 고르는 슬라이드 (화면 읽기용)", "Slide to a page", "면 고르기"],
   ["bar", "prev", "앞 장 버튼 (화면 읽기용)", "Turn back", "앞면으로"],
   ["bar", "next", "뒷장 버튼 (화면 읽기용)", "Turn the page", "다음 면으로"],
   ["bar", "hint", "처음 안내 (컴퓨터)", "Take the paper anywhere and turn it", "종이 아무 데나 잡고 넘겨 보세요"],

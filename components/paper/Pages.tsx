@@ -6,7 +6,7 @@ import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText, isPaired } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
-import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Photo, Setting, Story, StudyWord, Term, VerseWording } from "./types";
+import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Photo, Setting, Story, StudyWord, Term, VerseWording, Voice } from "./types";
 import { fill, longDate, shortDate, type Words } from "./words";
 
 type Desk = Paper & {
@@ -14,7 +14,10 @@ type Desk = Paper & {
   lang: Lang;
   words: Words;
   columnDesk: ColumnDesk;
+  /** Every column that has come out, newest first. */
   columns: Column[];
+  /** The column of this paper, on a day that has one. */
+  ownColumn?: Column;
   /** What the editor changed in "Word for today". */
   verses: VerseWording[];
   /** The film in the player, if there is one. */
@@ -139,14 +142,16 @@ function Teaser({ id, page }: { id: string; page: number }) {
   );
 }
 
-export const pageName = (words: Words, n: number) => words[`page${n}` as keyof Words];
+/** Without a column its page is given to Calvin and Bavinck. */
+export const pageName = (words: Words, n: number, withColumn: boolean) =>
+  n === COLUMN_PAGE && !withColumn ? words.page8Teachers : words[`page${n}` as keyof Words];
 
 function RunningHead({ n }: { n: number }) {
-  const { today, lang, words } = useDesk();
+  const { today, lang, words, ownColumn } = useDesk();
   return (
     <header className="bp-running">
       <span>{fill(words.pageLabel, { n })} · BTTB MOVEMENT</span>
-      <strong>{pageName(words, n)}</strong>
+      <strong>{pageName(words, n, Boolean(ownColumn))}</strong>
       <span>{longDate(today, lang)}</span>
     </header>
   );
@@ -154,8 +159,7 @@ function RunningHead({ n }: { n: number }) {
 
 /** The owner's column, announced on the front page. */
 function ColumnNotice() {
-  const { columnDesk, columns, lang, words, goTo } = useDesk();
-  const column = columns[0];
+  const { columnDesk, ownColumn: column, lang, words, goTo } = useDesk();
   if (!column?.onFront) return null;
   const text = columnText(column, lang);
   return (
@@ -398,24 +402,47 @@ const Greek = () => <LessonPage n={15} script="grc" pick={(d) => d.greek} />;
 
 /* ---- Theology ---- */
 
+/** Which of the voices the week has on page 7. */
+const voiceOfWeek = (today: string, count: number) => Math.max(0, Math.floor(daysFrom(FIRST_SUNDAY, today) / 7)) % count;
+
+function VoiceBlock({ voice, kicker }: { voice: Voice; kicker?: string }) {
+  const { lang } = useDesk();
+  return (
+    <section className="bp-voice">
+      {kicker && <p className="bp-kicker">{kicker}</p>}
+      <blockquote>{voice.quote[lang]}</blockquote>
+      <p className="bp-voice-who">{voice.who[lang]}</p>
+      <div>
+        <h2>{voice.title[lang]}</h2>
+        <PhotoBlock photo={voice.photo} />
+        <p>{voice.text[lang]}</p>
+        <p className="bp-source"><a href={voice.url} target="_blank" rel="noopener noreferrer">{voice.ref[lang]}</a></p>
+      </div>
+    </section>
+  );
+}
+
+/** Page 8 on a day without a column: three more voices, others each day. */
+function Teachers() {
+  const { voices, today } = useDesk();
+  const now = voiceOfWeek(today, voices.length);
+  const others = voices.filter((_, i) => i !== now);
+  const day = Math.max(0, daysFrom(FIRST_DAY, today));
+  const three = others.length > 3 ? [0, 1, 2].map((i) => others[(day * 3 + i) % others.length]) : others;
+  return (
+    <>
+      <RunningHead n={COLUMN_PAGE} />
+      {three.map((voice) => <VoiceBlock key={voice.quote.en} voice={voice} />)}
+    </>
+  );
+}
+
 function Journals() {
-  const { voices, today, lang, words } = useDesk();
-  const week = Math.max(0, Math.floor(daysFrom(FIRST_SUNDAY, today) / 7));
-  const voice = voices[week % voices.length];
+  const { voices, today, words } = useDesk();
   return (
     <>
       <RunningHead n={7} />
-      <section className="bp-voice">
-        <p className="bp-kicker">{words.voices}</p>
-        <blockquote>{voice.quote[lang]}</blockquote>
-        <p className="bp-voice-who">{voice.who[lang]}</p>
-        <div>
-          <h2>{voice.title[lang]}</h2>
-          <PhotoBlock photo={voice.photo} />
-          <p>{voice.text[lang]}</p>
-          <p className="bp-source"><a href={voice.url} target="_blank" rel="noopener noreferrer">{voice.ref[lang]}</a></p>
-        </div>
-      </section>
+      <VoiceBlock voice={voices[voiceOfWeek(today, voices.length)]} kicker={words.voices} />
       <h2 className="bp-section">{words.fromJournals}</h2>
       <Stories page="journals" />
     </>
@@ -424,13 +451,17 @@ function Journals() {
 
 /* ---- The owner's column ---- */
 
-function ColumnPage() {
+function PageEight() {
+  const { ownColumn } = useDesk();
+  return ownColumn ? <ColumnPage column={ownColumn} /> : <Teachers />;
+}
+
+function ColumnPage({ column }: { column: Column }) {
   const { columnDesk, columns, lang, words, openColumn, play } = useDesk();
   const [run, setRun] = useState(1);
-  const column = columns[0];
   const text = columnText(column, lang);
   const wording = columnDesk[lang];
-  const earlier = columns.slice(1, 7);
+  const earlier = columns.filter((c) => c.id !== column.id && c.date <= column.date).slice(0, 6);
   return (
     <>
       <RunningHead n={COLUMN_PAGE} />
@@ -584,7 +615,7 @@ function Back() {
 
 /** Memoised: a page is drawn again only when what it shows changes, not each time a sheet is taken up. */
 export const PAGES = [
-  Front, news(2), news(3), news(4), news(5), news(6), Journals, ColumnPage,
+  Front, news(2), news(3), news(4), news(5), news(6), Journals, PageEight,
   news(9), Groups, Ads, Catechism, Confession, Hebrew, Greek, Back,
 ].map((page) => memo(page));
 

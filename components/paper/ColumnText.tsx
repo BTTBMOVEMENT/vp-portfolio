@@ -119,7 +119,7 @@ export function columnPairs(column: Column): Pair[] | null {
   return [...pairs, ...en.filter((b) => !paired.has(b._key)).map((b) => ({ en: [b] }))];
 }
 
-export const isPaired = (column: Column) => Boolean(!column.sample && column.ko?.title && column.en?.title && columnPairs(column));
+export const isPaired = (column: Column) => Boolean(column.ko?.title && column.en?.title && columnPairs(column));
 
 /** The original and its translation, paragraph beside paragraph. */
 export function ColumnSideBySide({ column, lang }: { column: Column; lang: Lang }) {

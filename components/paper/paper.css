@@ -418,6 +418,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-section { margin-top: 2.4cqw; padding-top: 1.4cqw; border-top: 3px double var(--rule); font-family: var(--head); font-weight: 400; font-size: max(20px, 3.4cqw); text-align: center; }
 .bp-page > .bp-section + .bp-row { margin-top: 1cqw !important; padding-top: 0; border-top: 0; }
 .bp-voice { margin-top: 2cqw; }
+.bp-voice + .bp-voice { padding-top: 2cqw; border-top: 3px double var(--rule); }
 .bp-voice > .bp-kicker { text-align: center; }
 .bp-voice blockquote { margin: 1cqw 0 0.6cqw; font-family: var(--head); font-size: 6.6cqw; line-height: 1.1; text-align: center; text-wrap: balance; word-break: keep-all; }
 .bp-desk[data-lang="ko"] .bp-voice blockquote { font-size: 5.6cqw; line-height: 1.25; }
@@ -689,6 +690,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
   .bp-reel > button, .bp-film-above > .bp-reel > button { aspect-ratio: 5 / 3; }
   .bp-section { margin-top: 24px; padding-top: 14px; font-size: 25px; }
   .bp-voice { margin-top: 18px; }
+  .bp-voice + .bp-voice { padding-top: 18px; }
   .bp-voice blockquote, .bp-desk[data-lang="ko"] .bp-voice blockquote { margin: 8px 0; font-size: 8.4cqw; }
   .bp-voice > div, .bp-desk[data-lang="ko"] .bp-voice > div { columns: 1; margin-top: 18px; font-size: 17px; }
   .bp-voice h2 { font-size: 24px; }

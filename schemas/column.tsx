@@ -138,7 +138,7 @@ export default defineType({
     defineField({
       name: 'publishAt',
       title: '실을 날짜',
-      description: '신문에 찍히는 날짜입니다. 앞으로 올 날짜를 넣고 Publish 하면 그때가 되어야 신문에 나옵니다. 가장 최근 날짜의 칼럼이 칼럼면에 크게 실립니다.',
+      description: '신문에 찍히는 날짜입니다. 칼럼은 이 날짜의 신문에만 실리고, 다음 날부터는 지난 칼럼이 됩니다. 앞으로 올 날짜를 넣고 Publish 하면 그날 신문에 나옵니다.',
       type: 'datetime',
       group: 'look',
       initialValue: () => new Date().toISOString(),

@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-24",
+  "number": 0,
+  "stories": {
+    "scotland": {
+      "kicker": {
+        "ko": "스코틀랜드",
+        "en": "Scotland"
+      },
+      "title": {
+        "ko": "스코틀랜드 곳곳에 캐럴이 울린다",
+        "en": "Carols Sound Across Scotland"
+      },
+      "deck": {
+        "ko": "자유교회, 고성(古城)과 시골 예배당에서 성탄을 전하다",
+        "en": "The Free Church keeps Christmas in a castle and in country churches"
+      },
+      "body": {
+        "ko": [
+          "스코틀랜드 자유교회가 성탄을 맞아 전국의 교회에서 캐럴 예배와 마을 행사를 열고 있다. 글레넬그·인버리네이트 교회는 아일린 도난 성에서 ‘성에서 부르는 캐럴’을 열고, 킬탈리티 교회는 나니아 성탄 잔치를 준비했다. 촛불 캐럴 예배도 여러 곳에서 이어진다.",
+          "교회는 이 자리들이 이웃과 가족이 함께 모여 예수가 누구이며 왜 이 땅에 오셨는지를 듣는 기회라고 설명했다. 행사를 이끄는 로스셔 지역 목사와 장로들은 월요일 한자리에 모여 점심을 나눴다. 총회장 캘럼 이언 매클라우드 목사는 모두가 격려를 받고 돌아갔다고 전했다."
+        ],
+        "en": [
+          "Free Church of Scotland congregations are holding carol services and community events across the country this Christmas. Glenelg and Inverinate Free Church is part of “Carols in the Castle” at Eilean Donan, Kiltarlity has planned a Narnia party, and many churches will sing by candlelight.",
+          "The church says the gatherings let friends, families and neighbours meet and hear who Jesus is and why he came. Ross-shire ministers and elders who lead them paused for lunch together on Monday. The Moderator, Rev Calum Iain Macleod, said they all left encouraged."
+        ]
+      },
+      "source": {
+        "name": "Free Church of Scotland",
+        "url": "https://freechurch.org/encouraging-fellowship-christmas/",
+        "date": "2026-12-22"
+      },
+      "photo": {
+        "clip": "highland",
+        "ratio": "16 / 10",
+        "caption": {
+          "ko": "눈 내리는 저녁, 등불을 들고 예배당으로 가는 사람들",
+          "en": "Lanterns on the way to church on a snowy evening"
+        }
+      },
+      "video": {
+        "id": "sgzugKKz0OU",
+        "title": {
+          "ko": "인버네스 자유북부교회 캐럴 예배 실황 (12월 23일)",
+          "en": "Carol service, Free North Church, Inverness (23 December)"
+        },
+        "channel": "Free North Church Inverness"
+      }
+    },
+    "hapdong": {
+      "kicker": {
+        "ko": "예장합동",
+        "en": "Korea · Hapdong"
+      },
+      "title": {
+        "ko": "“상상할 수 없는 큰 선물, 예수 그리스도”",
+        "en": "“A Gift Beyond Imagining”"
+      },
+      "deck": {
+        "ko": "예장합동 총회장 정영교 목사 성탄 메시지",
+        "en": "Christmas message from the Hapdong moderator, Rev. Jeong Yeong-gyo"
+      },
+      "body": {
+        "ko": [
+          "예장합동 총회장 정영교 목사가 성탄 메시지를 냈다. 정 목사는 성탄의 선물이 장식이나 음식이 아니라 하나님이 보내신 아들 예수 그리스도라고 했다.",
+          "메시지는 그리스도를 세 가지로 전한다. 베들레헴에서 나시기 전부터 계신 영원한 하나님, 만물을 짓고 지금도 붙드시는 주권자, 그리고 십자가와 부활로 죽음을 이기신 생명의 주님이다. 정 목사는 예배에 참석하는 것으로 그치지 말고 예수를 자신의 구주로 믿고 있는지 물으라고 권했다."
+        ],
+        "en": [
+          "Rev. Jeong Yeong-gyo, moderator of the Hapdong assembly of the Presbyterian Church in Korea, has issued a Christmas message. The gift of Christmas, he writes, is not decoration or food but Jesus Christ, the Son whom God sent.",
+          "He speaks of Christ in three ways: the eternal God who lived before Bethlehem, the Sovereign who made and upholds all things, and the Lord of life who overcame death by the cross and resurrection. He asks readers to look past attendance and ask whether they trust Jesus as their own Saviour."
+        ]
+      },
+      "source": {
+        "name": "컵뉴스 (Cup News)",
+        "url": "https://www.cupnews.kr/news/articleView.html?idxno=30938",
+        "date": "2026-12-21"
+      },
+      "photo": {
+        "clip": "hanok",
+        "ratio": "3 / 2",
+        "caption": {
+          "ko": "눈 오는 밤, 옛 한옥 예배당",
+          "en": "An old hanok church on a snowy night"
+        }
+      }
+    },
+    "sfc": {
+      "kicker": {
+        "ko": "고신",
+        "en": "Korea · Kosin"
+      },
+      "title": {
+        "ko": "SFC 새 간사 다섯 명, 7주 훈련 시작",
+        "en": "Five New Student Workers Begin Training"
+      },
+      "body": {
+        "ko": [
+          "학생신앙운동(SFC)의 2027년 신입 간사 훈련이 21일 서울 광진구 SFC 센터에서 시작됐다. 훈련생은 다섯 명이다. 개원 예배에서 송재홍 목사는 에스라 7장 10절을 본문으로 ‘아름다운 결심’을 설교하며, 말씀을 연구하고 가르치는 일이 간사에게 가장 중요하다고 했다. 훈련은 내년 2월 4일 고려신학대학원 수료식으로 끝난다."
+        ],
+        "en": [
+          "Student For Christ (SFC), the student movement of the Kosin churches, opened its 2027 training for new staff in Seoul on 21 December. Five trainees are taking part. Preaching on Ezra 7:10, Rev. Song Jae-hong said that studying and teaching the Word matters most in their work. The seven weeks end on 4 February at Korea Theological Seminary."
+        ]
+      },
+      "source": {
+        "name": "개혁정론",
+        "url": "https://reformedjr.com/board01_01/2144266",
+        "date": "2026-12-21"
+      }
+    },
+    "icrc": {
+      "kicker": {
+        "ko": "돌아보는 2026",
+        "en": "Looking back on 2026"
+      },
+      "title": {
+        "ko": "29년 만에 한국에 모인 세계 개혁교회",
+        "en": "World’s Reformed Churches Met in Korea"
+      },
+      "body": {
+        "ko": [
+          "올해 10월 제11차 국제개혁교회협의회(ICRC) 총회가 인천에서 열렸다. 1997년 서울 총회 이후 29년 만에 한국에서 열린 총회로, 고신총회가 주최했다. 영국, 네덜란드, 미국, 브라질, 남아프리카, 인도네시아, 인도 등에서 약 100명의 대표가 왔다.",
+          "남아프리카의 다우 브리드 목사에 이어 고신의 배아론 교수가 의장을 맡았다. 한국인 의장은 허순길 박사 이후 두 번째다. 이번 총회에서 Restored Reformed Church가 새로 가입했다."
+        ],
+        "en": [
+          "In October the 11th International Conference of Reformed Churches (ICRC) met in Incheon, hosted by the Kosin churches. It was the first in Korea since Seoul in 1997. About 100 delegates came from Britain, the Netherlands, the United States, Brazil, South Africa, Indonesia, India and elsewhere.",
+          "Prof. Bae Aron of Kosin took the chair from Douw Breed of South Africa, the second Korean to hold it after Dr Hur Soon-gil. The Restored Reformed Church was received as a new member."
+        ]
+      },
+      "source": {
+        "name": "개혁정론",
+        "url": "https://reformedjr.com/board01_01/2144145",
+        "date": "2026-10-20"
+      },
+      "video": {
+        "id": "5WhR-mgYZIo",
+        "title": {
+          "ko": "29년 만에 한국 찾은 ICRC 총회",
+          "en": "ICRC returns to Korea after 29 years (Korean)"
+        },
+        "channel": "GOODTV NEWS"
+      }
+    },
+    "mna": {
+      "kicker": {
+        "ko": "미국 PCA",
+        "en": "United States · PCA"
+      },
+      "title": {
+        "ko": "교회 개척에 500만 달러",
+        "en": "Five Million Dollars to Plant Churches"
+      },
+      "deck": {
+        "ko": "지난해 새 교회 54곳, 20년 만에 가장 많아",
+        "en": "54 new churches in 2025, the most in 20 years"
+      },
+      "body": {
+        "ko": [
+          "미국장로교회(PCA)의 국내선교부(MNA)가 릴리 재단에서 499만 9,980달러를 지원받는다. 5년 동안 노회와 지역 교회가 새 교회를 세우고 돌보는 일을 돕는 데 쓴다.",
+          "PCA는 2025년에 교회 54곳을 개척했다. 20년 사이 가장 많은 수다. 지원금은 개척자 훈련과 상담, 다른 직업을 가진 목회자 준비, 회전 대출 기금, 가난한 지역의 새 교회 지원에 들어간다."
+        ],
+        "en": [
+          "Mission to North America (MNA), a committee of the Presbyterian Church in America, will receive $4,999,980 from Lilly Endowment. Over five years the grant will help presbyteries and churches start and sustain new congregations.",
+          "The PCA planted 54 churches in 2025, its highest number in 20 years. The money will pay for coaching and training planters, preparing bivocational pastors, a revolving loan fund and new churches in poorer communities."
+        ]
+      },
+      "source": {
+        "name": "byFaith",
+        "url": "https://byfaithonline.com/mission-to-north-america-awarded-5-million-grant-to-advance-church-planting/",
+        "date": "2026-11-25"
+      }
+    },
+    "books": {
+      "kicker": {
+        "ko": "책",
+        "en": "Books"
+      },
+      "title": {
+        "ko": "올해의 책에 오른 PCA 저자들",
+        "en": "PCA Authors on the Year’s Best Lists"
+      },
+      "body": {
+        "ko": [
+          "가스펠 코얼리션(TGC)과 크리스채너티 투데이(CT)의 올해의 책에 PCA 저자들이 여럿 올랐다. TGC는 데인 오틀런드의 『Finally Home』을 대중 신학 부문에 뽑았다. CT에서는 매슈 로프터스의 『Resisting Therapy Culture』가 교회·목회 리더십 부문, 엘리사 유키코 와이크브로트의 『Look Like a Lady』가 문화·예술 부문에서 뽑혔다. 켈리 케이픽과 타이 카이저의 『Owen Among the Theologians』는 역사·전기 부문 우수작이다."
+        ],
+        "en": [
+          "Several authors from the Presbyterian Church in America appear on this year’s book awards. The Gospel Coalition chose Dane Ortlund’s Finally Home in popular theology. Christianity Today chose Matthew Loftus’s Resisting Therapy Culture in church and pastoral leadership and Elissa Yukiko Weichbrodt’s Look Like a Lady in culture and the arts. Owen Among the Theologians, by Kelly Kapic and Ty Kieser, won an award of merit in history and biography."
+        ]
+      },
+      "source": {
+        "name": "byFaith",
+        "url": "https://byfaithonline.com/pca-authors-earn-recognition-on-year-end-award-lists/",
+        "date": "2026-12-23"
+      },
+      "photo": {
+        "clip": "press",
+        "ratio": "1 / 1",
+        "caption": {
+          "ko": "손으로 당겨 찍던 시절의 인쇄기",
+          "en": "A hand press, in the days of the pulled bar"
+        }
+      }
+    },
+    "redeemer": {
+      "kicker": {
+        "ko": "캐나다 CRC",
+        "en": "Canada · CRC"
+      },
+      "title": {
+        "ko": "학자금 끊긴 리디머 대학, 기도를 청하다",
+        "en": "Redeemer Asks for Prayer as Aid Is Frozen"
+      },
+      "body": {
+        "ko": [
+          "캐나다 온타리오주가 10월 6일 사립 고등교육기관 학생의 학자금 지원을 보류하면서, 앵커스터의 리디머 대학교 학생 600명 가까이가 영향을 받고 있다. 학교는 등록금 납부를 새해로 미루고 무이자 대출과 장학금을 마련했다. 1,300만 달러짜리 기숙사 공사도 멈췄다. 지원이 언제 풀릴지는 정해지지 않았다."
+        ],
+        "en": [
+          "Nearly 600 students at Redeemer University in Ancaster are affected by Ontario’s 6 October decision to withhold student aid at private institutions. The university has put off fees into the new year, offered bursaries and interest-free loans, and paused a $13 million residence. No date has been given for releasing the funds."
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/12/redeemer-reaches-out-for-prayer-student-support-amid-student-loan-freeze",
+        "date": "2026-12-18"
+      }
+    },
+    "leestreet": {
+      "kicker": {
+        "ko": "미국 CRC",
+        "en": "United States · CRC"
+      },
+      "title": {
+        "ko": "두 언어로 맞은 백 년",
+        "en": "A Hundred Years, in Two Languages"
+      },
+      "body": {
+        "ko": [
+          "미시간주 와이오밍의 리스트리트 기독개혁교회가 창립 100년을 맞았다. 9월 27일 기념 예배에는 450명이 모여 영어와 스페인어로 함께 예배했다. 스페인어권 개척교회와 합친 뒤 지금은 교인의 40%가량이 스페인어를 쓴다. 주제는 “우리는 십자가에 못 박힌 그리스도를 전한다”였다."
+        ],
+        "en": [
+          "Lee Street Christian Reformed Church in Wyoming, Michigan, has turned 100. On 27 September, 450 people worshipped together in English and Spanish. Since a merger with a Spanish-speaking church plant, about 40 percent of the congregation speaks Spanish. The theme was “We Preach Christ Crucified.”"
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/12/iglesia-lee-street-church-turns-100",
+        "date": "2026-12-18"
+      }
+    },
+    "cgk": {
+      "kicker": {
+        "ko": "네덜란드",
+        "en": "The Netherlands"
+      },
+      "title": {
+        "ko": "신뢰가 깨져도 교회의 교제는 끊지 않는다",
+        "en": "Broken Trust Is No Reason to Break Fellowship"
+      },
+      "deck": {
+        "ko": "기독개혁교회(CGK) 총회, 일곱 가지 결론 발표",
+        "en": "The CGK synod publishes seven conclusions"
+      },
+      "body": {
+        "ko": [
+          "네덜란드 기독개혁교회(CGK) 총회가 둘째 회기를 마치며 교회의 본질과 한계에 관한 일곱 가지 결론을 냈다. 교회들이 함께 지내기가 거의 불가능해지더라도, 무너진 신뢰는 교제를 끊을 이유가 되지 않는다고 했다.",
+          "총회는 교회들을 지배하지 않고 교회들은 총회의 결정을 지켜야 하며, 둘 사이의 균형이 필요하다고도 했다. 결정과 다르게 행하는 교회는 성경과 신앙고백에 어긋날 때에만 교제 밖에 놓인다. 분명한 근거 없이 교제를 끊는 일은 그리스도의 교회를 깨뜨리는 일이라고 총회는 밝혔다."
+        ],
+        "en": [
+          "The synod of the Christelijke Gereformeerde Kerken (CGK) closed its second week with seven conclusions on the nature and limits of the church. Damaged trust, it says, is never a reason to break fellowship, even when living together as churches becomes nearly impossible.",
+          "The synod must not rule over the churches, and the churches must keep its decisions; the two need balance. Churches that deviate fall outside fellowship only if they contradict Scripture and the confessions. To end fellowship without clear evidence would break the church of Christ."
+        ]
+      },
+      "source": {
+        "name": "CGK",
+        "url": "https://cgk.nl/synode/conclusies-tweede-vergaderweek-generale-synode/",
+        "date": "2026-12-11"
+      },
+      "photo": {
+        "clip": "canal",
+        "ratio": "4 / 3",
+        "caption": {
+          "ko": "운하 곁의 네덜란드 마을 교회",
+          "en": "A Dutch village church by the canal"
+        }
+      }
+    },
+    "hungary": {
+      "kicker": {
+        "ko": "헝가리",
+        "en": "Hungary"
+      },
+      "title": {
+        "ko": "헝가리 개혁교회, 6년 회기를 닫다",
+        "en": "Hungary’s Synod Ends a Six-Year Term"
+      },
+      "body": {
+        "ko": [
+          "헝가리 개혁교회가 11월 18일 벌러톤사르소에서 2021~2026년 총회의 마지막 회의를 열었다. 총회는 인간의 존엄, 한 남자와 한 여자의 언약인 혼인, 기독교 교육을 담은 신앙 선언을 채택했다. 레바논과 시리아를 비롯한 박해받는 그리스도인과의 연대도 다시 확인했다. 새 총회는 내년 2월 17일에 시작한다."
+        ],
+        "en": [
+          "The Reformed Church in Hungary held the last session of its 2021–2026 Synod on 18 November in Balatonszárszó. It adopted a confessional statement on human dignity, marriage as a covenant of one man and one woman, and Christian education, and reaffirmed its solidarity with persecuted Christians, especially in Lebanon and Syria. The new Synod opens on 17 February."
+        ]
+      },
+      "source": {
+        "name": "Reformed Church in Hungary",
+        "url": "https://reformatus.hu/english/news/closing-session-of-the-synod-of-the-reformed-church-in-hungary/",
+        "date": "2026-12-11"
+      }
+    },
+    "transcarpathia": {
+      "kicker": {
+        "ko": "우크라이나 자카르파탸",
+        "en": "Transcarpathia, Ukraine"
+      },
+      "title": {
+        "ko": "잔 파비안 감독 재선",
+        "en": "Bishop Zán Fábián Re-elected"
+      },
+      "body": {
+        "ko": [
+          "자카르파탸 개혁교회가 샨도르 잔 파비안 감독을 다시 뽑았다. 평신도 대표에는 벨라 너지가 선출됐다. 선거관리위원회는 11월 16일 개표에서 선거가 유효하다고 확인했다."
+        ],
+        "en": [
+          "The Reformed Church in Transcarpathia has re-elected Sándor Zán Fábián as bishop. Béla Nagy was elected lay president. The election committee confirmed the result as valid on 16 November."
+        ]
+      },
+      "source": {
+        "name": "Reformed Church in Hungary",
+        "url": "https://reformatus.hu/english/news/election-results-in-the-reformed-church-in-transcarpathia/",
+        "date": "2026-12-14"
+      }
+    },
+    "brora": {
+      "kicker": {
+        "ko": "스코틀랜드 하일랜드",
+        "en": "The Highlands"
+      },
+      "title": {
+        "ko": "18년 비어 있던 강단에 목사가 오다",
+        "en": "A Pulpit Empty for 18 Years Is Filled"
+      },
+      "body": {
+        "ko": [
+          "앵거스 라몬트 목사가 12월 5일 브로라·헬름스데일·킨브레이스 자유교회의 담임목사로 부임했다. 브로라 교회는 2008년 여름 케네스 헌터 목사가 은퇴한 뒤 줄곧 담임목사가 없었다.",
+          "두 교회는 지난해 3월 하나로 묶여 함께 목사를 청할 수 있게 됐다. 라몬트 목사는 자동차 업계에서 일하다 목회의 길에 들어섰고, 페루 리마에서도 교회를 섬겼다. 부임식에서는 노회장 제리 테일러 목사가 고린도후서 4장 1~6절을 설교했다."
+        ],
+        "en": [
+          "Rev Angus Lamont was inducted on 5 December as minister of Brora, Helmsdale and Kinbrace Free Church. Brora had been without a minister since Rev Kenneth Hunter retired in the summer of 2008.",
+          "The two congregations were linked in March 2025 so that they could call a minister together. Mr Lamont worked in the motor trade before training for ministry and has served in Lima, Peru. Rev Jerry Taylor, moderator of the presbytery, preached from 2 Corinthians 4:1–6."
+        ]
+      },
+      "source": {
+        "name": "Free Church of Scotland",
+        "url": "https://freechurch.org/induction-rev-angus-lamont-brora-clyne-helmsdale-kinbrace-free-church/",
+        "date": "2026-12-07"
+      },
+      "photo": {
+        "clip": "bell",
+        "ratio": "16 / 10",
+        "caption": {
+          "ko": "다시 울리는 종",
+          "en": "A bell rings again"
+        }
+      }
+    },
+    "nigeria": {
+      "kicker": {
+        "ko": "고난받는 교회",
+        "en": "The suffering church"
+      },
+      "title": {
+        "ko": "나이지리아 그리스도인, 두려움 속의 성탄",
+        "en": "Nigeria’s Christians Face Christmas in Fear"
+      },
+      "body": {
+        "ko": [
+          "나이지리아 플래토주에서 폭력이 이어지며 성탄절 추가 공격을 막아 달라는 요청이 나오고 있다. 크리스천 투데이는 그리스도인 최소 98명이 숨지고 약 11명이 실종됐으며 집 2,000채 이상이 부서진 것으로 보인다고 전했다. 기사는 이 수치의 출처를 밝히지 않았다.",
+          "인터내셔널 크리스천 컨선의 숀 라이트 대표는 교회와 마을, 피란민 거주지의 경비를 강화하라고 촉구했다."
+        ],
+        "en": [
+          "Violence in Nigeria’s Plateau State has brought calls to prevent more attacks over Christmas. Christian Today reports at least 98 Christians killed, about 11 missing and more than 2,000 homes believed destroyed. The article does not say where the figures come from.",
+          "Shawn Wright, president of International Christian Concern, urged stronger security around churches, villages and camps for the displaced."
+        ]
+      },
+      "source": {
+        "name": "Christian Today",
+        "url": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+        "date": "2026-12-17"
+      }
+    },
+    "epc": {
+      "kicker": {
+        "ko": "논단 · 기고자의 의견",
+        "en": "Opinion · the author’s own view"
+      },
+      "title": {
+        "ko": "“문을 열어 두었다” EPC 목회서신 비판",
+        "en": "“Leaving the Gate Open”: A Critique of the EPC"
+      },
+      "body": {
+        "ko": [
+          "피터 라슨은 미국 복음주의장로교회(EPC) 제46차 총회가 승인한 동성 끌림 목회서신을 비판했다. 그는 독신을 지키는 동성 끌림 후보자에게 안수의 길을 열어 두었다고 본다. 라슨에 따르면 딘 위버 총회 서기는 문이 열렸다는 해석을 부인했다. 라슨은 대상이 좁다는 반론도 소개하면서, 어떤 틈이든 분명한 신호가 된다고 답했다."
+        ],
+        "en": [
+          "Peter Larson criticises the pastoral letter on same-sex attraction approved by the 46th General Assembly of the Evangelical Presbyterian Church. In his view it leaves the way to ordination open for celibate candidates who experience same-sex attraction. By his account the Stated Clerk, Dean Weaver, denies this. Larson notes the reply that the opening is narrow, and answers that any opening sends a clear signal."
+        ]
+      },
+      "source": {
+        "name": "The Aquila Report",
+        "url": "https://theaquilareport.com/leaving-the-gate-open/",
+        "date": "2026-12-21"
+      }
+    },
+    "hymn": {
+      "kicker": {
+        "ko": "찬송 이야기",
+        "en": "The story of a hymn"
+      },
+      "title": {
+        "ko": "「천사 찬송하기를」의 첫 줄은 달랐다",
+        "en": "“Hark!” Once Began with Another Line"
+      },
+      "body": {
+        "ko": [
+          "찰스 웨슬리가 1739년에 낸 「성탄절 찬송」은 짧은 열 절로 된 시였다. 첫머리에는 하늘을 뜻하는 옛말 ‘웰킨(welkin)’이 있었다. 1753년 조지 휫필드가 그 첫 줄을 지금의 “들으라, 천사들이 노래한다”로 고쳤다. 웨슬리는 달가워하지 않았다고 전해지지만, 고친 가사가 남았다.",
+          "캐서린 매켄지는 웨슬리가 1738년 봄 병상에서 루터의 갈라디아서 강해를 읽고 하나님과의 평화를 얻었다고 적었다. 이 찬송은 그 이듬해에 나왔다."
+        ],
+        "en": [
+          "Charles Wesley published his “Hymn for Christmas-Day” in 1739 as ten short verses. It opened with “welkin,” an old word for the sky. In 1753 George Whitefield changed the first line to the angels we sing of today. Wesley is said to have disliked it, but the new line stayed.",
+          "Catherine Mackenzie recalls that in the spring of 1738 Wesley, ill in bed, read Luther on Galatians and found peace with God. The hymn came out the year after."
+        ]
+      },
+      "source": {
+        "name": "The Aquila Report",
+        "url": "https://theaquilareport.com/hark-the-herald-angels-sing/",
+        "date": "2026-12-23"
+      },
+      "photo": {
+        "clip": "organ",
+        "ratio": "16 / 9",
+        "caption": {
+          "ko": "촛불 곁에서 부르는 성탄 찬송",
+          "en": "A Christmas hymn by candlelight"
+        }
+      }
+    },
+    "ferguson": {
+      "kicker": {
+        "ko": "강단",
+        "en": "From the lectern"
+      },
+      "title": {
+        "ko": "싱클레어 퍼거슨, 성육신을 말하다",
+        "en": "Sinclair Ferguson on the Incarnation"
+      },
+      "body": {
+        "ko": [
+          "영원하신 하나님의 아들이 왜 사람의 몸을 입으셨는가. 리고니어 미니스트리가 싱클레어 퍼거슨의 강의 「모두를 위한 신학」 가운데 성육신 편을 공개했다. 24분 분량이며 영어로 되어 있다."
+        ],
+        "en": [
+          "Why did the eternal Son of God take on flesh? Ligonier Ministries has released the message on the incarnation from Sinclair Ferguson’s series Theology for All. It runs 24 minutes."
+        ]
+      },
+      "source": {
+        "name": "Ligonier Ministries",
+        "url": "https://www.youtube.com/watch?v=ezeqNyE6_As",
+        "date": "2026-12-19"
+      },
+      "video": {
+        "id": "ezeqNyE6_As",
+        "title": {
+          "ko": "성육신 (싱클레어 퍼거슨)",
+          "en": "The Incarnation (Sinclair Ferguson)"
+        },
+        "channel": "Ligonier Ministries"
+      }
+    }
+  }
+}

@@ -5,7 +5,7 @@ import { ReactLenis } from "lenis/react";
 import { usePathname } from "next/navigation";
 
 // Full-screen apps (Studio, the Bible reader) manage their own scrolling.
-const EXCLUDED = ["/studio", "/bible", "/my-vision", "/my-album"];
+const EXCLUDED = ["/studio", "/bible", "/my-vision", "/my-album", "/paper"];
 
 export default function SmoothScroll() {
   const pathname = usePathname();

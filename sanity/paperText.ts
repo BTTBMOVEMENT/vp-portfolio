@@ -19,7 +19,7 @@ export const PAPER_TEXT_GROUPS = [
 export const PAPER_TEXT = [
   ["front", "tagline", "제호 아래 한 줄", "News of the Reformed churches, from around the world", "전 세계 개혁교회의 소식을 한곳에"],
   ["front", "motto", "1면 맨 아래", "Scripture alone · Christ alone · Grace alone · Faith alone · Glory to God alone", "오직 성경 · 오직 그리스도 · 오직 은혜 · 오직 믿음 · 오직 하나님께 영광"],
-  ["front", "trial", "날짜 줄 왼쪽", "Trial edition", "시험판"],
+  ["front", "trial", "날짜 줄 왼쪽", "Daily edition", "매일 발행"],
   ["front", "gathered", "날짜 줄 오른쪽 (뒤에 날짜가 붙음)", "Stories gathered on", "이 판의 기사를 모은 날"],
   ["front", "archive", "날짜를 누르면 열리는 창의 제목", "Earlier papers", "지난 신문"],
   ["front", "newest", "지난 신문 목록에서 가장 새 신문 옆", "newest", "최신"],
@@ -121,7 +121,7 @@ export const PAPER_TEXT = [
   ["back", "colophon", "펴내는 원칙 제목", "How this paper is made", "펴내는 원칙"],
   ["back", "colophonText", "펴내는 원칙", "We read each original, summarise it briefly in our own words and link to it. We do not reprint full articles or photographs. No pictures or films here are made with AI, and films play in YouTube’s own player.", "기사는 원문을 읽고 우리말로 짧게 요약하며, 모든 기사에 원문 주소를 답니다. 원문 전체와 사진은 옮겨 싣지 않습니다. AI로 만든 그림과 영상은 쓰지 않으며, 영상은 유튜브 공식 재생기로 보여 줍니다."],
   ["back", "criterion", "다루는 교회의 범위", "We follow churches and schools that hold the Westminster Standards or the Three Forms of Unity.", "웨스트민스터 표준문서나 하나 되는 세 고백서를 고백하는 교회와 신학교의 소식을 다룹니다."],
-  ["back", "editor", "관리자 링크", "Editor’s desk", "관리자"],
+  ["back", "editor", "관리자 화면으로 가는 링크", "Admin", "관리자"],
 ] as const;
 
 export type PaperKey = (typeof PAPER_TEXT)[number][1];

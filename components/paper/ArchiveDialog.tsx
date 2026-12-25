@@ -24,7 +24,7 @@ export default function ArchiveDialog({ onClose }: { onClose: () => void }) {
         <ol className="bp-archive">
           {archive.map(({ date, title }, i) => (
             <li key={date}>
-              <Link href={i ? `/paper?date=${date}` : "/paper"} prefetch={false} aria-current={(archived ? date === edition.date : i === 0) ? "page" : undefined}
+              <Link href={i ? `/?date=${date}` : "/"} prefetch={false} aria-current={(archived ? date === edition.date : i === 0) ? "page" : undefined}
                 onClick={() => ref.current?.close()}>
                 <time dateTime={date}>{longDate(date, lang)}{i === 0 && <em> {words.newest}</em>}</time>
                 <b>{title[lang]}</b>

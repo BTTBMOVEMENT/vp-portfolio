@@ -558,6 +558,10 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-contents button:hover { background: rgb(234 223 200 / 0.12); }
 .bp-contents b { min-width: 1.3em; font-weight: 400; opacity: 0.65; }
 .bp-contents [aria-current] { background: #eadfc8; color: #1a140e; }
+.bp-contents-admin { grid-column: 1 / -1; margin-top: 6px; border-top: 1px solid rgb(234 223 200 / 0.26); }
+.bp-contents-admin a { display: flex; align-items: center; justify-content: center; min-height: 48px; }
+.bp-desk-foot { margin-top: 22px; text-align: center; font-size: 15px; color: #b8a98a; }
+.bp-desk-foot a { display: inline-block; padding: 10px 22px; text-decoration: underline; text-underline-offset: 0.25em; }
 .bp-hint { position: fixed; z-index: 79; bottom: 72px; left: 50%; translate: -50% 0; padding: 0.3em 1em; font-size: 13.5px; white-space: nowrap; color: #eadfc8; background: rgb(20 15 10 / 0.82); pointer-events: none; }
 
 /* ---- A story held up close ----------------------------------------- */

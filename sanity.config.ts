@@ -28,10 +28,10 @@ import {withKeys} from './sanity/lib/keys'
 // Where each kind of document shows on the site: these become "Used on" links above the form
 // and tell Preview which page to open.
 const locations = {
-  homePage: defineLocations({locations: [{title: 'Home', href: '/'}]}),
+  homePage: defineLocations({locations: [{title: '방주 페이지', href: '/ark'}]}),
   siteSettings: defineLocations({
-    message: '메뉴와 바닥글은 모든 페이지에 나옵니다.',
-    locations: [{title: 'Home', href: '/'}],
+    message: '메뉴와 바닥글은 신문과 성경 읽기 화면을 뺀 모든 페이지에 나옵니다.',
+    locations: [{title: '방주 페이지', href: '/ark'}],
   }),
   page: defineLocations({
     select: {title: 'title', slug: 'slug.current'},
@@ -57,24 +57,24 @@ const locations = {
   }),
   siteText: defineLocations({
     message: '사이트 곳곳의 짧은 문구입니다.',
-    locations: [{title: 'Home', href: '/'}, {title: 'Works', href: '/works'}, {title: 'Journal', href: '/journal'}, {title: 'The Bible', href: '/bible'}, {title: 'The Bible · 읽기 화면', href: '/bible/john/1'}, {title: 'My Album', href: '/my-album'}],
+    locations: [{title: '방주 페이지', href: '/ark'}, {title: 'Works', href: '/works'}, {title: 'Journal', href: '/journal'}, {title: 'The Bible', href: '/bible'}, {title: 'The Bible · 읽기 화면', href: '/bible/john/1'}, {title: 'My Album', href: '/my-album'}],
   }),
-  dailyVerses: defineLocations({locations: [{title: '신문 16면 · 오늘의 말씀', href: '/paper?page=16'}]}),
+  dailyVerses: defineLocations({locations: [{title: '신문 16면 · 오늘의 말씀', href: '/?page=16'}]}),
   templeJourney: defineLocations({locations: [{title: 'Works · 성전 여정', href: '/works'}]}),
   column: defineLocations({
     select: {id: '_id', en: 'en.title', ko: 'ko.title'},
     resolve: (doc) => ({
-      locations: doc?.id ? [{title: `신문 칼럼면 · ${doc.ko || doc.en || '제목 없음'}`, href: `/paper?column=${String(doc.id).replace(/^drafts\./, '')}`}] : [],
+      locations: doc?.id ? [{title: `신문 칼럼면 · ${doc.ko || doc.en || '제목 없음'}`, href: `/?column=${String(doc.id).replace(/^drafts\./, '')}`}] : [],
     }),
   }),
-  columnDesk: defineLocations({locations: [{title: '신문 칼럼면', href: '/paper?page=8'}]}),
-  paperText: defineLocations({locations: [{title: '신문', href: '/paper'}]}),
-  paperStory: defineLocations({locations: [{title: '신문', href: '/paper'}]}),
-  paperVoice: defineLocations({locations: [{title: '신문 7면', href: '/paper?page=7'}]}),
-  paperGroup: defineLocations({locations: [{title: '신문 10면', href: '/paper?page=10'}]}),
-  paperAd: defineLocations({locations: [{title: '신문 11면', href: '/paper?page=11'}]}),
-  studyWeek: defineLocations({locations: [{title: '신문 12면', href: '/paper?page=12'}]}),
-  studyDay: defineLocations({locations: [{title: '신문 14면', href: '/paper?page=14'}]}),
+  columnDesk: defineLocations({locations: [{title: '신문 칼럼면', href: '/?page=8'}]}),
+  paperText: defineLocations({locations: [{title: '신문', href: '/'}]}),
+  paperStory: defineLocations({locations: [{title: '신문', href: '/'}]}),
+  paperVoice: defineLocations({locations: [{title: '신문 7면', href: '/?page=7'}]}),
+  paperGroup: defineLocations({locations: [{title: '신문 10면', href: '/?page=10'}]}),
+  paperAd: defineLocations({locations: [{title: '신문 11면', href: '/?page=11'}]}),
+  studyWeek: defineLocations({locations: [{title: '신문 12면', href: '/?page=12'}]}),
+  studyDay: defineLocations({locations: [{title: '신문 14면', href: '/?page=14'}]}),
   albumItem: defineLocations({locations: [{title: 'My Album', href: '/my-album'}]}),
 }
 

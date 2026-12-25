@@ -80,10 +80,10 @@ export const structure: StructureResolver = (S) =>
         ),
       S.divider(),
       S.listItem()
-        .title('Home · 첫 화면')
+        .title('Ark page · 방주 페이지 (예전 첫 화면)')
         .icon(HomeIcon)
         .id('homePage')
-        .child(S.document().schemaType('homePage').documentId('homePage').title('Home · 첫 화면')),
+        .child(S.document().schemaType('homePage').documentId('homePage').title('Ark page · 방주 페이지 (예전 첫 화면)')),
       S.listItem()
         .title('Temple journey · 성전 여정의 글')
         .icon(SunIcon)

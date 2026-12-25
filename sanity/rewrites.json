@@ -194,5 +194,17 @@
   {
     "from": "The stall layout, the central aisle and the ramps are a reconstruction.",
     "to": "The layout of the stalls, the central aisle and the ramps are reconstructed. Genesis does not describe them."
+  },
+  {
+    "from": "Trial edition",
+    "to": "Daily edition"
+  },
+  {
+    "from": "시험판",
+    "to": "매일 발행"
+  },
+  {
+    "from": "Editor’s desk",
+    "to": "Admin"
   }
 ]

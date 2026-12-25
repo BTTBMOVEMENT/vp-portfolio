@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { flushSync } from "react-dom";
 import ArchiveDialog from "./ArchiveDialog";
@@ -513,6 +514,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
             </button>
           ))}
         </div>
+        <p className="bp-desk-foot"><Link href="/studio/structure" prefetch={false}>{words.editor}</Link></p>
 
         <nav className="bp-bar" aria-label={words.contents}>
           <button type="button" onClick={() => go(view - 1)} disabled={view === 0} aria-label={words.prev}>←</button>
@@ -541,6 +543,7 @@ export default function Newspaper({ paper, text, columnDesk, columns, verses, st
                 </button>
               </li>
             ))}
+            <li className="bp-contents-admin"><Link href="/studio/structure" prefetch={false}>{words.editor}</Link></li>
           </ol>
         )}
         {!touched && <p className="bp-hint">{wide ? words.hint : words.swipe}</p>}

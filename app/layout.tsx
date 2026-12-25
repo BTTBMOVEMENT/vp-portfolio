@@ -51,7 +51,7 @@ const hebrewSerif = Noto_Serif_Hebrew({
   display: "swap",
 });
 
-const FULLSCREEN_APPS = ["/studio", "/paper"];
+const FULLSCREEN_APPS = ["/", "/studio"];
 
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSettings();

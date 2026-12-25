@@ -171,7 +171,7 @@ function Front() {
         <h1>BTTB Movement</h1>
         <p className="bp-tagline">{words.tagline}</p>
         <div className="bp-dateline">
-          <span>{archived ? <Link href="/paper" prefetch={false}>{words.toNewest}</Link> : words.trial}</span>
+          <span>{archived ? <Link href="/" prefetch={false}>{words.toNewest}</Link> : words.trial}</span>
           <button type="button" className="bp-date" title={words.archive} aria-haspopup="dialog" onClick={openArchive}>
             <time dateTime={today}>{longDate(today, lang)}</time>
           </button>

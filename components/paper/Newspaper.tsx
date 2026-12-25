@@ -1,14 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ColumnDialog from "./ColumnDialog";
 import { cornerFor, createFold, reachable, type Fold, type Point, type Sheet } from "./pageTurn";
-import { DeskContext, PAGES } from "./Pages";
+import { DeskContext, pageName, PAGES, PARTS, StudyDesk } from "./Pages";
+import Player, { placeOf } from "./Player";
 import StoryDialog from "./StoryDialog";
-import type { ColumnDesk, Column, Edition, Lang } from "./types";
+import type { PaperText } from "../../sanity/paperText";
+import type { ColumnDesk, Column, Film, Lang, Paper } from "./types";
 import { useToday } from "./useToday";
-import { WORDS } from "./words";
+import { fill, wordsIn } from "./words";
 
 const WIDE = "(min-width: 1080px)";
 const subscribeWide = (cb: () => void) => {
@@ -18,7 +19,7 @@ const subscribeWide = (cb: () => void) => {
 };
 
 const COUNT = PAGES.length;
-/** Which pages lie open. Spread: the front page alone, then 2–3, 4–5, 6–7, then the back page alone. */
+/** Which pages lie open. Spread: the front page alone, then 2–3, 4–5 and so on, then the back page alone. */
 const pagesOf = (view: number, wide: boolean): [number | null, number | null] => {
   if (!wide) return [null, view];
   const left = view * 2 - 1;
@@ -63,26 +64,34 @@ type Hand = {
   offset: number;
 };
 
-export default function Newspaper({ edition, columnDesk, columns, startPage }: {
-  edition: Edition; columnDesk: ColumnDesk; columns: Column[]; startPage: number;
+export default function Newspaper({ paper, text, columnDesk, columns, startPage }: {
+  paper: Paper; text: PaperText; columnDesk: ColumnDesk; columns: Column[]; startPage: number;
 }) {
   const wide = useSyncExternalStore(subscribeWide, () => window.matchMedia(WIDE).matches, () => true);
   const [lang, setLang] = useState<Lang>("en");
   /** The page the reader is on. It survives a change between one page and a spread. */
   const [page, setPage] = useState(startPage);
   const [turning, setTurning] = useState<{ from: number; to: number } | null>(null);
-  const [story, setStory] = useState<{ id: string; film: boolean } | null>(null);
+  const [story, setStory] = useState<string | null>(null);
   const [column, setColumn] = useState<string | null>(null);
-  /** How many pages the column runs over: 1, 2, or 3 when even two are not enough. */
-  const [columnRun, setColumnRun] = useState(1);
+  /** The films played so far, the one in the player, and whether the player has moved above the paper. */
+  const [films, setFilms] = useState<Film[]>([]);
+  const [film, setFilm] = useState<string | null>(null);
+  const [docked, setDocked] = useState(false);
+  const [dockHeight, setDockHeight] = useState(0);
+  /** Room kept for the player above the paper. It changes only while the paper lies still. */
+  const [room, setRoom] = useState(0);
+  const [contents, setContents] = useState(false);
   const [touched, setTouched] = useState(false);
 
-  const today = useToday(edition.date);
-  const words = WORDS[lang];
+  const today = useToday(paper.edition.date);
+  const words = useMemo(() => wordsIn(text, lang), [lang, text]);
   const book = useRef<HTMLDivElement>(null);
   const turn = useRef<Turn | null>(null);
   const hand = useRef<Hand | null>(null);
   const glide = useRef(0);
+
+  if (!turning && room !== dockHeight) setRoom(dockHeight);
 
   const view = viewOf(page, wide);
   const last = viewOf(COUNT - 1, wide);
@@ -111,7 +120,7 @@ export default function Newspaper({ edition, columnDesk, columns, startPage }: {
 
     const box = el.getBoundingClientRect();
     const width = up.offsetWidth;
-    const top = Math.max(0, -box.top);
+    const top = Math.max(0, dockHeight - box.top); // what lies under the film player is out of reach
     const height = Math.max(200, Math.min(up.offsetHeight, window.innerHeight - box.top) - top);
     const spine = wide ? width : 0;
     const y = handY === undefined ? height : handY - box.top - top;
@@ -126,8 +135,9 @@ export default function Newspaper({ edition, columnDesk, columns, startPage }: {
     turn.current = state;
     setTurning({ from: view, to });
     setTouched(true);
+    setDocked(true); // a film that is playing stays above the paper from here on
     return state;
-  }, [last, view, wide]);
+  }, [dockHeight, last, view, wide]);
 
   /** Shows the sheet where it is, and slides the paper on the desk as it opens or closes. */
   const place = useCallback((state: Turn, p: Point) => {
@@ -213,16 +223,19 @@ export default function Newspaper({ edition, columnDesk, columns, startPage }: {
         if (turn.current === state) turn.current = null;
       }));
       const el = book.current;
-      if (finish && el && el.getBoundingClientRect().top < -40) {
-        window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 16, behavior: "smooth" });
+      if (finish && el && el.getBoundingClientRect().top < dockHeight - 40) {
+        window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - dockHeight - 16, behavior: "smooth" });
       }
     };
     state.frame = requestAnimationFrame(step);
-  }, [place, wide]);
+  }, [dockHeight, place, wide]);
 
   const go = useCallback((to: number) => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      if (to >= 0 && to <= last && !turn.current) setPage(wide ? Math.max(0, to * 2 - 1) : to);
+      if (to >= 0 && to <= last && !turn.current) {
+        setPage(wide ? Math.max(0, to * 2 - 1) : to);
+        setDocked(true);
+      }
       return;
     }
     if (begin(to)) settle(true, 1150);
@@ -247,6 +260,25 @@ export default function Newspaper({ edition, columnDesk, columns, startPage }: {
     turn.current = null;
     setTurning(null);
   }, [wide]);
+
+  const play = useCallback((next: Film) => {
+    setFilms((list) => (list.some((f) => f.id === next.id) ? list : [...list, next]));
+    setFilm(next.id);
+    // the first film plays where it is printed; later ones go to the player that is already up
+    setDocked((up) => (film && up) || !placeOf(book.current, next.id));
+  }, [film]);
+  const closePlayer = () => {
+    setFilms([]);
+    setFilm(null);
+    setDocked(false);
+  };
+  const removeFilm = (id: string) => {
+    const at = films.findIndex((f) => f.id === id);
+    const rest = films.filter((f) => f.id !== id);
+    if (!rest.length) return closePlayer();
+    setFilms(rest);
+    if (film === id) setFilm(rest[Math.min(at, rest.length - 1)].id);
+  };
 
   // One page at a time: the paper is as tall as the page being read.
   useLayoutEffect(() => {
@@ -319,7 +351,7 @@ export default function Newspaper({ edition, columnDesk, columns, startPage }: {
           }
           h.mode = "turn";
           const box = book.current!.getBoundingClientRect();
-          const top = Math.max(0, -box.top);
+          const top = Math.max(0, dockHeight - box.top);
           const x = (h.x - box.left - state.spine) * (state.mirror ? -1 : 1);
           h.from = { x: x > 0 ? Math.min(x, state.sheet.width) : state.sheet.width * 0.9, y: h.y - box.top - top };
           h.offset = (h.from.x - x) * (state.mirror ? -1 : 1);
@@ -373,54 +405,76 @@ export default function Newspaper({ edition, columnDesk, columns, startPage }: {
   };
 
   const desk = useMemo(() => ({
-    edition, today, lang, words, columnDesk, columns, columnRun, setColumnRun,
+    ...paper, today, lang, words, columnDesk, columns, play, film: film ?? undefined,
     openColumn: (id: string) => setColumn(id),
-    open: (id: string, film = false) => setStory({ id, film }),
+    open: (id: string) => setStory(id),
     goTo: (n: number) => go(viewOf(n - 1, wide)),
-  }), [columnDesk, columnRun, columns, edition, go, lang, today, wide, words]);
+  }), [columnDesk, columns, film, go, lang, paper, play, today, wide, words]);
 
   const closed = wide ? (view === 0 ? "front" : view === last ? "back" : "open") : "open";
 
+  const [left, right] = pagesOf(view, wide);
+  const reading = right ?? left ?? 0;
+  const inPart = (i: number) => {
+    const end = (PARTS[i + 1]?.page ?? COUNT + 1) - 1;
+    return [left, right].some((p) => p !== null && p + 1 >= PARTS[i].page && p + 1 <= end);
+  };
+
   return (
     <DeskContext.Provider value={desk}>
-      <main className="bp-desk" lang={lang} data-lang={lang}>
+      <main className="bp-desk" lang={lang} data-lang={lang} style={{ "--dock": `${room}px` } as React.CSSProperties}>
+        {film && (
+          <Player list={films} id={film} docked={docked} held={Boolean(story || column)} book={book}
+            onPick={(next) => setFilm(next.id)} onRemove={removeFilm} onClose={closePlayer} onHeight={setDockHeight} />
+        )}
         <div className="bp-stage" {...drag}>
           <div ref={book} className="bp-book" data-wide={wide} data-lies={closed} data-turning={turning ? "" : undefined}>
-            {PAGES.map((Page, i) => {
+            <StudyDesk>{PAGES.map((Page, i) => {
               const shown = i === shownLeft || i === shownRight;
               return (
                 <section key={i} className="bp-page" data-page={i} data-side={i % 2 ? "left" : "right"} data-shown={shown ? "" : undefined}
-                  aria-label={`${words.page(i + 1)} ${words.pages[i]}`} inert={!shown}>
-                  <Page active={shown} />
+                  aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1)}`} inert={!shown}>
+                  <Page />
                 </section>
               );
-            })}
+            })}</StudyDesk>
             {wide && view > 0 && !turning && <button type="button" className="bp-edge" data-edge="-1" aria-label={words.prev} onKeyDown={(e) => e.key === "Enter" && go(view - 1)} />}
             {wide && view < last && !turning && <button type="button" className="bp-edge" data-edge="1" aria-label={words.next} onKeyDown={(e) => e.key === "Enter" && go(view + 1)} />}
           </div>
         </div>
 
-        <nav className="bp-bar" aria-label={words.inside}>
+        <nav className="bp-bar" aria-label={words.contents}>
           <button type="button" onClick={() => go(view - 1)} disabled={view === 0} aria-label={words.prev}>←</button>
           <ol>
-            {words.pages.map((name, i) => (
+            {PARTS.map(({ name, page: n }, i) => (
               <li key={name}>
-                <button type="button" aria-current={i === pagesOf(view, wide)[0] || i === pagesOf(view, wide)[1] ? "page" : undefined}
-                  onClick={() => go(viewOf(i, wide))}>
-                  <b>{i + 1}</b><span>{name}</span>
-                </button>
+                <button type="button" aria-current={inPart(i) ? "page" : undefined} onClick={() => go(viewOf(n - 1, wide))}>{words[name]}</button>
               </li>
             ))}
           </ol>
+          <button type="button" className="bp-contents-button" aria-expanded={contents} onClick={() => setContents(!contents)}>
+            <b>{reading + 1} / {COUNT}</b> <span>{contents ? words.close : words.contents}</span>
+          </button>
           <button type="button" onClick={() => go(view + 1)} disabled={view === last} aria-label={words.next}>→</button>
-          <Link href="/bible"><span className="bp-long">{words.bibleShort[0]}</span>{words.bibleShort[1]}</Link>
           <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={() => setLang(lang === "ko" ? "en" : "ko")}>
             {lang === "ko" ? "English" : "한국어"}
           </button>
         </nav>
+        {contents && (
+          <ol className="bp-contents">
+            {PAGES.map((_, i) => (
+              <li key={i}>
+                <button type="button" aria-current={i === left || i === right ? "page" : undefined}
+                  onClick={() => { setContents(false); go(viewOf(i, wide)); }}>
+                  <b>{i + 1}</b> {pageName(words, i + 1)}
+                </button>
+              </li>
+            ))}
+          </ol>
+        )}
         {!touched && <p className="bp-hint">{wide ? words.hint : words.swipe}</p>}
         {column && <ColumnDialog key={column} id={column} onClose={() => setColumn(null)} />}
-        {story && <StoryDialog key={story.id} id={story.id} film={story.film} onClose={() => setStory(null)} />}
+        {story && <StoryDialog key={story} id={story} onClose={() => setStory(null)} />}
       </main>
     </DeskContext.Provider>
   );

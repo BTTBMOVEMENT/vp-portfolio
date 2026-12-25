@@ -21,6 +21,9 @@ import albumItem from './schemas/albumItem'
 import activityLog from './schemas/activityLog'
 import column, {columnBody} from './schemas/column'
 import columnDesk from './schemas/columnDesk'
+import {paperTypes} from './schemas/paper'
+import {PAPER_PIECES} from './sanity/paperDefaults'
+import {withKeys} from './sanity/lib/keys'
 
 // Where each kind of document shows on the site: these become "Used on" links above the form
 // and tell Preview which page to open.
@@ -64,13 +67,23 @@ const locations = {
       locations: doc?.id ? [{title: `신문 칼럼면 · ${doc.ko || doc.en || '제목 없음'}`, href: `/paper?column=${String(doc.id).replace(/^drafts\./, '')}`}] : [],
     }),
   }),
-  columnDesk: defineLocations({locations: [{title: '신문 칼럼면', href: '/paper?page=6'}]}),
+  columnDesk: defineLocations({locations: [{title: '신문 칼럼면', href: '/paper?page=8'}]}),
+  paperText: defineLocations({locations: [{title: '신문', href: '/paper'}]}),
+  paperStory: defineLocations({locations: [{title: '신문', href: '/paper'}]}),
+  paperVoice: defineLocations({locations: [{title: '신문 7면', href: '/paper?page=7'}]}),
+  paperGroup: defineLocations({locations: [{title: '신문 10면', href: '/paper?page=10'}]}),
+  paperAd: defineLocations({locations: [{title: '신문 11면', href: '/paper?page=11'}]}),
+  studyWeek: defineLocations({locations: [{title: '신문 12면', href: '/paper?page=12'}]}),
+  studyDay: defineLocations({locations: [{title: '신문 14면', href: '/paper?page=14'}]}),
   albumItem: defineLocations({locations: [{title: 'My Album', href: '/my-album'}]}),
 }
 
-const SINGLETON_TYPES = new Set(['homePage', 'siteText', 'templeJourney', 'dailyVerses', 'columnDesk'])
+const SINGLETON_TYPES = new Set(['homePage', 'siteText', 'templeJourney', 'dailyVerses', 'columnDesk', 'paperText'])
 // Only one Site Settings document is used by the website; don't offer to create more.
-const NO_CREATE_TYPES = new Set(['homePage', 'siteSettings', 'siteText', 'templeJourney', 'dailyVerses', 'columnDesk'])
+const NO_CREATE_TYPES = new Set(['homePage', 'siteSettings', 'siteText', 'templeJourney', 'dailyVerses', 'columnDesk', 'paperText'])
+
+// Pieces of the newspaper that stand in a fixed order: they are opened from their list, not created
+const NUMBERED_TYPES = new Set(['paperStory', 'paperVoice', 'studyWeek', 'studyDay'])
 
 export default defineConfig({
   name: 'default',
@@ -101,6 +114,7 @@ export default defineConfig({
       columnBody,
       column,
       columnDesk,
+      ...paperTypes,
       link,
       verse,
       ...sectionTypes,
@@ -115,7 +129,17 @@ export default defineConfig({
       albumItem,
       activityLog,
     ],
-    templates: (templates) => templates.filter(({schemaType}) => !NO_CREATE_TYPES.has(schemaType)),
+    templates: (templates) => [
+      ...templates.filter(({schemaType}) => !NO_CREATE_TYPES.has(schemaType) && !NUMBERED_TYPES.has(schemaType)),
+      // a piece of the newspaper opens with the text that the paper prints now
+      ...Object.entries(PAPER_PIECES).map(([type, pieces]) => ({
+        id: `paper-piece-${type}`,
+        title: type,
+        schemaType: type,
+        parameters: [{name: 'id', title: 'Piece', type: 'string'}],
+        value: ({id}: {id?: string}) => withKeys(pieces.find((piece) => piece.id === id)?.value ?? {}),
+      })),
+    ],
   },
 
   document: {
@@ -123,5 +147,7 @@ export default defineConfig({
       SINGLETON_TYPES.has(context.schemaType)
         ? actions.filter(({action}) => action !== 'duplicate' && action !== 'delete')
         : actions,
+    // these open only from the lists of the newspaper, where their text is filled in
+    newDocumentOptions: (options) => options.filter(({templateId}) => !templateId.startsWith('paper-piece-')),
   },
 })

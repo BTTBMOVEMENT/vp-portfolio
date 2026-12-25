@@ -19,8 +19,51 @@ export type Story = {
   video?: Film;
 };
 
-/** One day's paper. The daily job writes one of these files. */
-export type Edition = { date: string; number: number; stories: Record<string, Story> };
+/** How a story is set on its page. */
+export type Setting = { id: string; size: "xl" | "l" | "m" | "s"; columns?: 1 | 2 | 3; art?: "above" | "beside"; film?: "above" | "beside" };
+export type Placed = Setting | { row: 2 | "wide"; items: Setting[] };
+export type NewsPage = "korea" | "northAmerica" | "europe" | "world" | "theology" | "journals" | "culture";
+
+/** One day's paper: its stories, and where each one stands. The daily job writes this file. */
+export type Edition = {
+  date: string;
+  number: number;
+  pages: Record<NewsPage, Placed[]> & { front: { lead: Setting; teasers: string[] } };
+  stories: Record<string, Story>;
+};
+
+/** A passage from Calvin or Bavinck, with its place in their thought. */
+export type Voice = { who: Text; title: Text; quote: Text; text: Text; ref: Text; url: string };
+
+/** A group working in film, art or music, introduced without charge. */
+export type Group = {
+  key: string; name: Text; place: Text; about: Text; give: Text; address: Text;
+  email?: string; phone?: string; url?: string; giveUrl?: string;
+};
+
+export type Ad = {
+  key: string; size: "full" | "half"; title: Text; text: Text; button: Text; url?: string;
+  /** The advertiser's own artwork. */
+  image?: string;
+  /** A notice by the paper itself. */
+  house?: boolean;
+};
+
+/** One week of the Westminster Standards. */
+export type StudyWeek = {
+  question: Text; answer: Text; proofs: Text; note: Text;
+  confession: { chapter: number; section: number; title: Text; text: Text };
+};
+
+type Place = Text & { href: string };
+export type StudyWord = {
+  level: "basic" | "intermediate" | "advanced";
+  word: string; translit: string; read: string; en: string; ko: string; times: number; first: Place;
+};
+export type Lesson = { words: StudyWord[]; grammar: { title: Text; body: Text; text: string; meaning: Text; ref: Place } };
+export type StudyDay = { hebrew: Lesson; greek: Lesson };
+
+export type Paper = { edition: Edition; voices: Voice[]; groups: Group[]; ads: Ad[]; weeks: StudyWeek[]; days: StudyDay[] };
 
 export type ColumnText = { title?: string; deck?: string; body?: unknown[] };
 /** A column by the owner of the paper, written in the Studio in one language or both. */

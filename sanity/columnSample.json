@@ -34,7 +34,7 @@
       "_type": "span",
       "_key": "e1s0",
       "marks": [],
-      "text": "The page belongs to one writer. Nothing here is written, chosen or edited by the news desk, and a column may be as short as a sentence or as long as an essay. A long one runs on to the facing page, and the whole text opens when its title is pressed."
+      "text": "The page belongs to one writer. Nothing here is written, chosen or edited by the news desk, and a column may be as short as a sentence or as long as an essay. When a long one does not fit, a button under it opens the whole text."
      }
     ]
    },
@@ -297,7 +297,7 @@
       "_type": "span",
       "_key": "e13s0",
       "marks": [],
-      "text": "A date in the future keeps the column back until that day. The newest column takes this page, and the earlier ones are listed opposite."
+      "text": "A date in the future keeps the column back until that day. The newest column takes this page, and the earlier ones are listed below."
      }
     ]
    },
@@ -345,7 +345,7 @@
       "_type": "span",
       "_key": "k1s0",
       "marks": [],
-      "text": "이 지면은 한 사람의 것입니다. 뉴스 쪽에서 글을 쓰거나 고르거나 고치지 않습니다. 한 문장만 써도 되고 긴 글을 써도 됩니다. 긴 글은 옆면으로 이어지고, 제목을 누르면 글 전체가 크게 열립니다."
+      "text": "이 지면은 한 사람의 것입니다. 뉴스 쪽에서 글을 쓰거나 고르거나 고치지 않습니다. 한 문장만 써도 되고 긴 글을 써도 됩니다. 한 면에 다 들어가지 않는 긴 글은 아래 단추를 누르면 전체가 열립니다."
      }
     ]
    },
@@ -608,7 +608,7 @@
       "_type": "span",
       "_key": "k13s0",
       "marks": [],
-      "text": "앞으로 올 날짜를 넣으면 그날까지 나오지 않습니다. 가장 새 칼럼이 이 면에 실리고, 지난 칼럼은 옆면에 모입니다."
+      "text": "앞으로 올 날짜를 넣으면 그날까지 나오지 않습니다. 가장 새 칼럼이 이 면에 실리고, 지난 칼럼은 아래에 모입니다."
      }
     ]
    },

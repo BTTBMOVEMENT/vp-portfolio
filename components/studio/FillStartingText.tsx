@@ -6,30 +6,14 @@ import columnDesk from '../../sanity/columnDefaults.json'
 import dailyVerses from '../../sanity/dailyVerseDefaults.json'
 import {apiVersion} from '../../sanity/env'
 import {DEFAULT_NAV, SETTINGS_DEFAULTS, legacyHome, type RawSettings, type Section} from '../../sanity/lib/site'
+import {withKeys} from '../../sanity/lib/keys'
+import {PAPER_TEXT_DEFAULTS} from '../../sanity/paperText'
 import {SITE_TEXT_DEFAULTS} from '../../sanity/siteTextFields'
 import rewrites from '../../sanity/rewrites.json'
 import templeChapters from '../../sanity/templeDefaults.json'
 
 type Doc = Record<string, unknown> & {_id: string; _type: string}
 type Plain = Record<string, unknown>
-
-/** Gives every object in a list a `_key`, and removes empty values, so the Studio accepts it. */
-function tidy(value: unknown, path = 'k'): unknown {
-  if (Array.isArray(value)) {
-    return value
-      .filter((item) => item != null)
-      .map((item, i) => {
-        const next = tidy(item, `${path}${i}`)
-        return next && typeof next === 'object' && !Array.isArray(next) && !('_key' in next) ? {_key: `${path}${i}`, ...next} : next
-      })
-  }
-  if (value && typeof value === 'object') {
-    const out: Plain = {}
-    for (const [k, v] of Object.entries(value as Plain)) if (v != null) out[k] = tidy(v, `${path}${k}`)
-    return out
-  }
-  return value
-}
 
 /** Starting text that has since been reworded: the old wording, and what replaced it. */
 const REWORDED = new Map(rewrites.map((r) => [r.from, r.to]))
@@ -52,7 +36,7 @@ const block = (text: string) => ({_type: 'block', style: 'normal', markDefs: [],
 
 /** The sections the site builds for itself, in the shape the Studio stores. */
 function asDocumentSections(sections: Section[]) {
-  return tidy(
+  return withKeys(
     sections.map((section) => {
       const s: Plain = {...section}
       if (typeof s.anchor === 'string') s.anchor = {_type: 'slug', current: s.anchor}
@@ -92,6 +76,7 @@ export default function FillStartingText(props: LayoutProps) {
         {id: 'templeJourney', type: 'templeJourney', value: {chapters: templeChapters}},
         {id: 'dailyVerses', type: 'dailyVerses', value: {verses: dailyVerses}},
         {id: 'columnDesk', type: 'columnDesk', value: columnDesk},
+        {id: 'paperText', type: 'paperText', value: PAPER_TEXT_DEFAULTS},
         {id: 'homePage', type: 'homePage', value: {title: 'Home', sections: home}},
       ]
       if (!aboutExists) {

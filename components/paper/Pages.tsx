@@ -1,24 +1,24 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, useContext, type ReactNode } from "react";
+import { createContext, useContext, useState, type CSSProperties, type ReactNode } from "react";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
-import type { Column, ColumnDesk, Edition, Lang, Story } from "./types";
-import { longDate, shortDate, type Words } from "./words";
+import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Setting, Story, StudyWord } from "./types";
+import { fill, longDate, shortDate, type Words } from "./words";
 
-type Desk = {
-  edition: Edition;
+type Desk = Paper & {
   today: string;
   lang: Lang;
   words: Words;
   columnDesk: ColumnDesk;
   columns: Column[];
-  columnRun: number;
-  setColumnRun: (pages: number) => void;
+  /** The film in the player, if there is one. */
+  film?: string;
+  play: (film: Film) => void;
   openColumn: (id: string) => void;
-  open: (id: string, film?: boolean) => void;
+  open: (id: string) => void;
   goTo: (page: number) => void;
 };
 export const DeskContext = createContext<Desk | null>(null);
@@ -69,16 +69,15 @@ function ArtBlock({ id }: { id: string }) {
   );
 }
 
-function Article({ id, size = "m", columns = 1, art, film, active = false }: {
-  id: string; size?: "xl" | "l" | "m" | "s"; columns?: 1 | 2 | 3; art?: "above" | "beside"; film?: "above" | "beside"; active?: boolean;
-}) {
-  const { edition, lang, words, open } = useDesk();
+function Article({ id, size, columns = 1, art, film }: Setting) {
+  const { edition, lang, words, open, play } = useDesk();
   const story = edition.stories[id];
+  if (!story) return null;
   const body = (
     <div className="bp-body" data-columns={columns}>
       {story.art?.type !== "books" && story.body[lang].map((p) => <p key={p}>{p}</p>)}
       {story.video && !film && (
-        <button type="button" className="bp-film" onClick={() => open(id, true)}>
+        <button type="button" className="bp-film" onClick={() => play(story.video!)}>
           <span aria-hidden>▶</span> {words.film}
         </button>
       )}
@@ -95,7 +94,7 @@ function Article({ id, size = "m", columns = 1, art, film, active = false }: {
       {art === "above" && <ArtBlock id={id} />}
       {art === "beside" || film ? (
         <div className={film ? `bp-film-${film}` : "bp-with-art"}>
-          {film && story.video ? <FilmFrame film={story.video} active={active} /> : <ArtBlock id={id} />}
+          {film && story.video ? <FilmFrame film={story.video} /> : <ArtBlock id={id} />}
           {body}
         </div>
       ) : body}
@@ -107,25 +106,28 @@ function Article({ id, size = "m", columns = 1, art, film, active = false }: {
 function Teaser({ id, page }: { id: string; page: number }) {
   const { edition, lang, words, goTo } = useDesk();
   const story = edition.stories[id];
+  if (!story) return null;
   return (
     <article className="bp-teaser">
       <p className="bp-kicker">{story.kicker[lang]}</p>
       <h3><button type="button" onClick={() => goTo(page)}>{story.title[lang]}</button></h3>
       {story.deck && <p>{story.deck[lang]}</p>}
       <button type="button" className="bp-turn-to" onClick={() => goTo(page)}>
-        {words.page(page)}{words.turnTo && words.turnTo.slice(1)}
+        {fill(words.turnTo, { n: page })}
       </button>
     </article>
   );
 }
 
+export const pageName = (words: Words, n: number) => words[`page${n}` as keyof Words];
+
 function RunningHead({ n }: { n: number }) {
   const { today, lang, words } = useDesk();
   return (
     <header className="bp-running">
-      <span>{words.page(n)}</span>
-      <strong>{words.pages[n - 1]}</strong>
-      <span>BTTB MOVEMENT · {longDate(today, lang)}</span>
+      <span>{fill(words.pageLabel, { n })} · BTTB MOVEMENT</span>
+      <strong>{pageName(words, n)}</strong>
+      <span>{longDate(today, lang)}</span>
     </header>
   );
 }
@@ -139,14 +141,26 @@ function ColumnNotice() {
   return (
     <aside className="bp-notice">
       <p><b>{columnDesk[lang].name}</b></p>
-      <h3><button type="button" onClick={() => goTo(6)}>{text.title}</button></h3>
-      <button type="button" className="bp-turn-to" onClick={() => goTo(6)}>{words.onPage}</button>
+      <h3><button type="button" onClick={() => goTo(COLUMN_PAGE)}>{text.title}</button></h3>
+      <button type="button" className="bp-turn-to" onClick={() => goTo(COLUMN_PAGE)}>{fill(words.fullOn, { n: COLUMN_PAGE })}</button>
     </aside>
   );
 }
 
-function Front({ active }: { active: boolean }) {
+export const COLUMN_PAGE = 8;
+
+/** The inside pages that are filled by the day's file, with their numbers. */
+const NEWS: Record<number, NewsPage> = { 2: "korea", 3: "northAmerica", 4: "europe", 5: "world", 6: "theology", 7: "journals", 9: "culture" };
+
+function pageOf(edition: Paper["edition"], id: string) {
+  const found = Object.entries(NEWS).find(([, name]) =>
+    edition.pages[name].some((p) => ("row" in p ? p.items.some((i) => i.id === id) : p.id === id)));
+  return Number(found?.[0] ?? 1);
+}
+
+function Front() {
   const { edition, today, lang, words } = useDesk();
+  const { lead, teasers } = edition.pages.front;
   return (
     <>
       <header className="bp-masthead">
@@ -158,75 +172,207 @@ function Front({ active }: { active: boolean }) {
           <span>{words.gathered} {shortDate(edition.date, lang)}</span>
         </div>
       </header>
-      <Article id="scotland" size="xl" columns={3} film="above" active={active} />
+      <Article {...lead} />
       <ColumnNotice />
       <div className="bp-row bp-row-3 bp-front-foot">
-        <Teaser id="cgk" page={4} />
-        <Teaser id="hapdong" page={2} />
-        <Teaser id="mna" page={3} />
+        {teasers.map((id) => <Teaser key={id} id={id} page={pageOf(edition, id)} />)}
       </div>
       <p className="bp-motto">{words.motto}</p>
     </>
   );
 }
 
-function Korea({ active }: { active: boolean }) {
+function Stories({ page }: { page: NewsPage }) {
+  const { edition } = useDesk();
+  return edition.pages[page].map((placed, i) => "row" in placed ? (
+    <div key={i} className={`bp-row bp-row-${placed.row}`}>
+      {placed.items.map((item) => <Article key={item.id} {...item} />)}
+    </div>
+  ) : <Article key={placed.id} {...placed} />);
+}
+
+const news = (n: number) => function NewsPageOf() {
   return (
     <>
-      <RunningHead n={2} />
-      <Article id="hapdong" size="l" columns={2} />
-      <Article id="icrc" size="m" film="beside" active={active} />
-      <Article id="sfc" size="s" columns={2} />
+      <RunningHead n={n} />
+      <Stories page={NEWS[n]} />
+    </>
+  );
+};
+
+/* ---- Study: the reader's own day decides the lesson, and the reader may look back and ahead ---- */
+
+const FIRST_DAY = Date.UTC(2026, 11, 25);
+const FIRST_SUNDAY = Date.UTC(2026, 11, 27);
+const DAY = 86_400_000;
+const daysFrom = (start: number, today: string) => Math.floor((Date.parse(`${today}T00:00:00Z`) - start) / DAY);
+
+function Steps({ onStep, prev, next, children, first, last }: {
+  onStep: (by: number) => void; prev: string; next: string; children: ReactNode; first?: boolean; last?: boolean;
+}) {
+  return (
+    <p className="bp-steps">
+      <button type="button" onClick={() => onStep(-1)} disabled={first}>← {prev}</button>
+      <span>{children}</span>
+      <button type="button" onClick={() => onStep(1)} disabled={last}>{next} →</button>
+    </p>
+  );
+}
+
+/** Type as large as its place allows: a short answer is set big, a long section smaller. */
+const setTo = (text: string, lang: Lang, room: number, largest: number) => {
+  const size = Math.min(largest, (lang === "ko" ? room * 0.6 : room) / Math.sqrt(text.length));
+  return { "--size": `${size.toFixed(2)}cqw` } as CSSProperties;
+};
+
+const WeekContext = createContext<{ week: number; step: (by: number) => void }>({ week: 0, step: () => {} });
+const LessonContext = createContext<{ day: number; step: (by: number) => void }>({ day: 0, step: () => {} });
+
+/** The question of the week and the lesson of the day, shared by the pages that lie side by side. */
+export function StudyDesk({ children }: { children: ReactNode }) {
+  const { today, weeks, days } = useDesk();
+  const [weeksOn, setWeeksOn] = useState(0);
+  const [daysOn, setDaysOn] = useState(0);
+  const now = Math.min(weeks.length - 1, Math.max(0, Math.floor(daysFrom(FIRST_SUNDAY, today) / 7)));
+  const week = Math.min(weeks.length - 1, Math.max(0, now + weeksOn));
+  const day = (((daysFrom(FIRST_DAY, today) + daysOn) % days.length) + days.length) % days.length;
+  return (
+    <WeekContext value={{ week, step: (by) => setWeeksOn(week - now + by) }}>
+      <LessonContext value={{ day, step: (by) => setDaysOn((d) => d + by) }}>{children}</LessonContext>
+    </WeekContext>
+  );
+}
+
+function Catechism() {
+  const { weeks, lang, words } = useDesk();
+  const { week, step } = useContext(WeekContext);
+  const item = weeks[week];
+  const start = new Date(FIRST_SUNDAY + week * 7 * DAY).toISOString().slice(0, 10);
+  return (
+    <>
+      <RunningHead n={12} />
+      <section className="bp-catechism">
+        <p className="bp-kicker">{fill(words.question, { n: week + 1 })}</p>
+        <h2 style={setTo(item.question[lang], lang, 80, lang === "ko" ? 11 : 14)}>{item.question[lang]}</h2>
+        <p className="bp-answer" style={setTo(item.answer[lang], lang, 74, 7.4)}><b>{words.answer}</b> {item.answer[lang]}</p>
+        {lang === "ko" && <p className="bp-original" lang="en"><b lang="ko">{words.original}</b> {item.question.en} {item.answer.en}</p>}
+      </section>
+      <section className="bp-proofs">
+        <h3>{words.proofs}</h3>
+        <p>{item.proofs[lang]}</p>
+        <h3>{words.note}</h3>
+        <p>{item.note[lang]}</p>
+      </section>
+      <Steps onStep={step} first={week === 0} last={week === weeks.length - 1} prev={words.prevWeek} next={words.nextWeek}>
+        {fill(words.weekOf, { d: shortDate(start, lang) })}
+      </Steps>
     </>
   );
 }
 
-function NorthAmerica() {
+function Confession() {
+  const { weeks, lang, words } = useDesk();
+  const { week } = useContext(WeekContext);
+  const { chapter, section, title, text } = weeks[week].confession;
   return (
     <>
-      <RunningHead n={3} />
-      <Article id="mna" size="l" art="beside" />
-      <Article id="books" size="m" art="above" />
-      <div className="bp-row bp-row-2">
-        <Article id="redeemer" size="s" />
-        <Article id="leestreet" size="s" />
-      </div>
+      <RunningHead n={13} />
+      <section className="bp-confession">
+        <p className="bp-kicker">{fill(words.chapter, { c: chapter, s: section })}</p>
+        <h2>{title[lang]}</h2>
+        <p className="bp-creed" style={setTo(text[lang], lang, 124, lang === "ko" ? 5 : 6.4)}>{text[lang]}</p>
+      </section>
+      {lang === "ko" && (
+        <section className="bp-creed-original">
+          <h3>{words.original}</h3>
+          <p lang="en">{text.en}</p>
+          <p className="bp-small">{words.ownTranslation}</p>
+        </section>
+      )}
     </>
   );
 }
 
-function Europe() {
+function Word({ item, script }: { item: StudyWord; script: "hbo" | "grc" }) {
+  const { lang, words } = useDesk();
+  return (
+    <li>
+      <span className="bp-level">{words[item.level]}</span>
+      <b lang={script} dir={script === "hbo" ? "rtl" : "ltr"} data-long={item.word.length > 10 && script === "grc" ? "" : undefined}>{item.word}</b>
+      <span className="bp-word-read">{lang === "ko" ? item.read : item.translit}</span>
+      <strong>{item[lang]}</strong>
+      <small>
+        {fill(words.times, { n: item.times.toLocaleString("en-US") })} · {words.firstAt} <Link href={item.first.href} prefetch={false}>{item.first[lang]}</Link>
+      </small>
+    </li>
+  );
+}
+
+function LessonPage({ n, script, pick }: { n: number; script: "hbo" | "grc"; pick: (day: Paper["days"][number]) => Lesson }) {
+  const { days, lang, words } = useDesk();
+  const { day, step } = useContext(LessonContext);
+  const { words: three, grammar } = pick(days[day]);
   return (
     <>
-      <RunningHead n={4} />
-      <Article id="cgk" size="l" art="above" columns={2} />
-      <div className="bp-row bp-row-wide">
-        <Article id="hungary" size="m" columns={2} />
-        <Article id="transcarpathia" size="s" />
-      </div>
+      <RunningHead n={n} />
+      <section className="bp-words">
+        <h2>{words.wordsToday}</h2>
+        <ul>{three.map((item) => <Word key={item.level} item={item} script={script} />)}</ul>
+      </section>
+      <section className="bp-grammar">
+        <p className="bp-kicker">{fill(words.grammar, { n: day + 1 })}</p>
+        <h2>{grammar.title[lang]}</h2>
+        <p>{grammar.body[lang]}</p>
+        <figure>
+          <p className="bp-orig" lang={script} dir={script === "hbo" ? "rtl" : "ltr"}>{grammar.text}</p>
+          <figcaption>{grammar.meaning[lang]} <Link href={grammar.ref.href} prefetch={false}>{grammar.ref[lang]}</Link></figcaption>
+        </figure>
+      </section>
+      <Steps onStep={step} prev={words.prevDay} next={words.nextDay}>{day + 1} / {days.length}</Steps>
     </>
   );
 }
 
-function World() {
+const Hebrew = () => <LessonPage n={14} script="hbo" pick={(d) => d.hebrew} />;
+const Greek = () => <LessonPage n={15} script="grc" pick={(d) => d.greek} />;
+
+/* ---- Theology ---- */
+
+function Journals() {
+  const { voices, today, lang, words } = useDesk();
+  const week = Math.max(0, Math.floor(daysFrom(FIRST_SUNDAY, today) / 7));
+  const voice = voices[week % voices.length];
   return (
     <>
-      <RunningHead n={5} />
-      <Article id="brora" size="l" art="above" columns={2} />
-      <Article id="nigeria" size="l" columns={2} />
+      <RunningHead n={7} />
+      <section className="bp-voice">
+        <p className="bp-kicker">{words.voices}</p>
+        <blockquote>{voice.quote[lang]}</blockquote>
+        <p className="bp-voice-who">{voice.who[lang]}</p>
+        <div>
+          <h2>{voice.title[lang]}</h2>
+          <p>{voice.text[lang]}</p>
+          <p className="bp-source"><a href={voice.url} target="_blank" rel="noopener noreferrer">{voice.ref[lang]}</a></p>
+        </div>
+      </section>
+      <h2 className="bp-section">{words.fromJournals}</h2>
+      <Stories page="journals" />
     </>
   );
 }
 
-/** The owner's own page: the newest column, or the one that was asked for. */
+/* ---- The owner's column ---- */
+
 function ColumnPage() {
-  const { columnDesk, columns, lang, setColumnRun, openColumn } = useDesk();
+  const { columnDesk, columns, lang, words, openColumn, play } = useDesk();
+  const [run, setRun] = useState(1);
   const column = columns[0];
   const text = columnText(column, lang);
   const wording = columnDesk[lang];
+  const earlier = columns.slice(1, 7);
   return (
     <>
-      <RunningHead n={6} />
+      <RunningHead n={COLUMN_PAGE} />
       <header className="bp-column-head" data-size={column.titleSize ?? "large"}>
         <p className="bp-column-name">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -238,29 +384,9 @@ function ColumnPage() {
         {text.deck && <p className="bp-deck" lang={text.lang}>{text.deck}</p>}
         <p className="bp-byline">{wording.byline} <time dateTime={column.date}>{longDate(column.date.slice(0, 10), lang)}</time></p>
       </header>
-      <ColumnFrame column={column} lang={lang} part={0} onRun={setColumnRun} />
-    </>
-  );
-}
-
-function Opinion({ active }: { active: boolean }) {
-  const { columnDesk, columns, lang, words, columnRun, openColumn } = useDesk();
-  const earlier = columns.slice(1, 7);
-  const wording = columnDesk[lang];
-  return (
-    <>
-      <RunningHead n={7} />
-      {columnRun > 1 && (
-        <section className="bp-continued">
-          <p className="bp-kicker">{wording.name} · {words.continued}</p>
-          <ColumnFrame column={columns[0]} lang={lang} part={1} />
-          {columnRun > 2 && (
-            <button type="button" className="bp-film" onClick={() => openColumn(columns[0].id)}>{words.readColumn}</button>
-          )}
-        </section>
-      )}
-      <Article id="epc" size={columnRun > 1 ? "s" : "l"} columns={2} />
-      {columnRun === 1 && <Article id="ferguson" size="m" film="above" columns={2} active={active} />}
+      <ColumnFrame column={column} lang={lang} onRun={setRun}
+        onFilm={(id, title) => play({ id, title: { en: title, ko: title }, channel: wording.name })} />
+      {run > 1 && <p className="bp-more"><button type="button" className="bp-film" onClick={() => openColumn(column.id)}>{words.readColumn}</button></p>}
       <section className="bp-earlier">
         <h2>{wording.earlier}</h2>
         {earlier.length ? (
@@ -279,34 +405,122 @@ function Opinion({ active }: { active: boolean }) {
   );
 }
 
-function Back({ active }: { active: boolean }) {
-  const { edition, today, lang, words } = useDesk();
-  const verse = DAILY[todayIndex(new Date(`${today}T12:00:00`))];
-  const films = Object.entries(edition.stories).filter(([, s]) => s.video);
+/* ---- Groups and advertisements ---- */
+
+function GroupEntry({ group }: { group: Group }) {
+  const { lang, words } = useDesk();
+  const out = { target: "_blank", rel: "noopener noreferrer" };
+  return (
+    <li>
+      <h2>{group.name[lang]}</h2>
+      <p className="bp-kicker">{group.place[lang]}</p>
+      <p>{group.about[lang]}</p>
+      <dl>
+        {group.give[lang] && <div><dt>{words.giving}</dt><dd>{group.give[lang]}</dd></div>}
+        {(group.email || group.phone || group.address[lang]) && (
+          <div>
+            <dt>{words.contact}</dt>
+            <dd>
+              {group.email && <a href={`mailto:${group.email}`}>{group.email}</a>}
+              {group.phone && <a href={`tel:${group.phone.replace(/[^+\d]/g, "")}`}>{group.phone}</a>}
+              {group.address[lang] && <span>{group.address[lang]}</span>}
+            </dd>
+          </div>
+        )}
+      </dl>
+      <p className="bp-group-links">
+        {group.giveUrl && <a href={group.giveUrl} {...out} className="bp-film">{words.give}</a>}
+        {group.url && <a href={group.url} {...out} className="bp-film">{words.visit}</a>}
+      </p>
+    </li>
+  );
+}
+
+function Groups() {
+  const { groups, words } = useDesk();
   return (
     <>
-      <RunningHead n={8} />
-      <Article id="hymn" size="l" columns={2} art="above" />
+      <RunningHead n={10} />
+      <ul className="bp-groups">{groups.map((g) => <GroupEntry key={g.key} group={g} />)}</ul>
+      <p className="bp-small">{words.groupsIntro}</p>
+    </>
+  );
+}
+
+function AdBox({ ad }: { ad: Ad }) {
+  const { lang, words } = useDesk();
+  const button = ad.url && ad.button[lang] && (
+    ad.url.startsWith("/")
+      ? <Link href={ad.url}>{ad.button[lang]}</Link>
+      : <a href={ad.url} {...(ad.url.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer sponsored" } : {})}>{ad.button[lang]}</a>
+  );
+  return (
+    <li className="bp-ad" data-size={ad.size}>
+      <small>{ad.house ? words.houseAd : words.paidAd}</small>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      {ad.image && <img src={ad.image} alt={ad.title[lang]} draggable={false} />}
+      <h2>{ad.title[lang]}</h2>
+      <p>{ad.text[lang]}</p>
+      {button}
+    </li>
+  );
+}
+
+function Ads() {
+  const { ads, words } = useDesk();
+  return (
+    <>
+      <RunningHead n={11} />
+      <ul className="bp-ads">{ads.map((ad) => <AdBox key={ad.key} ad={ad} />)}</ul>
+      <p className="bp-small">{words.adNote}</p>
+    </>
+  );
+}
+
+/* ---- The last page ---- */
+
+function Back() {
+  const { edition, today, lang, words } = useDesk();
+  const verse = DAILY[todayIndex(new Date(`${today}T12:00:00`))];
+  const films = Object.entries(edition.stories).filter(([, s]) => s.video).slice(0, 3);
+  return (
+    <>
+      <RunningHead n={16} />
       <section className="bp-verse">
         <p className="bp-kicker">{words.verse}</p>
         <p className="bp-orig" lang={verse.lang} dir={verse.lang === "hbo" ? "rtl" : "ltr"}>{verse.orig}</p>
         <p className="bp-translation">{lang === "ko" ? verse.ko : verse.kjv}</p>
         <p className="bp-ref">{verse.ref[lang]}</p>
-        <Link href={verse.href}>{words.bible}</Link>
       </section>
-      <section className="bp-pictures">
-        <h2>{words.pictures}</h2>
-        <ul className="bp-row bp-row-3">
-          {films.map(([id, s]) => (
-            <li key={id}>
-              <FilmFrame film={s.video!} active={active} />
-            </li>
-          ))}
-        </ul>
+      <section className="bp-door">
+        <h2><Link href="/bible">{words.bible}</Link></h2>
+        <p>{words.bibleAbout}</p>
+        <p>
+          <Link href="/bible/genesis/1" className="bp-film">{words.hebrewBible}</Link>
+          <Link href="/bible/matthew/1" className="bp-film">{words.greekBible}</Link>
+        </p>
       </section>
-      <p className="bp-colophon"><strong>{words.colophon}</strong> {words.colophonText} <Link href="/studio/structure/column" prefetch={false}>{words.editor}</Link></p>
+      {films.length > 0 && (
+        <section className="bp-pictures">
+          <h2>{words.pictures}</h2>
+          <ul className="bp-row bp-row-3">{films.map(([id, s]) => <li key={id}><FilmFrame film={s.video!} /></li>)}</ul>
+        </section>
+      )}
+      <p className="bp-colophon">
+        <strong>{words.colophon}</strong> {words.criterion} {words.colophonText} <Link href="/studio/structure/column" prefetch={false}>{words.editor}</Link>
+      </p>
     </>
   );
 }
 
-export const PAGES: Array<(props: { active: boolean }) => ReactNode> = [Front, Korea, NorthAmerica, Europe, World, ColumnPage, Opinion, Back];
+export const PAGES: Array<() => ReactNode> = [
+  Front, news(2), news(3), news(4), news(5), news(6), Journals, ColumnPage,
+  news(9), Groups, Ads, Catechism, Confession, Hebrew, Greek, Back,
+];
+
+/** The names on the bar, and the page each part begins on. */
+export const PARTS: Array<{ name: keyof Words; page: number }> = [
+  { name: "barNews", page: 1 }, { name: "barTheology", page: 6 }, { name: "barColumn", page: 8 }, { name: "barCulture", page: 9 },
+  { name: "barGroups", page: 10 }, { name: "barAds", page: 11 }, { name: "barWestminster", page: 12 },
+  { name: "barLanguages", page: 14 }, { name: "barBible", page: 16 },
+];

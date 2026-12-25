@@ -1,6 +1,188 @@
 {
   "date": "2026-12-24",
   "number": 0,
+  "pages": {
+    "front": {
+      "lead": {
+        "id": "scotland",
+        "size": "xl",
+        "columns": 3,
+        "film": "above"
+      },
+      "teasers": [
+        "plantinga",
+        "cgk",
+        "canvases"
+      ]
+    },
+    "korea": [
+      {
+        "id": "hapdong",
+        "size": "l",
+        "columns": 2
+      },
+      {
+        "id": "icrc",
+        "size": "m",
+        "film": "beside"
+      },
+      {
+        "id": "sfc",
+        "size": "s",
+        "columns": 2
+      }
+    ],
+    "northAmerica": [
+      {
+        "id": "mna",
+        "size": "l",
+        "art": "beside"
+      },
+      {
+        "id": "books",
+        "size": "m",
+        "art": "above"
+      },
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "redeemer",
+            "size": "s"
+          },
+          {
+            "id": "leestreet",
+            "size": "s"
+          }
+        ]
+      }
+    ],
+    "europe": [
+      {
+        "id": "cgk",
+        "size": "l",
+        "art": "above",
+        "columns": 2
+      },
+      {
+        "row": "wide",
+        "items": [
+          {
+            "id": "hungary",
+            "size": "m",
+            "columns": 2
+          },
+          {
+            "id": "transcarpathia",
+            "size": "s"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "brora",
+        "size": "l",
+        "art": "above",
+        "columns": 2
+      },
+      {
+        "id": "nigeria",
+        "size": "l",
+        "columns": 2
+      }
+    ],
+    "theology": [
+      {
+        "id": "plantinga",
+        "size": "l",
+        "columns": 2
+      },
+      {
+        "id": "kuyper",
+        "size": "m",
+        "columns": 2
+      },
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "rtswcf",
+            "size": "s"
+          },
+          {
+            "id": "epc",
+            "size": "s"
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "vos",
+            "size": "s"
+          },
+          {
+            "id": "krts",
+            "size": "s"
+          }
+        ]
+      }
+    ],
+    "journals": [
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "hapshin",
+            "size": "s"
+          },
+          {
+            "id": "prtj",
+            "size": "s"
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "items": [
+          {
+            "id": "rfp",
+            "size": "s"
+          },
+          {
+            "id": "capitalism",
+            "size": "s"
+          }
+        ]
+      },
+      {
+        "id": "ferguson",
+        "size": "m",
+        "film": "beside"
+      }
+    ],
+    "culture": [
+      {
+        "id": "canvases",
+        "size": "l",
+        "art": "above",
+        "columns": 2
+      },
+      {
+        "id": "fujimura",
+        "size": "m",
+        "columns": 2
+      },
+      {
+        "id": "hymn",
+        "size": "m",
+        "art": "above",
+        "columns": 2
+      }
+    ]
+  },
   "stories": {
     "scotland": {
       "kicker": {
@@ -426,8 +608,8 @@
     },
     "epc": {
       "kicker": {
-        "ko": "논단 · 기고자의 의견",
-        "en": "Opinion · the author’s own view"
+        "en": "Opinion · the author’s own view",
+        "ko": "기고 · 글쓴이의 의견"
       },
       "title": {
         "ko": "“문을 열어 두었다” EPC 목회서신 비판",
@@ -516,6 +698,277 @@
           "en": "The Incarnation (Sinclair Ferguson)"
         },
         "channel": "Ligonier Ministries"
+      }
+    },
+    "plantinga": {
+      "kicker": {
+        "en": "Obituary",
+        "ko": "부고"
+      },
+      "title": {
+        "en": "Alvin Plantinga, 1932–2026",
+        "ko": "앨빈 플랜팅가 별세"
+      },
+      "deck": {
+        "en": "The philosopher who argued that faith in God is reasonable",
+        "ko": "하나님을 믿는 믿음이 합리적임을 논증한 철학자"
+      },
+      "body": {
+        "en": [
+          "Alvin Plantinga, a philosopher of the Christian Reformed Church, has died at the age of 94. The news was announced on 22 December. He was born in Ann Arbor, Michigan, on 15 November 1932, taught at Calvin from 1963 to 1982, and then at Notre Dame until 2010.",
+          "He is best known for arguing that belief in God can be reasonable without first being proved from other beliefs, and for his answer to the problem of evil in God, Freedom, and Evil. He received the Templeton Prize in 2017."
+        ],
+        "ko": [
+          "북미주개혁교회(CRC)의 철학자 앨빈 플랜팅가가 94세로 세상을 떠났다. 소식은 12월 22일에 알려졌다. 그는 1932년 11월 15일 미시간주 앤아버에서 태어나 1963년부터 1982년까지 칼빈 대학에서, 그 뒤 2010년까지 노트르담 대학교에서 가르쳤다.",
+          "하나님을 믿는 믿음은 다른 믿음에서 먼저 증명해 내지 않아도 합리적일 수 있다는 논증과, 『하나님, 자유, 악』에서 악의 문제에 내놓은 답변으로 널리 알려졌다. 2017년에 템플턴상을 받았다."
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/12/alvin-plantinga-crc-philosopher-and-professor-dies-at-94",
+        "date": "2026-12-23"
+      }
+    },
+    "kuyper": {
+      "kicker": {
+        "en": "Korea · Neo-Calvinism",
+        "ko": "한국 · 신칼빈주의"
+      },
+      "title": {
+        "en": "A Kuyper Society for Korea",
+        "ko": "한국아브라함카이퍼학회 창립"
+      },
+      "body": {
+        "en": [
+          "The Korea Abraham Kuyper Society was founded on 15 December at Gangil Church in Seoul. Its first president is Rev. Jeong Gyu-jae, pastor of the church. The society will study Kuyper’s thought in seven divisions, from primary texts and history to politics, education and artificial intelligence.",
+          "It will co-host the 2027 Kuyper Conference at Soongsil University in Seoul on 25–27 February. The 2027 Kuyper Prize goes to Dr. Son Bong-ho."
+        ],
+        "ko": [
+          "한국아브라함카이퍼학회가 12월 15일 서울 강일교회에서 창립총회를 열었다. 초대 회장은 이 교회 담임 정규재 목사다. 학회는 원전·역사, 개혁신학, 정치·사회, 교육·문화, 통일·평화, 상담·가정, AI 등 일곱 분과로 카이퍼의 사상을 연구한다.",
+          "2027년 2월 25일부터 27일까지 숭실대학교에서 열리는 카이퍼 콘퍼런스도 공동으로 주최한다. 2027년 카이퍼상 수상자는 손봉호 박사다."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509842",
+        "date": "2026-12-17"
+      }
+    },
+    "rtswcf": {
+      "kicker": {
+        "en": "Book review · the reviewer’s view",
+        "ko": "서평 · 서평자의 의견"
+      },
+      "title": {
+        "en": "RTS Professors Write on the Westminster Confession",
+        "ko": "RTS 교수들이 쓴 웨스트민스터 신앙고백서 주석"
+      },
+      "body": {
+        "en": [
+          "Crossway has published a commentary on the Westminster Confession by teachers of Reformed Theological Seminary, edited by J. V. Fesko, John Muether and D. Blair Smith. Zachary Garris calls it an “accessible and welcome resource.” He also finds the chapters uneven and disputes some of their claims."
+        ],
+        "ko": [
+          "리폼드신학교(RTS) 교수들이 쓴 웨스트민스터 신앙고백서 주석이 크로스웨이에서 나왔다. J. V. 페스코, 존 뮤더, D. 블레어 스미스가 엮었다. 서평자 재커리 개리스는 읽기 쉽고 반가운 책이라고 평하면서도, 장마다 수준이 고르지 않고 몇몇 주장에는 동의하기 어렵다고 썼다."
+        ]
+      },
+      "source": {
+        "name": "Knowing Scripture",
+        "url": "https://knowingscripture.com/articles/review-rts-commentary-westminster-confession",
+        "date": "2026-12-01"
+      }
+    },
+    "vos": {
+      "kicker": {
+        "en": "Reading group",
+        "ko": "함께 읽기"
+      },
+      "title": {
+        "en": "Reading Vos on the Kingdom",
+        "ko": "게할더스 보스의 하나님 나라 읽기"
+      },
+      "body": {
+        "en": [
+          "Camden Bucey and Lane Tipton of Reformed Forum have begun a series on Geerhardus Vos’s 1903 book The Teaching of Jesus Concerning the Kingdom of God and the Church. The book is offered free as PDF and EPUB."
+        ],
+        "ko": [
+          "리폼드 포럼의 캠던 뷰시와 레인 팁턴이 게할더스 보스가 1903년에 낸 『하나님의 나라와 교회에 관한 예수의 가르침』을 읽는 방송을 시작했다. 책은 PDF와 EPUB으로 무료로 받을 수 있다."
+        ]
+      },
+      "source": {
+        "name": "Reformed Forum",
+        "url": "https://reformedforum.org/ctc990/",
+        "date": "2026-12-18"
+      }
+    },
+    "krts": {
+      "kicker": {
+        "en": "Korea · Conference",
+        "ko": "한국 · 학회"
+      },
+      "title": {
+        "en": "Word, Spirit and Spirituality",
+        "ko": "말씀과 성령, 그리고 영성"
+      },
+      "body": {
+        "en": [
+          "The Korea Reformed Theological Society held its 62nd conference on 7 November at Shinbanpo Central Church in Seoul. Its theme was the Word, the Holy Spirit and spirituality."
+        ],
+        "ko": [
+          "한국개혁신학회가 11월 7일 서울 신반포중앙교회에서 제62차 학술대회를 열었다. 주제는 말씀, 성령, 영성이었다."
+        ]
+      },
+      "source": {
+        "name": "크리스천투데이",
+        "url": "https://www.christiantoday.co.kr/news/378504",
+        "date": "2026-11-09"
+      }
+    },
+    "hapshin": {
+      "kicker": {
+        "en": "Hapdong Theological Seminary · Suwon",
+        "ko": "합동신학대학원대학교"
+      },
+      "title": {
+        "en": "신학정론 44/2",
+        "ko": "신학정론 44권 2호"
+      },
+      "body": {
+        "en": [
+          "The new issue takes the covenant love of God as its theme. It includes Lee Seung-goo on when common grace begins according to Kuyper, Park Sang-bong on Bullinger’s letters, and Kwon Ho on redemptive-historical preaching in Calvin and Bryan Chapell."
+        ],
+        "ko": [
+          "특집은 ‘하나님의 언약적 사랑’이다. 이승구는 일반 은총이 언제 시작되는지에 대한 카이퍼의 견해를, 박상봉은 불링거의 서신 교류를, 권호는 칼빈과 브라이언 채플의 구속사적 설교를 다루었다."
+        ]
+      },
+      "source": {
+        "name": "개혁정론",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33376",
+        "date": "2026-12-17"
+      }
+    },
+    "prtj": {
+      "kicker": {
+        "en": "Protestant Reformed Churches · U.S.",
+        "ko": "미국 개신개혁교회(PRCA)"
+      },
+      "title": {
+        "en": "Protestant Reformed Theological Journal",
+        "ko": "프로테스탄트 리폼드 신학저널"
+      },
+      "body": {
+        "en": [
+          "In the Fall 2026 issue Cory Griess studies confession and absolution in Calvin’s theology and practice, and argues for their return to public worship. Aaron Van Dyke writes on supralapsarianism and the relation of election and reprobation."
+        ],
+        "ko": [
+          "2026년 가을호에서 코리 그리스는 칼빈의 신학과 목회에 나타난 죄 고백과 사죄 선언을 살피고, 이를 공예배에 되살리자고 제안한다. 에런 밴다이크는 타락 전 선택설에서 선택과 유기가 어떤 관계인지 다룬다."
+        ]
+      },
+      "source": {
+        "name": "PRCTS",
+        "url": "https://www.prcts.org/post/the-fall-2026-issue-of-prt-journal-is-now-available",
+        "date": "2026-11-30"
+      }
+    },
+    "rfp": {
+      "kicker": {
+        "en": "Reformed Theological Seminary · U.S.",
+        "ko": "미국 리폼드신학교(RTS)"
+      },
+      "title": {
+        "en": "Reformed Faith & Practice 10/2",
+        "ko": "리폼드 페이스 앤 프랙티스 10권 2호"
+      },
+      "body": {
+        "en": [
+          "The Fall 2026 issue is about faith and daily work. Peter Lee, Nicholas Reid, Mark Futato, Scott Redd and William Fullilove trace the theme through the Old Testament, from the Pentateuch to the Wisdom books. All of it can be read free."
+        ],
+        "ko": [
+          "2026년 가을호는 신앙과 일을 다룬다. 피터 리, 니컬러스 리드, 마크 푸타토, 스콧 레드, 윌리엄 풀러러브가 모세오경부터 지혜서까지 구약 전체에서 이 주제를 따라간다. 전문을 무료로 읽을 수 있다."
+        ]
+      },
+      "source": {
+        "name": "RTS",
+        "url": "https://journal.rts.edu/issue/volume-10-issue-2/",
+        "date": "2026-09"
+      }
+    },
+    "capitalism": {
+      "kicker": {
+        "en": "Theological University Utrecht",
+        "ko": "네덜란드 위트레흐트신학대학교"
+      },
+      "title": {
+        "en": "Neo-Calvinism and Capitalism",
+        "ko": "신칼빈주의와 자본주의"
+      },
+      "body": {
+        "en": [
+          "Marinus de Jong and Joost Hengstmengel have written a book on the uneasy relation of neo-Calvinism to capitalism, from Kuyper and Bavinck to the economist Bob Goudzwaard."
+        ],
+        "ko": [
+          "마리뉘스 더용과 요스트 헹스트멩얼이 신칼빈주의가 자본주의를 어떻게 보아 왔는지 다룬 책을 냈다. 카이퍼와 바빙크에서 경제학자 밥 하우즈바르트까지 살핀다."
+        ]
+      },
+      "source": {
+        "name": "TUU",
+        "url": "https://tuu.nl/nieuws/nieuw-uitgave-neocalvinism-and-capitalism/",
+        "date": "2026-12-16"
+      }
+    },
+    "canvases": {
+      "kicker": {
+        "en": "Ontario, Canada · CRC",
+        "ko": "캐나다 온타리오 · CRC"
+      },
+      "title": {
+        "en": "One Hundred and Twenty Canvases for Advent",
+        "ko": "캔버스 120점으로 기다리는 대림절"
+      },
+      "body": {
+        "en": [
+          "Members of Bethel Church in Waterdown, children among them, have made one small canvas for every week of the church year: 55 in all, each five inches square, in the colours of the season. They used wood, cloth, paint, clay and dried flowers.",
+          "Grace Church in Chatham saw it and is now making its own for Advent, with 120 canvases of six inches. They follow four themes, hope, peace, joy and love, and a new set goes up before each Sunday."
+        ],
+        "ko": [
+          "온타리오 워터다운의 베델교회 교인들은 어린이까지 함께 교회력의 한 주마다 작은 캔버스를 하나씩 만들었다. 가로세로 5인치 캔버스가 모두 55점이며, 절기의 색에 맞추어 나무와 천, 물감, 점토, 말린 꽃을 썼다.",
+          "이를 본 채텀의 그레이스교회는 6인치 캔버스 120점으로 대림절 작품을 만들고 있다. 소망, 평화, 기쁨, 사랑의 네 주제를 따라 주일마다 한 묶음씩 더해 간다."
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/11/ontario-churches-collaborate-on-church-year-displays",
+        "date": "2026-11-27"
+      },
+      "art": {
+        "type": "figure",
+        "value": "120",
+        "label": {
+          "en": "small canvases for one Advent",
+          "ko": "점의 작은 캔버스로 만드는 대림절"
+        }
+      }
+    },
+    "fujimura": {
+      "kicker": {
+        "en": "Painting and film",
+        "ko": "미술과 영화"
+      },
+      "title": {
+        "en": "Fujimura’s Film Opens in January",
+        "ko": "후지무라가 공동 제작한 영화, 1월 첫 상영"
+      },
+      "body": {
+        "en": [
+          "Slum Pastor, a film co-produced by the painter Makoto Fujimura, will be shown for the first time at the Windrider Summit in Louisville, Colorado, on 24–29 January 2027. In November his Qu4rtets paintings, made in answer to T. S. Eliot, stood in Tremont Temple in Boston while a string quartet from the Boston Symphony Orchestra played."
+        ],
+        "ko": [
+          "화가 마코토 후지무라가 공동 제작한 영화 「슬럼 패스터」가 2027년 1월 24일부터 29일까지 미국 콜로라도주 루이빌에서 열리는 윈드라이더 서밋에서 처음 상영된다. 지난 11월에는 보스턴 트레몬트 템플에서 그의 「콰르텟」 연작을 세워 두고 보스턴 심포니 오케스트라 현악 사중주단이 연주했다."
+        ]
+      },
+      "source": {
+        "name": "Culture Care",
+        "url": "https://iamculturecare.com/news/december-2026-culture-care-newsletter.html",
+        "date": "2026-12-10"
       }
     }
   }

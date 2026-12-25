@@ -1,0 +1,3754 @@
+[
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "אֱלֹהִים",
+     "translit": "ʼĕlôhîym",
+     "read": "엘로힘",
+     "ko": "하나님, 신",
+     "en": "God; gods",
+     "times": 2598,
+     "first": {
+      "en": "Genesis 1:1",
+      "ko": "창세기 1:1",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "חֶסֶד",
+     "translit": "cheçed",
+     "read": "헤세드",
+     "ko": "인애, 변함없는 사랑",
+     "en": "steadfast love, kindness",
+     "times": 247,
+     "first": {
+      "en": "Genesis 19:19",
+      "ko": "창세기 19:19",
+      "href": "/bible/genesis/19"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "יִרְאָה",
+     "translit": "yirʼâh",
+     "read": "이르아",
+     "ko": "두려움, 경외",
+     "en": "fear, reverence",
+     "times": 42,
+     "first": {
+      "en": "Genesis 20:11",
+      "ko": "창세기 20:11",
+      "href": "/bible/genesis/20"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Twenty-two letters, read from the right",
+     "ko": "스물두 글자, 오른쪽에서 왼쪽으로"
+    },
+    "body": {
+     "en": "Hebrew has 22 letters, all of them consonants. A line runs from right to left. There are no capital letters.",
+     "ko": "히브리어 알파벳은 스물두 자이며 모두 자음입니다. 글은 오른쪽에서 왼쪽으로 읽고, 대문자는 따로 없습니다."
+    },
+    "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+    "meaning": {
+     "en": "In the beginning God created",
+     "ko": "태초에 하나님이 창조하셨다"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "θεός",
+     "translit": "theós",
+     "read": "테오스",
+     "ko": "하나님, 신",
+     "en": "God, god",
+     "times": 1339,
+     "first": {
+      "en": "Matthew 1:23",
+      "ko": "마태복음 1:23",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "δικαιοσύνη",
+     "translit": "dikaiosýnē",
+     "read": "디카이오쉬네",
+     "ko": "의",
+     "en": "righteousness",
+     "times": 93,
+     "first": {
+      "en": "Matthew 3:15",
+      "ko": "마태복음 3:15",
+      "href": "/bible/matthew/3"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "μετάνοια",
+     "translit": "metánoia",
+     "read": "메타노이아",
+     "ko": "회개, 마음을 돌이킴",
+     "en": "repentance, change of mind",
+     "times": 24,
+     "first": {
+      "en": "Matthew 3:8",
+      "ko": "마태복음 3:8",
+      "href": "/bible/matthew/3"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Twenty-four letters",
+     "ko": "스물네 글자"
+    },
+    "body": {
+     "en": "Greek has 24 letters, seven of them vowels: α ε η ι ο υ ω. The letter s has two shapes: σ inside a word and ς at the end.",
+     "ko": "헬라어 알파벳은 스물네 자이고, 그 가운데 α ε η ι ο υ ω 일곱 자가 모음입니다. s 소리 글자는 단어 안에서 σ, 단어 끝에서 ς 로 씁니다."
+    },
+    "text": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+    "meaning": {
+     "en": "In the beginning was the Word",
+     "ko": "태초에 말씀이 계셨다"
+    },
+    "ref": {
+     "en": "John 1:1",
+     "ko": "요한복음 1:1",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "יְהֹוָה",
+     "translit": "Yᵉhôvâh",
+     "read": "아도나이로 읽음",
+     "ko": "여호와, 하나님의 이름",
+     "en": "the LORD, the name of God",
+     "times": 6521,
+     "first": {
+      "en": "Genesis 2:4",
+      "ko": "창세기 2:4",
+      "href": "/bible/genesis/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "אֶמֶת",
+     "translit": "ʼemeth",
+     "read": "에메트",
+     "ko": "진실, 신실함",
+     "en": "truth, faithfulness",
+     "times": 127,
+     "first": {
+      "en": "Genesis 24:27",
+      "ko": "창세기 24:27",
+      "href": "/bible/genesis/24"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "זָמַר",
+     "translit": "zâmar",
+     "read": "자마르",
+     "ko": "노래하다, 연주하다",
+     "en": "to sing, to make music",
+     "times": 45,
+     "first": {
+      "en": "Judges 5:3",
+      "ko": "사사기 5:3",
+      "href": "/bible/judges/5"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Five letters change at the end of a word",
+     "ko": "단어 끝에서 모양이 바뀌는 다섯 글자"
+    },
+    "body": {
+     "en": "Kaf, mem, nun, pe and tsade have a second shape, used only as the last letter of a word: ך ם ן ף ץ. The sound stays the same. The example ends in a final mem.",
+     "ko": "카프, 멤, 눈, 페, 차데는 단어의 마지막 글자가 되면 모양이 ך ם ן ף ץ 로 바뀝니다. 소리는 같습니다. 예문의 마지막 글자가 끝 멤입니다."
+    },
+    "text": "הַשָּׁמַיִם",
+    "meaning": {
+     "en": "the heavens",
+     "ko": "하늘"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "κύριος",
+     "translit": "kýrios",
+     "read": "퀴리오스",
+     "ko": "주, 주인",
+     "en": "Lord, master",
+     "times": 747,
+     "first": {
+      "en": "Matthew 1:20",
+      "ko": "마태복음 1:20",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "ἀλήθεια",
+     "translit": "alḗtheia",
+     "read": "알레테이아",
+     "ko": "진리",
+     "en": "truth",
+     "times": 110,
+     "first": {
+      "en": "Matthew 22:16",
+      "ko": "마태복음 22:16",
+      "href": "/bible/matthew/22"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "κοινωνία",
+     "translit": "koinōnía",
+     "read": "코이노니아",
+     "ko": "사귐, 함께 나눔",
+     "en": "fellowship, sharing",
+     "times": 19,
+     "first": {
+      "en": "Acts 2:42",
+      "ko": "사도행전 2:42",
+      "href": "/bible/acts/2"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The breathing marks",
+     "ko": "숨표"
+    },
+    "body": {
+     "en": "A word that begins with a vowel carries a small hook. ἁ is said with an h, ἀ without it. So ὁ is “ho”, and ἀρχή is “arche”.",
+     "ko": "모음으로 시작하는 단어에는 작은 갈고리 표시가 붙습니다. ἁ 는 ㅎ 소리를 내고, ἀ 는 내지 않습니다. 그래서 ὁ 는 ‘호’, ἀρχή 는 ‘아르케’입니다."
+    },
+    "text": "Οὗτος ἦν ἐν ἀρχῇ",
+    "meaning": {
+     "en": "He was in the beginning",
+     "ko": "그가 태초에 계셨다"
+    },
+    "ref": {
+     "en": "John 1:2",
+     "ko": "요한복음 1:2",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "אֶרֶץ",
+     "translit": "ʼerets",
+     "read": "에레츠",
+     "ko": "땅, 나라",
+     "en": "land, earth",
+     "times": 2504,
+     "first": {
+      "en": "Genesis 1:1",
+      "ko": "창세기 1:1",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "בְּרִית",
+     "translit": "bᵉrîyth",
+     "read": "베리트",
+     "ko": "언약",
+     "en": "covenant",
+     "times": 284,
+     "first": {
+      "en": "Genesis 6:18",
+      "ko": "창세기 6:18",
+      "href": "/bible/genesis/6"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "כַּפֹּרֶת",
+     "translit": "kappôreth",
+     "read": "카포레트",
+     "ko": "속죄소, 언약궤의 덮개",
+     "en": "mercy seat, the cover of the ark",
+     "times": 27,
+     "first": {
+      "en": "Exodus 25:17",
+      "ko": "출애굽기 25:17",
+      "href": "/bible/exodus/25"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The vowel signs",
+     "ko": "모음 부호"
+    },
+    "body": {
+     "en": "The old text was written without vowel signs. Jewish scribes called Masoretes added the dots and dashes in the early Middle Ages to keep the reading they had received. Qamets and patah are a sounds, hireq is i, holem is o.",
+     "ko": "옛 본문에는 모음 부호가 없었습니다. 중세 초기에 마소라 학자라고 불리는 유대인 필사자들이, 전해 받은 읽기를 지키려고 점과 줄을 붙였습니다. 카메츠와 파타흐는 아, 히렉은 이, 홀렘은 오 소리입니다."
+    },
+    "text": "יְהִי אוֹר",
+    "meaning": {
+     "en": "Let there be light",
+     "ko": "빛이 있으라"
+    },
+    "ref": {
+     "en": "Genesis 1:3",
+     "ko": "창세기 1:3",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "Χριστός",
+     "translit": "Christós",
+     "read": "크리스토스",
+     "ko": "그리스도, 기름 부음 받은 자",
+     "en": "Christ, anointed one",
+     "times": 563,
+     "first": {
+      "en": "Matthew 1:1",
+      "ko": "마태복음 1:1",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "ἐλπίς",
+     "translit": "elpís",
+     "read": "엘피스",
+     "ko": "소망",
+     "en": "hope",
+     "times": 54,
+     "first": {
+      "en": "Acts 2:26",
+      "ko": "사도행전 2:26",
+      "href": "/bible/acts/2"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἀπολύτρωσις",
+     "translit": "apolýtrōsis",
+     "read": "아폴뤼트로시스",
+     "ko": "속량, 구속",
+     "en": "redemption",
+     "times": 10,
+     "first": {
+      "en": "Luke 21:28",
+      "ko": "누가복음 21:28",
+      "href": "/bible/luke/21"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Three accents",
+     "ko": "세 가지 강세"
+    },
+    "body": {
+     "en": "Acute (ό), grave (ὸ) and circumflex (ῆ) show which syllable is stressed. In older Greek they marked the pitch of the voice. The example has all three.",
+     "ko": "양음(ό), 억음(ὸ), 곡절(ῆ) 부호는 어느 음절에 힘을 주는지 알려 줍니다. 더 옛날에는 목소리의 높낮이를 나타냈습니다. 예문에는 세 가지가 모두 있습니다."
+    },
+    "text": "θεὸς ἦν ὁ λόγος",
+    "meaning": {
+     "en": "the Word was God",
+     "ko": "그 말씀은 하나님이셨다"
+    },
+    "ref": {
+     "en": "John 1:1",
+     "ko": "요한복음 1:1",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "יוֹם",
+     "translit": "yôwm",
+     "read": "욤",
+     "ko": "날, 하루",
+     "en": "day",
+     "times": 2303,
+     "first": {
+      "en": "Genesis 1:5",
+      "ko": "창세기 1:5",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "תּוֹרָה",
+     "translit": "tôwrâh",
+     "read": "토라",
+     "ko": "율법, 가르침",
+     "en": "law, instruction",
+     "times": 219,
+     "first": {
+      "en": "Genesis 26:5",
+      "ko": "창세기 26:5",
+      "href": "/bible/genesis/26"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "מָשִׁיחַ",
+     "translit": "mâshîyach",
+     "read": "마시아흐",
+     "ko": "기름 부음 받은 자",
+     "en": "anointed one, messiah",
+     "times": 39,
+     "first": {
+      "en": "Leviticus 4:3",
+      "ko": "레위기 4:3",
+      "href": "/bible/leviticus/4"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The dot that hardens a letter",
+     "ko": "소리를 단단하게 하는 점"
+    },
+    "body": {
+     "en": "A dot inside a letter is called dagesh. With it ב is b; without it, v. In today's reading כ and פ change in the same way (k and kh, p and f).",
+     "ko": "글자 안에 찍힌 점을 다게쉬라고 합니다. ב 에 점이 있으면 ㅂ(b), 없으면 v 소리입니다. 오늘날의 읽기에서는 כ 와 פ 도 같은 방식으로 바뀝니다(k와 kh, p와 f)."
+    },
+    "text": "בָּרָא",
+    "meaning": {
+     "en": "he created",
+     "ko": "그가 창조하셨다"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "λόγος",
+     "translit": "lógos",
+     "read": "로고스",
+     "ko": "말씀, 말",
+     "en": "word, message",
+     "times": 331,
+     "first": {
+      "en": "Matthew 5:32",
+      "ko": "마태복음 5:32",
+      "href": "/bible/matthew/5"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "εἰρήνη",
+     "translit": "eirḗnē",
+     "read": "에이레네",
+     "ko": "평안, 평화",
+     "en": "peace",
+     "times": 92,
+     "first": {
+      "en": "Matthew 10:13",
+      "ko": "마태복음 10:13",
+      "href": "/bible/matthew/10"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἱλασμός",
+     "translit": "hilasmós",
+     "read": "힐라스모스",
+     "ko": "화목제물, 속죄",
+     "en": "propitiation, atoning sacrifice",
+     "times": 2,
+     "first": {
+      "en": "1 John 2:2",
+      "ko": "요한일서 2:2",
+      "href": "/bible/1-john/2"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The Greek question mark",
+     "ko": "헬라어의 물음표"
+    },
+    "body": {
+     "en": "Greek asks a question with the sign we use for a semicolon (;). A dot above the line (·) is a pause, like our colon or semicolon.",
+     "ko": "헬라어에서는 우리가 쌍반점으로 쓰는 부호(;)가 물음표입니다. 줄 위쪽의 점(·)은 쌍점이나 쌍반점처럼 잠시 쉬는 표시입니다."
+    },
+    "text": "Τί ἐστιν ἀλήθεια",
+    "meaning": {
+     "en": "What is truth?",
+     "ko": "진리가 무엇인가?"
+    },
+    "ref": {
+     "en": "John 18:38",
+     "ko": "요한복음 18:38",
+     "href": "/bible/john/18"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "בֵּן",
+     "translit": "bên",
+     "read": "벤",
+     "ko": "아들, 자손",
+     "en": "son, descendant",
+     "times": 4931,
+     "first": {
+      "en": "Genesis 3:16",
+      "ko": "창세기 3:16",
+      "href": "/bible/genesis/3"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "צְדָקָה",
+     "translit": "tsᵉdâqâh",
+     "read": "체다카",
+     "ko": "의, 의로운 행위",
+     "en": "righteousness, righteous act",
+     "times": 157,
+     "first": {
+      "en": "Genesis 15:6",
+      "ko": "창세기 15:6",
+      "href": "/bible/genesis/15"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "רָחַם",
+     "translit": "râcham",
+     "read": "라함",
+     "ko": "긍휼히 여기다",
+     "en": "to have compassion",
+     "times": 47,
+     "first": {
+      "en": "Exodus 33:19",
+      "ko": "출애굽기 33:19",
+      "href": "/bible/exodus/33"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Shewa, the shortest sound",
+     "ko": "가장 짧은 소리, 셰바"
+    },
+    "body": {
+     "en": "Two dots under a letter are a shewa. At the beginning of a syllable it is a very short e; at the end of a syllable it is silent. The first letter of the Bible carries one.",
+     "ko": "글자 아래 세로로 찍힌 두 점이 셰바입니다. 음절 첫머리에서는 아주 짧은 ‘에’ 소리가 나고, 음절 끝에서는 소리가 없습니다. 성경의 첫 글자에 셰바가 붙어 있습니다."
+    },
+    "text": "בְּרֵאשִׁית",
+    "meaning": {
+     "en": "In the beginning",
+     "ko": "태초에"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "πνεῦμα",
+     "translit": "pneûma",
+     "read": "프뉴마",
+     "ko": "영, 바람",
+     "en": "spirit, wind",
+     "times": 385,
+     "first": {
+      "en": "Matthew 1:18",
+      "ko": "마태복음 1:18",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "χαρά",
+     "translit": "chará",
+     "read": "카라",
+     "ko": "기쁨",
+     "en": "joy",
+     "times": 59,
+     "first": {
+      "en": "Matthew 2:10",
+      "ko": "마태복음 2:10",
+      "href": "/bible/matthew/2"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "υἱοθεσία",
+     "translit": "huiothesía",
+     "read": "휘오테시아",
+     "ko": "양자로 삼음",
+     "en": "adoption as sons",
+     "times": 5,
+     "first": {
+      "en": "Romans 8:15",
+      "ko": "로마서 8:15",
+      "href": "/bible/romans/8"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Case: who does it",
+     "ko": "격: 누가 하는가"
+    },
+    "body": {
+     "en": "A noun changes its ending to show its work in the sentence. The nominative names the subject. Often it ends in ς.",
+     "ko": "명사는 문장에서 맡은 일에 따라 어미가 바뀝니다. 주격은 주어를 나타내며, ς 로 끝날 때가 많습니다."
+    },
+    "text": "ὁ λόγος σὰρξ ἐγένετο",
+    "meaning": {
+     "en": "the Word became flesh",
+     "ko": "말씀이 육신이 되셨다"
+    },
+    "ref": {
+     "en": "John 1:14",
+     "ko": "요한복음 1:14",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "יָד",
+     "translit": "yâd",
+     "read": "야드",
+     "ko": "손, 힘",
+     "en": "hand, power",
+     "times": 1617,
+     "first": {
+      "en": "Genesis 3:22",
+      "ko": "창세기 3:22",
+      "href": "/bible/genesis/3"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "צֶדֶק",
+     "translit": "tsedeq",
+     "read": "체데크",
+     "ko": "의, 올바름",
+     "en": "righteousness, what is right",
+     "times": 119,
+     "first": {
+      "en": "Leviticus 19:15",
+      "ko": "레위기 19:15",
+      "href": "/bible/leviticus/19"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "חַנּוּן",
+     "translit": "channûwn",
+     "read": "한눈",
+     "ko": "은혜로운",
+     "en": "gracious",
+     "times": 13,
+     "first": {
+      "en": "Exodus 22:26",
+      "ko": "출애굽기 22:26",
+      "href": "/bible/exodus/22"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The throat letters",
+     "ko": "목구멍소리 글자"
+    },
+    "body": {
+     "en": "א ה ח ע are made in the throat. They cannot be doubled, and they prefer a sounds. ר cannot normally be doubled either. So the article before אור has a long a instead of a doubled letter.",
+     "ko": "א ה ח ע 는 목에서 나는 소리입니다. 겹쳐 쓸 수 없고 ‘아’ 모음을 좋아합니다. ר 도 보통 겹치지 않습니다. 그래서 אור 앞의 관사는 다음 글자를 겹치는 대신 긴 ‘아’가 됩니다."
+    },
+    "text": "אֶת־הָאוֹר",
+    "meaning": {
+     "en": "the light (as object)",
+     "ko": "그 빛을"
+    },
+    "ref": {
+     "en": "Genesis 1:4",
+     "ko": "창세기 1:4",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "πατήρ",
+     "translit": "patḗr",
+     "read": "파테르",
+     "ko": "아버지",
+     "en": "father",
+     "times": 417,
+     "first": {
+      "en": "Matthew 2:22",
+      "ko": "마태복음 2:22",
+      "href": "/bible/matthew/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "διαθήκη",
+     "translit": "diathḗkē",
+     "read": "디아테케",
+     "ko": "언약, 유언",
+     "en": "covenant, will",
+     "times": 33,
+     "first": {
+      "en": "Matthew 26:28",
+      "ko": "마태복음 26:28",
+      "href": "/bible/matthew/26"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἐκλογή",
+     "translit": "eklogḗ",
+     "read": "에클로게",
+     "ko": "택하심",
+     "en": "election, choosing",
+     "times": 7,
+     "first": {
+      "en": "Acts 9:15",
+      "ko": "사도행전 9:15",
+      "href": "/bible/acts/9"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The genitive: of",
+     "ko": "속격: 의"
+    },
+    "body": {
+     "en": "The genitive usually means “of”. Its common endings are ου in the masculine and ης or ας in the feminine.",
+     "ko": "속격은 보통 ‘의’라는 뜻입니다. 흔한 어미는 남성에서 ου, 여성에서 ης 나 ας 입니다."
+    },
+    "text": "ὁ υἱὸς τοῦ θεοῦ",
+    "meaning": {
+     "en": "the Son of God",
+     "ko": "하나님의 아들"
+    },
+    "ref": {
+     "en": "Matthew 16:16",
+     "ko": "마태복음 16:16",
+     "href": "/bible/matthew/16"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "דָּבָר",
+     "translit": "dâbâr",
+     "read": "다바르",
+     "ko": "말씀, 일",
+     "en": "word, matter",
+     "times": 1442,
+     "first": {
+      "en": "Genesis 11:1",
+      "ko": "창세기 11:1",
+      "href": "/bible/genesis/11"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "כָּבוֹד",
+     "translit": "kâbôwd",
+     "read": "카보드",
+     "ko": "영광, 무게",
+     "en": "glory, honour",
+     "times": 200,
+     "first": {
+      "en": "Genesis 31:1",
+      "ko": "창세기 31:1",
+      "href": "/bible/genesis/31"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "קָוָה",
+     "translit": "qâvâh",
+     "read": "카바",
+     "ko": "바라고 기다리다",
+     "en": "to wait for, to hope",
+     "times": 49,
+     "first": {
+      "en": "Genesis 1:9",
+      "ko": "창세기 1:9",
+      "href": "/bible/genesis/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The word “the”",
+     "ko": "정관사 ‘그’"
+    },
+    "body": {
+     "en": "Hebrew has no word for “a”. “The” is a ה joined to the front of the noun, usually with a dot in the next letter.",
+     "ko": "히브리어에는 ‘어떤, 하나의’에 해당하는 관사가 없습니다. ‘그’라는 정관사는 명사 앞에 ה 를 붙여 나타내고, 보통 다음 글자에 점을 찍습니다."
+    },
+    "text": "הַשָּׁמַיִם",
+    "meaning": {
+     "en": "the heavens",
+     "ko": "그 하늘"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "υἱός",
+     "translit": "huiós",
+     "read": "휘오스",
+     "ko": "아들",
+     "en": "son",
+     "times": 381,
+     "first": {
+      "en": "Matthew 1:1",
+      "ko": "마태복음 1:1",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "εὐαγγέλιον",
+     "translit": "euangélion",
+     "read": "유앙겔리온",
+     "ko": "복음, 기쁜 소식",
+     "en": "gospel, good news",
+     "times": 77,
+     "first": {
+      "en": "Matthew 4:23",
+      "ko": "마태복음 4:23",
+      "href": "/bible/matthew/4"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "προορίζω",
+     "translit": "proorízō",
+     "read": "프로오리조",
+     "ko": "미리 정하다",
+     "en": "to foreordain, to predestine",
+     "times": 6,
+     "first": {
+      "en": "Acts 4:28",
+      "ko": "사도행전 4:28",
+      "href": "/bible/acts/4"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The dative: to, for, in",
+     "ko": "여격: 에게, 위하여, 안에"
+    },
+    "body": {
+     "en": "The dative names the person to whom something is given, and also place, time and means. Look for a small iota under the vowel, or οις in the plural.",
+     "ko": "여격은 무엇을 받는 사람을 나타내고, 장소와 시간과 수단도 나타냅니다. 모음 아래의 작은 이오타나 복수의 οις 를 찾아보십시오."
+    },
+    "text": "δέδωκα αὐτοῖς",
+    "meaning": {
+     "en": "I have given to them",
+     "ko": "내가 그들에게 주었다"
+    },
+    "ref": {
+     "en": "John 17:8",
+     "ko": "요한복음 17:8",
+     "href": "/bible/john/17"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "אָב",
+     "translit": "ʼâb",
+     "read": "아브",
+     "ko": "아버지, 조상",
+     "en": "father, ancestor",
+     "times": 1213,
+     "first": {
+      "en": "Genesis 2:24",
+      "ko": "창세기 2:24",
+      "href": "/bible/genesis/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "שָׁלוֹם",
+     "translit": "shâlôwm",
+     "read": "샬롬",
+     "ko": "평안, 온전함",
+     "en": "peace, wholeness",
+     "times": 237,
+     "first": {
+      "en": "Genesis 15:15",
+      "ko": "창세기 15:15",
+      "href": "/bible/genesis/15"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "הָגָה",
+     "translit": "hâgâh",
+     "read": "하가",
+     "ko": "읊조리다, 묵상하다",
+     "en": "to murmur, to meditate",
+     "times": 25,
+     "first": {
+      "en": "Joshua 1:8",
+      "ko": "여호수아 1:8",
+      "href": "/bible/joshua/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The word “and”",
+     "ko": "‘그리고’"
+    },
+    "body": {
+     "en": "“And” is the letter ו joined to the next word. It is the commonest way to link words and sentences in Hebrew.",
+     "ko": "‘그리고’는 다음 단어 앞에 붙는 글자 ו 입니다. 히브리어에서 단어와 문장을 잇는 가장 흔한 방법입니다."
+    },
+    "text": "וְאֵת הָאָרֶץ",
+    "meaning": {
+     "en": "and the earth",
+     "ko": "그리고 땅을"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ἄνθρωπος",
+     "translit": "ánthrōpos",
+     "read": "안트로포스",
+     "ko": "사람",
+     "en": "human being, person",
+     "times": 559,
+     "first": {
+      "en": "Matthew 4:4",
+      "ko": "마태복음 4:4",
+      "href": "/bible/matthew/4"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "σώζω",
+     "translit": "sṓzō",
+     "read": "소조",
+     "ko": "구원하다, 낫게 하다",
+     "en": "to save, to heal",
+     "times": 109,
+     "first": {
+      "en": "Matthew 1:21",
+      "ko": "마태복음 1:21",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "καταλλαγή",
+     "translit": "katallagḗ",
+     "read": "카탈라게",
+     "ko": "화목, 화해",
+     "en": "reconciliation",
+     "times": 4,
+     "first": {
+      "en": "Romans 5:11",
+      "ko": "로마서 5:11",
+      "href": "/bible/romans/5"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The accusative: whom or what",
+     "ko": "대격: 누구를, 무엇을"
+    },
+    "body": {
+     "en": "The accusative names the direct object. In the singular it often ends in ν. The ending, not the place in the sentence, tells who is loved.",
+     "ko": "대격은 직접 목적어를 나타냅니다. 단수에서는 흔히 ν 로 끝납니다. 누가 사랑을 받는지는 단어의 자리가 아니라 어미가 알려 줍니다."
+    },
+    "text": "ἠγάπησεν ὁ θεὸς τὸν κόσμον",
+    "meaning": {
+     "en": "God loved the world",
+     "ko": "하나님이 세상을 사랑하셨다"
+    },
+    "ref": {
+     "en": "John 3:16",
+     "ko": "요한복음 3:16",
+     "href": "/bible/john/3"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "עִיר",
+     "translit": "ʻîyr",
+     "read": "이르",
+     "ko": "성읍, 도시",
+     "en": "city, town",
+     "times": 1095,
+     "first": {
+      "en": "Genesis 4:17",
+      "ko": "창세기 4:17",
+      "href": "/bible/genesis/4"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "חֵן",
+     "translit": "chên",
+     "read": "헨",
+     "ko": "은혜, 호의",
+     "en": "grace, favour",
+     "times": 69,
+     "first": {
+      "en": "Genesis 6:8",
+      "ko": "창세기 6:8",
+      "href": "/bible/genesis/6"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "סָלַח",
+     "translit": "çâlach",
+     "read": "살라흐",
+     "ko": "용서하다",
+     "en": "to forgive",
+     "times": 47,
+     "first": {
+      "en": "Exodus 34:9",
+      "ko": "출애굽기 34:9",
+      "href": "/bible/exodus/34"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "In, like, to",
+     "ko": "안에, 처럼, 에게"
+    },
+    "body": {
+     "en": "Three short prepositions join the next word: ב in, כ like, ל to or for. Before a word with the article, the ה drops out and its vowel moves under the preposition.",
+     "ko": "짧은 전치사 셋은 다음 단어에 붙여 씁니다. ב 는 ‘안에’, כ 는 ‘처럼’, ל 는 ‘에게, 위하여’입니다. 관사가 있는 단어 앞에서는 ה 가 빠지고 그 모음이 전치사 밑으로 옮겨 옵니다."
+    },
+    "text": "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם",
+    "meaning": {
+     "en": "And God called the light Day",
+     "ko": "하나님이 빛을 낮이라 부르셨다"
+    },
+    "ref": {
+     "en": "Genesis 1:5",
+     "ko": "창세기 1:5",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "πίστις",
+     "translit": "pístis",
+     "read": "피스티스",
+     "ko": "믿음, 신실함",
+     "en": "faith, faithfulness",
+     "times": 244,
+     "first": {
+      "en": "Matthew 8:10",
+      "ko": "마태복음 8:10",
+      "href": "/bible/matthew/8"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "σωτηρία",
+     "translit": "sōtēría",
+     "read": "소테리아",
+     "ko": "구원",
+     "en": "salvation",
+     "times": 46,
+     "first": {
+      "en": "Luke 1:69",
+      "ko": "누가복음 1:69",
+      "href": "/bible/luke/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἁγιασμός",
+     "translit": "hagiasmós",
+     "read": "하기아스모스",
+     "ko": "거룩함, 성화",
+     "en": "holiness, sanctification",
+     "times": 10,
+     "first": {
+      "en": "Romans 6:19",
+      "ko": "로마서 6:19",
+      "href": "/bible/romans/6"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The article",
+     "ko": "관사"
+    },
+    "body": {
+     "en": "Greek has a word for “the” but none for “a”. The article agrees with its noun, so it is a good guide to gender and case. Greek repeats it where English would not.",
+     "ko": "헬라어에는 정관사만 있고 부정관사는 없습니다. 관사는 명사의 성과 격을 따르므로 문장을 읽는 좋은 길잡이입니다. 명사마다 되풀이해서 붙이기도 합니다."
+    },
+    "text": "ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή",
+    "meaning": {
+     "en": "the way and the truth and the life",
+     "ko": "길과 진리와 생명"
+    },
+    "ref": {
+     "en": "John 14:6",
+     "ko": "요한복음 14:6",
+     "href": "/bible/john/14"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "אִישׁ",
+     "translit": "ʼîysh",
+     "read": "이쉬",
+     "ko": "사람, 남편",
+     "en": "man, husband",
+     "times": 2184,
+     "first": {
+      "en": "Genesis 2:23",
+      "ko": "창세기 2:23",
+      "href": "/bible/genesis/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "חַטָּאָה",
+     "translit": "chaṭṭâʼâh",
+     "read": "하타아트",
+     "ko": "죄, 속죄제",
+     "en": "sin, sin offering",
+     "times": 294,
+     "first": {
+      "en": "Genesis 4:7",
+      "ko": "창세기 4:7",
+      "href": "/bible/genesis/4"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "גְּאֻלָּה",
+     "translit": "gᵉʼullâh",
+     "read": "게울라",
+     "ko": "되찾음, 무를 권리",
+     "en": "redemption, right of redemption",
+     "times": 14,
+     "first": {
+      "en": "Leviticus 25:24",
+      "ko": "레위기 25:24",
+      "href": "/bible/leviticus/25"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Masculine and feminine",
+     "ko": "남성과 여성"
+    },
+    "body": {
+     "en": "Every noun is masculine or feminine. Feminine nouns often end in ה or ת, but not always: ארץ is feminine without an ending, and the adjective beside it shows this.",
+     "ko": "모든 명사는 남성이거나 여성입니다. 여성 명사는 흔히 ה 나 ת 로 끝나지만 늘 그렇지는 않습니다. ארץ 는 어미가 없어도 여성이며, 곁의 형용사를 보면 알 수 있습니다."
+    },
+    "text": "אֶרֶץ טוֹבָה",
+    "meaning": {
+     "en": "a good land",
+     "ko": "좋은 땅"
+    },
+    "ref": {
+     "en": "Deuteronomy 8:7",
+     "ko": "신명기 8:7",
+     "href": "/bible/deuteronomy/8"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "πιστεύω",
+     "translit": "pisteúō",
+     "read": "피스튜오",
+     "ko": "믿다",
+     "en": "to believe",
+     "times": 246,
+     "first": {
+      "en": "Matthew 8:13",
+      "ko": "마태복음 8:13",
+      "href": "/bible/matthew/8"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "δικαιόω",
+     "translit": "dikaióō",
+     "read": "디카이오오",
+     "ko": "의롭다고 하다",
+     "en": "to justify, to declare righteous",
+     "times": 39,
+     "first": {
+      "en": "Matthew 11:19",
+      "ko": "마태복음 11:19",
+      "href": "/bible/matthew/11"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "παράκλητος",
+     "translit": "paráklētos",
+     "read": "파라클레토스",
+     "ko": "돕는 이, 변호자",
+     "en": "helper, advocate",
+     "times": 5,
+     "first": {
+      "en": "John 14:16",
+      "ko": "요한복음 14:16",
+      "href": "/bible/john/14"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Three genders",
+     "ko": "세 가지 성"
+    },
+    "body": {
+     "en": "Nouns are masculine (ὁ), feminine (ἡ) or neuter (τό). Learn each noun together with its article.",
+     "ko": "명사는 남성(ὁ), 여성(ἡ), 중성(τό) 가운데 하나입니다. 명사는 관사와 함께 외우는 것이 좋습니다."
+    },
+    "text": "ἡ ζωὴ ἦν τὸ φῶς",
+    "meaning": {
+     "en": "the life was the light",
+     "ko": "그 생명은 빛이었다"
+    },
+    "ref": {
+     "en": "John 1:4",
+     "ko": "요한복음 1:4",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "אִשָּׁה",
+     "translit": "ʼishshâh",
+     "read": "잇샤",
+     "ko": "여자, 아내",
+     "en": "woman, wife",
+     "times": 781,
+     "first": {
+      "en": "Genesis 2:22",
+      "ko": "창세기 2:22",
+      "href": "/bible/genesis/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "עָוֺן",
+     "translit": "ʻâvôn",
+     "read": "아본",
+     "ko": "죄악, 그 책임",
+     "en": "iniquity, guilt",
+     "times": 232,
+     "first": {
+      "en": "Genesis 4:13",
+      "ko": "창세기 4:13",
+      "href": "/bible/genesis/4"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "צֶלֶם",
+     "translit": "tselem",
+     "read": "첼렘",
+     "ko": "형상",
+     "en": "image",
+     "times": 17,
+     "first": {
+      "en": "Genesis 1:26",
+      "ko": "창세기 1:26",
+      "href": "/bible/genesis/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "More than one",
+     "ko": "둘 이상"
+    },
+    "body": {
+     "en": "Plural nouns usually end in ־ים (masculine) or ־ות (feminine). A few masculine nouns take ־ות, such as מאור “light” in the example. The masculine adjective shows its true gender.",
+     "ko": "복수 명사는 보통 ־ים(남성)이나 ־ות(여성)로 끝납니다. 예문의 מאור(광명체)처럼 남성인데 ־ות 를 쓰는 명사도 있습니다. 남성형 형용사가 본래의 성을 알려 줍니다."
+    },
+    "text": "הַמְּאֹרֹת הַגְּדֹלִים",
+    "meaning": {
+     "en": "the great lights",
+     "ko": "큰 광명체들"
+    },
+    "ref": {
+     "en": "Genesis 1:16",
+     "ko": "창세기 1:16",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ἀγάπη",
+     "translit": "agápē",
+     "read": "아가페",
+     "ko": "사랑",
+     "en": "love",
+     "times": 116,
+     "first": {
+      "en": "Matthew 24:12",
+      "ko": "마태복음 24:12",
+      "href": "/bible/matthew/24"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "ἁγιάζω",
+     "translit": "hagiázō",
+     "read": "하기아조",
+     "ko": "거룩하게 하다",
+     "en": "to sanctify, to make holy",
+     "times": 29,
+     "first": {
+      "en": "Matthew 6:9",
+      "ko": "마태복음 6:9",
+      "href": "/bible/matthew/6"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "μεσίτης",
+     "translit": "mesítēs",
+     "read": "메시테스",
+     "ko": "중보자",
+     "en": "mediator",
+     "times": 6,
+     "first": {
+      "en": "Galatians 3:19",
+      "ko": "갈라디아서 3:19",
+      "href": "/bible/galatians/3"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The second declension",
+     "ko": "제2변화 명사"
+    },
+    "body": {
+     "en": "Nouns like λόγος run λόγος, λόγου, λόγῳ, λόγον. Many masculine nouns follow this pattern, and neuters in ον nearly so.",
+     "ko": "λόγος 와 같은 명사는 λόγος, λόγου, λόγῳ, λόγον 으로 바뀝니다. 남성 명사 다수가 이 틀을 따르고, ον 으로 끝나는 중성 명사도 거의 같습니다."
+    },
+    "text": "ὁ λόγος ὁ σὸς ἀλήθειά ἐστιν",
+    "meaning": {
+     "en": "your word is truth",
+     "ko": "아버지의 말씀은 진리입니다"
+    },
+    "ref": {
+     "en": "John 17:17",
+     "ko": "요한복음 17:17",
+     "href": "/bible/john/17"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "עַם",
+     "translit": "ʻam",
+     "read": "암",
+     "ko": "백성",
+     "en": "people",
+     "times": 1868,
+     "first": {
+      "en": "Genesis 11:6",
+      "ko": "창세기 11:6",
+      "href": "/bible/genesis/11"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "פֶּשַׁע",
+     "translit": "peshaʻ",
+     "read": "페샤",
+     "ko": "반역, 허물",
+     "en": "transgression, rebellion",
+     "times": 93,
+     "first": {
+      "en": "Genesis 31:36",
+      "ko": "창세기 31:36",
+      "href": "/bible/genesis/31"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "דְּמוּת",
+     "translit": "dᵉmûwth",
+     "read": "데무트",
+     "ko": "모양, 닮음",
+     "en": "likeness",
+     "times": 25,
+     "first": {
+      "en": "Genesis 1:26",
+      "ko": "창세기 1:26",
+      "href": "/bible/genesis/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Adjectives follow the noun",
+     "ko": "형용사는 명사 뒤에"
+    },
+    "body": {
+     "en": "A describing word stands after its noun and agrees with it in gender, number and definiteness. If the noun has “the”, so does the adjective.",
+     "ko": "꾸미는 말은 명사 뒤에 오며, 성과 수와 관사까지 명사를 따릅니다. 명사에 관사가 있으면 형용사에도 관사를 붙입니다."
+    },
+    "text": "הַמָּאוֹר הַגָּדֹל",
+    "meaning": {
+     "en": "the greater light",
+     "ko": "큰 광명체"
+    },
+    "ref": {
+     "en": "Genesis 1:16",
+     "ko": "창세기 1:16",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "χάρις",
+     "translit": "cháris",
+     "read": "카리스",
+     "ko": "은혜",
+     "en": "grace, favour",
+     "times": 156,
+     "first": {
+      "en": "Luke 1:30",
+      "ko": "누가복음 1:30",
+      "href": "/bible/luke/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "μετανοέω",
+     "translit": "metanoéō",
+     "read": "메타노에오",
+     "ko": "회개하다",
+     "en": "to repent",
+     "times": 34,
+     "first": {
+      "en": "Matthew 3:2",
+      "ko": "마태복음 3:2",
+      "href": "/bible/matthew/3"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἀῤῥαβών",
+     "translit": "arrhabṓn",
+     "read": "아라본",
+     "ko": "보증, 계약금",
+     "en": "pledge, down payment",
+     "times": 3,
+     "first": {
+      "en": "2 Corinthians 1:22",
+      "ko": "고린도후서 1:22",
+      "href": "/bible/2-corinthians/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The third declension",
+     "ko": "제3변화 명사"
+    },
+    "body": {
+     "en": "Some nouns hide their stem in the nominative. χάρις shows it in the other cases: χάριτος, χάριτι. Find the stem in the genitive.",
+     "ko": "어떤 명사는 주격에서 어간이 가려집니다. χάρις 는 χάριτος, χάριτι 처럼 다른 격에서 어간이 드러납니다. 어간은 속격에서 찾습니다."
+    },
+    "text": "τῇ γὰρ χάριτί ἐστε σεσῳσμένοι",
+    "meaning": {
+     "en": "for by grace you have been saved",
+     "ko": "너희는 은혜로 구원을 받았다"
+    },
+    "ref": {
+     "en": "Ephesians 2:8",
+     "ko": "에베소서 2:8",
+     "href": "/bible/ephesians/2"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "מֶלֶךְ",
+     "translit": "melek",
+     "read": "멜렉",
+     "ko": "왕",
+     "en": "king",
+     "times": 2522,
+     "first": {
+      "en": "Genesis 14:1",
+      "ko": "창세기 14:1",
+      "href": "/bible/genesis/14"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "חׇכְמָה",
+     "translit": "chokmâh",
+     "read": "호크마",
+     "ko": "지혜",
+     "en": "wisdom",
+     "times": 149,
+     "first": {
+      "en": "Exodus 28:3",
+      "ko": "출애굽기 28:3",
+      "href": "/bible/exodus/28"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "תֹּהוּ",
+     "translit": "tôhûw",
+     "read": "토후",
+     "ko": "형태 없음, 공허",
+     "en": "formlessness, emptiness",
+     "times": 20,
+     "first": {
+      "en": "Genesis 1:2",
+      "ko": "창세기 1:2",
+      "href": "/bible/genesis/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "“The Lord is good”",
+     "ko": "‘여호와는 선하시다’"
+    },
+    "body": {
+     "en": "When an adjective has no article and its noun is definite, it makes a sentence: “X is good”. Hebrew does not need a word for “is”.",
+     "ko": "명사는 정해진 대상인데 형용사에 관사가 없으면 ‘무엇은 어떠하다’라는 문장이 됩니다. 히브리어에서는 ‘이다’라는 말이 따로 없어도 됩니다."
+    },
+    "text": "כִּי־טוֹב יְהוָה",
+    "meaning": {
+     "en": "that the LORD is good",
+     "ko": "여호와께서 선하시다는 것을"
+    },
+    "ref": {
+     "en": "Psalm 34:9",
+     "ko": "시편 34:9",
+     "href": "/bible/psalms/34"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ἁμαρτία",
+     "translit": "hamartía",
+     "read": "하마르티아",
+     "ko": "죄",
+     "en": "sin",
+     "times": 174,
+     "first": {
+      "en": "Matthew 1:21",
+      "ko": "마태복음 1:21",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "προσευχή",
+     "translit": "proseuchḗ",
+     "read": "프로슈케",
+     "ko": "기도",
+     "en": "prayer",
+     "times": 37,
+     "first": {
+      "en": "Matthew 17:21",
+      "ko": "마태복음 17:21",
+      "href": "/bible/matthew/17"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "παρουσία",
+     "translit": "parousía",
+     "read": "파루시아",
+     "ko": "오심, 함께 있음",
+     "en": "coming, presence",
+     "times": 24,
+     "first": {
+      "en": "Matthew 24:3",
+      "ko": "마태복음 24:3",
+      "href": "/bible/matthew/24"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Adjectives agree",
+     "ko": "형용사의 일치"
+    },
+    "body": {
+     "en": "An adjective takes the gender, number and case of its noun. With the article before it, it describes the noun: “the shepherd, the good one”.",
+     "ko": "형용사는 명사의 성과 수와 격을 따릅니다. 앞에 관사가 있으면 ‘그 목자, 곧 선한 이’처럼 명사를 꾸밉니다."
+    },
+    "text": "ὁ ποιμὴν ὁ καλός",
+    "meaning": {
+     "en": "the good shepherd",
+     "ko": "선한 목자"
+    },
+    "ref": {
+     "en": "John 10:11",
+     "ko": "요한복음 10:11",
+     "href": "/bible/john/10"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "בַּיִת",
+     "translit": "bayith",
+     "read": "바이트",
+     "ko": "집, 가문",
+     "en": "house, household",
+     "times": 2054,
+     "first": {
+      "en": "Genesis 6:14",
+      "ko": "창세기 6:14",
+      "href": "/bible/genesis/6"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "בָּטַח",
+     "translit": "bâṭach",
+     "read": "바타흐",
+     "ko": "신뢰하다",
+     "en": "to trust",
+     "times": 120,
+     "first": {
+      "en": "Deuteronomy 28:52",
+      "ko": "신명기 28:52",
+      "href": "/bible/deuteronomy/28"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "רָקִיעַ",
+     "translit": "râqîyaʻ",
+     "read": "라키아",
+     "ko": "궁창",
+     "en": "expanse, firmament",
+     "times": 17,
+     "first": {
+      "en": "Genesis 1:6",
+      "ko": "창세기 1:6",
+      "href": "/bible/genesis/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Two nouns side by side",
+     "ko": "나란히 놓인 두 명사"
+    },
+    "body": {
+     "en": "Hebrew has no word for “of”. Two nouns stand together, and the first belongs to the second. This is the construct chain.",
+     "ko": "히브리어에는 ‘의’에 해당하는 단어가 없습니다. 명사 둘을 나란히 놓으면 앞의 것이 뒤의 것에 속합니다. 이것을 연계형이라고 합니다."
+    },
+    "text": "וְרוּחַ אֱלֹהִים",
+    "meaning": {
+     "en": "and the Spirit of God",
+     "ko": "하나님의 영은"
+    },
+    "ref": {
+     "en": "Genesis 1:2",
+     "ko": "창세기 1:2",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "κόσμος",
+     "translit": "kósmos",
+     "read": "코스모스",
+     "ko": "세상",
+     "en": "world",
+     "times": 187,
+     "first": {
+      "en": "Matthew 4:8",
+      "ko": "마태복음 4:8",
+      "href": "/bible/matthew/4"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "προσκυνέω",
+     "translit": "proskynéō",
+     "read": "프로스퀴네오",
+     "ko": "엎드려 경배하다",
+     "en": "to worship, to bow down",
+     "times": 60,
+     "first": {
+      "en": "Matthew 2:2",
+      "ko": "마태복음 2:2",
+      "href": "/bible/matthew/2"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἀποκάλυψις",
+     "translit": "apokálypsis",
+     "read": "아포칼륍시스",
+     "ko": "계시, 드러남",
+     "en": "revelation, unveiling",
+     "times": 18,
+     "first": {
+      "en": "Luke 2:32",
+      "ko": "누가복음 2:32",
+      "href": "/bible/luke/2"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The pronoun that stresses",
+     "ko": "강조하는 대명사"
+    },
+    "body": {
+     "en": "The verb ending already says “I”, so ἐγώ is not needed. When it is written, it usually adds weight.",
+     "ko": "동사 어미에 이미 ‘나’가 들어 있으므로 ἐγώ 는 없어도 됩니다. 굳이 쓰면 대개 힘을 주는 것입니다."
+    },
+    "text": "Ἐγώ εἰμι ἡ ὁδὸς",
+    "meaning": {
+     "en": "I am the way",
+     "ko": "내가 곧 길이다"
+    },
+    "ref": {
+     "en": "John 14:6",
+     "ko": "요한복음 14:6",
+     "href": "/bible/john/14"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "לֵב",
+     "translit": "lêb",
+     "read": "레브",
+     "ko": "마음, 심장",
+     "en": "heart, mind",
+     "times": 595,
+     "first": {
+      "en": "Genesis 6:5",
+      "ko": "창세기 6:5",
+      "href": "/bible/genesis/6"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "אָמַן",
+     "translit": "ʼâman",
+     "read": "아만",
+     "ko": "굳건하다, 믿다",
+     "en": "to be firm; to believe",
+     "times": 108,
+     "first": {
+      "en": "Genesis 15:6",
+      "ko": "창세기 15:6",
+      "href": "/bible/genesis/15"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "נְשָׁמָה",
+     "translit": "nᵉshâmâh",
+     "read": "네샤마",
+     "ko": "숨, 호흡",
+     "en": "breath",
+     "times": 24,
+     "first": {
+      "en": "Genesis 2:7",
+      "ko": "창세기 2:7",
+      "href": "/bible/genesis/2"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "When the last noun is definite",
+     "ko": "마지막 명사가 정해지면"
+    },
+    "body": {
+     "en": "In a chain, only the last noun can carry “the”. If it is definite, or is a name, the whole chain is definite.",
+     "ko": "연계형에서는 마지막 명사에만 관사가 붙습니다. 마지막 명사가 정해진 대상이거나 이름이면 묶음 전체가 정해진 것이 됩니다."
+    },
+    "text": "דְבַר־יְהוָה",
+    "meaning": {
+     "en": "the word of the LORD",
+     "ko": "여호와의 말씀"
+    },
+    "ref": {
+     "en": "Genesis 15:1",
+     "ko": "창세기 15:1",
+     "href": "/bible/genesis/15"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ζωή",
+     "translit": "zōḗ",
+     "read": "조에",
+     "ko": "생명",
+     "en": "life",
+     "times": 135,
+     "first": {
+      "en": "Matthew 7:14",
+      "ko": "마태복음 7:14",
+      "href": "/bible/matthew/7"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "ἀπόστολος",
+     "translit": "apóstolos",
+     "read": "아포스톨로스",
+     "ko": "사도, 보냄 받은 자",
+     "en": "apostle, one sent",
+     "times": 81,
+     "first": {
+      "en": "Matthew 10:2",
+      "ko": "마태복음 10:2",
+      "href": "/bible/matthew/10"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "μυστήριον",
+     "translit": "mystḗrion",
+     "read": "뮈스테리온",
+     "ko": "비밀",
+     "en": "mystery",
+     "times": 27,
+     "first": {
+      "en": "Matthew 13:11",
+      "ko": "마태복음 13:11",
+      "href": "/bible/matthew/13"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The verb “to be”",
+     "ko": "‘이다’ 동사"
+    },
+    "body": {
+     "en": "εἰμί “I am”, εἶ “you are”, ἐστίν “he is”, ἐσμέν “we are”, ἐστέ “you are”, εἰσίν “they are”.",
+     "ko": "εἰμί 는 ‘나는 이다’, εἶ 는 ‘너는’, ἐστίν 은 ‘그는’, ἐσμέν 은 ‘우리는’, ἐστέ 는 ‘너희는’, εἰσίν 은 ‘그들은’입니다."
+    },
+    "text": "Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου",
+    "meaning": {
+     "en": "I am the light of the world",
+     "ko": "나는 세상의 빛이다"
+    },
+    "ref": {
+     "en": "John 8:12",
+     "ko": "요한복음 8:12",
+     "href": "/bible/john/8"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "נֶפֶשׁ",
+     "translit": "nephesh",
+     "read": "네페쉬",
+     "ko": "목숨, 영혼, 사람",
+     "en": "life, soul, person",
+     "times": 754,
+     "first": {
+      "en": "Genesis 1:20",
+      "ko": "창세기 1:20",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "כָּפַר",
+     "translit": "kâphar",
+     "read": "카파르",
+     "ko": "속죄하다",
+     "en": "to make atonement",
+     "times": 103,
+     "first": {
+      "en": "Genesis 6:14",
+      "ko": "창세기 6:14",
+      "href": "/bible/genesis/6"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "שְׁבוּעָה",
+     "translit": "shᵉbûwʻâh",
+     "read": "셰부아",
+     "ko": "맹세",
+     "en": "oath",
+     "times": 30,
+     "first": {
+      "en": "Genesis 24:8",
+      "ko": "창세기 24:8",
+      "href": "/bible/genesis/24"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "I, you, he",
+     "ko": "나, 너, 그"
+    },
+    "body": {
+     "en": "אני is “I”, אתה “you” (one man), הוא “he”. Set beside a noun, the pronoun makes a complete sentence.",
+     "ko": "אני 는 ‘나’, אתה 는 ‘너’(남자 한 사람), הוא 는 ‘그’입니다. 대명사와 명사를 나란히 놓으면 온전한 문장이 됩니다."
+    },
+    "text": "אֲנִי יְהוָה",
+    "meaning": {
+     "en": "I am the LORD",
+     "ko": "나는 여호와다"
+    },
+    "ref": {
+     "en": "Exodus 6:2",
+     "ko": "출애굽기 6:2",
+     "href": "/bible/exodus/6"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "θάνατος",
+     "translit": "thánatos",
+     "read": "타나토스",
+     "ko": "죽음",
+     "en": "death",
+     "times": 119,
+     "first": {
+      "en": "Matthew 4:16",
+      "ko": "마태복음 4:16",
+      "href": "/bible/matthew/4"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "μάρτυς",
+     "translit": "mártys",
+     "read": "마르튀스",
+     "ko": "증인",
+     "en": "witness",
+     "times": 34,
+     "first": {
+      "en": "Matthew 18:16",
+      "ko": "마태복음 18:16",
+      "href": "/bible/matthew/18"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ὑπόστασις",
+     "translit": "hypóstasis",
+     "read": "휘포스타시스",
+     "ko": "본체, 확신, 바탕",
+     "en": "substance, assurance",
+     "times": 5,
+     "first": {
+      "en": "2 Corinthians 9:4",
+      "ko": "고린도후서 9:4",
+      "href": "/bible/2-corinthians/9"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The present tense",
+     "ko": "현재 시제"
+    },
+    "body": {
+     "en": "The endings ω, εις, ει, ομεν, ετε, ουσιν tell who acts. The present often shows an action going on or repeated.",
+     "ko": "어미 ω, εις, ει, ομεν, ετε, ουσιν 이 누가 하는지를 알려 줍니다. 현재는 흔히 계속되거나 되풀이되는 행동을 나타냅니다."
+    },
+    "text": "κηρύσσομεν χριστὸν ἐσταυρωμένον",
+    "meaning": {
+     "en": "we preach Christ crucified",
+     "ko": "우리는 십자가에 못 박히신 그리스도를 전한다"
+    },
+    "ref": {
+     "en": "1 Corinthians 1:23",
+     "ko": "고린도전서 1:23",
+     "href": "/bible/1-corinthians/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "רוּחַ",
+     "translit": "rûwach",
+     "read": "루아흐",
+     "ko": "영, 바람, 숨",
+     "en": "spirit, wind, breath",
+     "times": 378,
+     "first": {
+      "en": "Genesis 1:2",
+      "ko": "창세기 1:2",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "גָּאַל",
+     "translit": "gâʼal",
+     "read": "가알",
+     "ko": "되찾다, 구속하다",
+     "en": "to redeem, to act as kinsman",
+     "times": 104,
+     "first": {
+      "en": "Genesis 48:16",
+      "ko": "창세기 48:16",
+      "href": "/bible/genesis/48"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "נָזִיר",
+     "translit": "nâzîyr",
+     "read": "나지르",
+     "ko": "나실인, 구별된 사람",
+     "en": "Nazirite, one set apart",
+     "times": 16,
+     "first": {
+      "en": "Genesis 49:26",
+      "ko": "창세기 49:26",
+      "href": "/bible/genesis/49"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "My, your, his",
+     "ko": "나의, 너의, 그의"
+    },
+    "body": {
+     "en": "“My” is an ending, not a separate word. ־ִי means “my”, ־ְךָ “your”, ־וֹ “his”.",
+     "ko": "‘나의’는 따로 떨어진 단어가 아니라 끝에 붙는 어미입니다. ־ִי 는 ‘나의’, ־ְךָ 는 ‘너의’, ־וֹ 는 ‘그의’입니다."
+    },
+    "text": "יְהוָה רֹעִי",
+    "meaning": {
+     "en": "The LORD is my shepherd",
+     "ko": "여호와는 나의 목자"
+    },
+    "ref": {
+     "en": "Psalm 23:1",
+     "ko": "시편 23:1",
+     "href": "/bible/psalms/23"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "νόμος",
+     "translit": "nómos",
+     "read": "노모스",
+     "ko": "율법, 법",
+     "en": "law",
+     "times": 196,
+     "first": {
+      "en": "Matthew 5:17",
+      "ko": "마태복음 5:17",
+      "href": "/bible/matthew/5"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "μαρτυρέω",
+     "translit": "martyréō",
+     "read": "마르튀레오",
+     "ko": "증언하다",
+     "en": "to bear witness",
+     "times": 77,
+     "first": {
+      "en": "Matthew 23:31",
+      "ko": "마태복음 23:31",
+      "href": "/bible/matthew/23"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "χαρακτήρ",
+     "translit": "charaktḗr",
+     "read": "카락테르",
+     "ko": "새긴 자국, 그대로의 형상",
+     "en": "exact imprint",
+     "times": 1,
+     "first": {
+      "en": "Hebrews 1:3",
+      "ko": "히브리서 1:3",
+      "href": "/bible/hebrews/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "A plural with a singular verb",
+     "ko": "단수 동사를 쓰는 복수"
+    },
+    "body": {
+     "en": "When neuter plural things are the subject, Greek usually puts the verb in the singular. “My sheep hear” is written “my sheep hears”.",
+     "ko": "중성 복수가 주어이면 헬라어는 대개 동사를 단수로 씁니다. 예문도 ‘양들’이 주어인데 동사는 단수입니다."
+    },
+    "text": "Τὰ πρόβατα τὰ ἐμὰ τῆς φωνῆς μου ἀκούει",
+    "meaning": {
+     "en": "My sheep hear my voice",
+     "ko": "내 양들은 내 음성을 듣는다"
+    },
+    "ref": {
+     "en": "John 10:27",
+     "ko": "요한복음 10:27",
+     "href": "/bible/john/10"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "מַיִם",
+     "translit": "mayim",
+     "read": "마임",
+     "ko": "물",
+     "en": "water",
+     "times": 579,
+     "first": {
+      "en": "Genesis 1:2",
+      "ko": "창세기 1:2",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "יָשַׁע",
+     "translit": "yâshaʻ",
+     "read": "야샤",
+     "ko": "구원하다",
+     "en": "to save, to deliver",
+     "times": 206,
+     "first": {
+      "en": "Exodus 2:17",
+      "ko": "출애굽기 2:17",
+      "href": "/bible/exodus/2"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "פֶּסַח",
+     "translit": "peçach",
+     "read": "페사흐",
+     "ko": "유월절, 유월절 제물",
+     "en": "Passover, Passover offering",
+     "times": 49,
+     "first": {
+      "en": "Exodus 12:11",
+      "ko": "출애굽기 12:11",
+      "href": "/bible/exodus/12"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The sign of the object",
+     "ko": "목적어를 알리는 말"
+    },
+    "body": {
+     "en": "את before a noun marks a definite direct object. It is not translated. It answers the question “what?” after the verb.",
+     "ko": "명사 앞의 את 는 그것이 정해진 목적어임을 알립니다. 번역하지는 않으며, 우리말의 ‘을, 를’과 하는 일이 비슷합니다."
+    },
+    "text": "אֵת הַשָּׁמַיִם",
+    "meaning": {
+     "en": "the heavens (as object)",
+     "ko": "하늘을"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "δόξα",
+     "translit": "dóxa",
+     "read": "독사",
+     "ko": "영광",
+     "en": "glory",
+     "times": 168,
+     "first": {
+      "en": "Matthew 4:8",
+      "ko": "마태복음 4:8",
+      "href": "/bible/matthew/4"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "σοφία",
+     "translit": "sophía",
+     "read": "소피아",
+     "ko": "지혜",
+     "en": "wisdom",
+     "times": 51,
+     "first": {
+      "en": "Matthew 11:19",
+      "ko": "마태복음 11:19",
+      "href": "/bible/matthew/11"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "εἰκών",
+     "translit": "eikṓn",
+     "read": "에이콘",
+     "ko": "형상",
+     "en": "image",
+     "times": 23,
+     "first": {
+      "en": "Matthew 22:20",
+      "ko": "마태복음 22:20",
+      "href": "/bible/matthew/22"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The imperfect",
+     "ko": "미완료 시제"
+    },
+    "body": {
+     "en": "The imperfect shows an action going on in the past. “To be” has ἦν, “was”. John 1:1 uses it three times.",
+     "ko": "미완료는 과거에 계속되던 일을 나타냅니다. ‘이다’ 동사의 미완료는 ἦν 이며, 요한복음 1장 1절에 세 번 나옵니다."
+    },
+    "text": "ὁ λόγος ἦν πρὸς τὸν θεόν",
+    "meaning": {
+     "en": "the Word was with God",
+     "ko": "그 말씀이 하나님과 함께 계셨다"
+    },
+    "ref": {
+     "en": "John 1:1",
+     "ko": "요한복음 1:1",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "שָׁמַיִם",
+     "translit": "shâmayim",
+     "read": "샤마임",
+     "ko": "하늘",
+     "en": "heaven, sky",
+     "times": 421,
+     "first": {
+      "en": "Genesis 1:1",
+      "ko": "창세기 1:1",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "שָׂמַח",
+     "translit": "sâmach",
+     "read": "사마흐",
+     "ko": "기뻐하다",
+     "en": "to rejoice",
+     "times": 156,
+     "first": {
+      "en": "Exodus 4:14",
+      "ko": "출애굽기 4:14",
+      "href": "/bible/exodus/4"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "יוֹבֵל",
+     "translit": "yôwbêl",
+     "read": "요벨",
+     "ko": "숫양 뿔, 희년",
+     "en": "ram's horn, jubilee",
+     "times": 27,
+     "first": {
+      "en": "Exodus 19:13",
+      "ko": "출애굽기 19:13",
+      "href": "/bible/exodus/19"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Three letters carry the meaning",
+     "ko": "뜻을 담는 세 글자"
+    },
+    "body": {
+     "en": "Most Hebrew words grow from a root of three consonants. From ק ד ש come “holy”, “holiness”, “sanctuary” and “to make holy”.",
+     "ko": "히브리어 단어는 대부분 자음 셋으로 된 어근에서 나옵니다. ק ד ש 에서 ‘거룩한’, ‘거룩함’, ‘성소’, ‘거룩하게 하다’가 나옵니다."
+    },
+    "text": "וַיְקַדֵּשׁ אֹתוֹ",
+    "meaning": {
+     "en": "and made it holy",
+     "ko": "그날을 거룩하게 하셨다"
+    },
+    "ref": {
+     "en": "Genesis 2:3",
+     "ko": "창세기 2:3",
+     "href": "/bible/genesis/2"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "βασιλεία",
+     "translit": "basileía",
+     "read": "바실레이아",
+     "ko": "나라, 왕의 다스림",
+     "en": "kingdom, reign",
+     "times": 162,
+     "first": {
+      "en": "Matthew 3:2",
+      "ko": "마태복음 3:2",
+      "href": "/bible/matthew/3"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "γνῶσις",
+     "translit": "gnōsis",
+     "read": "그노시스",
+     "ko": "지식",
+     "en": "knowledge",
+     "times": 29,
+     "first": {
+      "en": "Luke 1:77",
+      "ko": "누가복음 1:77",
+      "href": "/bible/luke/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "πρωτότοκος",
+     "translit": "prōtótokos",
+     "read": "프로토토코스",
+     "ko": "먼저 나신, 맏이",
+     "en": "firstborn",
+     "times": 9,
+     "first": {
+      "en": "Matthew 1:25",
+      "ko": "마태복음 1:25",
+      "href": "/bible/matthew/1"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The aorist",
+     "ko": "아오리스트"
+    },
+    "body": {
+     "en": "The aorist looks at an action as a whole, most often in the past. In itself it does not say how long the action lasted.",
+     "ko": "아오리스트는 행동을 하나의 전체로 바라보며, 주로 과거를 말합니다. 얼마나 오래 이어졌는지는 이 형태만으로 알 수 없습니다."
+    },
+    "text": "χριστὸς ἀπέθανεν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν",
+    "meaning": {
+     "en": "Christ died for our sins",
+     "ko": "그리스도께서 우리 죄를 위하여 죽으셨다"
+    },
+    "ref": {
+     "en": "1 Corinthians 15:3",
+     "ko": "고린도전서 15:3",
+     "href": "/bible/1-corinthians/15"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "כֹּהֵן",
+     "translit": "kôhên",
+     "read": "코헨",
+     "ko": "제사장",
+     "en": "priest",
+     "times": 750,
+     "first": {
+      "en": "Genesis 14:18",
+      "ko": "창세기 14:18",
+      "href": "/bible/genesis/14"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "הָלַל",
+     "translit": "hâlal",
+     "read": "할랄",
+     "ko": "찬양하다",
+     "en": "to praise",
+     "times": 165,
+     "first": {
+      "en": "Genesis 12:15",
+      "ko": "창세기 12:15",
+      "href": "/bible/genesis/12"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "רָפָה",
+     "translit": "râphâh",
+     "read": "라파",
+     "ko": "늦추다, 손을 놓다",
+     "en": "to let go, to slacken",
+     "times": 46,
+     "first": {
+      "en": "Exodus 4:26",
+      "ko": "출애굽기 4:26",
+      "href": "/bible/exodus/4"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The perfect",
+     "ko": "완료형"
+    },
+    "body": {
+     "en": "The perfect presents an action as a whole, and often speaks of the past. Its endings tell who acted. The form without an ending means “he”.",
+     "ko": "완료형은 행동을 하나의 전체로 나타내며, 과거를 말할 때가 많습니다. 누가 했는지는 어미가 알려 줍니다. 어미가 없는 꼴은 ‘그가’입니다."
+    },
+    "text": "בָּרָא אֱלֹהִים",
+    "meaning": {
+     "en": "God created",
+     "ko": "하나님이 창조하셨다"
+    },
+    "ref": {
+     "en": "Genesis 1:1",
+     "ko": "창세기 1:1",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ἐκκλησία",
+     "translit": "ekklēsía",
+     "read": "에클레시아",
+     "ko": "교회, 모임",
+     "en": "church, assembly",
+     "times": 115,
+     "first": {
+      "en": "Matthew 16:18",
+      "ko": "마태복음 16:18",
+      "href": "/bible/matthew/16"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "ὑπομονή",
+     "translit": "hypomonḗ",
+     "read": "휘포모네",
+     "ko": "인내",
+     "en": "endurance, perseverance",
+     "times": 32,
+     "first": {
+      "en": "Luke 8:15",
+      "ko": "누가복음 8:15",
+      "href": "/bible/luke/8"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "πλήρωμα",
+     "translit": "plḗrōma",
+     "read": "플레로마",
+     "ko": "충만",
+     "en": "fullness",
+     "times": 17,
+     "first": {
+      "en": "Matthew 9:16",
+      "ko": "마태복음 9:16",
+      "href": "/bible/matthew/9"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The perfect",
+     "ko": "완료 시제"
+    },
+    "body": {
+     "en": "The perfect speaks of something done whose result remains. It often repeats the first consonant: τε in τετέλεσται.",
+     "ko": "완료는 이미 이루어져 그 결과가 남아 있는 일을 말합니다. τετέλεσται 의 τε 처럼 첫 자음을 되풀이할 때가 많습니다."
+    },
+    "text": "Τετέλεσται",
+    "meaning": {
+     "en": "It is finished",
+     "ko": "다 이루었다"
+    },
+    "ref": {
+     "en": "John 19:30",
+     "ko": "요한복음 19:30",
+     "href": "/bible/john/19"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "עֶבֶד",
+     "translit": "ʻebed",
+     "read": "에베드",
+     "ko": "종, 신하",
+     "en": "servant, slave",
+     "times": 800,
+     "first": {
+      "en": "Genesis 9:25",
+      "ko": "창세기 9:25",
+      "href": "/bible/genesis/9"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "שָׁחָה",
+     "translit": "shâchâh",
+     "read": "샤하",
+     "ko": "엎드려 절하다, 예배하다",
+     "en": "to bow down, to worship",
+     "times": 172,
+     "first": {
+      "en": "Genesis 18:2",
+      "ko": "창세기 18:2",
+      "href": "/bible/genesis/18"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "מְנוּחָה",
+     "translit": "mᵉnûwchâh",
+     "read": "메누하",
+     "ko": "쉼, 안식처",
+     "en": "rest, resting place",
+     "times": 22,
+     "first": {
+      "en": "Genesis 49:15",
+      "ko": "창세기 49:15",
+      "href": "/bible/genesis/49"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The imperfect",
+     "ko": "미완료형"
+    },
+    "body": {
+     "en": "The imperfect presents an action as open: future, repeated or wished for. It puts a letter in front: י for “he”, ת for “you” or “she”, א for “I”, נ for “we”.",
+     "ko": "미완료형은 아직 닫히지 않은 행동을 나타냅니다. 앞으로 할 일, 되풀이되는 일, 바라는 일입니다. 앞에 글자가 붙어 י 는 ‘그가’, ת 는 ‘네가, 그녀가’, א 는 ‘내가’, נ 은 ‘우리가’입니다."
+    },
+    "text": "יְהוָה יִמְלֹךְ",
+    "meaning": {
+     "en": "The LORD will reign",
+     "ko": "여호와께서 다스리신다"
+    },
+    "ref": {
+     "en": "Exodus 15:18",
+     "ko": "출애굽기 15:18",
+     "href": "/bible/exodus/15"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "οὐρανός",
+     "translit": "ouranós",
+     "read": "우라노스",
+     "ko": "하늘",
+     "en": "heaven, sky",
+     "times": 281,
+     "first": {
+      "en": "Matthew 3:2",
+      "ko": "마태복음 3:2",
+      "href": "/bible/matthew/3"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "θλῖψις",
+     "translit": "thlîpsis",
+     "read": "틀립시스",
+     "ko": "환난, 눌림",
+     "en": "affliction, tribulation",
+     "times": 45,
+     "first": {
+      "en": "Matthew 13:21",
+      "ko": "마태복음 13:21",
+      "href": "/bible/matthew/13"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "μονογενής",
+     "translit": "monogenḗs",
+     "read": "모노게네스",
+     "ko": "하나뿐인, 독생한",
+     "en": "only, one of a kind",
+     "times": 9,
+     "first": {
+      "en": "Luke 7:12",
+      "ko": "누가복음 7:12",
+      "href": "/bible/luke/7"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The future",
+     "ko": "미래 시제"
+    },
+    "body": {
+     "en": "Many verbs form the future with a σ before the ending: σῴζω “I save”, σώσω “I will save”.",
+     "ko": "많은 동사가 어미 앞에 σ 를 넣어 미래를 만듭니다. σῴζω 는 ‘구원한다’, σώσω 는 ‘구원할 것이다’입니다."
+    },
+    "text": "σώσει τὸν λαὸν αὐτοῦ",
+    "meaning": {
+     "en": "he will save his people",
+     "ko": "그가 자기 백성을 구원할 것이다"
+    },
+    "ref": {
+     "en": "Matthew 1:21",
+     "ko": "마태복음 1:21",
+     "href": "/bible/matthew/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "אָמַר",
+     "translit": "ʼâmar",
+     "read": "아마르",
+     "ko": "말하다",
+     "en": "to say",
+     "times": 5308,
+     "first": {
+      "en": "Genesis 1:3",
+      "ko": "창세기 1:3",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "קָדַשׁ",
+     "translit": "qâdash",
+     "read": "카다쉬",
+     "ko": "거룩하다, 거룩하게 하다",
+     "en": "to be holy, to consecrate",
+     "times": 173,
+     "first": {
+      "en": "Genesis 2:3",
+      "ko": "창세기 2:3",
+      "href": "/bible/genesis/2"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "נָסָה",
+     "translit": "nâçâh",
+     "read": "나사",
+     "ko": "시험하다",
+     "en": "to test, to try",
+     "times": 36,
+     "first": {
+      "en": "Genesis 22:1",
+      "ko": "창세기 22:1",
+      "href": "/bible/genesis/22"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The storytelling form",
+     "ko": "이야기를 잇는 형태"
+    },
+    "body": {
+     "en": "A ו with a doubled letter after it, joined to the imperfect, moves a story forward: “and then he said”. Most Old Testament narrative runs on this form.",
+     "ko": "미완료형 앞에 ו 를 붙이고 다음 글자를 겹치면 ‘그리고 그가 말했다’처럼 이야기를 앞으로 이어 갑니다. 구약의 이야기 대부분이 이 형태로 흘러갑니다."
+    },
+    "text": "וַיֹּאמֶר אֱלֹהִים",
+    "meaning": {
+     "en": "And God said",
+     "ko": "하나님이 말씀하셨다"
+    },
+    "ref": {
+     "en": "Genesis 1:3",
+     "ko": "창세기 1:3",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "γῆ",
+     "translit": "gē",
+     "read": "게",
+     "ko": "땅",
+     "en": "earth, land",
+     "times": 251,
+     "first": {
+      "en": "Matthew 2:6",
+      "ko": "마태복음 2:6",
+      "href": "/bible/matthew/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "σταυρός",
+     "translit": "staurós",
+     "read": "스타우로스",
+     "ko": "십자가",
+     "en": "cross",
+     "times": 28,
+     "first": {
+      "en": "Matthew 10:38",
+      "ko": "마태복음 10:38",
+      "href": "/bible/matthew/10"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "παλιγγενεσία",
+     "translit": "palingenesía",
+     "read": "팔링게네시아",
+     "ko": "거듭남, 새로워짐",
+     "en": "regeneration, renewal",
+     "times": 2,
+     "first": {
+      "en": "Matthew 19:28",
+      "ko": "마태복음 19:28",
+      "href": "/bible/matthew/19"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The passive voice",
+     "ko": "수동태"
+    },
+    "body": {
+     "en": "In the passive the subject receives the action. θη is its mark in the aorist. The example is a participle: “having been justified”.",
+     "ko": "수동태에서는 주어가 행동을 받습니다. 아오리스트에서는 θη 가 그 표지입니다. 예문은 ‘의롭다 하심을 받은’이라는 분사이며, 여기서는 θε 로 나타납니다."
+    },
+    "text": "Δικαιωθέντες οὖν ἐκ πίστεως",
+    "meaning": {
+     "en": "Therefore, having been justified by faith",
+     "ko": "그러므로 믿음으로 의롭다 하심을 받았으니"
+    },
+    "ref": {
+     "en": "Romans 5:1",
+     "ko": "로마서 5:1",
+     "href": "/bible/romans/5"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "הָיָה",
+     "translit": "hâyâh",
+     "read": "하야",
+     "ko": "있다, 되다",
+     "en": "to be, to become",
+     "times": 3560,
+     "first": {
+      "en": "Genesis 1:2",
+      "ko": "창세기 1:2",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "תְּפִלָּה",
+     "translit": "tᵉphillâh",
+     "read": "테필라",
+     "ko": "기도",
+     "en": "prayer",
+     "times": 77,
+     "first": {
+      "en": "2 Samuel 7:27",
+      "ko": "사무엘하 7:27",
+      "href": "/bible/2-samuel/7"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "צָרַף",
+     "translit": "tsâraph",
+     "read": "차라프",
+     "ko": "녹여 정련하다",
+     "en": "to refine, to smelt",
+     "times": 33,
+     "first": {
+      "en": "Judges 7:4",
+      "ko": "사사기 7:4",
+      "href": "/bible/judges/7"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Commands",
+     "ko": "명령"
+    },
+    "body": {
+     "en": "The command is close to the imperfect without its front letter. In the example the verb is followed by “for yourself”, written with the same letters but other vowels.",
+     "ko": "명령형은 미완료형에서 앞 글자를 뗀 모양과 비슷합니다. 예문에서는 동사 뒤에 ‘너 스스로를 위하여’라는 말이 오는데, 글자는 같고 모음이 다릅니다."
+    },
+    "text": "לֶךְ־לְךָ",
+    "meaning": {
+     "en": "Go",
+     "ko": "너는 가라"
+    },
+    "ref": {
+     "en": "Genesis 12:1",
+     "ko": "창세기 12:1",
+     "href": "/bible/genesis/12"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "καρδία",
+     "translit": "kardía",
+     "read": "카르디아",
+     "ko": "마음",
+     "en": "heart",
+     "times": 159,
+     "first": {
+      "en": "Matthew 5:8",
+      "ko": "마태복음 5:8",
+      "href": "/bible/matthew/5"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "αἷμα",
+     "translit": "haîma",
+     "read": "하이마",
+     "ko": "피",
+     "en": "blood",
+     "times": 98,
+     "first": {
+      "en": "Matthew 16:17",
+      "ko": "마태복음 16:17",
+      "href": "/bible/matthew/16"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἀνακαίνωσις",
+     "translit": "anakaínōsis",
+     "read": "아나카이노시스",
+     "ko": "새롭게 함",
+     "en": "renewal",
+     "times": 2,
+     "first": {
+      "en": "Romans 12:2",
+      "ko": "로마서 12:2",
+      "href": "/bible/romans/12"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The participle",
+     "ko": "분사"
+    },
+    "body": {
+     "en": "A participle is a verb used as an adjective or noun. With the article it means “the one who”.",
+     "ko": "분사는 형용사나 명사처럼 쓰는 동사입니다. 관사와 함께 쓰면 ‘하는 사람’이라는 뜻이 됩니다."
+    },
+    "text": "πᾶς ὁ πιστεύων",
+    "meaning": {
+     "en": "everyone who believes",
+     "ko": "믿는 사람마다"
+    },
+    "ref": {
+     "en": "John 3:16",
+     "ko": "요한복음 3:16",
+     "href": "/bible/john/3"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "עָשָׂה",
+     "translit": "ʻâsâh",
+     "read": "아사",
+     "ko": "만들다, 행하다",
+     "en": "to make, to do",
+     "times": 2629,
+     "first": {
+      "en": "Genesis 1:7",
+      "ko": "창세기 1:7",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "זֶרַע",
+     "translit": "zeraʻ",
+     "read": "제라",
+     "ko": "씨, 자손",
+     "en": "seed, offspring",
+     "times": 229,
+     "first": {
+      "en": "Genesis 1:11",
+      "ko": "창세기 1:11",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "בָּחַן",
+     "translit": "bâchan",
+     "read": "바한",
+     "ko": "살펴 시험하다",
+     "en": "to examine, to try",
+     "times": 29,
+     "first": {
+      "en": "Genesis 42:15",
+      "ko": "창세기 42:15",
+      "href": "/bible/genesis/42"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The participle",
+     "ko": "분사"
+    },
+    "body": {
+     "en": "A participle is a verb used like an adjective. It pictures an action in progress: “hovering”, “keeping”, “coming”.",
+     "ko": "분사는 형용사처럼 쓰는 동사입니다. ‘운행하는’, ‘지키는’, ‘오는’처럼 진행 중인 행동을 그립니다."
+    },
+    "text": "מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם",
+    "meaning": {
+     "en": "hovering over the face of the waters",
+     "ko": "물 위에 운행하고 계셨다"
+    },
+    "ref": {
+     "en": "Genesis 1:2",
+     "ko": "창세기 1:2",
+     "href": "/bible/genesis/1"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "σάρξ",
+     "translit": "sárx",
+     "read": "사르크스",
+     "ko": "육신, 살",
+     "en": "flesh",
+     "times": 150,
+     "first": {
+      "en": "Matthew 16:17",
+      "ko": "마태복음 16:17",
+      "href": "/bible/matthew/16"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "ἀνάστασις",
+     "translit": "anástasis",
+     "read": "아나스타시스",
+     "ko": "부활",
+     "en": "resurrection",
+     "times": 42,
+     "first": {
+      "en": "Matthew 22:23",
+      "ko": "마태복음 22:23",
+      "href": "/bible/matthew/22"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "οἰκονομία",
+     "translit": "oikonomía",
+     "read": "오이코노미아",
+     "ko": "청지기 직분, 경륜",
+     "en": "stewardship, administration",
+     "times": 9,
+     "first": {
+      "en": "Luke 16:2",
+      "ko": "누가복음 16:2",
+      "href": "/bible/luke/16"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The infinitive as a noun",
+     "ko": "명사처럼 쓰는 부정사"
+    },
+    "body": {
+     "en": "An infinitive can be a subject or object, often with the neuter article: τὸ ζῇν, “to live”, “living”.",
+     "ko": "부정사는 주어나 목적어가 될 수 있고, 흔히 중성 관사와 함께 씁니다. τὸ ζῇν 은 ‘사는 것’입니다."
+    },
+    "text": "τὸ ζῇν, χριστός",
+    "meaning": {
+     "en": "to live is Christ",
+     "ko": "사는 것이 그리스도이다"
+    },
+    "ref": {
+     "en": "Philippians 1:21",
+     "ko": "빌립보서 1:21",
+     "href": "/bible/philippians/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "שָׁמַע",
+     "translit": "shâmaʻ",
+     "read": "샤마",
+     "ko": "듣다, 순종하다",
+     "en": "to hear, to obey",
+     "times": 1159,
+     "first": {
+      "en": "Genesis 3:8",
+      "ko": "창세기 3:8",
+      "href": "/bible/genesis/3"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "בָּרָא",
+     "translit": "bârâʼ",
+     "read": "바라",
+     "ko": "창조하다",
+     "en": "to create",
+     "times": 54,
+     "first": {
+      "en": "Genesis 1:1",
+      "ko": "창세기 1:1",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "אֱמוּנָה",
+     "translit": "ʼĕmûwnâh",
+     "read": "에무나",
+     "ko": "신실함, 굳건함",
+     "en": "faithfulness, steadiness",
+     "times": 49,
+     "first": {
+      "en": "Exodus 17:12",
+      "ko": "출애굽기 17:12",
+      "href": "/bible/exodus/17"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The infinitive with ל",
+     "ko": "ל 과 함께 쓰는 부정사"
+    },
+    "body": {
+     "en": "ל before an infinitive tells the purpose: “to work”, “to keep”. The ־ָהּ at the end of both words means “it”, the garden.",
+     "ko": "부정사 앞의 ל 은 ‘일하려고’, ‘지키려고’처럼 목적을 나타냅니다. 두 단어 끝의 ־ָהּ 는 ‘그것을’, 곧 동산을 가리킵니다."
+    },
+    "text": "לְעָבְדָהּ וּלְשָׁמְרָהּ",
+    "meaning": {
+     "en": "to work it and to keep it",
+     "ko": "그것을 가꾸고 지키게 하셨다"
+    },
+    "ref": {
+     "en": "Genesis 2:15",
+     "ko": "창세기 2:15",
+     "href": "/bible/genesis/2"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "σῶμα",
+     "translit": "sōma",
+     "read": "소마",
+     "ko": "몸",
+     "en": "body",
+     "times": 146,
+     "first": {
+      "en": "Matthew 5:29",
+      "ko": "마태복음 5:29",
+      "href": "/bible/matthew/5"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "βαπτίζω",
+     "translit": "baptízō",
+     "read": "밥티조",
+     "ko": "세례를 주다, 물에 담그다",
+     "en": "to baptize, to immerse",
+     "times": 80,
+     "first": {
+      "en": "Matthew 3:6",
+      "ko": "마태복음 3:6",
+      "href": "/bible/matthew/3"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἔλεος",
+     "translit": "éleos",
+     "read": "엘레오스",
+     "ko": "긍휼, 자비",
+     "en": "mercy",
+     "times": 28,
+     "first": {
+      "en": "Matthew 9:13",
+      "ko": "마태복음 9:13",
+      "href": "/bible/matthew/9"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Commands",
+     "ko": "명령법"
+    },
+    "body": {
+     "en": "The ending ετε can command several people. In the present, a command often looks to a continuing action.",
+     "ko": "어미 ετε 는 여러 사람에게 하는 명령일 수 있습니다. 현재 명령은 흔히 계속할 일을 내다봅니다."
+    },
+    "text": "μετανοεῖτε, καὶ πιστεύετε",
+    "meaning": {
+     "en": "repent and believe",
+     "ko": "회개하고 믿으라"
+    },
+    "ref": {
+     "en": "Mark 1:15",
+     "ko": "마가복음 1:15",
+     "href": "/bible/mark/1"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "רָאָה",
+     "translit": "râʼâh",
+     "read": "라아",
+     "ko": "보다",
+     "en": "to see",
+     "times": 1305,
+     "first": {
+      "en": "Genesis 1:4",
+      "ko": "창세기 1:4",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "מִצְוָה",
+     "translit": "mitsvâh",
+     "read": "미츠바",
+     "ko": "계명, 명령",
+     "en": "commandment",
+     "times": 181,
+     "first": {
+      "en": "Genesis 26:5",
+      "ko": "창세기 26:5",
+      "href": "/bible/genesis/26"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "תֹּם",
+     "translit": "tôm",
+     "read": "톰",
+     "ko": "온전함, 흠 없음",
+     "en": "integrity, completeness",
+     "times": 24,
+     "first": {
+      "en": "Genesis 20:5",
+      "ko": "창세기 20:5",
+      "href": "/bible/genesis/20"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Two words for “not”",
+     "ko": "‘아니’를 뜻하는 두 말"
+    },
+    "body": {
+     "en": "לא is the plain “not”. With the imperfect it can state a lasting prohibition, as in the Ten Commandments. אל is used for “do not” in a particular situation.",
+     "ko": "לא 는 일반적인 ‘아니’입니다. 미완료형과 함께 쓰면 십계명에서처럼 늘 지켜야 할 금지를 나타냅니다. אל 은 어떤 상황에서 ‘하지 말라’고 할 때 씁니다."
+    },
+    "text": "לֹא תִּרְצָח",
+    "meaning": {
+     "en": "You shall not murder",
+     "ko": "살인하지 말라"
+    },
+    "ref": {
+     "en": "Exodus 20:13",
+     "ko": "출애굽기 20:13",
+     "href": "/bible/exodus/20"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ὄνομα",
+     "translit": "ónoma",
+     "read": "오노마",
+     "ko": "이름",
+     "en": "name",
+     "times": 232,
+     "first": {
+      "en": "Matthew 1:21",
+      "ko": "마태복음 1:21",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "αἰώνιος",
+     "translit": "aiṓnios",
+     "read": "아이오니오스",
+     "ko": "영원한",
+     "en": "eternal",
+     "times": 71,
+     "first": {
+      "en": "Matthew 18:8",
+      "ko": "마태복음 18:8",
+      "href": "/bible/matthew/18"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "μακροθυμία",
+     "translit": "makrothymía",
+     "read": "마크로튀미아",
+     "ko": "오래 참음",
+     "en": "patience, longsuffering",
+     "times": 14,
+     "first": {
+      "en": "Romans 2:4",
+      "ko": "로마서 2:4",
+      "href": "/bible/romans/2"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The subjunctive with ἵνα",
+     "ko": "ἵνα 와 가정법"
+    },
+    "body": {
+     "en": "After ἵνα, “so that”, the verb is usually subjunctive. Its vowels are long: η and ω where the indicative has ε and ο.",
+     "ko": "‘하도록’을 뜻하는 ἵνα 뒤에는 대개 가정법이 옵니다. 직설법의 ε 와 ο 자리에 긴 모음 η 와 ω 가 옵니다."
+    },
+    "text": "ἵνα πιστεύσητε",
+    "meaning": {
+     "en": "so that you may believe",
+     "ko": "너희가 믿게 하려고"
+    },
+    "ref": {
+     "en": "John 20:31",
+     "ko": "요한복음 20:31",
+     "href": "/bible/john/20"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "יָדַע",
+     "translit": "yâdaʻ",
+     "read": "야다",
+     "ko": "알다",
+     "en": "to know",
+     "times": 945,
+     "first": {
+      "en": "Genesis 3:5",
+      "ko": "창세기 3:5",
+      "href": "/bible/genesis/3"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "אוֹר",
+     "translit": "ʼôwr",
+     "read": "오르",
+     "ko": "빛",
+     "en": "light",
+     "times": 121,
+     "first": {
+      "en": "Genesis 1:3",
+      "ko": "창세기 1:3",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "שָׁכֵן",
+     "translit": "shâkên",
+     "read": "샤켄",
+     "ko": "이웃",
+     "en": "neighbour",
+     "times": 20,
+     "first": {
+      "en": "Exodus 3:22",
+      "ko": "출애굽기 3:22",
+      "href": "/bible/exodus/3"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "The patterns of the verb",
+     "ko": "동사의 틀"
+    },
+    "body": {
+     "en": "One root can pass through seven main patterns. Qal is the simple one, Niphal is often passive, Piel often strengthens, Hiphil often means “to cause”. “Go out” in Hiphil becomes “bring out”.",
+     "ko": "한 어근은 크게 일곱 가지 틀을 지날 수 있습니다. 칼은 기본형, 니팔은 흔히 수동, 피엘은 흔히 강조, 히필은 흔히 ‘하게 하다’입니다. ‘나가다’가 히필이 되면 ‘이끌어 내다’가 됩니다."
+    },
+    "text": "אֲשֶׁר הוֹצֵאתִיךָ",
+    "meaning": {
+     "en": "who brought you out",
+     "ko": "너를 이끌어 낸"
+    },
+    "ref": {
+     "en": "Exodus 20:2",
+     "ko": "출애굽기 20:2",
+     "href": "/bible/exodus/20"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "ἡμέρα",
+     "translit": "hēméra",
+     "read": "헤메라",
+     "ko": "날, 낮",
+     "en": "day",
+     "times": 389,
+     "first": {
+      "en": "Matthew 2:1",
+      "ko": "마태복음 2:1",
+      "href": "/bible/matthew/2"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "πληρόω",
+     "translit": "plēróō",
+     "read": "플레로오",
+     "ko": "채우다, 이루다",
+     "en": "to fill, to fulfil",
+     "times": 88,
+     "first": {
+      "en": "Matthew 1:22",
+      "ko": "마태복음 1:22",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "ἐγκράτεια",
+     "translit": "enkráteia",
+     "read": "엥크라테이아",
+     "ko": "절제",
+     "en": "self-control",
+     "times": 4,
+     "first": {
+      "en": "Acts 24:25",
+      "ko": "사도행전 24:25",
+      "href": "/bible/acts/24"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Prepositions and their cases",
+     "ko": "전치사와 격"
+    },
+    "body": {
+     "en": "ἐκ takes the genitive (“out of”), εἰς the accusative (“into”). διά with the genitive means “through”, with the accusative “because of”.",
+     "ko": "ἐκ 는 속격과 함께 ‘에서 나와’, εἰς 는 대격과 함께 ‘안으로’라는 뜻입니다. διά 는 속격과 쓰면 ‘통하여’, 대격과 쓰면 ‘때문에’입니다."
+    },
+    "text": "ἐξ αὐτοῦ καὶ δι’ αὐτοῦ καὶ εἰς αὐτὸν",
+    "meaning": {
+     "en": "from him and through him and to him",
+     "ko": "그에게서 나오고 그로 말미암고 그에게로 돌아간다"
+    },
+    "ref": {
+     "en": "Romans 11:36",
+     "ko": "로마서 11:36",
+     "href": "/bible/romans/11"
+    }
+   }
+  }
+ },
+ {
+  "hebrew": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "טוֹב",
+     "translit": "ṭôwb",
+     "read": "토브",
+     "ko": "좋은, 선한",
+     "en": "good",
+     "times": 564,
+     "first": {
+      "en": "Genesis 1:4",
+      "ko": "창세기 1:4",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "חֹשֶׁךְ",
+     "translit": "chôshek",
+     "read": "호셰크",
+     "ko": "어둠",
+     "en": "darkness",
+     "times": 80,
+     "first": {
+      "en": "Genesis 1:2",
+      "ko": "창세기 1:2",
+      "href": "/bible/genesis/1"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "תּוֹדָה",
+     "translit": "tôwdâh",
+     "read": "토다",
+     "ko": "감사, 감사제",
+     "en": "thanksgiving, thank offering",
+     "times": 32,
+     "first": {
+      "en": "Leviticus 7:12",
+      "ko": "레위기 7:12",
+      "href": "/bible/leviticus/7"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "A sentence without a verb",
+     "ko": "동사 없는 문장"
+    },
+    "body": {
+     "en": "Two nouns set side by side can be a full sentence. The reader supplies “is” from the context.",
+     "ko": "명사 둘을 나란히 놓기만 해도 온전한 문장이 됩니다. ‘이다’는 읽는 사람이 문맥에서 채웁니다."
+    },
+    "text": "יְהוָה מַלְכֵּנוּ",
+    "meaning": {
+     "en": "The LORD is our king",
+     "ko": "여호와는 우리의 왕"
+    },
+    "ref": {
+     "en": "Isaiah 33:22",
+     "ko": "이사야 33:22",
+     "href": "/bible/isaiah/33"
+    }
+   }
+  },
+  "greek": {
+   "words": [
+    {
+     "level": "basic",
+     "word": "λέγω",
+     "translit": "légō",
+     "read": "레고",
+     "ko": "말하다",
+     "en": "to say, to speak",
+     "times": 2315,
+     "first": {
+      "en": "Matthew 1:16",
+      "ko": "마태복음 1:16",
+      "href": "/bible/matthew/1"
+     }
+    },
+    {
+     "level": "intermediate",
+     "word": "κηρύσσω",
+     "translit": "kērýssō",
+     "read": "케뤼소",
+     "ko": "선포하다, 전파하다",
+     "en": "to proclaim, to preach",
+     "times": 61,
+     "first": {
+      "en": "Matthew 3:1",
+      "ko": "마태복음 3:1",
+      "href": "/bible/matthew/3"
+     }
+    },
+    {
+     "level": "advanced",
+     "word": "εὐχαριστία",
+     "translit": "eucharistía",
+     "read": "유카리스티아",
+     "ko": "감사",
+     "en": "thanksgiving",
+     "times": 15,
+     "first": {
+      "en": "Acts 24:3",
+      "ko": "사도행전 24:3",
+      "href": "/bible/acts/24"
+     }
+    }
+   ],
+   "grammar": {
+    "title": {
+     "en": "Order and emphasis",
+     "ko": "어순과 강조"
+    },
+    "body": {
+     "en": "Endings show who does what, so words can move for emphasis. In the example the article marks ὁ λόγος as the subject, though θεός comes first.",
+     "ko": "누가 무엇을 하는지는 어미가 알려 주므로 강조를 위해 단어의 자리를 옮길 수 있습니다. 예문에서는 θεός 가 앞에 있지만, 관사가 붙은 ὁ λόγος 가 주어입니다."
+    },
+    "text": "καὶ θεὸς ἦν ὁ λόγος",
+    "meaning": {
+     "en": "and the Word was God",
+     "ko": "그 말씀은 하나님이셨다"
+    },
+    "ref": {
+     "en": "John 1:1",
+     "ko": "요한복음 1:1",
+     "href": "/bible/john/1"
+    }
+   }
+  }
+ }
+]

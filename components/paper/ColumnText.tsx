@@ -48,7 +48,7 @@ const components: PortableTextComponents = {
       const id = youtubeId(value?.url);
       return id ? (
         <figure className="bp-c-film">
-          <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer" data-film={id}>
+          <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer" data-film={id} data-film-place={id} title={value.caption}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" draggable={false} />
             <span aria-hidden>▶</span>
@@ -89,20 +89,21 @@ export function ColumnBody({ column, lang, players = false }: { column: Column; 
 }
 
 /**
- * The column as printed. Its text runs in columns of a fixed height; what does not fit on the
- * first page is shown by a second frame on the facing page, which looks further along the
- * same text. On a narrow page the text is simply printed whole.
+ * The column as printed, in columns of a fixed height. `onRun` tells how many pages it would
+ * fill, so the page can offer the whole text. On a narrow page it is simply printed whole.
  */
-export function ColumnFrame({ column, lang, part, onRun }: { column: Column; lang: Lang; part: 0 | 1; onRun?: (pages: number) => void }) {
+export function ColumnFrame({ column, lang, onRun, onFilm }: {
+  column: Column; lang: Lang; onRun: (pages: number) => void; onFilm: (id: string, title: string) => void;
+}) {
   const frame = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = frame.current;
-    if (!el || !onRun) return;
+    if (!el) return;
     const run = el.firstElementChild as HTMLElement;
     const measure = () => {
       const page = run.clientWidth;
       const gap = parseFloat(getComputedStyle(run).columnGap) || 0;
-      onRun(page ? Math.min(3, Math.max(1, Math.ceil((run.scrollWidth - 2 + gap) / (page + gap)))) : 1);
+      onRun(page ? Math.max(1, Math.ceil((run.scrollWidth - 2 + gap) / (page + gap))) : 1);
     };
     measure();
     document.fonts?.ready.then(measure);
@@ -111,8 +112,15 @@ export function ColumnFrame({ column, lang, part, onRun }: { column: Column; lan
     el.querySelectorAll("img").forEach((img) => img.addEventListener("load", measure));
     return () => watch.disconnect();
   }, [column, lang, onRun]);
+  /** A film in the text plays in the paper's own player. */
+  const onClick = (e: React.MouseEvent) => {
+    const film = (e.target as HTMLElement).closest<HTMLElement>("a[data-film]");
+    if (!film?.dataset.film) return;
+    e.preventDefault();
+    onFilm(film.dataset.film, film.title || columnText(column, lang).title || "");
+  };
   return (
-    <div ref={frame} className="bp-c-frame" data-part={part} data-setting={column.setting ?? "two"}>
+    <div ref={frame} className="bp-c-frame" data-setting={column.setting ?? "two"} onClick={onClick}>
       <div className="bp-c-run"><ColumnBody column={column} lang={lang} /></div>
     </div>
   );

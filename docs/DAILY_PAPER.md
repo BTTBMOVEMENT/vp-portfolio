@@ -8,9 +8,11 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 | `desks/` id | Department | Pages |
 | --- | --- | --- |
 | `editor` | Editor's office: the lead story, the whole paper, putting it on the site | 1 |
-| `news` | News | 2–5 |
+| `news` | News: Korea, North America | 2–3 |
+| `foreign` | Foreign desk: Europe, Africa, Latin America, Middle East, Asia, Oceania | 4–5 |
 | `theology` | Theology, journals, Calvin and Bavinck | 6–7 |
-| `column` | The owner's column and its translation (done in the newsroom page, not by the daily run) | 8 |
+| `column` | Counter where the owner hands in his column (the newsroom page, not the daily run) | 8 |
+| `translation` | Translation room (the newsroom page, not the daily run) | 8 |
 | `culture` | Culture | 9 |
 | `groups` | Groups and advertisements | 10–11 |
 | `westminster` | Westminster Standards | 12–13 |
@@ -19,8 +21,13 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 1. Before reading any source, list `desks`. `standing` holds for every paper; `next` is for this one paper only. They are the owner's wishes for the content. The rules in this file still hold; where a wish breaks one, leave it undone and say so in the report.
 2. Work through the departments in the order of the table, then let the editor's office read the whole paper once more.
 3. When the preview is ready, write `editions/YYYY-MM-DD`: `{date, state: "ready", lead, preview, desks: {<id>: one Korean sentence on what it did}, missed: [sources that could not be read]}`. `lead` is the Korean title of the lead story and `preview` the https address of the preview.
-4. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`).
-5. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
+4. The page draws the departments as an office, and the owner watches it to see who is doing what. Each reporter is a document in `reporters/` (`desk`, `title`, `beat`; `name` is the owner's to give). While working:
+   - When you start on a reporter's beat, merge `now: {text, at}` into the reporter: one Korean sentence on what is being done, `at` in milliseconds. For the editor's office merge it into `desks/editor` as well. The page stops showing a `now` after 45 minutes. When the beat is done, set `now` to null.
+   - When a beat is done, add one document to `work/` with an id such as `YYYY-MM-DD-africa`: `{at, date, desk, reporter, line, read: [{name, url}], wrote: [{title, url}]}`. `at` is the real time in milliseconds, `date` the paper's date, `line` one or two Korean sentences on what was really done, `read` the sources really opened, `wrote` the stories written, with their originals.
+   - Write only what happened. A reporter who found nothing new says so ("새 소식을 찾지 못했습니다"); one whose sources were not due that day gets no document. Never write a record to fill a room.
+   - Every beat of the foreign desk is read at least on Mondays, and a story from any of them goes on page 4 (Europe) or 5 (the rest).
+5. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`).
+6. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
 
 Theological terms in both languages follow `settings/glossary` in the same database.
 

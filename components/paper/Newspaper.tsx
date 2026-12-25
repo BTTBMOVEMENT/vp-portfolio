@@ -91,7 +91,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   const [page, setPage] = useState(startPage);
   const [turning, setTurning] = useState<{ from: number; to: number; /** The page the slider names meanwhile, when one was asked for. */ goal?: number } | null>(null);
   const [story, setStory] = useState<string | null>(null);
-  const [column, setColumn] = useState<{ id: string; both: boolean } | null>(null);
+  const [column, setColumn] = useState<string | null>(null);
   /** The films played so far, the one in the player, and whether the player has moved above the paper. */
   const [films, setFilms] = useState<Film[]>([]);
   const [film, setFilm] = useState<string | null>(null);
@@ -507,7 +507,8 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   useEffect(() => { latestGo.current = go; }, [go]);
   const desk = useMemo(() => ({
     ...paper, today, lang, words, columnDesk, columns: dated, ownColumn, verses, play, film: film ?? undefined,
-    openColumn: (id: string, both = false) => setColumn({ id, both }),
+    switchLang: () => setLang(chosenLang = lang === "ko" ? "en" : "ko"),
+    openColumn: (id: string) => setColumn(id),
     openArchive: () => setArchive(true),
     open: (id: string) => setStory(id),
     goTo: (n: number) => latestGo.current(viewOf(n - 1, wide)),
@@ -577,7 +578,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
             {contents ? words.close : words.contents}
           </button>
           <button type="button" className="bp-step" onClick={() => go(view + 1)} disabled={view === last} aria-label={words.next}>→</button>
-          <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={() => setLang(chosenLang = lang === "ko" ? "en" : "ko")}>
+          <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={desk.switchLang}>
             {lang === "ko" ? "English" : "한국어"}
           </button>
         </nav>
@@ -596,7 +597,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
         )}
         {!touched && <p className="bp-hint">{wide ? words.hint : words.swipe}</p>}
         {archive && <ArchiveDialog onClose={() => setArchive(false)} />}
-        {column && <ColumnDialog key={column.id} id={column.id} startBoth={column.both} onClose={() => setColumn(null)} />}
+        {column && <ColumnDialog key={column} id={column} onClose={() => setColumn(null)} />}
         {story && <StoryDialog key={story} id={story} onClose={() => setStory(null)} />}
       </main>
     </DeskContext.Provider>

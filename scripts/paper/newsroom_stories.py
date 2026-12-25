@@ -25,7 +25,7 @@ paper, voices, groups = read("latest.json"), read("voices.json"), read("groups.j
 weeks, days = read("study/weeks.json"), read("study/days.json")
 day = date.fromisoformat(paper["date"])
 SECTIONS = {"korea": ("korea", 2), "northAmerica": ("namerica", 3), "europe": ("europe", 4), "world": (None, 5), "theology": ("theology", 6), "journals": ("journals", 7), "culture": ("culture", 9)}
-DESKS = {"korea": "news", "namerica": "news", "theology": "theology", "journals": "theology", "culture": "culture", "groups": "groups", "westminster": "westminster", "hebrew": "languages", "greek": "languages", "editor": "editor"}
+DESKS = {"korea": "news", "namerica": "news", "theology": "theology", "journals": "theology", "culture": "culture", "groups": "culture", "westminster": "theology", "hebrew": "languages", "greek": "languages", "editor": "editor"}
 # the words of a kicker that tell where a story of the front or the world page comes from
 PLACES = {
     "africa": ["Africa", "Kenya", "Uganda", "Congo", "Sudan", "Nigeria", "Malawi", "Ethiopia"], "latam": ["Brazil", "Mexico", "Colombia", "Chile", "Peru", "Argentina", "Latin America"],
@@ -48,7 +48,7 @@ made = []
 
 
 def put(key, reporter, page, kind, text, source=None):
-    row = {"date": paper["date"], "page": page, "order": len(made), "kind": kind, "reporter": reporter, "desk": DESKS.get(reporter, "foreign"), **text}
+    row = {"date": paper["date"], "page": page, "order": len(made), "kind": kind, "reporter": reporter, "desk": DESKS.get(reporter, "news"), **text}
     if source:
         row["source"] = source
     file = out / f"{paper['date']}-{key}.json"

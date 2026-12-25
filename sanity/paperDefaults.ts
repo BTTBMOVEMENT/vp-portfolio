@@ -1,4 +1,4 @@
-import type { Ad, Edition, Group, StudyDay, StudyWeek, Voice } from "../components/paper/types";
+import type { Ad, Art, Edition, Group, StudyDay, StudyWeek, Voice } from "../components/paper/types";
 import ads from "../data/paper/ads.json";
 import groups from "../data/paper/groups.json";
 import latest from "../data/paper/latest.json";
@@ -26,13 +26,26 @@ const keyed = (type: string, list: { key: string; [name: string]: unknown }[], t
 
 export const storyId = (date: string, id: string) => `paperStory-${date}-${id}`;
 
+/** The large type of a story as its form in the Studio holds it: the two kinds of list have a field each. */
+const artForm = (art?: Art) => {
+  if (!art || art.type === "figure") return art;
+  return { type: art.type, [art.type]: art.items };
+};
+
+/** The stories whose page has a place for their large type. */
+const WITH_ART = new Set(
+  Object.values(PAPER_DEFAULTS.edition.pages)
+    .flatMap((page) => (Array.isArray(page) ? page.flatMap((p) => ("row" in p ? p.items : [p])) : [page.lead]))
+    .filter((setting) => setting.art)
+    .map((setting) => setting.id),
+);
+
 export const PAPER_PIECES: Record<string, PaperPiece[]> = {
-  // figures set in large type (art) belong to the day's file and have no field in the Studio
   paperStory: Object.entries(PAPER_DEFAULTS.edition.stories).map(([id, story]) => ({
     type: "paperStory",
     id: storyId(PAPER_DEFAULTS.edition.date, id),
     title: story.title.ko,
-    value: { edition: PAPER_DEFAULTS.edition.date, ...story, art: undefined },
+    value: { edition: PAPER_DEFAULTS.edition.date, ...story, art: WITH_ART.has(id) ? artForm(story.art) : undefined },
   })),
   paperVoice: numbered("paperVoice", PAPER_DEFAULTS.voices, (v: Voice, n) => `${n}주 · ${v.title.ko}`),
   paperGroup: keyed("paperGroup", PAPER_DEFAULTS.groups, (g: Group) => g.name.ko),

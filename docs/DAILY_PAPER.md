@@ -18,16 +18,17 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 | `westminster` | Westminster Standards | 12–13 |
 | `languages` | Hebrew, Greek, the Word for today | 14–16 |
 
-1. Before reading any source, list `desks`. `standing` holds for every paper; `next` is for this one paper only. They are the owner's wishes for the content. The rules in this file still hold; where a wish breaks one, leave it undone and say so in the report.
+1. Before reading any source, list `desks`. `standing` holds for every paper; `next` is for this one paper only. They are the owner's wishes for the content. A line that begins with a reporter's name was given to that reporter in the page's chat. Where a line asks to change a story, correct it in the newest paper only. The rules in this file still hold; where a wish breaks one, leave it undone and say so in the report.
 2. Work through the departments in the order of the table, then let the editor's office read the whole paper once more.
 3. When the preview is ready, write `editions/YYYY-MM-DD`: `{date, state: "ready", lead, preview, desks: {<id>: one Korean sentence on what it did}, missed: [sources that could not be read]}`. `lead` is the Korean title of the lead story and `preview` the https address of the preview.
-4. The page draws the departments as an office, and the owner watches it to see who is doing what. Each reporter is a document in `reporters/` (`desk`, `title`, `beat`; `name` is the owner's to give). While working:
+4. The page draws the departments as an office, and the owner watches it to see who is doing what. Each reporter is a document in `reporters/` (`desk`, `title`, `beat`, `name`, `manner`; only the owner changes these). While working:
    - When you start on a reporter's beat, merge `now: {text, at}` into the reporter: one Korean sentence on what is being done, `at` in milliseconds. For the editor's office merge it into `desks/editor` as well. The page stops showing a `now` after 45 minutes. When the beat is done, set `now` to null.
    - When a beat is done, add one document to `work/` with an id such as `YYYY-MM-DD-africa`: `{at, date, desk, reporter, line, read: [{name, url}], wrote: [{title, url}]}`. `at` is the real time in milliseconds, `date` the paper's date, `line` one or two Korean sentences on what was really done, `read` the sources really opened, `wrote` the stories written, with their originals.
    - Write only what happened. A reporter who found nothing new says so ("새 소식을 찾지 못했습니다"); one whose sources were not due that day gets no document. Never write a record to fill a room.
    - Every beat of the foreign desk is read at least on Mondays, and a story from any of them goes on page 4 (Europe) or 5 (the rest).
-5. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`).
-6. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
+5. After `file_edition.py`, run `python3 scripts/paper/newsroom_stories.py OUT` and write each file it names to its path in the database (`set`), so that the owner can read a story beside the reporter who wrote it and talk about it. Give a story `"reporter"` in `latest.json` where its page does not say whose it is. When a printed story is corrected, write its document again.
+6. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`). To one who took an order in the chat, add the answer to `reporters/<id>/talk/<date>-report`: `{at, who: "them", text}`, a sentence or two in Korean on what was done with it, or why not. Never touch `reporters/<id>/memory`.
+7. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
 
 Theological terms in both languages follow `settings/glossary` in the same database.
 

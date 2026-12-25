@@ -30,14 +30,6 @@
         "url": "https://freechurch.org/encouraging-fellowship-christmas/",
         "date": "2026-12-22"
       },
-      "photo": {
-        "clip": "highland",
-        "ratio": "16 / 10",
-        "caption": {
-          "ko": "눈 내리는 저녁, 등불을 들고 예배당으로 가는 사람들",
-          "en": "Lanterns on the way to church on a snowy evening"
-        }
-      },
       "video": {
         "id": "sgzugKKz0OU",
         "title": {
@@ -74,14 +66,6 @@
         "name": "컵뉴스 (Cup News)",
         "url": "https://www.cupnews.kr/news/articleView.html?idxno=30938",
         "date": "2026-12-21"
-      },
-      "photo": {
-        "clip": "hanok",
-        "ratio": "3 / 2",
-        "caption": {
-          "ko": "눈 오는 밤, 옛 한옥 예배당",
-          "en": "An old hanok church on a snowy night"
-        }
       }
     },
     "sfc": {
@@ -138,6 +122,14 @@
           "en": "ICRC returns to Korea after 29 years (Korean)"
         },
         "channel": "GOODTV NEWS"
+      },
+      "art": {
+        "type": "figure",
+        "value": "29",
+        "label": {
+          "en": "years since the Conference last met in Korea",
+          "ko": "년 만에 다시 한국에서"
+        }
       }
     },
     "mna": {
@@ -167,6 +159,14 @@
         "name": "byFaith",
         "url": "https://byfaithonline.com/mission-to-north-america-awarded-5-million-grant-to-advance-church-planting/",
         "date": "2026-11-25"
+      },
+      "art": {
+        "type": "figure",
+        "value": "54",
+        "label": {
+          "en": "churches planted in 2025",
+          "ko": "2025년에 개척한 교회"
+        }
       }
     },
     "books": {
@@ -191,13 +191,42 @@
         "url": "https://byfaithonline.com/pca-authors-earn-recognition-on-year-end-award-lists/",
         "date": "2026-12-23"
       },
-      "photo": {
-        "clip": "press",
-        "ratio": "1 / 1",
-        "caption": {
-          "ko": "손으로 당겨 찍던 시절의 인쇄기",
-          "en": "A hand press, in the days of the pulled bar"
-        }
+      "art": {
+        "type": "books",
+        "items": [
+          {
+            "title": "Finally Home",
+            "by": "Dane Ortlund",
+            "note": {
+              "en": "The Gospel Coalition, popular theology",
+              "ko": "가스펠 코얼리션, 대중 신학"
+            }
+          },
+          {
+            "title": "Resisting Therapy Culture",
+            "by": "Matthew Loftus",
+            "note": {
+              "en": "Christianity Today, church and pastoral leadership",
+              "ko": "크리스채너티 투데이, 교회·목회 리더십"
+            }
+          },
+          {
+            "title": "Look Like a Lady",
+            "by": "Elissa Yukiko Weichbrodt",
+            "note": {
+              "en": "Christianity Today, culture and the arts",
+              "ko": "크리스채너티 투데이, 문화·예술"
+            }
+          },
+          {
+            "title": "Owen Among the Theologians",
+            "by": "Kelly Kapic & Ty Kieser",
+            "note": {
+              "en": "Award of merit, history and biography",
+              "ko": "역사·전기 우수작"
+            }
+          }
+        ]
       }
     },
     "redeemer": {
@@ -244,6 +273,14 @@
         "name": "The Banner",
         "url": "https://www.thebanner.org/news/2026/12/iglesia-lee-street-church-turns-100",
         "date": "2026-12-18"
+      },
+      "art": {
+        "type": "figure",
+        "value": "100",
+        "label": {
+          "en": "years",
+          "ko": "년"
+        }
       }
     },
     "cgk": {
@@ -274,12 +311,12 @@
         "url": "https://cgk.nl/synode/conclusies-tweede-vergaderweek-generale-synode/",
         "date": "2026-12-11"
       },
-      "photo": {
-        "clip": "canal",
-        "ratio": "4 / 3",
-        "caption": {
-          "ko": "운하 곁의 네덜란드 마을 교회",
-          "en": "A Dutch village church by the canal"
+      "art": {
+        "type": "figure",
+        "value": "7",
+        "label": {
+          "en": "conclusions on the nature and limits of the church",
+          "ko": "가지 결론: 교회의 본질과 한계"
         }
       }
     },
@@ -353,12 +390,12 @@
         "url": "https://freechurch.org/induction-rev-angus-lamont-brora-clyne-helmsdale-kinbrace-free-church/",
         "date": "2026-12-07"
       },
-      "photo": {
-        "clip": "bell",
-        "ratio": "16 / 10",
-        "caption": {
-          "ko": "다시 울리는 종",
-          "en": "A bell rings again"
+      "art": {
+        "type": "figure",
+        "value": "18",
+        "label": {
+          "en": "years without a minister",
+          "ko": "년 동안 비어 있던 강단"
         }
       }
     },
@@ -434,13 +471,20 @@
         "url": "https://theaquilareport.com/hark-the-herald-angels-sing/",
         "date": "2026-12-23"
       },
-      "photo": {
-        "clip": "organ",
-        "ratio": "16 / 9",
-        "caption": {
-          "ko": "촛불 곁에서 부르는 성탄 찬송",
-          "en": "A Christmas hymn by candlelight"
-        }
+      "art": {
+        "type": "lines",
+        "items": [
+          {
+            "year": "1739",
+            "text": "Hark, how all the welkin rings,",
+            "by": "Wesley"
+          },
+          {
+            "year": "1753",
+            "text": "Hark! the herald angels sing,",
+            "by": "Whitefield"
+          }
+        ]
       }
     },
     "ferguson": {

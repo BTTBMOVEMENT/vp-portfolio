@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import MovingPhoto from "./MovingPhoto";
 import { useDesk } from "./Pages";
 import { longDate } from "./words";
 
@@ -37,14 +36,7 @@ export default function StoryDialog({ id, film, onClose }: { id: string; film: b
               {story.video.title[lang]} · {story.video.channel} <small>{words.filmNote}</small>
             </figcaption>
           </figure>
-        ) : (
-          story.photo && (
-            <figure className="bp-figure">
-              <MovingPhoto clip={story.photo.clip} ratio={story.photo.ratio} alt={story.photo.caption[lang]} active />
-              <figcaption>{story.photo.caption[lang]} <small>{words.illustration}</small></figcaption>
-            </figure>
-          )
-        )}
+        ) : null}
         <div className="bp-clipping-body">{story.body[lang].map((p) => <p key={p}>{p}</p>)}</div>
         <div className="bp-actions">
           {story.video && !playing && (

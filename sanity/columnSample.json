@@ -1,0 +1,631 @@
+{
+ "id": "sample",
+ "date": "2026-12-25T00:00:00Z",
+ "sample": true,
+ "onFront": true,
+ "titleSize": "large",
+ "setting": "two",
+ "dropCap": true,
+ "en": {
+  "title": "This Page Is Kept for the Editor",
+  "deck": "A sample, to show how a column will look",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "e0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e0s0",
+      "marks": [],
+      "text": "This is a sample. It holds the place of the first column, and it leaves the paper as soon as a real one is published."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e1",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e1s0",
+      "marks": [],
+      "text": "The page belongs to one writer. Nothing here is written, chosen or edited by the news desk, and a column may be as short as a sentence or as long as an essay. A long one runs on to the facing page, and the whole text opens when its title is pressed."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e2",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e2s0",
+      "marks": [],
+      "text": "What a column can hold"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e3s0",
+      "marks": [],
+      "text": "Words can be "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s1",
+      "marks": [
+       "strong"
+      ],
+      "text": "bold"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s2",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s3",
+      "marks": [
+       "em"
+      ],
+      "text": "italic"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s4",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s5",
+      "marks": [
+       "underline"
+      ],
+      "text": "underlined"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s6",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s7",
+      "marks": [
+       "red"
+      ],
+      "text": "printed in red"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s8",
+      "marks": [],
+      "text": " or "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s9",
+      "marks": [
+       "highlight"
+      ],
+      "text": "marked"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s10",
+      "marks": [],
+      "text": ", and a word can be made "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s11",
+      "marks": [
+       "large"
+      ],
+      "text": "larger"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s12",
+      "marks": [],
+      "text": " or "
+     },
+     {
+      "_type": "span",
+      "_key": "e3s13",
+      "marks": [
+       "small"
+      ],
+      "text": "smaller"
+     },
+     {
+      "_type": "span",
+      "_key": "e3s14",
+      "marks": [],
+      "text": " than its neighbours. Any part of a sentence can carry a link."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e4",
+    "style": "shout",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e4s0",
+      "marks": [],
+      "text": "A line can stand alone in large type."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e5s0",
+      "marks": [],
+      "text": "Photographs, films from YouTube and lists go wherever the writer puts them. A photograph is printed in black and white like the rest of the paper, or kept in its own colours."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e6",
+    "style": "blockquote",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e6s0",
+      "marks": [],
+      "text": "A quotation is set in from the margin, so the reader sees at once whose words they are."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e7",
+    "style": "verse",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e7s0",
+      "marks": [],
+      "text": "Lines of verse and passages of Scripture\nkeep the breaks the writer gives them."
+     }
+    ]
+   },
+   {
+    "_type": "columnRule",
+    "_key": "e8",
+    "mark": "stars"
+   },
+   {
+    "_type": "block",
+    "_key": "e9",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e9s0",
+      "marks": [],
+      "text": "How it reaches the paper"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e10s0",
+      "marks": [],
+      "text": "Open the Studio and choose My column."
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "e11",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e11s0",
+      "marks": [],
+      "text": "Write a title and a text in English, in Korean, or in both."
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "e12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e12s0",
+      "marks": [],
+      "text": "Press Publish. The column is in the paper about a minute later."
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "e13",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e13s0",
+      "marks": [],
+      "text": "A date in the future keeps the column back until that day. The newest column takes this page, and the earlier ones are listed opposite."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e14s0",
+      "marks": [],
+      "text": "The size of the title, the number of text columns and the large first letter can be changed for each piece. A column can also be announced on the front page, or left for the reader to find."
+     }
+    ]
+   }
+  ]
+ },
+ "ko": {
+  "title": "이 지면은 발행인의 자리입니다",
+  "deck": "칼럼이 어떻게 보이는지 알려 드리는 견본",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0s0",
+      "marks": [],
+      "text": "이 글은 견본입니다. 첫 칼럼이 실릴 자리를 보여 드리려고 넣었고, 진짜 칼럼을 발행하면 신문에서 사라집니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1s0",
+      "marks": [],
+      "text": "이 지면은 한 사람의 것입니다. 뉴스 쪽에서 글을 쓰거나 고르거나 고치지 않습니다. 한 문장만 써도 되고 긴 글을 써도 됩니다. 긴 글은 옆면으로 이어지고, 제목을 누르면 글 전체가 크게 열립니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2s0",
+      "marks": [],
+      "text": "칼럼에 담을 수 있는 것"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3s0",
+      "marks": [],
+      "text": "글자는 "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s1",
+      "marks": [
+       "strong"
+      ],
+      "text": "굵게"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s2",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s3",
+      "marks": [
+       "em"
+      ],
+      "text": "기울여"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s4",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s5",
+      "marks": [
+       "underline"
+      ],
+      "text": "밑줄을 그어"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s6",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s7",
+      "marks": [
+       "red"
+      ],
+      "text": "붉게"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s8",
+      "marks": [],
+      "text": ", "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s9",
+      "marks": [
+       "highlight"
+      ],
+      "text": "형광펜으로 칠해"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s10",
+      "marks": [],
+      "text": " 쓸 수 있고, 어떤 낱말만 "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s11",
+      "marks": [
+       "large"
+      ],
+      "text": "크게"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s12",
+      "marks": [],
+      "text": " 하거나 "
+     },
+     {
+      "_type": "span",
+      "_key": "k3s13",
+      "marks": [
+       "small"
+      ],
+      "text": "작게"
+     },
+     {
+      "_type": "span",
+      "_key": "k3s14",
+      "marks": [],
+      "text": " 할 수도 있습니다. 문장 어디에나 링크를 걸 수 있습니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "shout",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4s0",
+      "marks": [],
+      "text": "한 줄만 크게 세울 수도 있습니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5s0",
+      "marks": [],
+      "text": "사진과 유튜브 영상, 목록은 원하는 자리에 넣습니다. 사진은 신문처럼 흑백으로 찍거나 원래 색 그대로 둘 수 있습니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "blockquote",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k6s0",
+      "marks": [],
+      "text": "인용은 안쪽으로 들여서 누구의 말인지 바로 보이게 합니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k7",
+    "style": "verse",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7s0",
+      "marks": [],
+      "text": "시와 성경 구절은\n쓴 대로 줄이 나뉩니다."
+     }
+    ]
+   },
+   {
+    "_type": "columnRule",
+    "_key": "k8",
+    "mark": "stars"
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9s0",
+      "marks": [],
+      "text": "신문에 싣는 방법"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k10s0",
+      "marks": [],
+      "text": "관리자 화면에서 ‘내 칼럼 쓰기’를 엽니다."
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k11",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11s0",
+      "marks": [],
+      "text": "영어나 한국어, 또는 두 언어로 제목과 본문을 씁니다."
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k12s0",
+      "marks": [],
+      "text": "Publish를 누르면 1분쯤 뒤에 신문에 나옵니다."
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k13",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13s0",
+      "marks": [],
+      "text": "앞으로 올 날짜를 넣으면 그날까지 나오지 않습니다. 가장 새 칼럼이 이 면에 실리고, 지난 칼럼은 옆면에 모입니다."
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k14s0",
+      "marks": [],
+      "text": "제목 크기, 본문의 단 수, 큰 첫 글자는 글마다 바꿀 수 있습니다. 1면에 제목을 알릴 수도 있고, 알리지 않을 수도 있습니다."
+     }
+    ]
+   }
+  ]
+ }
+}

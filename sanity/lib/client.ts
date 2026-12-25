@@ -10,11 +10,11 @@ const CLICK_TO_EDIT = new Set([
   'title', 'subtitle', 'eyebrow', 'heading', 'label', 'body', 'text', 'intro', 'lead', 'description',
   'summary', 'excerpt', 'quote', 'caption', 'note', 'tagline', 'footerNote', 'siteTitle', 'finaleTitle',
   'finaleText', 'reference', 'overview', 'contribution', 'approach', 'role', 'format', 'pipeline',
-  'boardCaption', 'boardLabel', 'kicker', 'buttonLabel', 'tags',
+  'boardCaption', 'boardLabel', 'kicker', 'buttonLabel', 'tags', 'deck', 'credit',
 ])
 
 // Documents that hold nothing but wording: every field is click-to-edit
-const TEXT_DOCUMENTS = new Set(['siteText', 'templeJourney', 'dailyVerses'])
+const TEXT_DOCUMENTS = new Set(['siteText', 'templeJourney', 'dailyVerses', 'columnDesk'])
 
 export const client = createClient({
   projectId,

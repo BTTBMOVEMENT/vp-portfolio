@@ -1,5 +1,5 @@
 import {BookIcon, SunIcon, TextIcon} from '@sanity/icons'
-import {ClockIcon, CogIcon, ComposeIcon, DocumentsIcon, HomeIcon, ImagesIcon, PlayIcon} from '@sanity/icons'
+import {ClockIcon, CogIcon, ComposeIcon, DocumentsIcon, EditIcon, UserIcon, HomeIcon, ImagesIcon, PlayIcon} from '@sanity/icons'
 import type {StructureResolver} from 'sanity/structure'
 
 /**
@@ -10,6 +10,13 @@ export const structure: StructureResolver = (S) =>
   S.list()
     .title('BTTB Movement')
     .items([
+      S.documentTypeListItem('column').title('My column · 내 칼럼 쓰기').icon(EditIcon),
+      S.listItem()
+        .title('Column heading · 칼럼란 이름과 글쓴이')
+        .icon(UserIcon)
+        .id('columnDesk')
+        .child(S.document().schemaType('columnDesk').documentId('columnDesk').title('Column heading · 칼럼란 이름과 글쓴이')),
+      S.divider(),
       S.listItem()
         .title('Home · 첫 화면')
         .icon(HomeIcon)

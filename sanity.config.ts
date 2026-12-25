@@ -19,6 +19,8 @@ import project from './schemas/project'
 import journalEntry from './schemas/journalEntry'
 import albumItem from './schemas/albumItem'
 import activityLog from './schemas/activityLog'
+import column, {columnBody} from './schemas/column'
+import columnDesk from './schemas/columnDesk'
 
 // Where each kind of document shows on the site: these become "Used on" links above the form
 // and tell Preview which page to open.
@@ -56,12 +58,19 @@ const locations = {
   }),
   dailyVerses: defineLocations({locations: [{title: 'The Bible · 오늘의 말씀', href: '/bible'}]}),
   templeJourney: defineLocations({locations: [{title: 'Works · 성전 여정', href: '/works'}]}),
+  column: defineLocations({
+    select: {id: '_id', en: 'en.title', ko: 'ko.title'},
+    resolve: (doc) => ({
+      locations: doc?.id ? [{title: `신문 칼럼면 · ${doc.ko || doc.en || '제목 없음'}`, href: `/paper?column=${String(doc.id).replace(/^drafts\./, '')}`}] : [],
+    }),
+  }),
+  columnDesk: defineLocations({locations: [{title: '신문 칼럼면', href: '/paper?page=6'}]}),
   albumItem: defineLocations({locations: [{title: 'My Album', href: '/my-album'}]}),
 }
 
-const SINGLETON_TYPES = new Set(['homePage', 'siteText', 'templeJourney', 'dailyVerses'])
+const SINGLETON_TYPES = new Set(['homePage', 'siteText', 'templeJourney', 'dailyVerses', 'columnDesk'])
 // Only one Site Settings document is used by the website; don't offer to create more.
-const NO_CREATE_TYPES = new Set(['homePage', 'siteSettings', 'siteText', 'templeJourney', 'dailyVerses'])
+const NO_CREATE_TYPES = new Set(['homePage', 'siteSettings', 'siteText', 'templeJourney', 'dailyVerses', 'columnDesk'])
 
 export default defineConfig({
   name: 'default',
@@ -89,6 +98,9 @@ export default defineConfig({
   schema: {
     types: [
       blockContent,
+      columnBody,
+      column,
+      columnDesk,
       link,
       verse,
       ...sectionTypes,

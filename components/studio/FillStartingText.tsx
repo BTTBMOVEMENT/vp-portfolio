@@ -2,6 +2,7 @@
 
 import {useEffect} from 'react'
 import {useClient, type LayoutProps} from 'sanity'
+import columnDesk from '../../sanity/columnDefaults.json'
 import dailyVerses from '../../sanity/dailyVerseDefaults.json'
 import {apiVersion} from '../../sanity/env'
 import {DEFAULT_NAV, SETTINGS_DEFAULTS, legacyHome, type RawSettings, type Section} from '../../sanity/lib/site'
@@ -90,6 +91,7 @@ export default function FillStartingText(props: LayoutProps) {
         {id: 'siteText', type: 'siteText', value: SITE_TEXT_DEFAULTS},
         {id: 'templeJourney', type: 'templeJourney', value: {chapters: templeChapters}},
         {id: 'dailyVerses', type: 'dailyVerses', value: {verses: dailyVerses}},
+        {id: 'columnDesk', type: 'columnDesk', value: columnDesk},
         {id: 'homePage', type: 'homePage', value: {title: 'Home', sections: home}},
       ]
       if (!aboutExists) {

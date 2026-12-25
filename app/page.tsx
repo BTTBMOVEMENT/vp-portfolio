@@ -6,6 +6,7 @@ import Newspaper from "../components/paper/Newspaper";
 import { getColumns } from "../sanity/lib/columns";
 import { getPaper } from "../sanity/lib/paper";
 import { getDailyVerseWording } from "../sanity/lib/siteText";
+import { paperBuild } from "../lib/paperBuild";
 import "../components/paper/paper.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -34,7 +35,7 @@ export default async function PaperPage({ searchParams }: { searchParams: Promis
     <div className={`${fell.variable} ${fat.variable} ${myeongjo.variable} ${songMyung.variable}`}>
       <OrganizationJsonLd />
       <WebSiteJsonLd />
-      <Newspaper key={paper.archived ? paper.edition.date : ""} paper={paper} text={text} columnDesk={desk} columns={columns} askedColumn={id || undefined} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
+      <Newspaper key={paper.archived ? paper.edition.date : ""} build={paperBuild()} paper={paper} text={text} columnDesk={desk} columns={columns} askedColumn={id || undefined} verses={verses} startPage={Math.min(LAST_PAGE, Math.max(1, Math.round(asked))) - 1} />
     </div>
   );
 }

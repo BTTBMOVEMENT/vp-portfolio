@@ -23,6 +23,7 @@ type Desk = Paper & {
   /** The film in the player, if there is one. */
   film?: string;
   play: (film: Film) => void;
+  switchLang: () => void;
   openColumn: (id: string) => void;
   openArchive: () => void;
   open: (id: string) => void;

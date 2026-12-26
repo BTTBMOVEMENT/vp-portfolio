@@ -1,44 +1,39 @@
 {
-  "date": "2026-12-25",
-  "number": 1,
+  "date": "2026-12-26",
+  "number": 2,
   "pages": {
     "front": {
       "lead": {
-        "id": "migrants",
+        "id": "wazang",
         "size": "xl",
         "art": "above",
         "columns": 3
       },
       "teasers": [
-        "keepxmas",
-        "bethlehem",
-        "creation",
-        "moderator",
-        "rice",
-        "plantinga"
+        "altschools",
+        "stillness",
+        "girona",
+        "karnataka",
+        "keller",
+        "creation"
       ]
     },
     "korea": [
       {
-        "id": "parkhc",
+        "id": "altschools",
         "size": "l",
         "art": "above",
-        "columns": 2
-      },
-      {
-        "id": "hapdong",
-        "size": "m",
         "columns": 2
       },
       {
         "row": 2,
         "items": [
           {
-            "id": "gms",
+            "id": "ruling",
             "size": "s"
           },
           {
-            "id": "standardbible",
+            "id": "jang",
             "size": "s"
           }
         ]
@@ -47,11 +42,11 @@
         "row": 2,
         "items": [
           {
-            "id": "sfc",
+            "id": "busan",
             "size": "s"
           },
           {
-            "id": "kuyper",
+            "id": "gms",
             "size": "s"
           }
         ]
@@ -85,7 +80,28 @@
             "size": "s"
           },
           {
-            "id": "draayer",
+            "id": "keller",
+            "size": "s"
+          }
+        ]
+      }
+    ],
+    "europe": [
+      {
+        "id": "girona",
+        "size": "l",
+        "art": "beside"
+      },
+      {
+        "row": "wide",
+        "items": [
+          {
+            "id": "etsseminar",
+            "size": "m",
+            "columns": 2
+          },
+          {
+            "id": "fcyouth",
             "size": "s"
           }
         ]
@@ -94,43 +110,8 @@
         "row": 2,
         "items": [
           {
-            "id": "redeemer",
-            "size": "s"
-          },
-          {
-            "id": "safechurch",
-            "size": "s"
-          }
-        ]
-      }
-    ],
-    "europe": [
-      {
-        "id": "scotland",
-        "size": "l",
-        "film": "beside"
-      },
-      {
-        "row": "wide",
-        "items": [
-          {
-            "id": "cgk",
-            "size": "m",
-            "columns": 2
-          },
-          {
             "id": "moderator",
             "size": "s"
-          }
-        ]
-      },
-      {
-        "row": "wide",
-        "items": [
-          {
-            "id": "hungary",
-            "size": "m",
-            "columns": 2
           },
           {
             "id": "transcarpathia",
@@ -141,38 +122,25 @@
     ],
     "world": [
       {
-        "id": "bethlehem",
+        "id": "karnataka",
         "size": "l",
-        "columns": 2
-      },
-      {
-        "id": "harbin",
-        "size": "m",
         "art": "above",
         "columns": 2
       },
       {
-        "row": 2,
-        "items": [
-          {
-            "id": "japan",
-            "size": "s"
-          },
-          {
-            "id": "bannerau",
-            "size": "s"
-          }
-        ]
+        "id": "vietnam",
+        "size": "m",
+        "columns": 2
       },
       {
-        "id": "nigeria",
+        "id": "bethlehem",
         "size": "m",
         "columns": 2
       }
     ],
     "theology": [
       {
-        "id": "keepxmas",
+        "id": "stillness",
         "size": "l",
         "columns": 2
       },
@@ -185,20 +153,7 @@
         "row": 2,
         "items": [
           {
-            "id": "aixmas",
-            "size": "s"
-          },
-          {
-            "id": "purvis",
-            "size": "s"
-          }
-        ]
-      },
-      {
-        "row": 2,
-        "items": [
-          {
-            "id": "epc",
+            "id": "savior",
             "size": "s"
           },
           {
@@ -206,6 +161,11 @@
             "size": "s"
           }
         ]
+      },
+      {
+        "id": "ferguson",
+        "size": "m",
+        "film": "beside"
       }
     ],
     "journals": [
@@ -241,9 +201,9 @@
         ]
       },
       {
-        "id": "ferguson",
+        "id": "purvis",
         "size": "m",
-        "film": "beside"
+        "columns": 2
       }
     ],
     "culture": [
@@ -263,11 +223,11 @@
         "row": 2,
         "items": [
           {
-            "id": "jipdeuri",
+            "id": "dutchkosin",
             "size": "s"
           },
           {
-            "id": "gwangya",
+            "id": "heritage",
             "size": "s"
           }
         ]
@@ -275,83 +235,6 @@
     ]
   },
   "stories": {
-    "migrants": {
-      "kicker": {
-        "ko": "성탄절 · 한국",
-        "en": "Christmas Day · Korea"
-      },
-      "title": {
-        "ko": "성탄절에도 공장은 돌아간다",
-        "en": "Christmas After the Shift"
-      },
-      "deck": {
-        "ko": "이주민 교회들은 저녁에 모이고, 기숙사로 찾아간다",
-        "en": "Migrant churches meet after dark and carry carols to the dormitories"
-      },
-      "body": {
-        "ko": [
-          "외국인 노동자가 많이 일하는 공장들은 성탄절에도 쉬지 않는다. 그래서 경기 남양주와 포천에서 이주민을 섬기는 암미선교회는 해가 진 뒤에 모인다. 함께 저녁을 먹고 예배하며 나라마다 자기 말로 찬양한다. 이 선교회는 1995년 성탄 전날 방글라데시 사람 세 명, 필리핀 사람 두 명과 드린 예배에서 시작됐다. ‘암미’는 호세아서에 나오는 말로 ‘내 백성’이라는 뜻이다.",
-          "꽃동산캄보디아교회의 박요한 선교사는 성탄 예배를 마치면 교인들과 승합차를 타고 공장 기숙사와 농장 여덟아홉 곳을 찾아간다. 찬양을 부르고 양말을 선물한다. 27일 주일에는 캄보디아어와 한국어로 성탄 발표회를 연다.",
-          "이 교회의 포 리다 씨는 2019년 한국에 와서 오징어 상자를 나르다 허리를 다쳤다. 지금은 자동차 부품 공장에서 일하며 예배를 통역한다. 4년 동안 주말마다 공부해 최근 신학교 과정도 마쳤다. 2025년 5월 조사에서 국내 외국인 취업자는 약 110만 9천 명이었다."
-        ],
-        "en": [
-          "Many factories that employ foreign workers in Korea do not stop for Christmas. So Ammi Mission, which serves migrants in Namyangju and Pocheon near Seoul, meets after dark. They eat together, worship, and each nation sings in its own language. The mission began on Christmas Eve 1995, when three workers from Bangladesh and two from the Philippines came to a service. Ammi is Hosea’s word for “my people.”",
-          "Park Yo-han, missionary of a Cambodian congregation, will load a van after the Christmas service and visit eight or nine factory dormitories and farms with carols and gifts of socks. On Sunday the 27th his people will hold a Christmas programme in Khmer and Korean.",
-          "One member came to Korea in 2019 and was injured carrying crates of squid. Now a worker in a car parts factory, this believer interprets at worship and has just finished a seminary course after four years of weekend classes. A survey in May 2025 counted about 1,109,000 foreigners at work in Korea."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509800",
-        "date": "2026-12-22"
-      },
-      "reporter": "korea",
-      "art": {
-        "type": "figure",
-        "value": "5",
-        "label": {
-          "ko": "명이 1995년 성탄 전날 드린 예배에서 시작됐다",
-          "en": "workers came to the first service, on Christmas Eve 1995"
-        }
-      }
-    },
-    "parkhc": {
-      "kicker": {
-        "ko": "예장합동 · 원로목사",
-        "en": "Korea · Hapdong"
-      },
-      "title": {
-        "ko": "아흔아홉 살, 지금도 날마다 성경을 편다",
-        "en": "At Ninety-Nine, He Still Reads His Bible"
-      },
-      "deck": {
-        "ko": "총신에서 28년을 가르친 박희천 목사",
-        "en": "Rev. Park Hee-cheon taught at Chongshin for 28 years"
-      },
-      "body": {
-        "ko": [
-          "박희천 목사가 12월 24일 아흔아홉 번째 생일을 맞았다. 이틀 전 서울 사랑의교회에서 제자들과 가족이 감사예배와 잔치를 열었다. 다리가 불편하고 귀도 어두워졌지만, 그는 “집에서 늘 성경을 읽지요”라고 말했다.",
-          "박 목사는 1927년 평안남도 대동군에서 태어났다. 평양신학교에 다니던 때 공산당이 학교 문을 닫는 것을 보았고, 전쟁 중에 남으로 내려와 고려신학교를 졸업했다. 미국 웨스트민스터신학교와 칼빈신학교에서도 공부했다. 1968년부터 1995년까지 총신대 신학대학원에서 가르쳤고, 1975년부터 1998년까지 내수동교회를 목회했다. 총신대는 2025년 11월 그에게 이 학교의 첫 명예신학박사 학위를 주었다."
-        ],
-        "en": [
-          "Rev. Park Hee-cheon turned 99 on 24 December. Two days earlier his former students and family held a thanksgiving service and a feast for him at SaRang Church in Seoul. His legs are weak and his hearing is poor, but, he says, “I am always reading the Bible at home.”",
-          "He was born in 1927 near Pyongyang. As a student he saw the Communists close the seminary there, and he came south during the war. He graduated from Korea Theological Seminary and studied at Westminster and Calvin seminaries in America. He taught at Chongshin from 1968 to 1995 and was pastor of Naesudong Church in Seoul from 1975 to 1998. In November 2025 Chongshin gave him the first honorary doctorate of theology in its history."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509926",
-        "date": "2026-12-24"
-      },
-      "art": {
-        "type": "figure",
-        "value": "99",
-        "label": {
-          "ko": "번째 생일",
-          "en": "years old on Christmas Eve"
-        }
-      }
-    },
     "gms": {
       "kicker": {
         "ko": "예장합동 · 선교",
@@ -373,29 +256,6 @@
         "name": "기독신문",
         "url": "https://www.kidok.com/news/articleView.html?idxno=509932",
         "date": "2026-12-24"
-      }
-    },
-    "standardbible": {
-      "kicker": {
-        "ko": "한국 · 성경 번역",
-        "en": "Korea · Bible translation"
-      },
-      "title": {
-        "ko": "『표준성경』 신구약 완역",
-        "en": "A New Korean Bible Is Complete"
-      },
-      "body": {
-        "ko": [
-          "생명의말씀사가 『표준성경』 신구약 완역본을 냈다. 구약은 BHS, 신약은 네스틀레-알란트 본문을 바탕으로 했고, 옛 말투를 오늘의 말로 바꾸었다. 1973년 최의원, 박희천, 최낙재 목사 등이 시작한 번역은 1983년 신약에서 멈추었고, 출판사가 2010년에 다시 시작해 2019년부터 원문과 대조하며 전면 다시 옮겼다. 기독교개혁신보는 앞으로도 꾸준한 검증이 필요하다고 덧붙였다."
-        ],
-        "en": [
-          "Word of Life Press in Seoul has published the whole Bible in a new Korean version, the Pyojun Seonggyeong (Standard Bible). It is based on the BHS for the Old Testament and Nestle-Aland for the New, and old forms of speech have been made modern. Pastors including Choi Ui-won and Park Hee-cheon began the work in 1973, but it stopped with the New Testament of 1983. The publisher took it up again in 2010 and retranslated it from 2019. The Hapshin paper that reported it says the text still needs steady testing."
-        ]
-      },
-      "source": {
-        "name": "기독교개혁신보",
-        "url": "https://www.repress.kr/news/articleView.html?idxno=33352",
-        "date": "2026-12-15"
       }
     },
     "thielman": {
@@ -435,29 +295,6 @@
         }
       }
     },
-    "safechurch": {
-      "kicker": {
-        "ko": "캐나다 CRC",
-        "en": "Canada · CRC"
-      },
-      "title": {
-        "ko": "교회 안의 학대를 막아 온 30년",
-        "en": "Thirty Years of Keeping Churches Safe"
-      },
-      "body": {
-        "ko": [
-          "브리티시컬럼비아의 북미주개혁교회(CRC) 두 노회가 학대 예방 사역 30년을 감사했다. 1992년 CRC 총회는 교인들 사이의 학대 비율이 일반 사회와 비슷하다고 인정했고, 1996년 한 노회가 대응팀을 만들었다. 그동안 콘퍼런스 13회와 워크숍 500회 가까이를 열었다. 처음부터 함께한 페이 마틴이 은퇴하고 지윤 정(Jiyoun Jung) 씨가 뒤를 잇는다."
-        ],
-        "en": [
-          "Two Christian Reformed classes in British Columbia have given thanks for 30 years of work against abuse in the church. In 1992 the CRC synod acknowledged that abuse among its members was about as common as in society at large, and in 1996 one classis formed a response team. Since then it has held 13 conferences and nearly 500 workshops. Faye Martin, who served from the start, has retired; Jiyoun Jung succeeds her."
-        ]
-      },
-      "source": {
-        "name": "The Banner",
-        "url": "https://www.thebanner.org/news/2026/12/bc-classes-grateful-for-30-years-of-safe-church",
-        "date": "2026-12-14"
-      }
-    },
     "bethlehem": {
       "kicker": {
         "ko": "베들레헴",
@@ -488,119 +325,6 @@
       },
       "reporter": "mideast"
     },
-    "harbin": {
-      "kicker": {
-        "ko": "88년 전 오늘",
-        "en": "Eighty-eight years ago today"
-      },
-      "title": {
-        "ko": "1938년 하얼빈의 성탄 예배",
-        "en": "Christmas in Harbin, 1938"
-      },
-      "body": {
-        "ko": [
-          "1938년 12월 25일 만주 하얼빈의 한 가정집에 어린이까지 마흔 명쯤 모였다. 미국 정통장로교회(OPC) 선교사 헨리 코레이가 그곳 신자들과 성탄 예배를 드렸다. 성탄 이야기를 읽고, 전도자가 기도하고, 「천사 찬송하기를」과 「고요한 밤」, 「기쁘다 구주 오셨네」를 중국어로 불렀다. 코레이는 누가복음 2장 29~30절을 설교했다.",
-          "그는 교단 신문에 보낸 글에서 초대교회 신자들처럼 소박한 집에서 모이는 것으로 지금은 만족한다고 했다."
-        ],
-        "en": [
-          "On 25 December 1938 about forty people, children among them, met in a private house in Harbin, Manchuria. Henry Coray, a missionary of the Orthodox Presbyterian Church, kept Christmas with the believers there. They read the Christmas story, his evangelist prayed, and they sang “Hark! the Herald Angels Sing,” “Silent Night” and “Joy to the World” in Chinese. Coray preached on Luke 2:29–30.",
-          "In the Presbyterian Guardian he wrote that they met in humble dwellings, like the first Christians, and were content with that for the time being."
-        ]
-      },
-      "source": {
-        "name": "OPC",
-        "url": "https://www.opc.org/today.html?history_id=701",
-        "date": "2026-12-25"
-      },
-      "art": {
-        "type": "figure",
-        "value": "40",
-        "label": {
-          "ko": "명쯤이 한 집에 모였다",
-          "en": "people or so, in one house"
-        }
-      },
-      "reporter": "asia"
-    },
-    "japan": {
-      "kicker": {
-        "ko": "일본",
-        "en": "Japan"
-      },
-      "title": {
-        "ko": "합신과 일본장로교회, 다음 세대를 함께 생각하다",
-        "en": "Korean and Japanese Presbyterians Meet"
-      },
-      "body": {
-        "ko": [
-          "예장합신 박찬식 총회장과 유영권 서기가 11월 23~24일 일본장로교회 정기대회에 참석했다. 두 교회는 2018년 선교협약을 맺었다. 박 총회장은 작은 교회와 다음 세대를 세우는 일에 힘을 모으자고 제안했다. 일본에서 일하는 합신 선교사 일곱 명도 만났다."
-        ],
-        "en": [
-          "The moderator and clerk of Korea’s Hapshin assembly, Park Chan-sik and Yoo Young-kwon, attended the general meeting of the Presbyterian Church in Japan on 23–24 November. The two churches have had a mission agreement since 2018. Rev. Park proposed that they work together for small churches and the next generation, and met seven Hapshin missionaries who serve in Japan."
-        ]
-      },
-      "source": {
-        "name": "기독교개혁신보",
-        "url": "https://www.repress.kr/news/articleView.html?idxno=33372",
-        "date": "2026-12-15"
-      },
-      "reporter": "asia"
-    },
-    "bannerau": {
-      "kicker": {
-        "ko": "호주",
-        "en": "Australia"
-      },
-      "title": {
-        "ko": "“그를 전파하여” 2월 콘퍼런스",
-        "en": "“Him We Proclaim” in February"
-      },
-      "body": {
-        "ko": [
-          "배너 오브 트루스 호주 콘퍼런스가 2027년 2월 2일부터 5일까지 뉴사우스웨일스주 콜라로이 센터에서 열린다. 주제는 성경 전체에서 그리스도를 설교하는 일이다. 존 포브스, 스티븐 커리, 앤디 영, 데이비드 로버트슨이 강의하고, 피터 반스가 청교도 토머스 왓슨의 설교를 다룬다. 목사와 아내를 위한 모임이다."
-        ],
-        "en": [
-          "The Banner of Truth Australian Conference meets at the Collaroy Centre, New South Wales, on 2–5 February 2027. Its theme is preaching Christ from all the Scriptures. John Forbes, Steven Curry, Andy Young and David Robertson will speak, and Peter Barnes will talk about the preaching of the Puritan Thomas Watson. It is for ministers and their wives."
-        ]
-      },
-      "source": {
-        "name": "AP (Australian Presbyterian)",
-        "url": "https://ap.org.au/2026/12/20/banner-of-truth-conference-australia-2027/",
-        "date": "2026-12-20"
-      },
-      "reporter": "oceania"
-    },
-    "keepxmas": {
-      "kicker": {
-        "ko": "논쟁 · 두 사람의 의견",
-        "en": "Debate · Two views"
-      },
-      "title": {
-        "ko": "개혁교회는 성탄절을 지켜야 하는가",
-        "en": "Should Reformed Churches Keep Christmas?"
-      },
-      "deck": {
-        "ko": "헴브드는 “명령이 없다”, 퍼거슨은 “자유가 있다”",
-        "en": "Hembd: Scripture does not command it. Ferguson: Christians are free to"
-      },
-      "body": {
-        "ko": [
-          "스코틀랜드 자유장로교회의 케일럽 헴브드 목사는 지키지 말아야 한다고 말한다. 성경 어디에도 그리스도의 탄생을 기념하는 날을 정하라는 명령이 없다는 것이다. 그는 1560년 스코틀랜드의 『제1치리서』가 성탄절을 사람이 만든 절기로 보았고, 1659년 매사추세츠가 성탄절을 법으로 금했다고 짚는다. 성경이 기념하라고 한 것은 성찬으로 기억하는 그리스도의 죽음과 주일로 기억하는 부활이라고 본다.",
-          "싱클레어 퍼거슨은 리고니어에 실린 글에서 지킬 자유가 있다고 말한다. 그도 어느 날이 다른 날보다 거룩하지 않다는 데는 동의한다. 그러나 교회가 선교 주일을 정할 수 있다면 성육신을 묵상하는 때도 정할 수 있으며, 이것으로 누구의 양심도 묶어서는 안 된다고 한다. 성탄절을 지키지 않는 교회가 오히려 그리스도의 탄생을 덜 설교하는 일이 많다고도 했다.",
-          "헴브드는 이 주장을 직접 반박한다. 날을 거룩하게 구별한다면 결국 거룩한 날이 된다는 것이다. 개혁교회의 신앙고백도 한목소리가 아니다. 1566년 제2스위스 신앙고백은 교회의 자유에 따라 탄생을 기념하는 것을 허용했지만, 스코틀랜드 교회는 그 대목을 받아들이지 않았다."
-        ],
-        "en": [
-          "Rev. Caleb Hembd of the Free Presbyterian Church of Scotland says no. Scripture, he writes, nowhere commands a day in memory of Christ’s birth. He points to Scotland’s First Book of Discipline of 1560, which counted Christmas among human inventions, and to the law against it in Massachusetts in 1659. What God has told us to remember, he argues, is Christ’s death, in the Lord’s Supper, and his resurrection, on the Lord’s Day.",
-          "Sinclair Ferguson, in an article for Ligonier, holds that Christians are free to keep it. He agrees that no day is holier than another. But if a church may set a Sunday aside for missions, it may set aside a season for the incarnation, so long as no conscience is bound. Churches that skip Christmas, he adds, often preach less on the birth of Christ.",
-          "Hembd replies to him by name: to sanctify a day is to make it a holy day. The Reformed confessions do not speak with one voice either. The Second Helvetic Confession of 1566 allowed churches to remember the nativity as a matter of Christian liberty; the Church of Scotland declined that point."
-        ]
-      },
-      "source": {
-        "name": "Free Presbyterian Church of Scotland",
-        "url": "https://www.fpchurch.org.uk/2026/12/increasing-christmas-observance-in-reformed-churches/",
-        "date": "2026-12-02"
-      }
-    },
     "hessen": {
       "kicker": {
         "ko": "교회사 · 1526년",
@@ -623,29 +347,6 @@
       "source": {
         "name": "기독교개혁신보",
         "url": "https://www.repress.kr/news/articleView.html?idxno=33381",
-        "date": "2026-12-22"
-      }
-    },
-    "aixmas": {
-      "kicker": {
-        "ko": "기고 · 조직신학",
-        "en": "Essay · Theology"
-      },
-      "title": {
-        "ko": "사람은 하나님처럼 되려 했고, 하나님은 사람이 되셨다",
-        "en": "Man Reached for Godhood; God Became Man"
-      },
-      "body": {
-        "ko": [
-          "합동신학대학원대학교 이남규 교수가 AI 시대의 성탄을 썼다. 기술은 형상대로 지음받은 사람이 감사히 쓸 선물이다. 그러나 사람의 비참은 유한해서가 아니라 죄 때문에 왔으니, 기술이 유한함을 넘게 해 주어도 비참은 끝나지 않는다. 하나님의 아들은 우리를 피조물의 자리에서가 아니라 죄와 죽음에서 건지려고 오셨다고 그는 말한다."
-        ],
-        "en": [
-          "Prof. Lee Nam-kyu of Hapdong Theological Seminary writes on Christmas in the age of AI. Technology is a gift for people made in God’s image to use with thanks. But our misery comes from sin and not from being finite, so no machine that stretches our limits can end it. The Son of God came, he says, to free us from sin and death and not from being creatures."
-        ]
-      },
-      "source": {
-        "name": "기독교개혁신보",
-        "url": "https://www.repress.kr/news/articleView.html?idxno=33382",
         "date": "2026-12-22"
       }
     },
@@ -742,141 +443,6 @@
         }
       }
     },
-    "gwangya": {
-      "kicker": {
-        "ko": "연극 · 서울",
-        "en": "Theatre · Seoul"
-      },
-      "title": {
-        "ko": "영어 성경을 전한 롤라드들의 이야기",
-        "en": "The People Who Became a Book"
-      },
-      "body": {
-        "ko": [
-          "기독교 공연장 광야아트센터가 내년 개관 10주년을 맞아 뮤지컬 「더 북: 성경이 된 사람들」을 2월 13일부터 6월 5일까지 서울 청담동에서 올린다. 루터보다 100여 년 앞서 영어 성경을 서민에게 전한 롤라드들의 이야기다. 2023년에는 267회 공연에 약 3만 2천 명이 보았다. 7월에는 새 작품 「빌레몬서」가 이어진다."
-        ],
-        "en": [
-          "Gwangya Art Center, a Christian theatre in Seoul, marks its tenth year in 2027 with The Book, a musical about the Lollards, who carried the Bible in English to ordinary people more than a century before Luther. It runs from 13 February to 5 June. In 2023 some 32,000 people saw it over 267 performances. A new work on the letter to Philemon follows in July."
-        ]
-      },
-      "source": {
-        "name": "고신뉴스",
-        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38600",
-        "date": "2026-12-23"
-      }
-    },
-    "jipdeuri": {
-      "kicker": {
-        "ko": "묵상 · 미국 PCA",
-        "en": "Reflection · PCA"
-      },
-      "title": {
-        "ko": "동방박사의 예물과 한국의 집들이",
-        "en": "The Magi and the Korean Housewarming"
-      },
-      "body": {
-        "ko": [
-          "미국장로교회(PCA) 한인북서노회의 대니얼 정 목사는 이사한 친구에게 세제 한 통을 들고 갔다. 한국에서 집들이에 세제를 가져가는 것은 거품처럼 살림이 일어나라는 뜻이고, 휴지는 일이 술술 풀리라는 뜻이다. 그는 동방박사의 예물도 쓸모와 뜻을 함께 지녔다고 말한다. 없던 분이 곁에 오셨을 때 가장 먼저 나올 응답은 기쁨이라는 것이다."
-        ],
-        "en": [
-          "Daniel Jung, a minister of the PCA’s Korean Northwest Presbytery, took a jug of laundry detergent to a friend who had moved house. At a Korean jipdeuri, or housewarming, the rising suds wish the home prosperity, and toilet paper wishes that troubles may unroll. The gifts of the Magi, he writes, were useful and full of meaning too. When someone comes who was not there before, the first answer is joy."
-        ]
-      },
-      "source": {
-        "name": "byFaith",
-        "url": "https://byfaithonline.com/joy-and-jipdeuri-reflecting-on-the-magis-gifts/",
-        "date": "2026-12-24"
-      }
-    },
-    "scotland": {
-      "kicker": {
-        "ko": "스코틀랜드",
-        "en": "Scotland"
-      },
-      "title": {
-        "ko": "스코틀랜드 곳곳에 캐럴이 울린다",
-        "en": "Carols Sound Across Scotland"
-      },
-      "deck": {
-        "ko": "자유교회, 고성(古城)과 시골 예배당에서 성탄을 전하다",
-        "en": "The Free Church keeps Christmas in a castle and in country churches"
-      },
-      "body": {
-        "ko": [
-          "스코틀랜드 자유교회가 성탄을 맞아 전국의 교회에서 캐럴 예배와 마을 행사를 열고 있다. 글레넬그·인버리네이트 교회는 아일린 도난 성에서 ‘성에서 부르는 캐럴’을 열고, 킬탈리티 교회는 나니아 성탄 잔치를 준비했다. 촛불 캐럴 예배도 여러 곳에서 이어진다.",
-          "교회는 이 자리들이 이웃과 가족이 함께 모여 예수가 누구이며 왜 이 땅에 오셨는지를 듣는 기회라고 설명했다. 행사를 이끄는 로스셔 지역 목사와 장로들은 월요일 한자리에 모여 점심을 나눴다. 총회장 캘럼 이언 매클라우드 목사는 모두가 격려를 받고 돌아갔다고 전했다."
-        ],
-        "en": [
-          "Free Church of Scotland congregations are holding carol services and community events across the country this Christmas. Glenelg and Inverinate Free Church is part of “Carols in the Castle” at Eilean Donan, Kiltarlity has planned a Narnia party, and many churches will sing by candlelight.",
-          "The church says the gatherings let friends, families and neighbours meet and hear who Jesus is and why he came. Ross-shire ministers and elders who lead them paused for lunch together on Monday. The Moderator, Rev Calum Iain Macleod, said they all left encouraged."
-        ]
-      },
-      "source": {
-        "name": "Free Church of Scotland",
-        "url": "https://freechurch.org/encouraging-fellowship-christmas/",
-        "date": "2026-12-22"
-      },
-      "video": {
-        "id": "sgzugKKz0OU",
-        "title": {
-          "ko": "인버네스 자유북부교회 캐럴 예배 실황 (12월 23일)",
-          "en": "Carol service, Free North Church, Inverness (23 December)"
-        },
-        "channel": "Free North Church Inverness"
-      }
-    },
-    "hapdong": {
-      "kicker": {
-        "ko": "예장합동",
-        "en": "Korea · Hapdong"
-      },
-      "title": {
-        "ko": "“상상할 수 없는 큰 선물, 예수 그리스도”",
-        "en": "“A Gift Beyond Imagining”"
-      },
-      "deck": {
-        "ko": "예장합동 총회장 정영교 목사 성탄 메시지",
-        "en": "Christmas message from the Hapdong moderator, Rev. Jeong Yeong-gyo"
-      },
-      "body": {
-        "ko": [
-          "예장합동 총회장 정영교 목사가 성탄 메시지를 냈다. 정 목사는 성탄의 선물이 장식이나 음식이 아니라 하나님이 보내신 아들 예수 그리스도라고 했다.",
-          "메시지는 그리스도를 세 가지로 전한다. 베들레헴에서 나시기 전부터 계신 영원한 하나님, 만물을 짓고 지금도 붙드시는 주권자, 그리고 십자가와 부활로 죽음을 이기신 생명의 주님이다. 정 목사는 예배에 참석하는 것으로 그치지 말고 예수를 자신의 구주로 믿고 있는지 물으라고 권했다."
-        ],
-        "en": [
-          "Rev. Jeong Yeong-gyo, moderator of the Hapdong assembly of the Presbyterian Church in Korea, has issued a Christmas message. The gift of Christmas, he writes, is not decoration or food but Jesus Christ, the Son whom God sent.",
-          "He speaks of Christ in three ways: the eternal God who lived before Bethlehem, the Sovereign who made and upholds all things, and the Lord of life who overcame death by the cross and resurrection. He asks readers to look past attendance and ask whether they trust Jesus as their own Saviour."
-        ]
-      },
-      "source": {
-        "name": "컵뉴스 (Cup News)",
-        "url": "https://www.cupnews.kr/news/articleView.html?idxno=30938",
-        "date": "2026-12-21"
-      }
-    },
-    "sfc": {
-      "kicker": {
-        "ko": "고신",
-        "en": "Korea · Kosin"
-      },
-      "title": {
-        "ko": "SFC 새 간사 다섯 명, 7주 훈련 시작",
-        "en": "Five New Student Workers Begin Training"
-      },
-      "body": {
-        "ko": [
-          "학생신앙운동(SFC)의 2027년 신입 간사 훈련이 21일 서울 광진구 SFC 센터에서 시작됐다. 훈련생은 다섯 명이다. 개원 예배에서 송재홍 목사는 에스라 7장 10절을 본문으로 ‘아름다운 결심’을 설교하며, 말씀을 연구하고 가르치는 일이 간사에게 가장 중요하다고 했다. 훈련은 내년 2월 4일 고려신학대학원 수료식으로 끝난다."
-        ],
-        "en": [
-          "Student For Christ (SFC), the student movement of the Kosin churches, opened its 2027 training for new staff in Seoul on 21 December. Five trainees are taking part. Preaching on Ezra 7:10, Rev. Song Jae-hong said that studying and teaching the Word matters most in their work. The seven weeks end on 4 February at Korea Theological Seminary."
-        ]
-      },
-      "source": {
-        "name": "개혁정론",
-        "url": "https://reformedjr.com/board01_01/2144266",
-        "date": "2026-12-21"
-      }
-    },
     "books": {
       "kicker": {
         "ko": "책",
@@ -937,89 +503,6 @@
         ]
       }
     },
-    "redeemer": {
-      "kicker": {
-        "ko": "캐나다 CRC",
-        "en": "Canada · CRC"
-      },
-      "title": {
-        "ko": "학자금 끊긴 리디머 대학, 기도를 청하다",
-        "en": "Redeemer Asks for Prayer as Aid Is Frozen"
-      },
-      "body": {
-        "ko": [
-          "캐나다 온타리오주가 10월 6일 사립 고등교육기관 학생의 학자금 지원을 보류하면서, 앵커스터의 리디머 대학교 학생 600명 가까이가 영향을 받고 있다. 학교는 등록금 납부를 새해로 미루고 무이자 대출과 장학금을 마련했다. 1,300만 달러짜리 기숙사 공사도 멈췄다. 지원이 언제 풀릴지는 정해지지 않았다."
-        ],
-        "en": [
-          "Nearly 600 students at Redeemer University in Ancaster are affected by Ontario’s 6 October decision to withhold student aid at private institutions. The university has put off fees into the new year, offered bursaries and interest-free loans, and paused a $13 million residence. No date has been given for releasing the funds."
-        ]
-      },
-      "source": {
-        "name": "The Banner",
-        "url": "https://www.thebanner.org/news/2026/12/redeemer-reaches-out-for-prayer-student-support-amid-student-loan-freeze",
-        "date": "2026-12-18"
-      }
-    },
-    "cgk": {
-      "kicker": {
-        "ko": "네덜란드",
-        "en": "The Netherlands"
-      },
-      "title": {
-        "ko": "신뢰가 깨져도 교회의 교제는 끊지 않는다",
-        "en": "Broken Trust Is No Reason to Break Fellowship"
-      },
-      "deck": {
-        "ko": "기독개혁교회(CGK) 총회, 일곱 가지 결론 발표",
-        "en": "The CGK synod publishes seven conclusions"
-      },
-      "body": {
-        "ko": [
-          "네덜란드 기독개혁교회(CGK) 총회가 둘째 회기를 마치며 교회의 본질과 한계에 관한 일곱 가지 결론을 냈다. 교회들이 함께 지내기가 거의 불가능해지더라도, 무너진 신뢰는 교제를 끊을 이유가 되지 않는다고 했다.",
-          "총회는 교회들을 지배하지 않고 교회들은 총회의 결정을 지켜야 하며, 둘 사이의 균형이 필요하다고도 했다. 결정과 다르게 행하는 교회는 성경과 신앙고백에 어긋날 때에만 교제 밖에 놓인다. 분명한 근거 없이 교제를 끊는 일은 그리스도의 교회를 깨뜨리는 일이라고 총회는 밝혔다."
-        ],
-        "en": [
-          "The synod of the Christelijke Gereformeerde Kerken (CGK) closed its second week with seven conclusions on the nature and limits of the church. Damaged trust, it says, is never a reason to break fellowship, even when living together as churches becomes nearly impossible.",
-          "The synod must not rule over the churches, and the churches must keep its decisions; the two need balance. Churches that deviate fall outside fellowship only if they contradict Scripture and the confessions. To end fellowship without clear evidence would break the church of Christ."
-        ]
-      },
-      "source": {
-        "name": "CGK",
-        "url": "https://cgk.nl/synode/conclusies-tweede-vergaderweek-generale-synode/",
-        "date": "2026-12-11"
-      },
-      "art": {
-        "type": "figure",
-        "value": "7",
-        "label": {
-          "en": "conclusions on the nature and limits of the church",
-          "ko": "가지 결론: 교회의 본질과 한계"
-        }
-      }
-    },
-    "hungary": {
-      "kicker": {
-        "ko": "헝가리",
-        "en": "Hungary"
-      },
-      "title": {
-        "ko": "헝가리 개혁교회, 6년 회기를 닫다",
-        "en": "Hungary’s Synod Ends a Six-Year Term"
-      },
-      "body": {
-        "ko": [
-          "헝가리 개혁교회가 11월 18일 벌러톤사르소에서 2021~2026년 총회의 마지막 회의를 열었다. 총회는 인간의 존엄, 한 남자와 한 여자의 언약인 혼인, 기독교 교육을 담은 신앙 선언을 채택했다. 레바논과 시리아를 비롯한 박해받는 그리스도인과의 연대도 다시 확인했다. 새 총회는 내년 2월 17일에 시작한다."
-        ],
-        "en": [
-          "The Reformed Church in Hungary held the last session of its 2021–2026 Synod on 18 November in Balatonszárszó. It adopted a confessional statement on human dignity, marriage as a covenant of one man and one woman, and Christian education, and reaffirmed its solidarity with persecuted Christians, especially in Lebanon and Syria. The new Synod opens on 17 February."
-        ]
-      },
-      "source": {
-        "name": "Reformed Church in Hungary",
-        "url": "https://reformatus.hu/english/news/closing-session-of-the-synod-of-the-reformed-church-in-hungary/",
-        "date": "2026-12-11"
-      }
-    },
     "transcarpathia": {
       "kicker": {
         "ko": "우크라이나 자카르파탸",
@@ -1041,54 +524,6 @@
         "name": "Reformed Church in Hungary",
         "url": "https://reformatus.hu/english/news/election-results-in-the-reformed-church-in-transcarpathia/",
         "date": "2026-12-14"
-      }
-    },
-    "nigeria": {
-      "kicker": {
-        "ko": "고난받는 교회",
-        "en": "The suffering church"
-      },
-      "title": {
-        "ko": "나이지리아 그리스도인, 두려움 속의 성탄",
-        "en": "Nigeria’s Christians Face Christmas in Fear"
-      },
-      "body": {
-        "ko": [
-          "나이지리아 플래토주에서 폭력이 이어지며 성탄절 추가 공격을 막아 달라는 요청이 나오고 있다. 크리스천 투데이는 그리스도인 최소 98명이 숨지고 약 11명이 실종됐으며 집 2,000채 이상이 부서진 것으로 보인다고 전했다. 기사는 이 수치의 출처를 밝히지 않았다.",
-          "인터내셔널 크리스천 컨선의 숀 라이트 대표는 교회와 마을, 피란민 거주지의 경비를 강화하라고 촉구했다."
-        ],
-        "en": [
-          "Violence in Nigeria’s Plateau State has brought calls to prevent more attacks over Christmas. Christian Today reports at least 98 Christians killed, about 11 missing and more than 2,000 homes believed destroyed. The article does not say where the figures come from.",
-          "Shawn Wright, president of International Christian Concern, urged stronger security around churches, villages and camps for the displaced."
-        ]
-      },
-      "source": {
-        "name": "Christian Today",
-        "url": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
-        "date": "2026-12-17"
-      }
-    },
-    "epc": {
-      "kicker": {
-        "en": "Opinion · the author’s own view",
-        "ko": "기고 · 글쓴이의 의견"
-      },
-      "title": {
-        "ko": "“문을 열어 두었다” EPC 목회서신 비판",
-        "en": "“Leaving the Gate Open”: A Critique of the EPC"
-      },
-      "body": {
-        "ko": [
-          "피터 라슨은 미국 복음주의장로교회(EPC) 제46차 총회가 승인한 동성 끌림 목회서신을 비판했다. 그는 독신을 지키는 동성 끌림 후보자에게 안수의 길을 열어 두었다고 본다. 라슨에 따르면 딘 위버 총회 서기는 문이 열렸다는 해석을 부인했다. 라슨은 대상이 좁다는 반론도 소개하면서, 어떤 틈이든 분명한 신호가 된다고 답했다."
-        ],
-        "en": [
-          "Peter Larson criticises the pastoral letter on same-sex attraction approved by the 46th General Assembly of the Evangelical Presbyterian Church. In his view it leaves the way to ordination open for celibate candidates who experience same-sex attraction. By his account the Stated Clerk, Dean Weaver, denies this. Larson notes the reply that the opening is narrow, and answers that any opening sends a clear signal."
-        ]
-      },
-      "source": {
-        "name": "The Aquila Report",
-        "url": "https://theaquilareport.com/leaving-the-gate-open/",
-        "date": "2026-12-21"
       }
     },
     "plantinga": {
@@ -1118,31 +553,6 @@
         "name": "The Banner",
         "url": "https://www.thebanner.org/news/2026/12/alvin-plantinga-crc-philosopher-and-professor-dies-at-94",
         "date": "2026-12-23"
-      }
-    },
-    "kuyper": {
-      "kicker": {
-        "en": "Korea · Neo-Calvinism",
-        "ko": "한국 · 신칼빈주의"
-      },
-      "title": {
-        "en": "A Kuyper Society for Korea",
-        "ko": "한국아브라함카이퍼학회 창립"
-      },
-      "body": {
-        "en": [
-          "The Korea Abraham Kuyper Society was founded on 15 December at Gangil Church in Seoul. Its first president is Rev. Jeong Gyu-jae, pastor of the church. The society will study Kuyper’s thought in seven divisions, from primary texts and history to politics, education and artificial intelligence.",
-          "It will co-host the 2027 Kuyper Conference at Soongsil University in Seoul on 25–27 February. The 2027 Kuyper Prize goes to Dr. Son Bong-ho."
-        ],
-        "ko": [
-          "한국아브라함카이퍼학회가 12월 15일 서울 강일교회에서 창립총회를 열었다. 초대 회장은 이 교회 담임 정규재 목사다. 학회는 원전·역사, 개혁신학, 정치·사회, 교육·문화, 통일·평화, 상담·가정, AI 등 일곱 분과로 카이퍼의 사상을 연구한다.",
-          "2027년 2월 25일부터 27일까지 숭실대학교에서 열리는 카이퍼 콘퍼런스도 공동으로 주최한다. 2027년 카이퍼상 수상자는 손봉호 박사다."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509842",
-        "date": "2026-12-17"
       }
     },
     "hapshin": {
@@ -1335,29 +745,6 @@
         "en": "A Korean church in Los Angeles shares its harvest"
       }
     },
-    "draayer": {
-      "kicker": {
-        "ko": "부고",
-        "en": "In memoriam"
-      },
-      "title": {
-        "ko": "목회자를 돌본 목사, 시드니 드라이어 별세",
-        "en": "Sidney Draayer, a Pastor to Pastors"
-      },
-      "body": {
-        "ko": [
-          "북미주개혁교회(CRC)의 시드니 드라이어 목사가 11월 27일 95세로 별세했다고 교단지 「더 배너」가 전했다. 1958년 안수를 받고 여러 교회를 섬겼으며, 1972년부터 1973년까지 샌디에이고에서 해군 장병을 돌보았다. 1978년 그랜드래피즈 기독교상담센터 소장이 되었고, 1990년에는 목회자와 선교사를 기도와 편지와 방문으로 격려하는 파라클레시스 미니스트리를 시작했다. 2003년 이 일에서 물러난 뒤에도 세 교회에서 임시 목사로 섬겼다."
-        ],
-        "en": [
-          "The Rev. Sidney Draayer of the Christian Reformed Church died on 27 November at the age of 95, The Banner reports. Ordained in 1958, he served several churches and, in 1972 and 1973, sailors of the U.S. Navy in San Diego. He became director of the Christian Counseling Center in Grand Rapids in 1978. In 1990 he began Paraklesis Ministries, which encourages pastors and missionaries with prayer, letters and visits. After retiring from it in 2003 he was interim pastor of three congregations."
-        ]
-      },
-      "source": {
-        "name": "The Banner",
-        "url": "https://www.thebanner.org/news/2026/12/in-memoriam-rev-sidney-draayer",
-        "date": "2026-12-25"
-      }
-    },
     "moderator": {
       "kicker": {
         "ko": "스코틀랜드",
@@ -1405,6 +792,428 @@
       "source": {
         "name": "The Aquila Report",
         "url": "https://theaquilareport.com/the-christ-of-god/",
+        "date": "2026-12-25"
+      }
+    },
+    "wazang": {
+      "kicker": {
+        "ko": "나이지리아 플래토주",
+        "en": "Plateau State, Nigeria"
+      },
+      "title": {
+        "ko": "집을 잃은 사람들과 드린 성탄 예배",
+        "en": "Christmas With the Displaced"
+      },
+      "deck": {
+        "ko": "이달 초 공격을 겪은 바르킨 라디, 아직 돌아가지 못한 사람들",
+        "en": "In Barkin Ladi, three weeks after the attacks, many still cannot go home"
+      },
+      "body": {
+        "ko": [
+          "나이지리아 플래토주의 케일럽 무트팡 주지사가 25일 바르킨 라디의 그리스도교회(COCIN)에서 이달 초 공격으로 집을 잃은 사람들과 성탄 예배를 드렸다. 그는 모두 고향 집에서 성탄을 맞기를 바랐지만 귀환이 늦어졌다고 안타까워하며, 새해까지 더 많은 집이 고쳐지기를 바란다고 했다.",
+          "베롬청년협회는 이번 공격으로 106명이 숨지고 1만 명 넘게 피란했다고 집계했다. 이 수치는 이 단체의 것이며, 정부의 공식 집계는 기사에 나오지 않는다. 12월 4일에는 COCIN의 스티븐 누후 목사도 숨졌다.",
+          "무트팡 주지사는 성탄 전날 밤에도 공격 시도가 있었으나 막아 냈고, 공격한 사람 한 명이 숨졌다고 밝혔다. 이달 초의 공격과 관련해서는 11명이 붙잡혔으며, 법원이 성탄 휴정을 마치면 재판에 넘겨진다. 예배에서는 유가족과 플래토주를 위해 기도했다.",
+          "주지사는 와장 마을의 교회와 과부, 청년들을 위해 1,500만 나이라를 내놓겠다고 했다. 주 정부는 지붕재와 목재를 보냈고, 무너진 마을을 다시 세울 장기 계획을 연방정부에 내려고 준비하고 있다. 볼라 티누부 대통령은 이번 살해를 조사하고 책임자를 붙잡으라고 명령했다."
+        ],
+        "en": [
+          "Governor Caleb Mutfwang of Plateau State kept Christmas on Friday at a church of the Church of Christ in Nations (COCIN) in Barkin Ladi, with people driven from their homes by attacks early this month. He had hoped that all of them would be back home by now, he said, and he hopes that many more houses will be repaired by New Year.",
+          "The Berom Youth Moulders Association counts 106 dead and more than 10,000 displaced. These are the association’s own figures; the reports give no official toll. A COCIN pastor, Rev. Stephen Nuhu, was among those killed, on 4 December.",
+          "The governor said that another attack was attempted on Christmas Eve and stopped, and that one attacker was killed. Eleven people are in custody over the earlier attacks and are to be charged when the courts reopen after the holiday. At the service prayers were said for the bereaved and for the state.",
+          "The governor promised 15 million naira for the church community, widows and young people of Wazang. The state has sent roofing sheets and timber, and is preparing a long-term plan for rebuilding to put before the federal government. President Bola Tinubu has ordered an investigation and the arrest of those responsible."
+        ]
+      },
+      "source": {
+        "name": "Channels Television · Daily Times · Christian Daily",
+        "url": "https://channelstv.com/2026/12/25/barkin-ladi-i-wish-all-idps-could-celebrate-christmas-back-home-gov-mutfwang",
+        "date": "2026-12-25"
+      },
+      "art": {
+        "type": "figure",
+        "value": "106",
+        "label": {
+          "ko": "명이 이달 초 숨졌다 (베롬청년협회 집계)",
+          "en": "killed early this month, by a local association’s count"
+        }
+      },
+      "reporter": "africa"
+    },
+    "altschools": {
+      "kicker": {
+        "ko": "한국 · 기독교 교육",
+        "en": "Korea · Christian education"
+      },
+      "title": {
+        "ko": "대안학교 등록 신청, 열에 여섯은 돌려보냈다",
+        "en": "Most Alternative Schools Refused Registration"
+      },
+      "deck": {
+        "ko": "기독교 학교들 긴급 세미나, “취지는 공감하나 자율성이 걱정”",
+        "en": "Christian schools share the aim of openness but fear for their freedom"
+      },
+      "body": {
+        "ko": [
+          "올해 1월부터 11월까지 대안교육기관 등록을 신청한 145건 가운데 92건이 반려되고 39건만 승인됐다. 서울은 8건이 모두, 경기는 74건 가운데 68건이 반려됐다. 사학법인미션네트워크는 22일 서울 여의도에서 긴급 세미나를 열었다.",
+          "교육부는 2025년 11월 시·도교육청과 함께 교육의 중립성을 세우기 위한 관리 강화 방안을 내놓았다. 올해 5월에는 폐쇄명령을 따르지 않으면 이행강제금을 물리는 법 개정안이 국회를 통과했다.",
+          "네트워크 이사장 이재훈 목사는 공공성과 투명성을 높이려는 정책 취지에는 공감하지만, 종교계 대안학교의 자율성과 건학이념이 제한될 수 있다고 우려했다. 박상진 한동대 교수는 미등록 시설을 제도 안으로 들이려고 만든 등록제가 학교를 가려내고 닫는 도구가 되었다고 비판했다. 기사에는 교육부의 답변이 실리지 않았다."
+        ],
+        "en": [
+          "From January to November there were 145 applications in Korea to register alternative schools. Of these 92 were turned back and 39 approved. Seoul refused all eight, and Gyeonggi Province 68 of 74. A network of Christian school foundations held an emergency seminar in Seoul on 22 December.",
+          "In November 2025 the Education Ministry announced closer supervision to secure neutrality in education. In May this year the National Assembly passed a change in the law that allows fines when a school ignores an order to close.",
+          "Rev. Lee Jae-hoon, who chairs the network, agrees with the aim of openness but fears for the freedom and founding purpose of religious schools. Prof. Park Sang-jin of Handong Global University says a register made to bring schools into the system has become a tool for closing them. The report carries no reply from the ministry."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509943",
+        "date": "2026-12-24"
+      },
+      "art": {
+        "type": "figure",
+        "value": "92",
+        "label": {
+          "ko": "건 반려, 신청 145건 가운데",
+          "en": "of 145 applications turned back"
+        }
+      }
+    },
+    "jang": {
+      "kicker": {
+        "ko": "고신 · 기억",
+        "en": "Korea · Kosin"
+      },
+      "title": {
+        "ko": "장기려 박사 떠난 지 31년",
+        "en": "Remembering Dr. Jang Gi-ryeo"
+      },
+      "body": {
+        "ko": [
+          "고신대복음병원이 12월 17일 성산 장기려 박사 31주기 추모예배를 드렸다. 신진수 고신 총회장은 창세기 47장으로 ‘귀환자의 삶’을 설교했다. 최종순 병원장은 환자를 가족처럼 여기고 치료받기 어려운 이웃을 먼저 도운 박사의 길이 지나간 역사가 아니라 이어 갈 사명이라고 말했다."
+        ],
+        "en": [
+          "Kosin University Gospel Hospital in Busan held a memorial service on 17 December for the physician Jang Gi-ryeo, who died 31 years ago. The Kosin moderator, Rev. Shin Jin-su, preached from Genesis 47. The hospital’s director, Choi Jong-soon, said that Jang treated patients as family and helped first those who could hardly get care. That way, the director added, is a calling to carry on and not a thing of the past."
+        ]
+      },
+      "source": {
+        "name": "고신뉴스",
+        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38574",
+        "date": "2026-12-22"
+      }
+    },
+    "dutchkosin": {
+      "kicker": {
+        "ko": "고신 · 교회사",
+        "en": "Korea · Church history"
+      },
+      "title": {
+        "ko": "고재수 교수의 1981년 한 주 일정표",
+        "en": "A Dutch Professor’s Week in Busan, 1981"
+      },
+      "body": {
+        "ko": [
+          "임경근 목사가 고신과 네덜란드 자매교회의 역사를 잇는 연재 138회에서 1981년 봄과 여름을 다뤘다. 교수 사택을 지으려던 계획은 은행이 대출을 거절해 무산됐고, 고재수 교수 가족은 미국 정통장로교회(OPC) 선교사의 집을 빌렸다. 그는 화요일부터 금요일까지 오전마다 한국어를 일대일로 배웠고 저녁에는 숙제를 했다. 학생들이 영어 강의를 알아듣기 어렵다고 하자, 둘째 학기부터 한국인 교수가 강의를 나누어 맡기로 했다."
+        ],
+        "en": [
+          "In the 138th part of his series on the Kosin churches and their Dutch sister churches, Rev. Lim Gyeong-geun reaches the spring and summer of 1981. A bank refused the loan for faculty houses, so the family of the Dutch professor known in Korea as Go Jae-su rented the home of an Orthodox Presbyterian missionary. The professor had private Korean lessons four mornings a week and did homework in the evenings. When students found the English lectures hard to follow, a Korean colleague was to share the teaching from the second term."
+        ]
+      },
+      "source": {
+        "name": "고신뉴스",
+        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38585",
+        "date": "2026-12-25"
+      }
+    },
+    "ruling": {
+      "kicker": {
+        "ko": "예장합동 · 법원",
+        "en": "Korea · Hapdong"
+      },
+      "title": {
+        "ko": "법원 “이단 결의는 재판 대상 아니다”",
+        "en": "Court Will Not Judge a Ruling on Heresy"
+      },
+      "body": {
+        "ko": [
+          "서울중앙지방법원이 11월 27일 정동수 씨가 예장합동 총회를 상대로 낸 소송에서 총회의 손을 들어 주었다. 총회는 2025년 9월 정 씨를 이단으로 결의했다. 정 씨는 미리 알리거나 해명할 기회를 주지 않았고 정족수도 모자랐다고 주장했다. 법원은 교리에 근거한 종교적 평가는 사법 판단의 대상이 아니라며 무효 확인 청구를 각하하고, 위자료 1억 원 청구는 기각했다. 1심 판결이다."
+        ],
+        "en": [
+          "The Seoul Central District Court ruled on 27 November for the Hapdong assembly in a suit brought by Jeong Dong-su, whom the assembly declared a heretic in September 2025. Jeong argued that there had been no notice or chance to answer, and no quorum. The court held that a religious judgement based on doctrine is not a matter for the courts. It dismissed that claim and rejected another for 100 million won in damages. This is a ruling of first instance."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509868",
+        "date": "2026-12-18"
+      }
+    },
+    "busan": {
+      "kicker": {
+        "ko": "예장합동 · 신학교",
+        "en": "Korea · Seminary"
+      },
+      "title": {
+        "ko": "부산신학교 새 학장에 이준우 목사",
+        "en": "New President for Busan Seminary"
+      },
+      "body": {
+        "ko": [
+          "부산신학교가 12월 22일 학장 이·취임식을 열었다. 오태식 목사가 물러나고 반석교회 이준우 목사가 제18대 학장이 됐다. 총신대 신학대학원을 졸업한 이 학장은 부산노회장을 지냈다. 그는 개혁신앙의 기초 위에서 말씀과 기도를 함께 붙들겠다고 말했다."
+        ],
+        "en": [
+          "Rev. Lee Jun-woo of Banseok Church became the 18th president of Busan Theological Seminary on 22 December, succeeding Rev. Oh Tae-sik. Lee is a graduate of Chongshin’s seminary and a former moderator of Busan Presbytery. The new president promised to hold to both the Word and prayer on the foundation of the Reformed faith."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509944",
+        "date": "2026-12-24"
+      }
+    },
+    "heritage": {
+      "kicker": {
+        "ko": "한국 · 교회사",
+        "en": "Korea · Heritage"
+      },
+      "title": {
+        "ko": "대구·경북에서 찾은 믿음의 자취 85곳",
+        "en": "Eighty-Five Places of Christian Memory"
+      },
+      "body": {
+        "ko": [
+          "한국교회총연합이 대구와 경북에 남은 기독교 문화자원 85곳을 조사해 목록으로 만들었다. 4월부터 교회와 학교, 병원, 전시관을 찾아가 책과 문서, 사진, 유물을 살폈다. 12월 21일 발표회에서 김정희 박사는 선교사 윌리엄 베어드가 숨진 날이 11월 29일이 아니라 1931년 11월 28일임을 확인했다고 밝혔다."
+        ],
+        "en": [
+          "The United Christian Churches of Korea has listed 85 places of Christian heritage in Daegu and North Gyeongsang Province. Since April its researchers have visited churches, schools, hospitals and museums to record books, papers, photographs and objects. At the symposium on 21 December Dr. Kim Jeong-hee reported that the missionary William Baird died on 28 November 1931, and not on the 29th as had been thought."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509945",
+        "date": "2026-12-24"
+      }
+    },
+    "keller": {
+      "kicker": {
+        "ko": "69년 전 오늘 · 미국 OPC",
+        "en": "Sixty-nine years ago today · OPC"
+      },
+      "title": {
+        "ko": "웨스트민스터를 졸업한 삼대",
+        "en": "Three Generations at Westminster"
+      },
+      "body": {
+        "ko": [
+          "1957년 12월 26일 롤린 켈러와 바버라 파이퍼가 결혼했다. 신부의 아버지 러셀 파이퍼는 감리교인이었다가 웨스트민스터신학교에서 메이첸에게 배우며 개혁신앙을 받아들였고, 1938년에 졸업했다. 롤린은 1961년에 같은 학교를 마치고 뉴저지와 델라웨어, 캘리포니아에서 정통장로교회(OPC) 목사로 섬겼다. 아들 캘빈은 1991년 캘리포니아의 웨스트민스터를 졸업했다."
+        ],
+        "en": [
+          "Rollin Keller and Barbara Piper were married on 26 December 1957. Her father, Russell Piper, was a Methodist who came to the Reformed faith while studying under J. Gresham Machen at Westminster, and he graduated in 1938. Rollin finished there in 1961 and served Orthodox Presbyterian churches in New Jersey, Delaware and California. Their son Calvin graduated in 1991 from Westminster in California."
+        ]
+      },
+      "source": {
+        "name": "OPC",
+        "url": "https://www.opc.org/today.html?history_id=943",
+        "date": "2026-12-26"
+      }
+    },
+    "girona": {
+      "kicker": {
+        "ko": "스페인 카탈루냐",
+        "en": "Catalonia, Spain"
+      },
+      "title": {
+        "ko": "지로나의 카탈루냐어 교회, 이제 매주 모인다",
+        "en": "In Girona, Catalan Worship Every Week"
+      },
+      "deck": {
+        "ko": "호텔 방이 좁아져 새 예배 처소를 찾는다",
+        "en": "The hotel room is too small, and the church needs a new home"
+      },
+      "body": {
+        "ko": [
+          "스페인 지로나에서 카탈루냐어로 예배하는 교회가 9월부터 매주 예배를 드리고 있다. 네덜란드 기독개혁교회(CGK)가 전한 소식이다. 모이는 수는 주마다 다르지만 공동체는 자라고 있다.",
+          "지난 3년 동안 쓰던 호텔 방은 이제 좁고, 호텔의 큰 방은 매주 빌리기에 비싸다. 그래서 시내 한가운데에서 눈에 잘 띄고 찾아오기 쉬우며 값도 감당할 만한 자리를 찾고 있다. 교회는 공동체 없는 건물보다 건물 없는 공동체가 낫다고 말한다. 성탄 찬양의 밤도 3년째 열었다."
+        ],
+        "en": [
+          "A church in Girona, Spain, that worships in Catalan has held a service every week since September, according to the Christelijke Gereformeerde Kerken (CGK) in the Netherlands. Numbers vary from Sunday to Sunday, but the community is growing.",
+          "The hotel room it has used for three years is now too small, and the larger hall costs too much to rent each week. The church is looking for a place in the centre that people can see, reach and afford. It would rather be a community without a building, it says, than a building without a community. Its Christmas evening of song took place for the third year."
+        ]
+      },
+      "source": {
+        "name": "CGK",
+        "url": "https://cgk.nl/zending/iedere-week-een-catalaanse-dienst-in-girona/",
+        "date": "2026-12-18"
+      },
+      "art": {
+        "type": "figure",
+        "value": "3",
+        "label": {
+          "ko": "년 동안 호텔 방에서 예배했다",
+          "en": "years of worship in a hotel room"
+        }
+      }
+    },
+    "etsseminar": {
+      "kicker": {
+        "ko": "에든버러 · 선교학",
+        "en": "Edinburgh · Missions"
+      },
+      "title": {
+        "ko": "J. H. 바빙크가 본 귀신의 세력",
+        "en": "J. H. Bavinck on the Powers of Darkness"
+      },
+      "body": {
+        "ko": [
+          "에든버러신학교가 2027년 1월 5일 오후 2시 15분(영국 시각) 대학원 세미나를 연다. 미국 메릴랜드주 로즈브룩장로교회의 모지스 리 목사가 선교학자 J. H. 바빙크의 귀신론과 그것이 선교에 주는 뜻을 발표한다. 리 목사는 에든버러대학교 박사과정에서 헤르만 바빙크와 J. H. 바빙크, 하비 콘을 연구한다. 누구나 현장이나 온라인으로 참석할 수 있다."
+        ],
+        "en": [
+          "Edinburgh Theological Seminary holds a postgraduate seminar on 5 January 2027 at 2:15 p.m. British time. Rev. Moses Lee of Rosebrook Presbyterian Church in Rockville, Maryland, will speak on the demonology of the missiologist J. H. Bavinck and what it means for missions. Lee is a doctoral candidate at the University of Edinburgh and studies Herman Bavinck, J. H. Bavinck and Harvie Conn. Anyone may attend, in the room or online."
+        ]
+      },
+      "source": {
+        "name": "Edinburgh Theological Seminary",
+        "url": "https://ets.ac.uk/postgraduate-seminar-with-rev-moses-lee-under-the-dominion-of-demons-the-dogmatic-foundation-of-j-h-bavincks-demonology-and-its-missiological-implications/",
+        "date": "2026-12-19"
+      }
+    },
+    "fcyouth": {
+      "kicker": {
+        "ko": "스코틀랜드 자유교회",
+        "en": "Free Church of Scotland"
+      },
+      "title": {
+        "ko": "청년들, 3월에 호세아서를 편다",
+        "en": "Young Adults Will Study Hosea"
+      },
+      "body": {
+        "ko": [
+          "스코틀랜드 자유교회가 청년 수련회 신청을 받고 있다. 18세부터 30세까지를 위한 모임으로, 2027년 3월 19일부터 21일까지 렌드릭 뮤어에서 열린다. 이네스 맥스윈 목사가 호세아서를 강해한다."
+        ],
+        "en": [
+          "The Free Church of Scotland has opened booking for its youth conference, for those aged 18 to 30. It meets at Lendrick Muir on 19–21 March 2027, and Rev. Innes Macsween will give talks on the book of Hosea."
+        ]
+      },
+      "source": {
+        "name": "Free Church of Scotland",
+        "url": "https://freechurch.org/free-church-youth-conference/",
+        "date": "2026-12-18"
+      }
+    },
+    "karnataka": {
+      "kicker": {
+        "ko": "인도 카르나타카주",
+        "en": "Karnataka, India"
+      },
+      "title": {
+        "ko": "인도 카르나타카주 의회, 개종금지법 폐지안 통과",
+        "en": "An Indian State Votes to Repeal Its Conversion Law"
+      },
+      "deck": {
+        "ko": "주지사의 승인이 남았다",
+        "en": "The bill still needs the governor’s assent"
+      },
+      "body": {
+        "ko": [
+          "인도 남부 카르나타카주 의회가 이달 2022년에 만든 개종금지법을 없애는 법안을 상·하원에서 모두 통과시켰다. 이 법은 강압이나 속임수, 유인, 결혼 약속으로 개종시키는 일을 처벌했고, 개종하기 전에 신고하게 했다. 24일 보도 때까지 법안은 주지사의 승인을 기다리고 있었다.",
+          "주 의회를 이끄는 인도국민회의는 이 법이 헌법이 보장한 종교의 자유를 침해할 수 있다고 했다. 야당 인도국민당(BJP)은 강제 개종을 막을 장치가 약해진다며 주지사에게 승인을 미뤄 달라고 했다. 이미 시작된 수사와 재판은 폐지 뒤에도 이어진다.",
+          "연합기독교포럼은 2021년부터 2026년 11월까지 인도 전역에서 비슷한 법들로 664건에 1,496명이 체포됐다고 밝혔다."
+        ],
+        "en": [
+          "Both houses of the legislature in Karnataka, in southern India, voted this month to repeal the state’s anti-conversion law of 2022. The law punished conversion by force, fraud, allurement or a promise of marriage, and required notice before a person converted. According to a report of 24 December the bill was waiting for the governor’s assent.",
+          "The ruling Congress party says that the law could violate the religious freedom guaranteed by the constitution. The opposition Bharatiya Janata Party (BJP) says that repeal weakens the protection against forced conversion, and has asked the governor to withhold assent. Investigations and trials already begun will go on.",
+          "The United Christian Forum says that 1,496 people were arrested in 664 cases under such laws across India from 2021 to November 2026."
+        ]
+      },
+      "source": {
+        "name": "크리스천투데이 · UCA News",
+        "url": "https://www.christiantoday.co.kr/news/379558",
+        "date": "2026-12-24"
+      },
+      "art": {
+        "type": "figure",
+        "value": "664",
+        "label": {
+          "ko": "건으로 1,496명이 체포됐다",
+          "en": "cases under such laws across India, by a Christian forum’s count"
+        }
+      },
+      "reporter": "asia"
+    },
+    "vietnam": {
+      "kicker": {
+        "ko": "베트남",
+        "en": "Vietnam"
+      },
+      "title": {
+        "ko": "베트남, 새해부터 온라인 예배도 법으로 관리",
+        "en": "Vietnam Will Regulate Worship Online"
+      },
+      "body": {
+        "ko": [
+          "베트남의 개정 종교법이 2027년 1월 1일 시행된다. 온라인 설교와 예배, 성경공부도 활동에 따라 당국에 신고하거나 등록하고 승인을 받아야 한다. 당국은 법에 어긋난다고 본 내용을 지우거나 막으라고 플랫폼에 요구할 수 있다.",
+          "정부는 디지털 시대에 합법적인 종교 활동을 보호하려는 법이며 행정 절차도 56개에서 53개로 줄었다고 설명한다. 국제기독연대(ICC)는 등록하지 않은 교회와 가정교회의 부담이 커질 수 있다고 우려한다."
+        ],
+        "en": [
+          "Vietnam’s revised law on religion takes effect on 1 January 2027. Sermons, services and Bible studies held online will need notice, registration or approval, depending on the activity. The authorities may tell platforms to remove or block what they judge unlawful.",
+          "The government says that the law protects lawful religious life in a digital age, and that it cuts administrative procedures from 56 to 53. International Christian Concern (ICC) fears a heavier burden on unregistered churches and house churches."
+        ]
+      },
+      "source": {
+        "name": "크리스천투데이 · VietNamNet",
+        "url": "https://www.christiantoday.co.kr/news/379555",
+        "date": "2026-12-24"
+      },
+      "reporter": "asia"
+    },
+    "stillness": {
+      "kicker": {
+        "ko": "묵상 · 시편 63편",
+        "en": "Meditation · Psalm 63"
+      },
+      "title": {
+        "ko": "하나님 앞에 잠잠히 머무는 법",
+        "en": "Learning to Be Still Before God"
+      },
+      "deck": {
+        "ko": "주변이 조용해져도 마음은 쉬지 못할 수 있다",
+        "en": "A quiet room is not yet a quiet soul"
+      },
+      "body": {
+        "ko": [
+          "북미연합개혁교회(URCNA) 선교사로 이탈리아 밀라노에서 목회하는 마이클 브라운 목사는 우리가 고요를 찾는 까닭이 주변의 소음에만 있지 않다고 말한다. 더 깊은 문제는 쉬지 못하는 영혼이며, 아우구스티누스는 그 마음이 하나님 안에서 쉬기까지 쉼이 없다고 했다.",
+          "다윗은 유다 광야에서 시편 63편을 썼다. 형편은 그대로였지만 그는 하나님의 인자하심(헤세드)이 생명보다 낫다고 고백했다. 마음을 비우려는 요즘의 여러 명상과 달리 성경의 묵상은 하나님의 진리로 마음을 채운다. 기도하고 말씀을 읽는 습관이 은혜를 벌어 주지는 않는다. 그리스도 안에서 이미 받은 은혜를 누리게 할 뿐이다.",
+          "십자가에서 “내가 목마르다” 하신 그리스도께서 이 교제를 회복하셨으므로, 그는 본보기에 그치지 않고 중보자이시다. 브라운 목사는 문제의 답을 찾기 전에 먼저 하나님의 얼굴을 구하라고 권한다. 이 글은 『테이블토크』 12월호에 처음 실렸다."
+        ],
+        "en": [
+          "Rev. Michael G. Brown, a missionary of the United Reformed Churches in North America (URCNA) and pastor in Milan, says that we long for quiet for a deeper reason than the noise around us. The soul itself is restless until, as Augustine wrote, it rests in God.",
+          "David wrote Psalm 63 in the wilderness of Judah. Nothing about his situation had changed, yet he confessed that God’s steadfast love, hesed in Hebrew, is better than life. Many modern practices try to empty the mind; biblical meditation fills it with God’s truth. Prayer and reading do not earn God’s favour. They teach us to delight in the favour already given in Christ.",
+          "Christ, who said on the cross “I thirst,” restored this communion, and so he is its Mediator and more than an example. Brown’s counsel is to seek God’s face before we seek solutions. The essay first appeared in the December issue of Tabletalk."
+        ]
+      },
+      "source": {
+        "name": "The Aquila Report · Tabletalk",
+        "url": "https://theaquilareport.com/learning-to-be-still-before-god/",
+        "date": "2026-12-26"
+      }
+    },
+    "savior": {
+      "kicker": {
+        "ko": "묵상 · 미국 PCA",
+        "en": "Reflection · PCA"
+      },
+      "title": {
+        "ko": "가까이 오시는 구주",
+        "en": "The Saviour Who Comes Near"
+      },
+      "body": {
+        "ko": [
+          "캘리포니아 엔시니터스 리디머장로교회의 폴 김 목사는 아들이 처음 혼자 비행기를 타던 날을 떠올린다. 보안 검색대에서 아들이 뒤를 돌아보았고, 그는 눈물을 글썽이며 손을 흔들었다. 부모는 자녀와 어디나 함께 갈 수 없지만 하나님은 함께 계신다. 마태복음은 임마누엘로 시작해 “세상 끝날까지 너희와 항상 함께 있으리라”는 약속으로 끝난다고 그는 적었다."
+        ],
+        "en": [
+          "Paul Kim, senior pastor of Redeemer Presbyterian Church in Encinitas, California, remembers his son’s first flight alone. At airport security the boy turned to look for his father, who waved through tears. Parents cannot go everywhere with their children, he writes, but God can. Matthew’s Gospel begins with Immanuel and ends with the promise “I am with you always.”"
+        ]
+      },
+      "source": {
+        "name": "byFaith",
+        "url": "https://byfaithonline.com/the-savior-who-comes-near/",
         "date": "2026-12-25"
       }
     }

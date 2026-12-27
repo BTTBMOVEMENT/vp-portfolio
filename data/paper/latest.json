@@ -1,42 +1,34 @@
 {
-  "date": "2026-12-26",
-  "number": 2,
+  "date": "2026-12-27",
+  "number": 3,
   "pages": {
     "front": {
       "lead": {
-        "id": "wazang",
+        "id": "samil",
         "size": "xl",
         "art": "above",
         "columns": 3
       },
       "teasers": [
-        "altschools",
-        "stillness",
+        "bujeon",
+        "otorder",
+        "wazang",
+        "magigifts",
         "girona",
-        "karnataka",
-        "keller",
-        "creation"
+        "lauer"
       ]
     },
     "korea": [
       {
-        "id": "altschools",
+        "id": "bujeon",
         "size": "l",
         "art": "above",
         "columns": 2
       },
       {
-        "row": 2,
-        "items": [
-          {
-            "id": "ruling",
-            "size": "s"
-          },
-          {
-            "id": "jang",
-            "size": "s"
-          }
-        ]
+        "id": "altschools",
+        "size": "m",
+        "columns": 2
       },
       {
         "row": 2,
@@ -80,7 +72,7 @@
             "size": "s"
           },
           {
-            "id": "keller",
+            "id": "lauer",
             "size": "s"
           }
         ]
@@ -122,45 +114,45 @@
     ],
     "world": [
       {
-        "id": "karnataka",
+        "id": "wazang",
         "size": "l",
         "art": "above",
+        "columns": 2
+      },
+      {
+        "id": "karnataka",
+        "size": "m",
         "columns": 2
       },
       {
         "id": "vietnam",
         "size": "m",
         "columns": 2
-      },
-      {
-        "id": "bethlehem",
-        "size": "m",
-        "columns": 2
       }
     ],
     "theology": [
       {
-        "id": "stillness",
+        "id": "otorder",
         "size": "l",
-        "columns": 2
-      },
-      {
-        "id": "hessen",
-        "size": "m",
         "columns": 2
       },
       {
         "row": 2,
         "items": [
           {
-            "id": "savior",
+            "id": "xmasday",
             "size": "s"
           },
           {
-            "id": "christofgod",
+            "id": "wallace",
             "size": "s"
           }
         ]
+      },
+      {
+        "id": "purvis",
+        "size": "m",
+        "columns": 2
       },
       {
         "id": "ferguson",
@@ -199,31 +191,25 @@
             "size": "s"
           }
         ]
-      },
-      {
-        "id": "purvis",
-        "size": "m",
-        "columns": 2
       }
     ],
     "culture": [
       {
-        "id": "creation",
+        "id": "magigifts",
         "size": "l",
         "art": "above",
         "columns": 2
       },
       {
-        "id": "hymn",
+        "id": "creation",
         "size": "m",
-        "art": "above",
         "columns": 2
       },
       {
         "row": 2,
         "items": [
           {
-            "id": "dutchkosin",
+            "id": "kosindesign",
             "size": "s"
           },
           {
@@ -293,61 +279,6 @@
           "ko": "년 동안 비슨 신학교에서",
           "en": "years at Beeson Divinity School"
         }
-      }
-    },
-    "bethlehem": {
-      "kicker": {
-        "ko": "베들레헴",
-        "en": "Bethlehem"
-      },
-      "title": {
-        "ko": "베들레헴, 평화를 빌며 성탄을 맞다",
-        "en": "Bethlehem Keeps Christmas"
-      },
-      "deck": {
-        "ko": "북소리와 백파이프, 그리고 평화를 바라는 마음",
-        "en": "Drums, bagpipes and a hope for peace"
-      },
-      "body": {
-        "ko": [
-          "성탄 전날 베들레헴 구유광장에서 팔레스타인 그리스도인 스카우트들이 북과 백파이프를 울리며 행진했다. 이른 시간부터 수백 명이 모였지만, 해외 순례객은 예전보다 적었다. 이웃 마을에서 온 마리아나 이샤크 씨는 평화가 이루어지고 진심으로 기뻐할 수 있기를 바란다고 AFP에 말했다.",
-          "올해 요르단강 서안에서는 폭력이 크게 늘었고, 이달 초에는 정착민들이 교회와 기독교 시설 세 곳을 훼손했다. 이츠하크 헤르초그 이스라엘 대통령은 그리스도인을 “우리 사회에 꼭 필요한 일부”라 부르며 보호하겠다고 했다. 하나 하나니아 베들레헴 시장은 새 이스라엘 정부에서도 큰 변화는 기대하지 않는다고 말했다. AFP에 따르면 그리스도인은 이스라엘에 많아야 18만 5천 명, 팔레스타인 지역에 4만 7천 명이다."
-        ],
-        "en": [
-          "On Christmas Eve, scouts from Palestinian Christian communities marched through Manger Square with drums and bagpipes. Hundreds gathered early, though fewer visitors came from abroad than in former years. Mariana Ishaq, from a neighbouring town, told AFP that she hoped for peace and for a joy that could truly be felt.",
-          "Violence in the West Bank rose sharply this year, and earlier this month settlers desecrated three churches or Christian sites. President Isaac Herzog of Israel called Christians “an essential part of our society” and promised to protect them. Bethlehem’s mayor, Hanna Hanania, said he expects no major change under the new Israeli government. AFP counts no more than 185,000 Christians in Israel and 47,000 in the Palestinian territories."
-        ]
-      },
-      "source": {
-        "name": "AFP · The Korea Times",
-        "url": "https://www.koreatimes.co.kr/world/20261225/bethlehem-celebrates-christmas-with-hopes-for-brighter-post-war-future",
-        "date": "2026-12-25"
-      },
-      "reporter": "mideast"
-    },
-    "hessen": {
-      "kicker": {
-        "ko": "교회사 · 1526년",
-        "en": "Church history · 1526"
-      },
-      "title": {
-        "ko": "500년 전 헤센의 성탄절",
-        "en": "Christmas in Hesse, Five Hundred Years Ago"
-      },
-      "body": {
-        "ko": [
-          "합동신학대학원대학교 박상봉 교수가 1526년 『헤센 교회 규범』에서 성탄절을 다룬 대목을 소개했다. 헤센의 영주 필립의 부탁을 받아 프랑수아 랑베르가 기초한 문서다. 성인들의 축일은 없애고, 주일 밖의 절기는 그리스도의 구속에 관한 것만 남겼다. 초를 축성하는 관습도 금했다.",
-          "규범은 절기를 지키는 본질이 말씀을 듣고 자비를 베푸는 데 있다고 했고, 예배 시간이 아니면 일하는 것도 허용했다. 루터가 신중론을 펴 그대로 시행되지는 못했다. 박 교수는 오늘의 교회도 성탄절을 행사로 소비하지 말고 말씀과 이웃 사랑으로 지키자고 권했다."
-        ],
-        "en": [
-          "Prof. Park Sang-bong of Hapdong Theological Seminary writes on how the Hessian church order of 1526 treated Christmas. François Lambert drafted it for Philip of Hesse. The feasts of the saints were dropped, and apart from Sunday only days about Christ’s work of redemption remained. The blessing of candles was forbidden.",
-          "To keep a feast, the order says, is to hear the Word and do works of mercy, and people might work outside the hours of worship. Luther urged caution and it was never fully put into force. Prof. Park asks churches today to keep Christmas with the Word and love of neighbour, and not to use it up on events."
-        ]
-      },
-      "source": {
-        "name": "기독교개혁신보",
-        "url": "https://www.repress.kr/news/articleView.html?idxno=33381",
-        "date": "2026-12-22"
       }
     },
     "purvis": {
@@ -678,46 +609,6 @@
         "channel": "Ligonier Ministries"
       }
     },
-    "hymn": {
-      "kicker": {
-        "ko": "찬송 이야기",
-        "en": "The story of a hymn"
-      },
-      "title": {
-        "ko": "「천사 찬송하기를」의 첫 줄은 달랐다",
-        "en": "“Hark!” Once Began with Another Line"
-      },
-      "body": {
-        "ko": [
-          "찰스 웨슬리가 1739년에 낸 「성탄절 찬송」은 짧은 열 절로 된 시였다. 첫머리에는 하늘을 뜻하는 옛말 ‘웰킨(welkin)’이 있었다. 1753년 조지 휫필드가 그 첫 줄을 지금의 “들으라, 천사들이 노래한다”로 고쳤다. 웨슬리는 달가워하지 않았다고 전해지지만, 고친 가사가 남았다.",
-          "캐서린 매켄지는 웨슬리가 1738년 봄 병상에서 루터의 갈라디아서 강해를 읽고 하나님과의 평화를 얻었다고 적었다. 이 찬송은 그 이듬해에 나왔다."
-        ],
-        "en": [
-          "Charles Wesley published his “Hymn for Christmas-Day” in 1739 as ten short verses. It opened with “welkin,” an old word for the sky. In 1753 George Whitefield changed the first line to the angels we sing of today. Wesley is said to have disliked it, but the new line stayed.",
-          "Catherine Mackenzie recalls that in the spring of 1738 Wesley, ill in bed, read Luther on Galatians and found peace with God. The hymn came out the year after."
-        ]
-      },
-      "source": {
-        "name": "The Aquila Report",
-        "url": "https://theaquilareport.com/hark-the-herald-angels-sing/",
-        "date": "2026-12-23"
-      },
-      "art": {
-        "type": "lines",
-        "items": [
-          {
-            "year": "1739",
-            "text": "Hark, how all the welkin rings,",
-            "by": "Wesley"
-          },
-          {
-            "year": "1753",
-            "text": "Hark! the herald angels sing,",
-            "by": "Whitefield"
-          }
-        ]
-      }
-    },
     "rice": {
       "kicker": {
         "ko": "로스앤젤레스",
@@ -770,29 +661,6 @@
       "deck": {
         "ko": "스코틀랜드 자유교회 총회장의 성탄 메시지",
         "en": "The Free Church Moderator’s Christmas message"
-      }
-    },
-    "christofgod": {
-      "kicker": {
-        "ko": "기고",
-        "en": "Opinion"
-      },
-      "title": {
-        "ko": "예수를 ‘그리스도’라 부르는 뜻",
-        "en": "What the Name “Christ” Claims"
-      },
-      "body": {
-        "ko": [
-          "스탠 게일은 성탄절에 「아퀼라 리포트」에 실린 글에서, 예수를 그리스도라 부르는 것은 구약이 메시아에 관해 알린 모든 것을 그분께 돌리는 일이라고 말한다. 헬라어 ‘그리스도’는 히브리어 ‘메시아’를 옮긴 말로, ‘기름 부음 받은 이’라는 뜻이다. 게일은 구약이 약속한 이를 모세보다 큰 선지자, 스스로 제물이 되는 온전한 제사장, 다윗의 계보에서 나는 궁극의 왕으로 설명한다."
-        ],
-        "en": [
-          "To say that Jesus is the Christ is to give him all that the Old Testament announced about the Messiah, Stan Gale argues in an article carried by The Aquila Report on Christmas Day. The Greek “Christ” translates the Hebrew “Messiah”, the Anointed One. Gale describes the one promised as a prophet greater than Moses, a perfect priest who is also the sacrifice, and the ultimate king of David’s line."
-        ]
-      },
-      "source": {
-        "name": "The Aquila Report",
-        "url": "https://theaquilareport.com/the-christ-of-god/",
-        "date": "2026-12-25"
       }
     },
     "wazang": {
@@ -876,75 +744,6 @@
         }
       }
     },
-    "jang": {
-      "kicker": {
-        "ko": "고신 · 기억",
-        "en": "Korea · Kosin"
-      },
-      "title": {
-        "ko": "장기려 박사 떠난 지 31년",
-        "en": "Remembering Dr. Jang Gi-ryeo"
-      },
-      "body": {
-        "ko": [
-          "고신대복음병원이 12월 17일 성산 장기려 박사 31주기 추모예배를 드렸다. 신진수 고신 총회장은 창세기 47장으로 ‘귀환자의 삶’을 설교했다. 최종순 병원장은 환자를 가족처럼 여기고 치료받기 어려운 이웃을 먼저 도운 박사의 길이 지나간 역사가 아니라 이어 갈 사명이라고 말했다."
-        ],
-        "en": [
-          "Kosin University Gospel Hospital in Busan held a memorial service on 17 December for the physician Jang Gi-ryeo, who died 31 years ago. The Kosin moderator, Rev. Shin Jin-su, preached from Genesis 47. The hospital’s director, Choi Jong-soon, said that Jang treated patients as family and helped first those who could hardly get care. That way, the director added, is a calling to carry on and not a thing of the past."
-        ]
-      },
-      "source": {
-        "name": "고신뉴스",
-        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38574",
-        "date": "2026-12-22"
-      }
-    },
-    "dutchkosin": {
-      "kicker": {
-        "ko": "고신 · 교회사",
-        "en": "Korea · Church history"
-      },
-      "title": {
-        "ko": "고재수 교수의 1981년 한 주 일정표",
-        "en": "A Dutch Professor’s Week in Busan, 1981"
-      },
-      "body": {
-        "ko": [
-          "임경근 목사가 고신과 네덜란드 자매교회의 역사를 잇는 연재 138회에서 1981년 봄과 여름을 다뤘다. 교수 사택을 지으려던 계획은 은행이 대출을 거절해 무산됐고, 고재수 교수 가족은 미국 정통장로교회(OPC) 선교사의 집을 빌렸다. 그는 화요일부터 금요일까지 오전마다 한국어를 일대일로 배웠고 저녁에는 숙제를 했다. 학생들이 영어 강의를 알아듣기 어렵다고 하자, 둘째 학기부터 한국인 교수가 강의를 나누어 맡기로 했다."
-        ],
-        "en": [
-          "In the 138th part of his series on the Kosin churches and their Dutch sister churches, Rev. Lim Gyeong-geun reaches the spring and summer of 1981. A bank refused the loan for faculty houses, so the family of the Dutch professor known in Korea as Go Jae-su rented the home of an Orthodox Presbyterian missionary. The professor had private Korean lessons four mornings a week and did homework in the evenings. When students found the English lectures hard to follow, a Korean colleague was to share the teaching from the second term."
-        ]
-      },
-      "source": {
-        "name": "고신뉴스",
-        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38585",
-        "date": "2026-12-25"
-      }
-    },
-    "ruling": {
-      "kicker": {
-        "ko": "예장합동 · 법원",
-        "en": "Korea · Hapdong"
-      },
-      "title": {
-        "ko": "법원 “이단 결의는 재판 대상 아니다”",
-        "en": "Court Will Not Judge a Ruling on Heresy"
-      },
-      "body": {
-        "ko": [
-          "서울중앙지방법원이 11월 27일 정동수 씨가 예장합동 총회를 상대로 낸 소송에서 총회의 손을 들어 주었다. 총회는 2025년 9월 정 씨를 이단으로 결의했다. 정 씨는 미리 알리거나 해명할 기회를 주지 않았고 정족수도 모자랐다고 주장했다. 법원은 교리에 근거한 종교적 평가는 사법 판단의 대상이 아니라며 무효 확인 청구를 각하하고, 위자료 1억 원 청구는 기각했다. 1심 판결이다."
-        ],
-        "en": [
-          "The Seoul Central District Court ruled on 27 November for the Hapdong assembly in a suit brought by Jeong Dong-su, whom the assembly declared a heretic in September 2025. Jeong argued that there had been no notice or chance to answer, and no quorum. The court held that a religious judgement based on doctrine is not a matter for the courts. It dismissed that claim and rejected another for 100 million won in damages. This is a ruling of first instance."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509868",
-        "date": "2026-12-18"
-      }
-    },
     "busan": {
       "kicker": {
         "ko": "예장합동 · 신학교",
@@ -989,29 +788,6 @@
         "name": "기독신문",
         "url": "https://www.kidok.com/news/articleView.html?idxno=509945",
         "date": "2026-12-24"
-      }
-    },
-    "keller": {
-      "kicker": {
-        "ko": "69년 전 오늘 · 미국 OPC",
-        "en": "Sixty-nine years ago today · OPC"
-      },
-      "title": {
-        "ko": "웨스트민스터를 졸업한 삼대",
-        "en": "Three Generations at Westminster"
-      },
-      "body": {
-        "ko": [
-          "1957년 12월 26일 롤린 켈러와 바버라 파이퍼가 결혼했다. 신부의 아버지 러셀 파이퍼는 감리교인이었다가 웨스트민스터신학교에서 메이첸에게 배우며 개혁신앙을 받아들였고, 1938년에 졸업했다. 롤린은 1961년에 같은 학교를 마치고 뉴저지와 델라웨어, 캘리포니아에서 정통장로교회(OPC) 목사로 섬겼다. 아들 캘빈은 1991년 캘리포니아의 웨스트민스터를 졸업했다."
-        ],
-        "en": [
-          "Rollin Keller and Barbara Piper were married on 26 December 1957. Her father, Russell Piper, was a Methodist who came to the Reformed faith while studying under J. Gresham Machen at Westminster, and he graduated in 1938. Rollin finished there in 1961 and served Orthodox Presbyterian churches in New Jersey, Delaware and California. Their son Calvin graduated in 1991 from Westminster in California."
-        ]
-      },
-      "source": {
-        "name": "OPC",
-        "url": "https://www.opc.org/today.html?history_id=943",
-        "date": "2026-12-26"
       }
     },
     "girona": {
@@ -1163,57 +939,244 @@
       },
       "reporter": "asia"
     },
-    "stillness": {
+    "samil": {
       "kicker": {
-        "ko": "묵상 · 시편 63편",
-        "en": "Meditation · Psalm 63"
+        "ko": "서울 용산 · 예장합동",
+        "en": "Seoul · Hapdong"
       },
       "title": {
-        "ko": "하나님 앞에 잠잠히 머무는 법",
-        "en": "Learning to Be Still Before God"
+        "ko": "삼일교회, 새 담임목사를 세우다",
+        "en": "Samil Church Installs a New Pastor"
       },
       "deck": {
-        "ko": "주변이 조용해져도 마음은 쉬지 못할 수 있다",
-        "en": "A quiet room is not yet a quiet soul"
+        "ko": "송태근 목사 은퇴, 김지혁 목사 위임",
+        "en": "Song Tae-geun retires, and Kim Ji-hyuk takes up the work"
       },
       "body": {
         "ko": [
-          "북미연합개혁교회(URCNA) 선교사로 이탈리아 밀라노에서 목회하는 마이클 브라운 목사는 우리가 고요를 찾는 까닭이 주변의 소음에만 있지 않다고 말한다. 더 깊은 문제는 쉬지 못하는 영혼이며, 아우구스티누스는 그 마음이 하나님 안에서 쉬기까지 쉼이 없다고 했다.",
-          "다윗은 유다 광야에서 시편 63편을 썼다. 형편은 그대로였지만 그는 하나님의 인자하심(헤세드)이 생명보다 낫다고 고백했다. 마음을 비우려는 요즘의 여러 명상과 달리 성경의 묵상은 하나님의 진리로 마음을 채운다. 기도하고 말씀을 읽는 습관이 은혜를 벌어 주지는 않는다. 그리스도 안에서 이미 받은 은혜를 누리게 할 뿐이다.",
-          "십자가에서 “내가 목마르다” 하신 그리스도께서 이 교제를 회복하셨으므로, 그는 본보기에 그치지 않고 중보자이시다. 브라운 목사는 문제의 답을 찾기 전에 먼저 하나님의 얼굴을 구하라고 권한다. 이 글은 『테이블토크』 12월호에 처음 실렸다."
+          "서울 용산구 삼일교회가 26일 송태근 목사의 은퇴식과 김지혁 목사의 위임식을 한자리에서 드렸다. 송 목사는 2012년 7월 다섯째 담임목사로 부임해 14년 6개월 동안 섬겼고, 김 목사는 여섯째 담임목사가 됐다.",
+          "송 목사는 교인들에게 세 가지를 부탁했다. 주님을 더 사랑하고, 김 목사를 다른 이와 비교하지 말고 응원하며, 자신이 아니라 예수 그리스도를 기억해 달라는 것이었다. 부족한 것은 하나님이 채우셨다고 돌아보며, 작은 돌 하나를 남기고 가되 자기 이름이 아니라 ‘에벤에셀’(도움의 돌)을 새기겠다고 인사했다.",
+          "김 목사는 송 목사의 뒤를 잇는 일이 큰 영광이자 무거운 책임이라고 말했다. 교인 한 사람 한 사람을 말씀으로 돌보고 사랑하며 기도하는 목회자가 되겠다고 다짐했다. 송 목사와 평양제일노회 노회장을 지낸 목사들이 김 목사에게 손을 얹고 기도했다.",
+          "설교는 임시당회장 최종천 목사가 맡아 성도의 헌신과 동역을 강조했다. 박성규 총신대 총장은 새 담임목사에게 말씀과 삶이 일치하는 목회를 당부했고, 신국원 교수는 성도의 기도와 사랑이 목사를 세운다고 말했다."
         ],
         "en": [
-          "Rev. Michael G. Brown, a missionary of the United Reformed Churches in North America (URCNA) and pastor in Milan, says that we long for quiet for a deeper reason than the noise around us. The soul itself is restless until, as Augustine wrote, it rests in God.",
-          "David wrote Psalm 63 in the wilderness of Judah. Nothing about his situation had changed, yet he confessed that God’s steadfast love, hesed in Hebrew, is better than life. Many modern practices try to empty the mind; biblical meditation fills it with God’s truth. Prayer and reading do not earn God’s favour. They teach us to delight in the favour already given in Christ.",
-          "Christ, who said on the cross “I thirst,” restored this communion, and so he is its Mediator and more than an example. Brown’s counsel is to seek God’s face before we seek solutions. The essay first appeared in the December issue of Tabletalk."
+          "Samil Church in Yongsan, Seoul, marked the retirement of Rev. Song Tae-geun and the installation of Rev. Kim Ji-hyuk together on Saturday, 26 December. Song came in July 2012 as the church’s fifth senior pastor and served for 14 years and six months. Kim is the sixth.",
+          "Song asked the congregation for three things: to love the Lord more, to support Kim without comparing, and to remember Jesus Christ and not Song. God had made up for what was lacking, Song said. The retiring pastor would leave one small stone behind, marked not with a name but with the word “Ebenezer,” stone of help.",
+          "Kim called it a great honour and a heavy responsibility to follow Song, and promised to care for each member with the Word, in love and prayer. Song and former moderators of Pyongyang Jeil Presbytery laid their hands on the new pastor and prayed.",
+          "Rev. Choi Jong-cheon, who had moderated the session in the interim, preached on the devotion of members and their work together. Park Sung-kyu, president of Chongshin University, urged a ministry in which word and life agree. Prof. Shin Kuk-won said that the prayers and love of its members build up a pastor."
         ]
       },
       "source": {
-        "name": "The Aquila Report · Tabletalk",
-        "url": "https://theaquilareport.com/learning-to-be-still-before-god/",
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509949",
+        "date": "2026-12-26"
+      },
+      "art": {
+        "type": "figure",
+        "value": "14",
+        "label": {
+          "ko": "년 6개월을 섬기고 물러나다",
+          "en": "years and six months in one pulpit"
+        }
+      },
+      "reporter": "korea"
+    },
+    "bujeon": {
+      "kicker": {
+        "ko": "부산 · 예장합동",
+        "en": "Busan · Hapdong"
+      },
+      "title": {
+        "ko": "부전교회, 떠난 교단으로 돌아가기로",
+        "en": "A Busan Church Votes to Return"
+      },
+      "deck": {
+        "ko": "탈퇴 여섯 달 만의 결의, 청빙 투표를 두고는 의견이 갈린다",
+        "en": "Six months after leaving, one question remains: the call of its pastor"
+      },
+      "body": {
+        "ko": [
+          "부산 부전교회가 11월 29일 공동의회에서 교단과 노회로 돌아가기로 결의했다. 2,399명이 투표해 2,350명이 찬성했다. 이 교회는 담임목사 청빙을 둘러싼 갈등 끝에 올해 6월 7일 노회 탈퇴를 결의했다. 교회는 대규모 부채의 상환 연장 기일을 앞두고 법적 대표자가 필요했다고 설명한다.",
+          "교회는 절차상의 실수와 갈등을 공식 사과하고 밀린 상회비 납부 등 노회의 요구를 이행하겠다고 했다. 다만 탈퇴한 상태에서 6월 28일 백신종 목사를 담임목사로 확정한 투표는 인정해 달라고 요청한다.",
+          "동부산노회의 의견은 갈린다. 한쪽은 탈퇴 상태에서 한 투표는 교회법상 효력이 없으니 노회가 보낸 임시당회장 아래에서 다시 투표해야 한다고 본다. 다른 쪽은 같은 목사를 두고 세 번 투표하는 것은 불합리하다고 본다. 총회임원회는 12월 17일 이 교회의 ‘부산노회’ 가입을 허락했다. 노회의 고유한 권한이 흔들릴 수 있다는 우려도 나온다."
+        ],
+        "en": [
+          "Bujeon Church in Busan voted on 29 November to return to the Hapdong denomination and its presbytery. Of 2,399 votes, 2,350 were in favour. The church had voted to leave on 7 June this year, after a conflict over the call of a senior pastor. It says that it needed a legal representative before the date for extending a large debt.",
+          "The church has formally apologised for errors of procedure and for the conflict, and promises to meet the presbytery’s demands, among them the payment of overdue dues. But it asks the presbytery to recognise the vote of 28 June, taken while it was outside, that confirmed Rev. Baek Sin-jong as senior pastor.",
+          "Members of East Busan Presbytery disagree. Some say that a vote taken outside the denomination has no force in church law and must be held again under a moderator sent by the presbytery. Others think it unreasonable to vote a third time on the same pastor. On 17 December the officers of the General Assembly allowed the church to join “Busan Presbytery.” Some fear that this could weaken the presbytery’s own authority."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509890",
+        "date": "2026-12-21"
+      },
+      "art": {
+        "type": "figure",
+        "value": "98%",
+        "label": {
+          "ko": "찬성, 2,399명 투표",
+          "en": "in favour, of 2,399 votes"
+        }
+      }
+    },
+    "lauer": {
+      "kicker": {
+        "ko": "48년 전 오늘 · 미국 OPC",
+        "en": "Forty-eight years ago today · OPC"
+      },
+      "title": {
+        "ko": "결혼하고 일곱 해 뒤, 일본으로",
+        "en": "From a Wedding to Japan"
+      },
+      "body": {
+        "ko": [
+          "1978년 12월 27일 스튜어트 ‘우디’ 라우어와 로리 글리슨이 결혼했다. 두 사람은 피츠버그의 대학생 선교 단체에서 함께 일하다 만났다. 우디는 1985년 목사로 안수받고 2015년까지 30년 동안 정통장로교회(OPC) 선교사로 일본에서 섬겼다. 로리는 자녀들을 집에서 가르치며 이웃 여성들에게 요리와 영어를 가르쳤다. 2011년 대지진과 쓰나미 뒤에는 OPC 구호기금으로 부서진 건물을 사서 고쳤고, 그곳이 지역 주민을 섬기는 노조미 센터가 됐다."
+        ],
+        "en": [
+          "Stewart “Woody” Lauer and Laurie Gleason were married on 27 December 1978. They had met while working for a campus ministry based in Pittsburgh. Woody was ordained in 1985 and served in Japan until 2015 as a missionary of the Orthodox Presbyterian Church (OPC). Laurie taught their children at home and gave local women lessons in cooking and English. After the earthquake and tsunami of 2011, the church’s relief fund bought a damaged building. Short-term teams repaired it, and it became the Nozomi Center, which serves the community."
+        ]
+      },
+      "source": {
+        "name": "OPC",
+        "url": "https://www.opc.org/today.html?history_id=937",
+        "date": "2026-12-27"
+      }
+    },
+    "otorder": {
+      "kicker": {
+        "ko": "성경 읽기 · 기고",
+        "en": "Reading the Bible · Opinion"
+      },
+      "title": {
+        "ko": "구약의 책들은 왜 그 순서로 놓였을까",
+        "en": "Does the Order of Old Testament Books Matter?"
+      },
+      "deck": {
+        "ko": "같은 책들, 다른 순서, 하나의 구속 이야기",
+        "en": "The same books, two orders, one story of redemption"
+      },
+      "body": {
+        "ko": [
+          "이언 베일런코트는 「아퀼라 리포트」에 실린 글에서 구약 책들의 순서가 구속의 이야기를 읽는 방식에 영향을 준다고 말한다. 영어 성경은 구약을 오경, 역사서, 시가서, 선지서의 네 부분으로 나눈다. 히브리어 성경은 율법서, 선지서, 성문서의 세 부분이다. 담긴 책은 같지만 순서가 달라 이야기가 펼쳐지는 모습도 꽤 다르다.",
+          "그는 구약의 이야기를 놀이공원에 다녀온 아이의 이야기에 빗댄다. 신이 난 아이는 일어난 차례대로만 말하지 않는다. 구약도 오경 뒤에 이야기를 이어 가다가, 선지자와 시인과 지혜자의 말을 듣느라 멈추고, 끝에 가서 다시 이야기로 돌아온다. 성령의 감동을 받은 저자들은 모든 일을 적지 않고 구속의 이야기에 필요한 것을 골라 적었다.",
+          "구약은 독자가 더 큰 것을 기다리게 하며 끝난다. 그는 이를 돈은 받고 과자는 내주지 않는 자판기에 빗대면서, 문제는 하나님의 계획이 아니라 백성의 굳은 마음에 있다고 짚는다. 구약의 어둠은 복음을 더 밝게 드러내는 검은 벨벳과 같으며, 이야기는 예수 안에서 절정에 이른다."
+        ],
+        "en": [
+          "Ian J. Vaillancourt argues in an article carried by The Aquila Report that the order of the Old Testament books shapes how we read the story of redemption. English Bibles have four parts: the Pentateuch, the historical books, the poetic books and the prophets. The Hebrew Bible has three: the Law, the Prophets and the Writings. The books are the same, but the story unfolds quite differently.",
+          "He compares it to a child telling about a day at the fair. An excited child does not keep strictly to the order of events. So the Old Testament carries its story on after the Pentateuch, pauses to hear prophets, poets and sages, and takes the story up again at the end. Its authors, inspired by the Spirit, did not record everything. They chose what served the story of redemption.",
+          "The Old Testament ends with its readers longing for more. Vaillancourt thinks of a vending machine that takes the money and gives no snack, but the fault, he says, lies in the people’s hard hearts and not in God’s plan. The darkness is like black velvet that lets the gospel shine, and the story reaches its climax in Jesus."
+        ]
+      },
+      "source": {
+        "name": "The Aquila Report",
+        "url": "https://theaquilareport.com/does-the-order-of-old-testament-books-matter/",
         "date": "2026-12-26"
       }
     },
-    "savior": {
+    "xmasday": {
       "kicker": {
-        "ko": "묵상 · 미국 PCA",
-        "en": "Reflection · PCA"
+        "ko": "성탄절 · 의견",
+        "en": "Christmas · Opinion"
       },
       "title": {
-        "ko": "가까이 오시는 구주",
-        "en": "The Saviour Who Comes Near"
+        "ko": "성탄절을 지켜도 되는가",
+        "en": "Should We Celebrate Christmas?"
       },
       "body": {
         "ko": [
-          "캘리포니아 엔시니터스 리디머장로교회의 폴 김 목사는 아들이 처음 혼자 비행기를 타던 날을 떠올린다. 보안 검색대에서 아들이 뒤를 돌아보았고, 그는 눈물을 글썽이며 손을 흔들었다. 부모는 자녀와 어디나 함께 갈 수 없지만 하나님은 함께 계신다. 마태복음은 임마누엘로 시작해 “세상 끝날까지 너희와 항상 함께 있으리라”는 약속으로 끝난다고 그는 적었다."
+          "싱클레어 퍼거슨은 신약의 신자에게 따로 거룩한 날은 없으며, 스코틀랜드의 개혁자들이 성탄절을 없앤 데도 까닭이 있었다고 인정한다. 성경이 명하지 않았으니 지키지 말아야 한다는 친구들의 의견도 소개한다. 그래도 교회가 설교의 주제와 때를 정할 자유가 있듯이, 해마다 성육신을 묵상하는 일도 그 자유에 든다고 본다. 성탄절은 다른 날보다 거룩하지 않지만 말씀과 기도와 찬송으로 구별할 수 있다는 것이다. 2024년에 처음 나온 글이다."
         ],
         "en": [
-          "Paul Kim, senior pastor of Redeemer Presbyterian Church in Encinitas, California, remembers his son’s first flight alone. At airport security the boy turned to look for his father, who waved through tears. Parents cannot go everywhere with their children, he writes, but God can. Matthew’s Gospel begins with Immanuel and ends with the promise “I am with you always.”"
+          "Sinclair Ferguson grants that New Testament believers have no special holy days, and that the Scottish Reformers had reasons for dropping Christmas. He has friends who say that churches should not keep what Scripture does not command. Yet a church is free to choose the themes and times of its preaching, he answers, and a yearly look at the incarnation belongs to that freedom. The day is no holier than others, but it can be set apart by the Word, prayer and praise. The article first appeared in 2024."
         ]
       },
       "source": {
-        "name": "byFaith",
-        "url": "https://byfaithonline.com/the-savior-who-comes-near/",
+        "name": "Ligonier Ministries",
+        "url": "https://learn.ligonier.org/articles/should-we-celebrate-christmas",
+        "date": "2026-12-24"
+      }
+    },
+    "wallace": {
+      "kicker": {
+        "ko": "교리 · 그리스도의 두 본성",
+        "en": "Doctrine · The two natures"
+      },
+      "title": {
+        "ko": "“본성은 존재하고, 인격은 행동한다”",
+        "en": "“Natures Exist and Persons Act”"
+      },
+      "body": {
+        "ko": [
+          "미국장로교회(PCA) 피터 월리스 목사의 글을 정통장로교회(OPC)가 첫 화면에 올렸다. 『뉴 호라이즌스』 2003년 12월호에 실렸던 글이다. 구속자는 사람의 죄를 갚을 참사람이면서 하나님의 진노를 견딜 참하나님이어야 했다. 451년 칼케돈 공의회는 그리스도가 한 인격 안에 두 본성을 지니신다고 고백했다. 그래서 “예수의 인성이 울었다”고 말하면 안 된다. 걷는 것은 내 본성이 아니라 나이듯이, 우신 분은 예수 자신이다."
+        ],
+        "en": [
+          "The Orthodox Presbyterian Church features an essay by Peter J. Wallace, a pastor in the Presbyterian Church in America, first printed in New Horizons in December 2003. The Redeemer had to be true man to pay for human sin, and true God to bear God’s wrath. The Council of Chalcedon confessed in 451 that Christ is one person in two natures. So we should not say that his human nature wept. It is not my nature that takes a walk, but I; and it was Jesus himself who wept."
+        ]
+      },
+      "source": {
+        "name": "OPC · New Horizons",
+        "url": "https://www.opc.org/feature.html?feature_id=721",
+        "date": "2003-12"
+      }
+    },
+    "magigifts": {
+      "kicker": {
+        "ko": "성탄 문화 · 서울",
+        "en": "Christmas customs · Seoul"
+      },
+      "title": {
+        "ko": "새벽 다섯 시, 인력시장에 온 동방박사",
+        "en": "The Magi at a Labour Market"
+      },
+      "deck": {
+        "ko": "황금은 건빵, 유향은 핫팩, 몰약은 달고나",
+        "en": "Biscuits for gold, a hand warmer for frankincense, candy for myrrh"
+      },
+      "body": {
+        "ko": [
+          "성탄 전날 새벽 5시, 서울 남구로역 근처 건설 인력시장에서 일용직 노동자들에게 성탄 선물 500개가 전해졌다. 30분 만에 모두 나갔다. 동방박사가 드린 세 예물을 본떠 황금은 건빵, 유향은 핫팩, 몰약은 달고나 사탕으로 담았다.",
+          "1982년에 세워진 기독교 문화용품 회사 ‘동방박사’가 벌인 캠페인이다. 손으로 쓴 성탄 카드를 나누고, 사라져 가는 새벽송을 다시 부르자는 운동도 함께했다. 준비한 카드 7천 장이 모두 나갔다. 박은철 대표는 선물이 금세 나간 것은 그만큼 위로와 격려가 필요하다는 뜻이라며, 나눔의 주인공은 함께한 교회와 선교단체, 기업, 성도들이라고 말했다."
+        ],
+        "en": [
+          "At five in the morning on Christmas Eve, day labourers at a construction labour market near Namguro Station in Seoul were given 500 Christmas presents. All were gone in 30 minutes. Each kit followed the gifts of the Magi: hardtack biscuits for the gold, a hand warmer for the frankincense and dalgona candy for the myrrh.",
+          "The campaign was the work of Dongbangbaksa, “the Magi,” a Christian gift company founded in 1982. It also gave out 7,000 cards for handwritten greetings and encouraged churches to take up again the fading custom of carols at dawn. The company’s head, Park Eun-cheol, said that the presents went so fast because people need comfort, and that the real givers were the churches, missions, businesses and believers who joined in."
+        ]
+      },
+      "source": {
+        "name": "고신뉴스",
+        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38609",
+        "date": "2026-12-25"
+      },
+      "art": {
+        "type": "figure",
+        "value": "500",
+        "label": {
+          "ko": "개의 선물이 30분 만에",
+          "en": "presents, gone in half an hour"
+        }
+      }
+    },
+    "kosindesign": {
+      "kicker": {
+        "ko": "디자인 · 부산",
+        "en": "Design · Busan"
+      },
+      "title": {
+        "ko": "고신대 학생 20명, 디자인 공모전 수상",
+        "en": "Twenty Kosin Students Win Design Prizes"
+      },
+      "body": {
+        "ko": [
+          "고신대학교 시각디자인학과 학생 20명이 한국디자인트렌드학회가 연 2026 국제사이버디자인트렌드공모전에서 상을 받았다. 24명이 40점을 냈고, 지난해 수상자는 15명이었다. 4학년 임해인 학생은 개인 맞춤형 바디케어 브랜드 ‘BANIQUE’로 동상을 받았다."
+        ],
+        "en": [
+          "Twenty students of visual design at Kosin University won prizes in an international competition held by the Korea Design Trend Society. Twenty-four had entered 40 works; last year 15 won. Im Hae-in, in the fourth year, took a bronze prize for BANIQUE, a brand of body care made to each customer’s needs."
+        ]
+      },
+      "source": {
+        "name": "고신뉴스",
+        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38607",
         "date": "2026-12-25"
       }
     }

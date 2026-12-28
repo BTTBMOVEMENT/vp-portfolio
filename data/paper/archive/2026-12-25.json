@@ -6,13 +6,16 @@
       "lead": {
         "id": "migrants",
         "size": "xl",
-        "film": "above",
+        "art": "above",
         "columns": 3
       },
       "teasers": [
         "keepxmas",
         "bethlehem",
-        "creation"
+        "creation",
+        "moderator",
+        "rice",
+        "plantinga"
       ]
     },
     "korea": [
@@ -61,14 +64,31 @@
         "art": "beside"
       },
       {
-        "id": "plantinga",
-        "size": "m",
-        "columns": 2
+        "row": "wide",
+        "items": [
+          {
+            "id": "plantinga",
+            "size": "m",
+            "columns": 2
+          },
+          {
+            "id": "books",
+            "size": "s"
+          }
+        ]
       },
       {
-        "id": "books",
-        "size": "m",
-        "art": "above"
+        "row": 2,
+        "items": [
+          {
+            "id": "rice",
+            "size": "s"
+          },
+          {
+            "id": "draayer",
+            "size": "s"
+          }
+        ]
       },
       {
         "row": 2,
@@ -91,9 +111,18 @@
         "film": "beside"
       },
       {
-        "id": "cgk",
-        "size": "m",
-        "columns": 2
+        "row": "wide",
+        "items": [
+          {
+            "id": "cgk",
+            "size": "m",
+            "columns": 2
+          },
+          {
+            "id": "moderator",
+            "size": "s"
+          }
+        ]
       },
       {
         "row": "wide",
@@ -166,9 +195,17 @@
         ]
       },
       {
-        "id": "epc",
-        "size": "s",
-        "columns": 2
+        "row": 2,
+        "items": [
+          {
+            "id": "epc",
+            "size": "s"
+          },
+          {
+            "id": "christofgod",
+            "size": "s"
+          }
+        ]
       }
     ],
     "journals": [
@@ -269,13 +306,13 @@
         "date": "2026-12-22"
       },
       "reporter": "korea",
-      "video": {
-        "id": "aegsLZ5a5x4",
-        "title": {
-          "ko": "암미선교회를 찾아간 뉴스 (2019년 10월)",
-          "en": "A visit to Ammi Mission (October 2019, Korean)"
-        },
-        "channel": "GOODTV NEWS"
+      "art": {
+        "type": "figure",
+        "value": "5",
+        "label": {
+          "ko": "명이 1995년 성탄 전날 드린 예배에서 시작됐다",
+          "en": "workers came to the first service, on Christmas Eve 1995"
+        }
       }
     },
     "parkhc": {
@@ -1269,6 +1306,106 @@
             "by": "Whitefield"
           }
         ]
+      }
+    },
+    "rice": {
+      "kicker": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles"
+      },
+      "title": {
+        "ko": "추수감사주일, 강단 앞에 쌓은 쌀 333포",
+        "en": "Three Hundred Bags of Rice for Thanksgiving"
+      },
+      "body": {
+        "ko": [
+          "미국 로스앤젤레스의 한인 교회인 올림픽장로교회(북미주개혁교회, CRC)는 3년째 추수감사주일에 과일과 채소 대신 쌀을 쌓는다. 올해는 333포가 모였다. 지난해보다 100포쯤 많고, 첫해에는 88포였다. 교인들은 예배를 마친 뒤 쌀을 싣고 장애인을 섬기는 선교회와 한인 노숙인 쉼터 등 다섯 곳에 직접 전한다. 이 교회의 Sooho Lee 목사는 쌀을 화목제에 빗대며, 먼저 하나님께 드리는 것이라고 말했다."
+        ],
+        "en": [
+          "For the third year Olympic Presbyterian Church, a Korean-speaking Christian Reformed congregation in Los Angeles, kept Thanksgiving Sunday with rice in place of the usual fruit and vegetables. It gathered 333 bags, about 100 more than last year; the first year brought 88. After worship the members load the rice and take it themselves to five organisations, among them a mission to people with disabilities and a Korean homeless shelter. Pastor Sooho Lee likens it to a fellowship offering that is first given to God."
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/12/sharing-the-blessing-of-rice-at-thanksgiving",
+        "date": "2026-12-25"
+      },
+      "deck": {
+        "ko": "로스앤젤레스 한인 교회가 다섯 곳에 나눈다",
+        "en": "A Korean church in Los Angeles shares its harvest"
+      }
+    },
+    "draayer": {
+      "kicker": {
+        "ko": "부고",
+        "en": "In memoriam"
+      },
+      "title": {
+        "ko": "목회자를 돌본 목사, 시드니 드라이어 별세",
+        "en": "Sidney Draayer, a Pastor to Pastors"
+      },
+      "body": {
+        "ko": [
+          "북미주개혁교회(CRC)의 시드니 드라이어 목사가 11월 27일 95세로 별세했다고 교단지 「더 배너」가 전했다. 1958년 안수를 받고 여러 교회를 섬겼으며, 1972년부터 1973년까지 샌디에이고에서 해군 장병을 돌보았다. 1978년 그랜드래피즈 기독교상담센터 소장이 되었고, 1990년에는 목회자와 선교사를 기도와 편지와 방문으로 격려하는 파라클레시스 미니스트리를 시작했다. 2003년 이 일에서 물러난 뒤에도 세 교회에서 임시 목사로 섬겼다."
+        ],
+        "en": [
+          "The Rev. Sidney Draayer of the Christian Reformed Church died on 27 November at the age of 95, The Banner reports. Ordained in 1958, he served several churches and, in 1972 and 1973, sailors of the U.S. Navy in San Diego. He became director of the Christian Counseling Center in Grand Rapids in 1978. In 1990 he began Paraklesis Ministries, which encourages pastors and missionaries with prayer, letters and visits. After retiring from it in 2003 he was interim pastor of three congregations."
+        ]
+      },
+      "source": {
+        "name": "The Banner",
+        "url": "https://www.thebanner.org/news/2026/12/in-memoriam-rev-sidney-draayer",
+        "date": "2026-12-25"
+      }
+    },
+    "moderator": {
+      "kicker": {
+        "ko": "스코틀랜드",
+        "en": "Scotland"
+      },
+      "title": {
+        "ko": "“위기 속에서도 임마누엘”",
+        "en": "“Immanuel Is With Us”"
+      },
+      "body": {
+        "ko": [
+          "스코틀랜드 자유교회 총회장 캘럼 이언 매클라우드 목사가 성탄절에 메시지를 냈다. 경제가 불확실하고 인공지능을 둘러싼 불안이 큰 겨울이며 국제 정세도 위기이지만, 임마누엘, 곧 하나님이 우리와 함께 계신다고 했다. 날마다 듣는 뉴스와 달리 누가복음 2장이 전하는 소식은 모든 사람을 위한 큰 기쁨이며, 예수를 믿는 이는 그분의 손안에서 영원히 안전하다고 전했다."
+        ],
+        "en": [
+          "The Moderator of the Free Church of Scotland, Rev Calum Iain Macleod, published a message on Christmas Day. In a winter of economic uncertainty, unease over AI and geopolitical crisis, it says, Immanuel is still God with us. Unlike the day’s other news, the news in Luke 2 brings great joy for all people. Those who trust in Jesus are safe in his hands, now and for eternity."
+        ]
+      },
+      "source": {
+        "name": "Free Church of Scotland",
+        "url": "https://freechurch.org/moderators-christmas-message-2026/",
+        "date": "2026-12-25"
+      },
+      "deck": {
+        "ko": "스코틀랜드 자유교회 총회장의 성탄 메시지",
+        "en": "The Free Church Moderator’s Christmas message"
+      }
+    },
+    "christofgod": {
+      "kicker": {
+        "ko": "기고",
+        "en": "Opinion"
+      },
+      "title": {
+        "ko": "예수를 ‘그리스도’라 부르는 뜻",
+        "en": "What the Name “Christ” Claims"
+      },
+      "body": {
+        "ko": [
+          "스탠 게일은 성탄절에 「아퀼라 리포트」에 실린 글에서, 예수를 그리스도라 부르는 것은 구약이 메시아에 관해 알린 모든 것을 그분께 돌리는 일이라고 말한다. 헬라어 ‘그리스도’는 히브리어 ‘메시아’를 옮긴 말로, ‘기름 부음 받은 이’라는 뜻이다. 게일은 구약이 약속한 이를 모세보다 큰 선지자, 스스로 제물이 되는 온전한 제사장, 다윗의 계보에서 나는 궁극의 왕으로 설명한다."
+        ],
+        "en": [
+          "To say that Jesus is the Christ is to give him all that the Old Testament announced about the Messiah, Stan Gale argues in an article carried by The Aquila Report on Christmas Day. The Greek “Christ” translates the Hebrew “Messiah”, the Anointed One. Gale describes the one promised as a prophet greater than Moses, a perfect priest who is also the sacrifice, and the ultimate king of David’s line."
+        ]
+      },
+      "source": {
+        "name": "The Aquila Report",
+        "url": "https://theaquilareport.com/the-christ-of-god/",
+        "date": "2026-12-25"
       }
     }
   }

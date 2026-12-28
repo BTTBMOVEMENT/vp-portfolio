@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-27",
-  "number": 3,
+  "date": "2026-12-28",
+  "number": 4,
   "pages": {
     "front": {
       "lead": {
-        "id": "samil",
+        "id": "birthgift",
         "size": "xl",
         "art": "above",
         "columns": 3
       },
       "teasers": [
-        "bujeon",
-        "otorder",
-        "wazang",
-        "magigifts",
-        "girona",
-        "lauer"
+        "jungseoul",
+        "compton",
+        "anxiety",
+        "ccsi",
+        "wsapp",
+        "felch"
       ]
     },
     "korea": [
       {
-        "id": "bujeon",
+        "id": "jungseoul",
         "size": "l",
-        "art": "above",
         "columns": 2
       },
       {
-        "id": "altschools",
+        "id": "samil",
         "size": "m",
         "columns": 2
       },
@@ -34,11 +33,11 @@
         "row": 2,
         "items": [
           {
-            "id": "busan",
+            "id": "wsapp",
             "size": "s"
           },
           {
-            "id": "gms",
+            "id": "busan",
             "size": "s"
           }
         ]
@@ -46,7 +45,7 @@
     ],
     "northAmerica": [
       {
-        "id": "thielman",
+        "id": "compton",
         "size": "l",
         "art": "beside"
       },
@@ -72,7 +71,7 @@
             "size": "s"
           },
           {
-            "id": "lauer",
+            "id": "felch",
             "size": "s"
           }
         ]
@@ -106,7 +105,7 @@
             "size": "s"
           },
           {
-            "id": "transcarpathia",
+            "id": "missionyear",
             "size": "s"
           }
         ]
@@ -125,29 +124,21 @@
         "columns": 2
       },
       {
-        "id": "vietnam",
+        "id": "ccsi",
         "size": "m",
         "columns": 2
       }
     ],
     "theology": [
       {
-        "id": "otorder",
+        "id": "anxiety",
         "size": "l",
         "columns": 2
       },
       {
-        "row": 2,
-        "items": [
-          {
-            "id": "xmasday",
-            "size": "s"
-          },
-          {
-            "id": "wallace",
-            "size": "s"
-          }
-        ]
+        "id": "otorder",
+        "size": "m",
+        "columns": 2
       },
       {
         "id": "purvis",
@@ -221,66 +212,6 @@
     ]
   },
   "stories": {
-    "gms": {
-      "kicker": {
-        "ko": "예장합동 · 선교",
-        "en": "Korea · Mission"
-      },
-      "title": {
-        "ko": "기도할 사람 칠천 명을 찾는다",
-        "en": "Seven Thousand to Pray"
-      },
-      "body": {
-        "ko": [
-          "예장합동 총회세계선교회(GMS)가 2027년 세계선교대회를 앞두고 기도할 사람 7,000명을 모은다. 이 일을 맡은 위원회가 12월 23일 용인제일교회에서 첫 모임을 열었다. 여섯 팀으로 나누고, 팀은 목사의 아내들이 이끈다. 대회는 내년 6월 30일부터 7월 3일까지 대전중앙교회에서 열린다."
-        ],
-        "en": [
-          "The Global Mission Society (GMS) of the Hapdong churches is looking for 7,000 people to pray for its 2027 world mission conference. The committee in charge first met on 23 December at Yongin Jeil Church. It has six teams, each led by a pastor’s wife. The conference will be held at Daejeon Central Church from 30 June to 3 July."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509932",
-        "date": "2026-12-24"
-      }
-    },
-    "thielman": {
-      "kicker": {
-        "ko": "미국 PCA",
-        "en": "United States · PCA"
-      },
-      "title": {
-        "ko": "프랭크 틸먼, 37년 강의를 마치다",
-        "en": "Frank Thielman Retires After 37 Years"
-      },
-      "deck": {
-        "ko": "바울을 가르치며 목사들을 길러 낸 신약학자",
-        "en": "A scholar of Paul who trained pastors"
-      },
-      "body": {
-        "ko": [
-          "신약학자 프랭크 틸먼이 올해 말 비슨 신학교에서 은퇴한다. 그는 미국장로교회(PCA) 목사로, 학교가 문을 연 이듬해인 1989년부터 앨라배마주 버밍햄에서 헬라어와 신약을 가르쳤다. 바울의 율법 이해를 다룬 책 두 권과 빌립보서, 에베소서, 로마서 주석, 『신약신학』을 썼고, 최근에는 바울 전기 『Paul, Apostle of Grace』를 냈다.",
-          "글을 쓴 브래드 앨리슨 목사는 틸먼이 다닌 교회를 31년 동안 목회했다. 그는 틸먼이 헬라어 본문을 설교까지 이어 주려고 애썼으며, 겸손하고 온유한 사람이라고 적었다. 은퇴 뒤에도 설교하고 가르치고 글을 쓸 계획이다."
-        ],
-        "en": [
-          "The New Testament scholar Frank Thielman retires from Beeson Divinity School in Birmingham, Alabama, at the end of this year. A minister of the Presbyterian Church in America (PCA), he came in 1989, a year after the school opened. He has written two books on Paul and the law, commentaries on Philippians, Ephesians and Romans, and a theology of the New Testament. His latest work is a life of Paul, Paul, Apostle of Grace.",
-          "The tribute is by Brad Allison, who was pastor of Thielman’s church for 31 years. He recalls a humble and gentle man who wanted students to go from the Greek text all the way to the sermon. Thielman plans to keep preaching, teaching and writing."
-        ]
-      },
-      "source": {
-        "name": "byFaith",
-        "url": "https://byfaithonline.com/scholarship-in-service-of-the-church-a-tribute-to-frank-thielman/",
-        "date": "2026-12-21"
-      },
-      "art": {
-        "type": "figure",
-        "value": "37",
-        "label": {
-          "ko": "년 동안 비슨 신학교에서",
-          "en": "years at Beeson Divinity School"
-        }
-      }
-    },
     "purvis": {
       "kicker": {
         "ko": "새 책 · 방송",
@@ -432,29 +363,6 @@
             }
           }
         ]
-      }
-    },
-    "transcarpathia": {
-      "kicker": {
-        "ko": "우크라이나 자카르파탸",
-        "en": "Transcarpathia, Ukraine"
-      },
-      "title": {
-        "ko": "잔 파비안 감독 재선",
-        "en": "Bishop Zán Fábián Re-elected"
-      },
-      "body": {
-        "ko": [
-          "자카르파탸 개혁교회가 샨도르 잔 파비안 감독을 다시 뽑았다. 평신도 대표에는 벨라 너지가 선출됐다. 선거관리위원회는 11월 16일 개표에서 선거가 유효하다고 확인했다."
-        ],
-        "en": [
-          "The Reformed Church in Transcarpathia has re-elected Sándor Zán Fábián as bishop. Béla Nagy was elected lay president. The election committee confirmed the result as valid on 16 November."
-        ]
-      },
-      "source": {
-        "name": "Reformed Church in Hungary",
-        "url": "https://reformatus.hu/english/news/election-results-in-the-reformed-church-in-transcarpathia/",
-        "date": "2026-12-14"
       }
     },
     "plantinga": {
@@ -705,45 +613,6 @@
       },
       "reporter": "africa"
     },
-    "altschools": {
-      "kicker": {
-        "ko": "한국 · 기독교 교육",
-        "en": "Korea · Christian education"
-      },
-      "title": {
-        "ko": "대안학교 등록 신청, 열에 여섯은 돌려보냈다",
-        "en": "Most Alternative Schools Refused Registration"
-      },
-      "deck": {
-        "ko": "기독교 학교들 긴급 세미나, “취지는 공감하나 자율성이 걱정”",
-        "en": "Christian schools share the aim of openness but fear for their freedom"
-      },
-      "body": {
-        "ko": [
-          "올해 1월부터 11월까지 대안교육기관 등록을 신청한 145건 가운데 92건이 반려되고 39건만 승인됐다. 서울은 8건이 모두, 경기는 74건 가운데 68건이 반려됐다. 사학법인미션네트워크는 22일 서울 여의도에서 긴급 세미나를 열었다.",
-          "교육부는 2025년 11월 시·도교육청과 함께 교육의 중립성을 세우기 위한 관리 강화 방안을 내놓았다. 올해 5월에는 폐쇄명령을 따르지 않으면 이행강제금을 물리는 법 개정안이 국회를 통과했다.",
-          "네트워크 이사장 이재훈 목사는 공공성과 투명성을 높이려는 정책 취지에는 공감하지만, 종교계 대안학교의 자율성과 건학이념이 제한될 수 있다고 우려했다. 박상진 한동대 교수는 미등록 시설을 제도 안으로 들이려고 만든 등록제가 학교를 가려내고 닫는 도구가 되었다고 비판했다. 기사에는 교육부의 답변이 실리지 않았다."
-        ],
-        "en": [
-          "From January to November there were 145 applications in Korea to register alternative schools. Of these 92 were turned back and 39 approved. Seoul refused all eight, and Gyeonggi Province 68 of 74. A network of Christian school foundations held an emergency seminar in Seoul on 22 December.",
-          "In November 2025 the Education Ministry announced closer supervision to secure neutrality in education. In May this year the National Assembly passed a change in the law that allows fines when a school ignores an order to close.",
-          "Rev. Lee Jae-hoon, who chairs the network, agrees with the aim of openness but fears for the freedom and founding purpose of religious schools. Prof. Park Sang-jin of Handong Global University says a register made to bring schools into the system has become a tool for closing them. The report carries no reply from the ministry."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509943",
-        "date": "2026-12-24"
-      },
-      "art": {
-        "type": "figure",
-        "value": "92",
-        "label": {
-          "ko": "건 반려, 신청 145건 가운데",
-          "en": "of 145 applications turned back"
-        }
-      }
-    },
     "busan": {
       "kicker": {
         "ko": "예장합동 · 신학교",
@@ -913,32 +782,6 @@
       },
       "reporter": "asia"
     },
-    "vietnam": {
-      "kicker": {
-        "ko": "베트남",
-        "en": "Vietnam"
-      },
-      "title": {
-        "ko": "베트남, 새해부터 온라인 예배도 법으로 관리",
-        "en": "Vietnam Will Regulate Worship Online"
-      },
-      "body": {
-        "ko": [
-          "베트남의 개정 종교법이 2027년 1월 1일 시행된다. 온라인 설교와 예배, 성경공부도 활동에 따라 당국에 신고하거나 등록하고 승인을 받아야 한다. 당국은 법에 어긋난다고 본 내용을 지우거나 막으라고 플랫폼에 요구할 수 있다.",
-          "정부는 디지털 시대에 합법적인 종교 활동을 보호하려는 법이며 행정 절차도 56개에서 53개로 줄었다고 설명한다. 국제기독연대(ICC)는 등록하지 않은 교회와 가정교회의 부담이 커질 수 있다고 우려한다."
-        ],
-        "en": [
-          "Vietnam’s revised law on religion takes effect on 1 January 2027. Sermons, services and Bible studies held online will need notice, registration or approval, depending on the activity. The authorities may tell platforms to remove or block what they judge unlawful.",
-          "The government says that the law protects lawful religious life in a digital age, and that it cuts administrative procedures from 56 to 53. International Christian Concern (ICC) fears a heavier burden on unregistered churches and house churches."
-        ]
-      },
-      "source": {
-        "name": "크리스천투데이 · VietNamNet",
-        "url": "https://www.christiantoday.co.kr/news/379555",
-        "date": "2026-12-24"
-      },
-      "reporter": "asia"
-    },
     "samil": {
       "kicker": {
         "ko": "서울 용산 · 예장합동",
@@ -981,68 +824,6 @@
       },
       "reporter": "korea"
     },
-    "bujeon": {
-      "kicker": {
-        "ko": "부산 · 예장합동",
-        "en": "Busan · Hapdong"
-      },
-      "title": {
-        "ko": "부전교회, 떠난 교단으로 돌아가기로",
-        "en": "A Busan Church Votes to Return"
-      },
-      "deck": {
-        "ko": "탈퇴 여섯 달 만의 결의, 청빙 투표를 두고는 의견이 갈린다",
-        "en": "Six months after leaving, one question remains: the call of its pastor"
-      },
-      "body": {
-        "ko": [
-          "부산 부전교회가 11월 29일 공동의회에서 교단과 노회로 돌아가기로 결의했다. 2,399명이 투표해 2,350명이 찬성했다. 이 교회는 담임목사 청빙을 둘러싼 갈등 끝에 올해 6월 7일 노회 탈퇴를 결의했다. 교회는 대규모 부채의 상환 연장 기일을 앞두고 법적 대표자가 필요했다고 설명한다.",
-          "교회는 절차상의 실수와 갈등을 공식 사과하고 밀린 상회비 납부 등 노회의 요구를 이행하겠다고 했다. 다만 탈퇴한 상태에서 6월 28일 백신종 목사를 담임목사로 확정한 투표는 인정해 달라고 요청한다.",
-          "동부산노회의 의견은 갈린다. 한쪽은 탈퇴 상태에서 한 투표는 교회법상 효력이 없으니 노회가 보낸 임시당회장 아래에서 다시 투표해야 한다고 본다. 다른 쪽은 같은 목사를 두고 세 번 투표하는 것은 불합리하다고 본다. 총회임원회는 12월 17일 이 교회의 ‘부산노회’ 가입을 허락했다. 노회의 고유한 권한이 흔들릴 수 있다는 우려도 나온다."
-        ],
-        "en": [
-          "Bujeon Church in Busan voted on 29 November to return to the Hapdong denomination and its presbytery. Of 2,399 votes, 2,350 were in favour. The church had voted to leave on 7 June this year, after a conflict over the call of a senior pastor. It says that it needed a legal representative before the date for extending a large debt.",
-          "The church has formally apologised for errors of procedure and for the conflict, and promises to meet the presbytery’s demands, among them the payment of overdue dues. But it asks the presbytery to recognise the vote of 28 June, taken while it was outside, that confirmed Rev. Baek Sin-jong as senior pastor.",
-          "Members of East Busan Presbytery disagree. Some say that a vote taken outside the denomination has no force in church law and must be held again under a moderator sent by the presbytery. Others think it unreasonable to vote a third time on the same pastor. On 17 December the officers of the General Assembly allowed the church to join “Busan Presbytery.” Some fear that this could weaken the presbytery’s own authority."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509890",
-        "date": "2026-12-21"
-      },
-      "art": {
-        "type": "figure",
-        "value": "98%",
-        "label": {
-          "ko": "찬성, 2,399명 투표",
-          "en": "in favour, of 2,399 votes"
-        }
-      }
-    },
-    "lauer": {
-      "kicker": {
-        "ko": "48년 전 오늘 · 미국 OPC",
-        "en": "Forty-eight years ago today · OPC"
-      },
-      "title": {
-        "ko": "결혼하고 일곱 해 뒤, 일본으로",
-        "en": "From a Wedding to Japan"
-      },
-      "body": {
-        "ko": [
-          "1978년 12월 27일 스튜어트 ‘우디’ 라우어와 로리 글리슨이 결혼했다. 두 사람은 피츠버그의 대학생 선교 단체에서 함께 일하다 만났다. 우디는 1985년 목사로 안수받고 2015년까지 30년 동안 정통장로교회(OPC) 선교사로 일본에서 섬겼다. 로리는 자녀들을 집에서 가르치며 이웃 여성들에게 요리와 영어를 가르쳤다. 2011년 대지진과 쓰나미 뒤에는 OPC 구호기금으로 부서진 건물을 사서 고쳤고, 그곳이 지역 주민을 섬기는 노조미 센터가 됐다."
-        ],
-        "en": [
-          "Stewart “Woody” Lauer and Laurie Gleason were married on 27 December 1978. They had met while working for a campus ministry based in Pittsburgh. Woody was ordained in 1985 and served in Japan until 2015 as a missionary of the Orthodox Presbyterian Church (OPC). Laurie taught their children at home and gave local women lessons in cooking and English. After the earthquake and tsunami of 2011, the church’s relief fund bought a damaged building. Short-term teams repaired it, and it became the Nozomi Center, which serves the community."
-        ]
-      },
-      "source": {
-        "name": "OPC",
-        "url": "https://www.opc.org/today.html?history_id=937",
-        "date": "2026-12-27"
-      }
-    },
     "otorder": {
       "kicker": {
         "ko": "성경 읽기 · 기고",
@@ -1072,52 +853,6 @@
         "name": "The Aquila Report",
         "url": "https://theaquilareport.com/does-the-order-of-old-testament-books-matter/",
         "date": "2026-12-26"
-      }
-    },
-    "xmasday": {
-      "kicker": {
-        "ko": "성탄절 · 의견",
-        "en": "Christmas · Opinion"
-      },
-      "title": {
-        "ko": "성탄절을 지켜도 되는가",
-        "en": "Should We Celebrate Christmas?"
-      },
-      "body": {
-        "ko": [
-          "싱클레어 퍼거슨은 신약의 신자에게 따로 거룩한 날은 없으며, 스코틀랜드의 개혁자들이 성탄절을 없앤 데도 까닭이 있었다고 인정한다. 성경이 명하지 않았으니 지키지 말아야 한다는 친구들의 의견도 소개한다. 그래도 교회가 설교의 주제와 때를 정할 자유가 있듯이, 해마다 성육신을 묵상하는 일도 그 자유에 든다고 본다. 성탄절은 다른 날보다 거룩하지 않지만 말씀과 기도와 찬송으로 구별할 수 있다는 것이다. 2024년에 처음 나온 글이다."
-        ],
-        "en": [
-          "Sinclair Ferguson grants that New Testament believers have no special holy days, and that the Scottish Reformers had reasons for dropping Christmas. He has friends who say that churches should not keep what Scripture does not command. Yet a church is free to choose the themes and times of its preaching, he answers, and a yearly look at the incarnation belongs to that freedom. The day is no holier than others, but it can be set apart by the Word, prayer and praise. The article first appeared in 2024."
-        ]
-      },
-      "source": {
-        "name": "Ligonier Ministries",
-        "url": "https://learn.ligonier.org/articles/should-we-celebrate-christmas",
-        "date": "2026-12-24"
-      }
-    },
-    "wallace": {
-      "kicker": {
-        "ko": "교리 · 그리스도의 두 본성",
-        "en": "Doctrine · The two natures"
-      },
-      "title": {
-        "ko": "“본성은 존재하고, 인격은 행동한다”",
-        "en": "“Natures Exist and Persons Act”"
-      },
-      "body": {
-        "ko": [
-          "미국장로교회(PCA) 피터 월리스 목사의 글을 정통장로교회(OPC)가 첫 화면에 올렸다. 『뉴 호라이즌스』 2003년 12월호에 실렸던 글이다. 구속자는 사람의 죄를 갚을 참사람이면서 하나님의 진노를 견딜 참하나님이어야 했다. 451년 칼케돈 공의회는 그리스도가 한 인격 안에 두 본성을 지니신다고 고백했다. 그래서 “예수의 인성이 울었다”고 말하면 안 된다. 걷는 것은 내 본성이 아니라 나이듯이, 우신 분은 예수 자신이다."
-        ],
-        "en": [
-          "The Orthodox Presbyterian Church features an essay by Peter J. Wallace, a pastor in the Presbyterian Church in America, first printed in New Horizons in December 2003. The Redeemer had to be true man to pay for human sin, and true God to bear God’s wrath. The Council of Chalcedon confessed in 451 that Christ is one person in two natures. So we should not say that his human nature wept. It is not my nature that takes a walk, but I; and it was Jesus himself who wept."
-        ]
-      },
-      "source": {
-        "name": "OPC · New Horizons",
-        "url": "https://www.opc.org/feature.html?feature_id=721",
-        "date": "2003-12"
       }
     },
     "magigifts": {
@@ -1178,6 +913,232 @@
         "name": "고신뉴스",
         "url": "https://www.kosinnews.com/news/articleView.html?idxno=38607",
         "date": "2026-12-25"
+      }
+    },
+    "birthgift": {
+      "kicker": {
+        "ko": "경북 경산",
+        "en": "Gyeongsan, Korea"
+      },
+      "title": {
+        "ko": "아기 2,000명째, 교회가 축하금을 전하다",
+        "en": "A Church’s Gift Reaches Its 2,000th Child"
+      },
+      "deck": {
+        "ko": "2024년 9월부터 신생아와 입양아 한 명에 20만 원씩",
+        "en": "Since 2024 every newborn and adopted baby in the city has been offered 200,000 won"
+      },
+      "body": {
+        "ko": [
+          "경북 경산중앙교회(김종원 목사)가 27일 주일 3부 예배 뒤 당회실에서 2,000번째 ‘아이드림 축하금’을 전했다. 받은 가정은 이 교회를 섬기는 박휘 목사와 박다솔 사모 부부이고, 아기 이름은 하이다. 김 목사와 당회원들이 박수로 맞았다.",
+          "박 목사는 하이가 하나님께서 4년 만에 주신 자녀라고 말했다. 이웃 사랑을 흘려보내는 자리에 함께한 일이 잊지 못할 추억이 될 것 같다고도 했다.",
+          "교회는 2024년 7월 경산시와 저출산 극복을 위한 협약을 맺고, 그해 9월 1일부터 대경월드휴먼브리지와 함께 이 일을 해 왔다. 경산시에 주소를 둔 신생아나 태어난 지 12개월이 안 된 입양아가 한 명에 현금 20만 원을 받는다. 지금까지 전한 돈은 4억 원이 넘는다.",
+          "김 목사는 “선한 일을 시작하면 선함이 쌓이고 모인다”며 교인들과 경산시에 감사했다. 조현일 시장은 경산이 경북에서 출산율이 가장 높으며 축하금의 영향도 있는 것 같다고 말했다. 기사에 출산율 수치는 나오지 않는다."
+        ],
+        "en": [
+          "On Sunday, 27 December, after the third service, Gyeongsan Joongang Church in North Gyeongsang Province gave its “I Dream” gift for the 2,000th time. It went to Rev. Park Hwi, who serves on the church’s staff, Park Da-sol and their daughter Hai. The senior pastor, Rev. Kim Jong-won, and the elders welcomed the family with applause.",
+          "Park said that God had given them Hai after four years, and that they would not forget being part of a work that passes on love for one’s neighbour.",
+          "The church signed an agreement with the city of Gyeongsan in July 2024 to help with Korea’s low birth rate. Since 1 September that year it has run the scheme with a partner charity, Daegyeong World Human Bridge. Every newborn registered in the city, and every adopted child under 12 months, receives 200,000 won in cash. More than 400 million won has been given so far.",
+          "Once a good work is begun, Kim said, goodness gathers and grows. Mayor Cho Hyun-il said that Gyeongsan has the highest birth rate in the province and that the gifts seem to have played a part. The report gives no figures for the birth rate."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509955",
+        "date": "2026-12-27"
+      },
+      "art": {
+        "type": "figure",
+        "value": "4",
+        "label": {
+          "ko": "년 만에 태어난 아기 하이",
+          "en": "years until baby Hai was born"
+        }
+      },
+      "reporter": "korea"
+    },
+    "jungseoul": {
+      "kicker": {
+        "ko": "한국 · 예장합신",
+        "en": "Korea · Hapshin"
+      },
+      "title": {
+        "ko": "노회와 교회가 총회를 상대로 소송을 냈다",
+        "en": "A Presbytery and a Church Sue Their Assembly"
+      },
+      "deck": {
+        "ko": "1월 20일과 27일 가처분 심문",
+        "en": "Hearings are set for 20 and 27 January"
+      },
+      "body": {
+        "ko": [
+          "예장합신 중서울노회가 총회를 상대로 사회 법정에 소송을 냈다. 노회 행정을 총회전권위원회에 맡긴 제111회 총회 결의가 무효이며, 노회가 스스로 뽑은 노회장의 지위를 확인해 달라는 내용이다. 총회는 12월 16일 소장을 받았다.",
+          "총회는 상설재판국이 이 노회의 봄 정기노회를 무효로 판결했으므로 노회에 임원이 없다고 본다. 기쁨의교회도 중서울노회와 총회를 상대로 소송을 냈다. 상설재판국이 노회 가입을 취소하자, 교단에 속한 지교회임을 확인해 달라고 한 것이다.",
+          "판결이 날 때까지 지위를 임시로 인정해 달라는 가처분도 신청되어 2027년 1월 20일과 27일에 심문이 열린다. 총회 임원회는 법률대리인을 찾고 있고, 총회치리협력위원회는 22일 화상회의에서 적극 대응하기로 했다. 이 소식을 전한 기독교개혁신보는 합신 교단의 신문이다. 기사에는 노회와 교회의 말이 직접 실리지 않았다. 신문은 성도 사이의 송사를 경계한 고린도전서 6장을 들어 전국 교회에 기도를 부탁했다."
+        ],
+        "en": [
+          "Joongseoul Presbytery of the Hapshin denomination in Korea has sued its own General Assembly in the civil courts. It asks the court to void the decision of the 111th Assembly that handed the presbytery’s administration to a commission, and to confirm the moderator whom the presbytery elected itself. The Assembly received the papers on 16 December.",
+          "The Assembly holds that the presbytery has no officers, because the standing judicial commission declared its regular spring meeting void. Gippeum Church has sued both the presbytery and the Assembly. The same commission cancelled its admission to the presbytery, and the church asks to be confirmed as a congregation of the denomination.",
+          "The court has also been asked to recognise their standing until it rules, with hearings on 20 and 27 January 2027. The Assembly’s officers are looking for a lawyer, and one of its committees resolved on 22 December to contest the cases. The report comes from the denomination’s own newspaper and does not quote the presbytery or the church. The paper points to 1 Corinthians 6, on lawsuits between believers, and asks churches across the country to pray."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33412",
+        "date": "2026-12-28"
+      }
+    },
+    "wsapp": {
+      "kicker": {
+        "ko": "예장합신 · 표준문서",
+        "en": "Korea · Hapshin"
+      },
+      "title": {
+        "ko": "웨스트민스터 표준문서, 휴대폰 앱으로",
+        "en": "The Westminster Standards on a Phone"
+      },
+      "body": {
+        "ko": [
+          "예장합신 숭신교회(임형택 목사)가 「웨스트민스터 표준문서 모바일 앱」을 총회에 기증했다. 14일 총회 사무실에서 기증식이 열렸고, 총회장 박찬식 목사가 교회에 감사장을 전했다. 앱에서는 웨스트민스터 신앙고백서와 대·소요리문답을 휴대폰으로 읽을 수 있다. 신문은 앱이 총회와 교회의 신앙교육과 연구에 쓰일 것으로 내다봤다. 내려받는 방법은 기사에 나오지 않는다."
+        ],
+        "en": [
+          "Soongshin Church in Korea has given its denomination, Hapshin, a mobile app with the Westminster Confession and the Larger and Shorter Catechisms. The moderator, Rev. Park Chan-sik, presented a letter of thanks to the church on 14 December. The denomination’s newspaper expects it to serve teaching and study in the churches, but does not say how to download it."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33406",
+        "date": "2026-12-28"
+      }
+    },
+    "compton": {
+      "kicker": {
+        "ko": "로스앤젤레스 · RCUS",
+        "en": "Los Angeles · RCUS"
+      },
+      "title": {
+        "ko": "컴프턴에 뿌리내리려는 교회",
+        "en": "A Church Puts Down Roots in Compton"
+      },
+      "body": {
+        "ko": [
+          "미국개혁교회(RCUS)가 전한 소식이다. 로스앤젤레스 남부의 리폼드 처치 LA(Reformed Church LA)가 오래된 교회 건물과 주차장을 사게 됐다. 교회는 하나님이 컴프턴시에 뿌리내릴 큰 문을 여셨다고 감사했다.",
+          "이 교회는 린우드 파크의 세인트프랜시스 병원 바로 뒤에서 시작했고, 몇 달 뒤부터 가까운 루터교회 건물을 빌려 썼다. 주일 예배 말고는 건물을 쓰기가 어려워 답을 몇 주씩 기다렸고, 주중에 모이는 곳은 안전하지 않았다. 지금은 차를 10대에서 12대 댈 수 있지만 새 주차장에는 40대가 들어간다. 한 달에 두 번 스페인어 성경공부도 하며, 스페인어 예배를 함께 시작할 사람들을 모으고 있다."
+        ],
+        "en": [
+          "Reformed Church LA, in the south of Los Angeles, is buying an old church building and its car park. The news comes from the Reformed Church in the United States (RCUS). The congregation gives thanks that God has opened “a giant door” for it to put down roots in the city of Compton.",
+          "The church began in Lynwood Park, directly behind St. Francis Medical Center, and a few months later rented space from a Lutheran church nearby. Outside Sunday worship it could seldom use the building and waited weeks for an answer. Its midweek meeting place was not safe. Today there is room for 10 to 12 cars; the new car park holds 40. A Bible study in Spanish meets twice a month, with a Spanish service in view."
+        ]
+      },
+      "source": {
+        "name": "RCUS News",
+        "url": "https://rcus.org/straight-into-compton/",
+        "date": "2026-12-23"
+      },
+      "art": {
+        "type": "figure",
+        "value": "40",
+        "label": {
+          "ko": "대를 댈 수 있는 새 주차장",
+          "en": "cars will fit, up from a dozen"
+        }
+      }
+    },
+    "felch": {
+      "kicker": {
+        "ko": "52년 전 오늘 · 미국 OPC",
+        "en": "Fifty-two years ago today · OPC"
+      },
+      "title": {
+        "ko": "엑스선 기계를 만든 소년과 선교사의 딸",
+        "en": "The Boy With the X-ray Machine"
+      },
+      "body": {
+        "ko": [
+          "1974년 12월 28일 더글러스 펠치와 수전 와이머가 결혼했다. 두 사람은 휘튼 대학에서 만났다. 더글러스는 초등학교 2학년 때 라디오를, 9학년 때 과학 과제로 엑스선 기계를 만든 소년이었다. 수전은 위클리프 성경번역 선교사의 딸로 멕시코와 파푸아뉴기니에서 자랐다. 더글러스는 정통장로교회(OPC) 목사가 되어 1981년부터 1992년까지 노스캐롤라이나와 버지니아의 두 교회를 섬겼다. 그 뒤 수전은 칼빈 대학에서 영문학을, 더글러스는 카이퍼 대학에서 신학을 가르쳤다."
+        ],
+        "en": [
+          "Douglas Felch and Susan Weimer, who had met at Wheaton College, were married on 28 December 1974. As a boy Doug made a radio in second grade and an X-ray machine for a ninth-grade science project. Susan, a daughter of Wycliffe Bible translators, grew up in Mexico and Papua New Guinea. Doug became a minister of the Orthodox Presbyterian Church and served churches in North Carolina and Virginia from 1981 to 1992. Later Susan taught English at Calvin College, and Doug taught theology at Kuyper College."
+        ]
+      },
+      "source": {
+        "name": "OPC",
+        "url": "https://www.opc.org/today.html?history_id=953",
+        "date": "2026-12-28"
+      }
+    },
+    "ccsi": {
+      "kicker": {
+        "ko": "일본 지바 · MTW",
+        "en": "Chiba, Japan · MTW"
+      },
+      "title": {
+        "ko": "부엌 식탁에서 시작한 학교, 서른 해",
+        "en": "Thirty Years of a School Begun at a Kitchen Table"
+      },
+      "body": {
+        "ko": [
+          "일본 지바의 커버넌트 커뮤니티 스쿨 인터내셔널(옛 게이요 크리스천 스쿨)이 서른 해를 넘겼다. 미국장로교회(PCA) 선교부 MTW의 캐럴 아이버슨 선교사가 부엌 식탁에서 자녀를 가르치던 일이 1990년대 초 학교가 됐다. 첫 학생은 아홉 명이었다. 지금은 1학년부터 12학년까지 50명이 영어와 일본어로 배운다. 일본 목사들도 자녀를 보내고, 이 학교를 통해 교회에 나온 사람도 많다. 교사가 자주 바뀌고 지금은 교장이 없어, MTW는 교장과 교사를 보내 달라고 기도를 부탁한다."
+        ],
+        "en": [
+          "Covenant Community School International in Chiba, Japan, has passed its thirtieth year. It grew out of lessons that Carol Iverson, a missionary with the PCA’s Mission to the World (MTW), gave at a kitchen table, and became a school in the early 1990s with nine pupils. Today about 50 children in grades 1 to 12 learn in English or Japanese. Japanese pastors send their children, and for many people the school was the way into a local church. Teachers change often and there is no principal now. MTW asks for prayer that God will send both."
+        ]
+      },
+      "source": {
+        "name": "Mission to the World",
+        "url": "https://mtw.org/stories/details/when-god-sustains-the-unsustainable-international-school-in-japan-experiences-30-years-of-gods-providential-care/",
+        "date": "2026-12-15"
+      },
+      "reporter": "asia"
+    },
+    "missionyear": {
+      "kicker": {
+        "ko": "네덜란드 · CGK",
+        "en": "Netherlands · CGK"
+      },
+      "title": {
+        "ko": "한 해 동안 한 주제로 전도를 배운다",
+        "en": "One Mission Theme for a Whole Year"
+      },
+      "body": {
+        "ko": [
+          "네덜란드 기독개혁교회(CGK)가 2027–2028년에 한 해 동안 선교 주제 하나를 함께 다룰 교회를 찾는다. 신앙과 일, 시민으로 사는 신자, 기도에 대한 대화, 믿음을 말로 전하기 같은 주제가 있다. 교회가 미리 주제를 고르지 않아도 된다. 먼저 상담하면서 맞는 주제를 함께 정하고, 교단의 상담자가 그 과정을 돕는다. 신청은 2027년 3월 1일까지 받는다."
+        ],
+        "en": [
+          "The Christelijke Gereformeerde Kerken (CGK) in the Netherlands invites congregations to spend the 2027–2028 season on one missionary theme. Among the examples are faith and work, believers as citizens, talking about prayer, and finding words for faith. A church does not have to choose in advance. The theme is settled together in a first conversation, and a consultant then guides the congregation. Churches can sign up until 1 March 2027."
+        ]
+      },
+      "source": {
+        "name": "CGK",
+        "url": "https://cgk.nl/evangelisatie/kies-een-missionair-jaarthema-voor-2027-2028/",
+        "date": "2026-12-21"
+      }
+    },
+    "anxiety": {
+      "kicker": {
+        "ko": "신앙과 삶 · 기고",
+        "en": "Christian life · Opinion"
+      },
+      "title": {
+        "ko": "불안할 때 무엇을 바랄 것인가",
+        "en": "What to Seek When Anxious"
+      },
+      "body": {
+        "ko": [
+          "애런 개리엇 목사는 「테이블톡」 12월호 글에서 그리스도인이 불안 속에서 바랄 첫째 목표는 편안해지는 것이 아니라고 말한다. 그는 이 잡지의 편집장이며 플로리다의 장로교회에서 부목사로 섬긴다. 「아퀼라 리포트」가 27일 이 글을 다시 실었다.",
+          "그가 보기에 불안은 내가 모든 것을 알고 다스려야 한다는 착각에서 자주 나온다. 그러나 만물을 다스리시는 분은 하나님뿐이다. 그는 다섯 가지를 목표로 든다. 믿음, 신실함, 열매, 교제, 하나님을 경외함이다. 이 글은 그 가운데 믿음을 다룬다.",
+          "요셉은 고난이 선으로 바뀌는 것을 보았고(창 50:20), 예수님은 풍랑을 잠잠하게 하신 뒤 제자들에게 믿음이 어디 있느냐고 물으셨다(눅 8:25). 개리엇은 불안이 믿음을 단련하기도 하지만 불신과 죄로 이끌 수도 있으니 깨어 있으라고 권한다. 두려움이 맞는지 따지는 데 매달리지 말고 하나님을 새로 바라보라는 것이다."
+        ],
+        "en": [
+          "Relief is not the Christian’s first goal in anxiety, writes Rev. Aaron L. Garriott in the December issue of Tabletalk. Garriott is the magazine’s managing editor and an associate pastor of a Presbyterian church in Florida. The Aquila Report carried the article on 27 December.",
+          "Anxiety, he argues, often comes from the illusion that we must know and control everything, when God alone rules all things. The writer names five goals instead: faith, faithfulness, fruit, fellowship and fear of God. This article, adapted from a book by Garriott, deals with faith.",
+          "Joseph saw suffering turned to good (Genesis 50:20), and Jesus, after calming the storm, asked the disciples where their faith was (Luke 8:25). Anxiety can refine faith, Garriott writes, but it can also lead to unbelief and sin, so believers must be watchful. The advice is to look at God afresh and not to dwell on whether the fear is justified: “Starve the fear by feeding faith.”"
+        ]
+      },
+      "source": {
+        "name": "The Aquila Report · Tabletalk",
+        "url": "https://theaquilareport.com/anxiety-and-the-fight-for-faith/",
+        "date": "2026-12-27"
       }
     }
   }

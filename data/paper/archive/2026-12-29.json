@@ -25,9 +25,18 @@
         "columns": 2
       },
       {
-        "id": "sarang",
-        "size": "m",
-        "columns": 2
+        "row": "wide",
+        "items": [
+          {
+            "id": "sarang",
+            "size": "m",
+            "columns": 2
+          },
+          {
+            "id": "gmswives",
+            "size": "s"
+          }
+        ]
       },
       {
         "row": 2,
@@ -84,6 +93,11 @@
         "art": "beside"
       },
       {
+        "id": "engage",
+        "size": "m",
+        "columns": 2
+      },
+      {
         "row": "wide",
         "items": [
           {
@@ -135,12 +149,12 @@
         "columns": 2
       },
       {
-        "id": "sermon",
+        "id": "watkin",
         "size": "m",
         "columns": 2
       },
       {
-        "id": "purvis",
+        "id": "sermon",
         "size": "m",
         "columns": 2
       },
@@ -211,29 +225,6 @@
     ]
   },
   "stories": {
-    "purvis": {
-      "kicker": {
-        "ko": "새 책 · 방송",
-        "en": "New book · Podcast"
-      },
-      "title": {
-        "ko": "종교개혁은 어떻게 글로 남았는가",
-        "en": "How the Reformation Was Written Down"
-      },
-      "body": {
-        "ko": [
-          "재커리 퍼비스가 새 책 『Reading the Reformation』(베이커 아카데믹)을 두고 「크라이스트 더 센터」에서 이야기했다. 개혁자들이 어떻게 읽고 썼는지, 인쇄업자와 필사자가 무슨 일을 했는지, 칼빈의 설교가 어떻게 남았고 웨스트민스터 회의는 누가 기록했는지를 다룬다. 1시간 7분, 영어."
-        ],
-        "en": [
-          "Zachary Purvis talks about his new book, Reading the Reformation (Baker Academic), on Christ the Center. He describes how the reformers read and wrote, what printers and scribes did for them, how Calvin’s sermons survived and who took notes at the Westminster Assembly. The programme runs 67 minutes."
-        ]
-      },
-      "source": {
-        "name": "Reformed Forum",
-        "url": "https://reformedforum.org/podcasts/ctc991",
-        "date": "2026-12-25"
-      }
-    },
     "osfarewell": {
       "kicker": {
         "ko": "미국 정통장로교회(OPC)",
@@ -1116,6 +1107,75 @@
       "source": {
         "name": "개혁정론",
         "url": "https://www.reformedjr.com/board02/2144277",
+        "date": "2026-12-29"
+      }
+    },
+    "engage": {
+      "kicker": {
+        "ko": "스코틀랜드 · 기도",
+        "en": "Scotland · Prayer"
+      },
+      "title": {
+        "ko": "열 사람을 정해 기도한 한 해",
+        "en": "A Year of Praying for Ten"
+      },
+      "body": {
+        "ko": [
+          "스코틀랜드 자유교회가 올해 초 시작한 기도 운동 ‘인게이지 2026’을 돌아보았다. 그리스도인 1만 명이 저마다 열 사람을 정해, 모두 10만 명을 위해 기도하자는 목표였다. 실제로 몇 명이 참여했는지는 글에 나오지 않는다. 댄 패터슨 목사가 섬기는 교회는 주일예배에서 기도 책갈피를 나누어 주었고, 한 주가 지나기 전에 기도가 응답되었다는 이야기를 들었다. 숀 앵커스 목사는 여러 사람이 함께 기도해 온 한 사람이 여름에 신앙을 고백했다고 전했다."
+        ],
+        "en": [
+          "The Free Church of Scotland has looked back on Engage 2026, which it launched at the start of the year. It hoped that 10,000 Christians would each pray for ten people, so that 100,000 would be prayed for. The report does not say how many took part. Rev. Dan Paterson’s congregation handed out prayer bookmarks on a Sunday and heard of answered prayers within a week. Rev. Sean Ankers tells of someone he and others had prayed for who professed faith in the summer."
+        ]
+      },
+      "source": {
+        "name": "Free Church of Scotland",
+        "url": "https://freechurch.org/engage-2026-encouragements/",
+        "date": "2026-12-28"
+      }
+    },
+    "gmswives": {
+      "kicker": {
+        "ko": "선교 · 예장합동",
+        "en": "Mission · Hapdong"
+      },
+      "title": {
+        "ko": "선교사 사모들, 내년 4월 오키나와에 모인다",
+        "en": "Missionaries’ Wives to Meet in Okinawa"
+      },
+      "body": {
+        "ko": [
+          "예장합동 총회세계선교회(GMS) 여성위원회가 2027년 4월 20일부터 23일까지 일본 오키나와에서 사모선교사회 선교대회를 연다. 위원회는 28일 월문리 선교본부에서 모였다. 주제는 로마서 8장 28절의 ‘합력하여 선을 이루자’이다. 선교 현장에서 남편과 함께 일하는 사모들을 위로하려고 격년으로 여는 대회이며, 위원장 조상용 목사는 전국 교회에 기도와 후원을 부탁했다."
+        ],
+        "en": [
+          "Global Mission Society, the mission agency of the Hapdong denomination, will hold a conference for missionaries’ wives in Okinawa, Japan, on 20–23 April 2027. Its women’s committee met on 28 December to plan it. The theme comes from Romans 8:28. The conference is held every other year to encourage wives who serve on the field with their husbands, and Rev. Cho Sang-yong, who chairs the committee, asked churches for prayer and gifts."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509981",
+        "date": "2026-12-29"
+      }
+    },
+    "watkin": {
+      "kicker": {
+        "ko": "기독교교육 · 시론",
+        "en": "Christian education · Opinion"
+      },
+      "title": {
+        "ko": "교리인가 이야기인가, 둘 중 하나를 고르지 않는다",
+        "en": "Doctrine or Story? A Teacher Refuses to Choose"
+      },
+      "body": {
+        "ko": [
+          "합동신학대학원대학교에서 기독교교육을 가르치는 이동열 교수는 「기독교개혁신보」 시론에서, 한국 교회의 교육이 교리와 관계 가운데 하나를 고르라는 요구를 자주 받는다고 썼다. 그는 크리스토퍼 왓킨이 『성경적 비판 이론』(2022)에서 쓴 ‘대각선화’라는 말을 빌린다. 문화가 두 가지 선택지를 내밀 때 성경은 한쪽을 그대로 택하지도, 중간에 서지도 않는다는 뜻이다. 이 교수는 교리를 성경의 큰 이야기 안에서 가르치고 이야기를 교리의 빛으로 읽자고 말한다. 개인의 믿음은 언약 공동체 안에서 자라며, 다음 세대는 문화를 분별하는 법을 배워야 한다고도 했다. 이 일을 연구할 합신기독교교육연구소 「이야기교육마을」은 11월 23일에 문을 열었다."
+        ],
+        "en": [
+          "Korean churches are often asked to choose between teaching doctrine and building relationships, writes Prof. Lee Dong-yeol, who teaches Christian education at Hapdong Theological Seminary. Lee borrows the word “diagonalization” from Christopher Watkin’s Biblical Critical Theory (2022): when a culture offers two choices, Scripture neither takes one side nor settles halfway between them. Doctrine should be taught within the Bible’s large story, Lee argues, and the story read in the light of doctrine. Personal faith grows within the covenant community, and children need to learn to discern their culture. The seminary’s institute for Christian education opened on 23 November to work on this."
+        ]
+      },
+      "source": {
+        "name": "기독교개혁신보",
+        "url": "https://www.repress.kr/news/articleView.html?idxno=33416",
         "date": "2026-12-29"
       }
     }

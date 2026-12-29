@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-28",
-  "number": 4,
+  "date": "2026-12-29",
+  "number": 5,
   "pages": {
     "front": {
       "lead": {
-        "id": "birthgift",
+        "id": "pca15",
         "size": "xl",
         "art": "above",
         "columns": 3
       },
       "teasers": [
-        "jungseoul",
-        "compton",
-        "anxiety",
-        "ccsi",
-        "wsapp",
-        "felch"
+        "chongshin",
+        "myanmar",
+        "whyking",
+        "nicaragua",
+        "sarang",
+        "montgomery"
       ]
     },
     "korea": [
       {
-        "id": "jungseoul",
+        "id": "chongshin",
         "size": "l",
         "columns": 2
       },
       {
-        "id": "samil",
+        "id": "sarang",
         "size": "m",
         "columns": 2
       },
@@ -33,11 +33,11 @@
         "row": 2,
         "items": [
           {
-            "id": "wsapp",
+            "id": "bujeon",
             "size": "s"
           },
           {
-            "id": "busan",
+            "id": "sfc",
             "size": "s"
           }
         ]
@@ -71,7 +71,7 @@
             "size": "s"
           },
           {
-            "id": "felch",
+            "id": "montgomery",
             "size": "s"
           }
         ]
@@ -113,13 +113,12 @@
     ],
     "world": [
       {
-        "id": "wazang",
+        "id": "myanmar",
         "size": "l",
-        "art": "above",
-        "columns": 2
+        "art": "beside"
       },
       {
-        "id": "karnataka",
+        "id": "nicaragua",
         "size": "m",
         "columns": 2
       },
@@ -131,12 +130,12 @@
     ],
     "theology": [
       {
-        "id": "anxiety",
+        "id": "whyking",
         "size": "l",
         "columns": 2
       },
       {
-        "id": "otorder",
+        "id": "sermon",
         "size": "m",
         "columns": 2
       },
@@ -571,71 +570,6 @@
         "en": "The Free Church Moderator’s Christmas message"
       }
     },
-    "wazang": {
-      "kicker": {
-        "ko": "나이지리아 플래토주",
-        "en": "Plateau State, Nigeria"
-      },
-      "title": {
-        "ko": "집을 잃은 사람들과 드린 성탄 예배",
-        "en": "Christmas With the Displaced"
-      },
-      "deck": {
-        "ko": "이달 초 공격을 겪은 바르킨 라디, 아직 돌아가지 못한 사람들",
-        "en": "In Barkin Ladi, three weeks after the attacks, many still cannot go home"
-      },
-      "body": {
-        "ko": [
-          "나이지리아 플래토주의 케일럽 무트팡 주지사가 25일 바르킨 라디의 그리스도교회(COCIN)에서 이달 초 공격으로 집을 잃은 사람들과 성탄 예배를 드렸다. 그는 모두 고향 집에서 성탄을 맞기를 바랐지만 귀환이 늦어졌다고 안타까워하며, 새해까지 더 많은 집이 고쳐지기를 바란다고 했다.",
-          "베롬청년협회는 이번 공격으로 106명이 숨지고 1만 명 넘게 피란했다고 집계했다. 이 수치는 이 단체의 것이며, 정부의 공식 집계는 기사에 나오지 않는다. 12월 4일에는 COCIN의 스티븐 누후 목사도 숨졌다.",
-          "무트팡 주지사는 성탄 전날 밤에도 공격 시도가 있었으나 막아 냈고, 공격한 사람 한 명이 숨졌다고 밝혔다. 이달 초의 공격과 관련해서는 11명이 붙잡혔으며, 법원이 성탄 휴정을 마치면 재판에 넘겨진다. 예배에서는 유가족과 플래토주를 위해 기도했다.",
-          "주지사는 와장 마을의 교회와 과부, 청년들을 위해 1,500만 나이라를 내놓겠다고 했다. 주 정부는 지붕재와 목재를 보냈고, 무너진 마을을 다시 세울 장기 계획을 연방정부에 내려고 준비하고 있다. 볼라 티누부 대통령은 이번 살해를 조사하고 책임자를 붙잡으라고 명령했다."
-        ],
-        "en": [
-          "Governor Caleb Mutfwang of Plateau State kept Christmas on Friday at a church of the Church of Christ in Nations (COCIN) in Barkin Ladi, with people driven from their homes by attacks early this month. He had hoped that all of them would be back home by now, he said, and he hopes that many more houses will be repaired by New Year.",
-          "The Berom Youth Moulders Association counts 106 dead and more than 10,000 displaced. These are the association’s own figures; the reports give no official toll. A COCIN pastor, Rev. Stephen Nuhu, was among those killed, on 4 December.",
-          "The governor said that another attack was attempted on Christmas Eve and stopped, and that one attacker was killed. Eleven people are in custody over the earlier attacks and are to be charged when the courts reopen after the holiday. At the service prayers were said for the bereaved and for the state.",
-          "The governor promised 15 million naira for the church community, widows and young people of Wazang. The state has sent roofing sheets and timber, and is preparing a long-term plan for rebuilding to put before the federal government. President Bola Tinubu has ordered an investigation and the arrest of those responsible."
-        ]
-      },
-      "source": {
-        "name": "Channels Television · Daily Times · Christian Daily",
-        "url": "https://channelstv.com/2026/12/25/barkin-ladi-i-wish-all-idps-could-celebrate-christmas-back-home-gov-mutfwang",
-        "date": "2026-12-25"
-      },
-      "art": {
-        "type": "figure",
-        "value": "106",
-        "label": {
-          "ko": "명이 이달 초 숨졌다 (베롬청년협회 집계)",
-          "en": "killed early this month, by a local association’s count"
-        }
-      },
-      "reporter": "africa"
-    },
-    "busan": {
-      "kicker": {
-        "ko": "예장합동 · 신학교",
-        "en": "Korea · Seminary"
-      },
-      "title": {
-        "ko": "부산신학교 새 학장에 이준우 목사",
-        "en": "New President for Busan Seminary"
-      },
-      "body": {
-        "ko": [
-          "부산신학교가 12월 22일 학장 이·취임식을 열었다. 오태식 목사가 물러나고 반석교회 이준우 목사가 제18대 학장이 됐다. 총신대 신학대학원을 졸업한 이 학장은 부산노회장을 지냈다. 그는 개혁신앙의 기초 위에서 말씀과 기도를 함께 붙들겠다고 말했다."
-        ],
-        "en": [
-          "Rev. Lee Jun-woo of Banseok Church became the 18th president of Busan Theological Seminary on 22 December, succeeding Rev. Oh Tae-sik. Lee is a graduate of Chongshin’s seminary and a former moderator of Busan Presbytery. The new president promised to hold to both the Word and prayer on the foundation of the Reformed faith."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509944",
-        "date": "2026-12-24"
-      }
-    },
     "heritage": {
       "kicker": {
         "ko": "한국 · 교회사",
@@ -742,119 +676,6 @@
         "date": "2026-12-18"
       }
     },
-    "karnataka": {
-      "kicker": {
-        "ko": "인도 카르나타카주",
-        "en": "Karnataka, India"
-      },
-      "title": {
-        "ko": "인도 카르나타카주 의회, 개종금지법 폐지안 통과",
-        "en": "An Indian State Votes to Repeal Its Conversion Law"
-      },
-      "deck": {
-        "ko": "주지사의 승인이 남았다",
-        "en": "The bill still needs the governor’s assent"
-      },
-      "body": {
-        "ko": [
-          "인도 남부 카르나타카주 의회가 이달 2022년에 만든 개종금지법을 없애는 법안을 상·하원에서 모두 통과시켰다. 이 법은 강압이나 속임수, 유인, 결혼 약속으로 개종시키는 일을 처벌했고, 개종하기 전에 신고하게 했다. 24일 보도 때까지 법안은 주지사의 승인을 기다리고 있었다.",
-          "주 의회를 이끄는 인도국민회의는 이 법이 헌법이 보장한 종교의 자유를 침해할 수 있다고 했다. 야당 인도국민당(BJP)은 강제 개종을 막을 장치가 약해진다며 주지사에게 승인을 미뤄 달라고 했다. 이미 시작된 수사와 재판은 폐지 뒤에도 이어진다.",
-          "연합기독교포럼은 2021년부터 2026년 11월까지 인도 전역에서 비슷한 법들로 664건에 1,496명이 체포됐다고 밝혔다."
-        ],
-        "en": [
-          "Both houses of the legislature in Karnataka, in southern India, voted this month to repeal the state’s anti-conversion law of 2022. The law punished conversion by force, fraud, allurement or a promise of marriage, and required notice before a person converted. According to a report of 24 December the bill was waiting for the governor’s assent.",
-          "The ruling Congress party says that the law could violate the religious freedom guaranteed by the constitution. The opposition Bharatiya Janata Party (BJP) says that repeal weakens the protection against forced conversion, and has asked the governor to withhold assent. Investigations and trials already begun will go on.",
-          "The United Christian Forum says that 1,496 people were arrested in 664 cases under such laws across India from 2021 to November 2026."
-        ]
-      },
-      "source": {
-        "name": "크리스천투데이 · UCA News",
-        "url": "https://www.christiantoday.co.kr/news/379558",
-        "date": "2026-12-24"
-      },
-      "art": {
-        "type": "figure",
-        "value": "664",
-        "label": {
-          "ko": "건으로 1,496명이 체포됐다",
-          "en": "cases under such laws across India, by a Christian forum’s count"
-        }
-      },
-      "reporter": "asia"
-    },
-    "samil": {
-      "kicker": {
-        "ko": "서울 용산 · 예장합동",
-        "en": "Seoul · Hapdong"
-      },
-      "title": {
-        "ko": "삼일교회, 새 담임목사를 세우다",
-        "en": "Samil Church Installs a New Pastor"
-      },
-      "deck": {
-        "ko": "송태근 목사 은퇴, 김지혁 목사 위임",
-        "en": "Song Tae-geun retires, and Kim Ji-hyuk takes up the work"
-      },
-      "body": {
-        "ko": [
-          "서울 용산구 삼일교회가 26일 송태근 목사의 은퇴식과 김지혁 목사의 위임식을 한자리에서 드렸다. 송 목사는 2012년 7월 다섯째 담임목사로 부임해 14년 6개월 동안 섬겼고, 김 목사는 여섯째 담임목사가 됐다.",
-          "송 목사는 교인들에게 세 가지를 부탁했다. 주님을 더 사랑하고, 김 목사를 다른 이와 비교하지 말고 응원하며, 자신이 아니라 예수 그리스도를 기억해 달라는 것이었다. 부족한 것은 하나님이 채우셨다고 돌아보며, 작은 돌 하나를 남기고 가되 자기 이름이 아니라 ‘에벤에셀’(도움의 돌)을 새기겠다고 인사했다.",
-          "김 목사는 송 목사의 뒤를 잇는 일이 큰 영광이자 무거운 책임이라고 말했다. 교인 한 사람 한 사람을 말씀으로 돌보고 사랑하며 기도하는 목회자가 되겠다고 다짐했다. 송 목사와 평양제일노회 노회장을 지낸 목사들이 김 목사에게 손을 얹고 기도했다.",
-          "설교는 임시당회장 최종천 목사가 맡아 성도의 헌신과 동역을 강조했다. 박성규 총신대 총장은 새 담임목사에게 말씀과 삶이 일치하는 목회를 당부했고, 신국원 교수는 성도의 기도와 사랑이 목사를 세운다고 말했다."
-        ],
-        "en": [
-          "Samil Church in Yongsan, Seoul, marked the retirement of Rev. Song Tae-geun and the installation of Rev. Kim Ji-hyuk together on Saturday, 26 December. Song came in July 2012 as the church’s fifth senior pastor and served for 14 years and six months. Kim is the sixth.",
-          "Song asked the congregation for three things: to love the Lord more, to support Kim without comparing, and to remember Jesus Christ and not Song. God had made up for what was lacking, Song said. The retiring pastor would leave one small stone behind, marked not with a name but with the word “Ebenezer,” stone of help.",
-          "Kim called it a great honour and a heavy responsibility to follow Song, and promised to care for each member with the Word, in love and prayer. Song and former moderators of Pyongyang Jeil Presbytery laid their hands on the new pastor and prayed.",
-          "Rev. Choi Jong-cheon, who had moderated the session in the interim, preached on the devotion of members and their work together. Park Sung-kyu, president of Chongshin University, urged a ministry in which word and life agree. Prof. Shin Kuk-won said that the prayers and love of its members build up a pastor."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509949",
-        "date": "2026-12-26"
-      },
-      "art": {
-        "type": "figure",
-        "value": "14",
-        "label": {
-          "ko": "년 6개월을 섬기고 물러나다",
-          "en": "years and six months in one pulpit"
-        }
-      },
-      "reporter": "korea"
-    },
-    "otorder": {
-      "kicker": {
-        "ko": "성경 읽기 · 기고",
-        "en": "Reading the Bible · Opinion"
-      },
-      "title": {
-        "ko": "구약의 책들은 왜 그 순서로 놓였을까",
-        "en": "Does the Order of Old Testament Books Matter?"
-      },
-      "deck": {
-        "ko": "같은 책들, 다른 순서, 하나의 구속 이야기",
-        "en": "The same books, two orders, one story of redemption"
-      },
-      "body": {
-        "ko": [
-          "이언 베일런코트는 「아퀼라 리포트」에 실린 글에서 구약 책들의 순서가 구속의 이야기를 읽는 방식에 영향을 준다고 말한다. 영어 성경은 구약을 오경, 역사서, 시가서, 선지서의 네 부분으로 나눈다. 히브리어 성경은 율법서, 선지서, 성문서의 세 부분이다. 담긴 책은 같지만 순서가 달라 이야기가 펼쳐지는 모습도 꽤 다르다.",
-          "그는 구약의 이야기를 놀이공원에 다녀온 아이의 이야기에 빗댄다. 신이 난 아이는 일어난 차례대로만 말하지 않는다. 구약도 오경 뒤에 이야기를 이어 가다가, 선지자와 시인과 지혜자의 말을 듣느라 멈추고, 끝에 가서 다시 이야기로 돌아온다. 성령의 감동을 받은 저자들은 모든 일을 적지 않고 구속의 이야기에 필요한 것을 골라 적었다.",
-          "구약은 독자가 더 큰 것을 기다리게 하며 끝난다. 그는 이를 돈은 받고 과자는 내주지 않는 자판기에 빗대면서, 문제는 하나님의 계획이 아니라 백성의 굳은 마음에 있다고 짚는다. 구약의 어둠은 복음을 더 밝게 드러내는 검은 벨벳과 같으며, 이야기는 예수 안에서 절정에 이른다."
-        ],
-        "en": [
-          "Ian J. Vaillancourt argues in an article carried by The Aquila Report that the order of the Old Testament books shapes how we read the story of redemption. English Bibles have four parts: the Pentateuch, the historical books, the poetic books and the prophets. The Hebrew Bible has three: the Law, the Prophets and the Writings. The books are the same, but the story unfolds quite differently.",
-          "He compares it to a child telling about a day at the fair. An excited child does not keep strictly to the order of events. So the Old Testament carries its story on after the Pentateuch, pauses to hear prophets, poets and sages, and takes the story up again at the end. Its authors, inspired by the Spirit, did not record everything. They chose what served the story of redemption.",
-          "The Old Testament ends with its readers longing for more. Vaillancourt thinks of a vending machine that takes the money and gives no snack, but the fault, he says, lies in the people’s hard hearts and not in God’s plan. The darkness is like black velvet that lets the gospel shine, and the story reaches its climax in Jesus."
-        ]
-      },
-      "source": {
-        "name": "The Aquila Report",
-        "url": "https://theaquilareport.com/does-the-order-of-old-testament-books-matter/",
-        "date": "2026-12-26"
-      }
-    },
     "magigifts": {
       "kicker": {
         "ko": "성탄 문화 · 서울",
@@ -915,102 +736,6 @@
         "date": "2026-12-25"
       }
     },
-    "birthgift": {
-      "kicker": {
-        "ko": "경북 경산",
-        "en": "Gyeongsan, Korea"
-      },
-      "title": {
-        "ko": "아기 2,000명째, 교회가 축하금을 전하다",
-        "en": "A Church’s Gift Reaches Its 2,000th Child"
-      },
-      "deck": {
-        "ko": "2024년 9월부터 신생아와 입양아 한 명에 20만 원씩",
-        "en": "Since 2024 every newborn and adopted baby in the city has been offered 200,000 won"
-      },
-      "body": {
-        "ko": [
-          "경북 경산중앙교회(김종원 목사)가 27일 주일 3부 예배 뒤 당회실에서 2,000번째 ‘아이드림 축하금’을 전했다. 받은 가정은 이 교회를 섬기는 박휘 목사와 박다솔 사모 부부이고, 아기 이름은 하이다. 김 목사와 당회원들이 박수로 맞았다.",
-          "박 목사는 하이가 하나님께서 4년 만에 주신 자녀라고 말했다. 이웃 사랑을 흘려보내는 자리에 함께한 일이 잊지 못할 추억이 될 것 같다고도 했다.",
-          "교회는 2024년 7월 경산시와 저출산 극복을 위한 협약을 맺고, 그해 9월 1일부터 대경월드휴먼브리지와 함께 이 일을 해 왔다. 경산시에 주소를 둔 신생아나 태어난 지 12개월이 안 된 입양아가 한 명에 현금 20만 원을 받는다. 지금까지 전한 돈은 4억 원이 넘는다.",
-          "김 목사는 “선한 일을 시작하면 선함이 쌓이고 모인다”며 교인들과 경산시에 감사했다. 조현일 시장은 경산이 경북에서 출산율이 가장 높으며 축하금의 영향도 있는 것 같다고 말했다. 기사에 출산율 수치는 나오지 않는다."
-        ],
-        "en": [
-          "On Sunday, 27 December, after the third service, Gyeongsan Joongang Church in North Gyeongsang Province gave its “I Dream” gift for the 2,000th time. It went to Rev. Park Hwi, who serves on the church’s staff, Park Da-sol and their daughter Hai. The senior pastor, Rev. Kim Jong-won, and the elders welcomed the family with applause.",
-          "Park said that God had given them Hai after four years, and that they would not forget being part of a work that passes on love for one’s neighbour.",
-          "The church signed an agreement with the city of Gyeongsan in July 2024 to help with Korea’s low birth rate. Since 1 September that year it has run the scheme with a partner charity, Daegyeong World Human Bridge. Every newborn registered in the city, and every adopted child under 12 months, receives 200,000 won in cash. More than 400 million won has been given so far.",
-          "Once a good work is begun, Kim said, goodness gathers and grows. Mayor Cho Hyun-il said that Gyeongsan has the highest birth rate in the province and that the gifts seem to have played a part. The report gives no figures for the birth rate."
-        ]
-      },
-      "source": {
-        "name": "기독신문",
-        "url": "https://www.kidok.com/news/articleView.html?idxno=509955",
-        "date": "2026-12-27"
-      },
-      "art": {
-        "type": "figure",
-        "value": "4",
-        "label": {
-          "ko": "년 만에 태어난 아기 하이",
-          "en": "years until baby Hai was born"
-        }
-      },
-      "reporter": "korea"
-    },
-    "jungseoul": {
-      "kicker": {
-        "ko": "한국 · 예장합신",
-        "en": "Korea · Hapshin"
-      },
-      "title": {
-        "ko": "노회와 교회가 총회를 상대로 소송을 냈다",
-        "en": "A Presbytery and a Church Sue Their Assembly"
-      },
-      "deck": {
-        "ko": "1월 20일과 27일 가처분 심문",
-        "en": "Hearings are set for 20 and 27 January"
-      },
-      "body": {
-        "ko": [
-          "예장합신 중서울노회가 총회를 상대로 사회 법정에 소송을 냈다. 노회 행정을 총회전권위원회에 맡긴 제111회 총회 결의가 무효이며, 노회가 스스로 뽑은 노회장의 지위를 확인해 달라는 내용이다. 총회는 12월 16일 소장을 받았다.",
-          "총회는 상설재판국이 이 노회의 봄 정기노회를 무효로 판결했으므로 노회에 임원이 없다고 본다. 기쁨의교회도 중서울노회와 총회를 상대로 소송을 냈다. 상설재판국이 노회 가입을 취소하자, 교단에 속한 지교회임을 확인해 달라고 한 것이다.",
-          "판결이 날 때까지 지위를 임시로 인정해 달라는 가처분도 신청되어 2027년 1월 20일과 27일에 심문이 열린다. 총회 임원회는 법률대리인을 찾고 있고, 총회치리협력위원회는 22일 화상회의에서 적극 대응하기로 했다. 이 소식을 전한 기독교개혁신보는 합신 교단의 신문이다. 기사에는 노회와 교회의 말이 직접 실리지 않았다. 신문은 성도 사이의 송사를 경계한 고린도전서 6장을 들어 전국 교회에 기도를 부탁했다."
-        ],
-        "en": [
-          "Joongseoul Presbytery of the Hapshin denomination in Korea has sued its own General Assembly in the civil courts. It asks the court to void the decision of the 111th Assembly that handed the presbytery’s administration to a commission, and to confirm the moderator whom the presbytery elected itself. The Assembly received the papers on 16 December.",
-          "The Assembly holds that the presbytery has no officers, because the standing judicial commission declared its regular spring meeting void. Gippeum Church has sued both the presbytery and the Assembly. The same commission cancelled its admission to the presbytery, and the church asks to be confirmed as a congregation of the denomination.",
-          "The court has also been asked to recognise their standing until it rules, with hearings on 20 and 27 January 2027. The Assembly’s officers are looking for a lawyer, and one of its committees resolved on 22 December to contest the cases. The report comes from the denomination’s own newspaper and does not quote the presbytery or the church. The paper points to 1 Corinthians 6, on lawsuits between believers, and asks churches across the country to pray."
-        ]
-      },
-      "source": {
-        "name": "기독교개혁신보",
-        "url": "https://www.repress.kr/news/articleView.html?idxno=33412",
-        "date": "2026-12-28"
-      }
-    },
-    "wsapp": {
-      "kicker": {
-        "ko": "예장합신 · 표준문서",
-        "en": "Korea · Hapshin"
-      },
-      "title": {
-        "ko": "웨스트민스터 표준문서, 휴대폰 앱으로",
-        "en": "The Westminster Standards on a Phone"
-      },
-      "body": {
-        "ko": [
-          "예장합신 숭신교회(임형택 목사)가 「웨스트민스터 표준문서 모바일 앱」을 총회에 기증했다. 14일 총회 사무실에서 기증식이 열렸고, 총회장 박찬식 목사가 교회에 감사장을 전했다. 앱에서는 웨스트민스터 신앙고백서와 대·소요리문답을 휴대폰으로 읽을 수 있다. 신문은 앱이 총회와 교회의 신앙교육과 연구에 쓰일 것으로 내다봤다. 내려받는 방법은 기사에 나오지 않는다."
-        ],
-        "en": [
-          "Soongshin Church in Korea has given its denomination, Hapshin, a mobile app with the Westminster Confession and the Larger and Shorter Catechisms. The moderator, Rev. Park Chan-sik, presented a letter of thanks to the church on 14 December. The denomination’s newspaper expects it to serve teaching and study in the churches, but does not say how to download it."
-        ]
-      },
-      "source": {
-        "name": "기독교개혁신보",
-        "url": "https://www.repress.kr/news/articleView.html?idxno=33406",
-        "date": "2026-12-28"
-      }
-    },
     "compton": {
       "kicker": {
         "ko": "로스앤젤레스 · RCUS",
@@ -1042,29 +767,6 @@
           "ko": "대를 댈 수 있는 새 주차장",
           "en": "cars will fit, up from a dozen"
         }
-      }
-    },
-    "felch": {
-      "kicker": {
-        "ko": "52년 전 오늘 · 미국 OPC",
-        "en": "Fifty-two years ago today · OPC"
-      },
-      "title": {
-        "ko": "엑스선 기계를 만든 소년과 선교사의 딸",
-        "en": "The Boy With the X-ray Machine"
-      },
-      "body": {
-        "ko": [
-          "1974년 12월 28일 더글러스 펠치와 수전 와이머가 결혼했다. 두 사람은 휘튼 대학에서 만났다. 더글러스는 초등학교 2학년 때 라디오를, 9학년 때 과학 과제로 엑스선 기계를 만든 소년이었다. 수전은 위클리프 성경번역 선교사의 딸로 멕시코와 파푸아뉴기니에서 자랐다. 더글러스는 정통장로교회(OPC) 목사가 되어 1981년부터 1992년까지 노스캐롤라이나와 버지니아의 두 교회를 섬겼다. 그 뒤 수전은 칼빈 대학에서 영문학을, 더글러스는 카이퍼 대학에서 신학을 가르쳤다."
-        ],
-        "en": [
-          "Douglas Felch and Susan Weimer, who had met at Wheaton College, were married on 28 December 1974. As a boy Doug made a radio in second grade and an X-ray machine for a ninth-grade science project. Susan, a daughter of Wycliffe Bible translators, grew up in Mexico and Papua New Guinea. Doug became a minister of the Orthodox Presbyterian Church and served churches in North Carolina and Virginia from 1981 to 1992. Later Susan taught English at Calvin College, and Doug taught theology at Kuyper College."
-        ]
-      },
-      "source": {
-        "name": "OPC",
-        "url": "https://www.opc.org/today.html?history_id=953",
-        "date": "2026-12-28"
       }
     },
     "ccsi": {
@@ -1114,31 +816,307 @@
         "date": "2026-12-21"
       }
     },
-    "anxiety": {
+    "pca15": {
       "kicker": {
-        "ko": "신앙과 삶 · 기고",
-        "en": "Christian life · Opinion"
+        "ko": "미국장로교회(PCA)",
+        "en": "Presbyterian Church in America"
       },
       "title": {
-        "ko": "불안할 때 무엇을 바랄 것인가",
-        "en": "What to Seek When Anxious"
+        "ko": "PCA, 올해 교회 열다섯 곳을 맞다",
+        "en": "Fifteen Churches Join the PCA"
+      },
+      "deck": {
+        "ko": "열한 곳은 선교교회에서 자라 조직되었다",
+        "en": "Eleven of them grew out of mission churches"
       },
       "body": {
         "ko": [
-          "애런 개리엇 목사는 「테이블톡」 12월호 글에서 그리스도인이 불안 속에서 바랄 첫째 목표는 편안해지는 것이 아니라고 말한다. 그는 이 잡지의 편집장이며 플로리다의 장로교회에서 부목사로 섬긴다. 「아퀼라 리포트」가 27일 이 글을 다시 실었다.",
-          "그가 보기에 불안은 내가 모든 것을 알고 다스려야 한다는 착각에서 자주 나온다. 그러나 만물을 다스리시는 분은 하나님뿐이다. 그는 다섯 가지를 목표로 든다. 믿음, 신실함, 열매, 교제, 하나님을 경외함이다. 이 글은 그 가운데 믿음을 다룬다.",
-          "요셉은 고난이 선으로 바뀌는 것을 보았고(창 50:20), 예수님은 풍랑을 잠잠하게 하신 뒤 제자들에게 믿음이 어디 있느냐고 물으셨다(눅 8:25). 개리엇은 불안이 믿음을 단련하기도 하지만 불신과 죄로 이끌 수도 있으니 깨어 있으라고 권한다. 두려움이 맞는지 따지는 데 매달리지 말고 하나님을 새로 바라보라는 것이다."
+          "미국장로교회(PCA)에 올해 교회 열다섯 곳이 새로 들어왔다. 교단 소식지 「바이페이스」가 28일 그 이름과 자리한 도시, 속한 노회를 모두 실었다.",
+          "열한 곳은 선교교회로 있다가 지교회로 조직되었다. 세 곳은 다른 교단에서 옮겨 왔고, 한 곳은 독립교회였다. PCA에서 선교교회는 아직 자기 당회가 없어 다른 이들의 감독을 받는 교회를 가리킨다.",
+          "플로리다에 세 곳이 있다. 플랜트시티의 그레이스포인트, 마운트도라의 레이크사이드 커버넌트, 그리고 그레이스 빌리지스다. 노스캐롤라이나에는 윌밍턴의 다운타운 교회와 하이포인트의 임마누엘 교회가, 텍사스에는 우들랜즈의 우들랜즈 리폼드와 오스틴의 레저렉션 교회가 있다.",
+          "나머지 여덟 곳은 여덟 주에 흩어져 있다. 뉴욕주 고셴, 오하이오주 파크먼, 아이다호주 코들레인, 매사추세츠주 박스퍼드, 펜실베이니아주 랭커스터, 버지니아주 버지니아비치, 인디애나주 엘크하트, 유타주 파크시티다.",
+          "기사를 쓴 메건 파울러는 어떤 길로 들어왔든 교회를 주신 하나님께 감사할 일이라고 적었다. 지난해와 견준 수나 문을 닫은 교회의 수는 기사에 나오지 않는다."
         ],
         "en": [
-          "Relief is not the Christian’s first goal in anxiety, writes Rev. Aaron L. Garriott in the December issue of Tabletalk. Garriott is the magazine’s managing editor and an associate pastor of a Presbyterian church in Florida. The Aquila Report carried the article on 27 December.",
-          "Anxiety, he argues, often comes from the illusion that we must know and control everything, when God alone rules all things. The writer names five goals instead: faith, faithfulness, fruit, fellowship and fear of God. This article, adapted from a book by Garriott, deals with faith.",
-          "Joseph saw suffering turned to good (Genesis 50:20), and Jesus, after calming the storm, asked the disciples where their faith was (Luke 8:25). Anxiety can refine faith, Garriott writes, but it can also lead to unbelief and sin, so believers must be watchful. The advice is to look at God afresh and not to dwell on whether the fear is justified: “Starve the fear by feeding faith.”"
+          "Fifteen churches joined the Presbyterian Church in America (PCA) this year. The denomination’s magazine, byFaith, printed the whole list on 28 December, with the town and presbytery of each.",
+          "Eleven of them were mission churches that have now been organized as particular churches. Three came from other denominations, and one had been independent. In the PCA a mission church is one that has no permanent governing body of its own yet and is overseen by others.",
+          "Three are in Florida: GracePoint in Plant City, Lakeside Covenant in Mt. Dora, and Grace Villages. North Carolina has Downtown in Wilmington and Immanuel in High Point. Texas has The Woodlands Reformed in The Woodlands and Resurrection in Austin.",
+          "The other eight are spread over eight states: in Goshen, New York; Parkman, Ohio; Coeur d’Alene, Idaho; Boxford, Massachusetts; Lancaster, Pennsylvania; Virginia Beach, Virginia; Elkhart, Indiana; and Park City, Utah.",
+          "By whatever road a church comes in, writes Megan Fowler, it is a reason to thank God. The article gives no figure for earlier years and none for churches that closed."
         ]
       },
       "source": {
-        "name": "The Aquila Report · Tabletalk",
-        "url": "https://theaquilareport.com/anxiety-and-the-fight-for-faith/",
-        "date": "2026-12-27"
+        "name": "byFaith",
+        "url": "https://byfaithonline.com/pca-adds-15-new-churches-in-2026/",
+        "date": "2026-12-28"
+      },
+      "art": {
+        "type": "figure",
+        "value": "15",
+        "label": {
+          "ko": "곳이 올해 새로 들어왔다",
+          "en": "churches added in 2026"
+        }
+      },
+      "reporter": "namerica"
+    },
+    "chongshin": {
+      "kicker": {
+        "ko": "예장합동 · 총신대",
+        "en": "Korea · Chongshin"
+      },
+      "title": {
+        "ko": "총신대, 다음 총장을 뽑기 시작하다",
+        "en": "Chongshin Begins Its Search for a President"
+      },
+      "deck": {
+        "ko": "박성규 총장, 강웅산 교수, 문병호 교수가 나섰다",
+        "en": "The president and two professors of theology will stand"
+      },
+      "body": {
+        "ko": [
+          "총신대학교가 제23대 총장을 뽑는 절차를 시작했다. 이사회와 총회, 교직원과 동문, 학생 대표로 총장후보추천위원회를 꾸렸고, 2027년 1월 7일에 첫 회의를 연다. 후보 등록과 심의를 거쳐 3월 초쯤 최종 후보 세 사람을 이사회에 보고할 예정이다.",
+          "지금까지 세 사람이 나서기로 했다. 현 총장 박성규 목사는 재임에 도전한다. 전국 교회의 후원과 신입생 모집을 성과로 꼽으며, 줄어드는 학령인구와 목회자 수급 문제에 대응하겠다고 했다.",
+          "신학대학원장을 지낸 강웅산 교수는 23년 동안 조직신학을 가르쳤다. 다음 총장은 학교 구성원 가운데서 나오는 편이 바람직하다고 말한다. 같은 과목을 22년 가르친 문병호 교수는 칼빈의 『기독교 강요』를 라틴어에서 옮겼고, 지난 선거에서도 최종 후보 세 사람에 들었다. 교회와의 연계를 다지고 신학대학원 교육을 고치겠다고 했다.",
+          "새 총장의 임기는 2027년 5월 25일부터 4년이다."
+        ],
+        "en": [
+          "Chongshin University, the school of the Hapdong denomination in Seoul, has begun to choose its 23rd president. A nominating committee has been formed from the board, the General Assembly, staff, alumni and students. It meets for the first time on 7 January 2027 and is to name three finalists to the board around early March.",
+          "Three people have said they will stand. Rev. Park Sung-kyu, the president now in office, seeks a second term. Park points to support from churches across the country and to the enrolment of new students, and promises to deal with the falling number of young people and the supply of pastors.",
+          "Prof. Kang Woong-san, a former dean of the seminary, has taught systematic theology for 23 years and says that the next president should preferably come from within the school. Prof. Moon Byung-ho, who has taught the same subject for 22 years, translated Calvin’s Institutes from the Latin and was one of the three finalists last time. Moon wants closer ties with the churches and a reform of seminary teaching.",
+          "The new term runs for four years from 25 May 2027."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509976",
+        "date": "2026-12-29"
+      }
+    },
+    "sarang": {
+      "kicker": {
+        "ko": "서울 서초 · 예장합동",
+        "en": "Seoul · Hapdong"
+      },
+      "title": {
+        "ko": "사랑의교회 오정현 목사, 원로목사로",
+        "en": "SaRang Church’s Senior Pastor Steps Down"
+      },
+      "deck": {
+        "ko": "노회가 후임 윤대혁 목사의 청빙을 허락했다",
+        "en": "The presbytery approves the call of Rev. Yoon Dae-hyuk"
+      },
+      "body": {
+        "ko": [
+          "예장합동 동서울노회가 29일 사랑의교회에서 임시노회를 열어 오정현 목사의 시무 사면을 받고 원로목사 추대를 허락했다. 후임으로는 윤대혁 목사의 위임목사 청빙을 허락했다. 안건은 모두 만장일치로 통과됐다.",
+          "오 목사는 2003년에 이 교회에 부임했다. 앞서 원로가 된 옥한흠 목사의 뒤를 이어 후임 목사를 돕고, 국제제자훈련원 원장으로 한국 교회를 계속 섬기겠다고 말했다. 이날 새생명교회 서천석 목사도 함께 은퇴했으며, 노회는 이 교회를 폐쇄하기로 한 특별위원회의 보고를 받아들였다."
+        ],
+        "en": [
+          "Dongseoul Presbytery of the Hapdong denomination met at SaRang Church in Seoul on 29 December and accepted the resignation of its senior pastor, Rev. Oh Jung-hyun, who becomes pastor emeritus. It also approved the call of Rev. Yoon Dae-hyuk as successor. Every item passed unanimously.",
+          "Oh came to SaRang in 2003. Like the late Rev. Ok Han-hum before, Oh said, the emeritus pastor will support the successor, and will go on serving the Korean church as head of a disciple-training institute. Rev. Seo Cheon-seok of Saesaengmyeong Church retired the same day, and the presbytery agreed to close that congregation."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509980",
+        "date": "2026-12-29"
+      }
+    },
+    "bujeon": {
+      "kicker": {
+        "ko": "부산 · 예장합동",
+        "en": "Busan · Hapdong"
+      },
+      "title": {
+        "ko": "부전교회, 여섯 달 만에 교단으로 돌아오다",
+        "en": "A Busan Church Returns After Six Months"
+      },
+      "body": {
+        "ko": [
+          "예장합동 부산노회가 28일 초량교회에서 임시노회를 열고 부전교회의 가입을 허락했다. 42표 가운데 찬성 37표, 반대 3표, 기권 2표였다. 부전교회는 담임목사 청빙을 둘러싼 갈등으로 본래 속한 노회를 탈퇴했다. 갈등이 깊어지자 총회임원회가 중재에 나섰고, 17일에 부산노회 가입을 허락하기로 결의했다. 기사에는 양쪽의 말이 실리지 않았다."
+        ],
+        "en": [
+          "Busan Presbytery of the Hapdong denomination received Bujeon Church on 28 December by 37 votes to 3, with 2 abstentions. The church had left its former presbytery in a dispute over the call of a senior pastor. As the conflict deepened the General Assembly’s officers stepped in to mediate, and on 17 December they resolved to let the church join Busan Presbytery. The report quotes neither side."
+        ]
+      },
+      "source": {
+        "name": "기독신문",
+        "url": "https://www.kidok.com/news/articleView.html?idxno=509977",
+        "date": "2026-12-29"
+      }
+    },
+    "sfc": {
+      "kicker": {
+        "ko": "학생신앙운동(SFC)",
+        "en": "Student For Christ · Korea"
+      },
+      "title": {
+        "ko": "대학생들, 수원에서 교회를 배운다",
+        "en": "Students Spend Four Days on the Church"
+      },
+      "body": {
+        "ko": [
+          "학생신앙운동(SFC) 수도권 겨울대학생대회가 28일 수원 합동신학대학원대학교에서 열렸다. 주제는 ‘흩어진 성도여, 연합하여 교회로’(엡 2:21~22)이며 31일까지 이어진다. 저녁마다 안상혁 총장이 시내산 언약을 결혼 언약, 교회 언약, 하나님 나라 언약으로 나누어 전한다. 오전에는 학년별로 개혁주의 신앙과 교회론, 직업과 소명을 배운다."
+        ],
+        "en": [
+          "The winter conference of Student For Christ (SFC) for the Seoul area opened on 28 December at Hapdong Theological Seminary in Suwon and runs until the 31st. Its theme comes from Ephesians 2:21–22: scattered saints, joined together into the church. Each evening the seminary’s president, Ahn Sang-hyuk, speaks on the covenant at Sinai as a covenant of marriage, of the church and of the kingdom. In the mornings each year group studies subjects such as Reformed faith, the church, and work and calling."
+        ]
+      },
+      "source": {
+        "name": "고신뉴스",
+        "url": "https://www.kosinnews.com/news/articleView.html?idxno=38616",
+        "date": "2026-12-28"
+      }
+    },
+    "montgomery": {
+      "kicker": {
+        "ko": "79년 전 오늘 · 미국 OPC",
+        "en": "Seventy-nine years ago today · OPC"
+      },
+      "title": {
+        "ko": "도서관을 남긴 마거리트 몽고메리",
+        "en": "The Woman Behind the Montgomery Library"
+      },
+      "body": {
+        "ko": [
+          "1947년 12월 29일 웨스트민스터신학교의 폴 울리 교수가 마거리트 몽고메리에게 편지를 썼다. 늘 보내던 헌금이 크게 줄어 걱정한 것이다. 1861년에 태어난 몽고메리는 1936년 정통장로교회(OPC)가 설 때 함께한 교인이며, 1939년부터 이 학교에 2만 4천 달러 넘게 헌금했다. 연금을 잃은 목사 가정에는 살 집을 마련해 주었다. 1958년에 세상을 떠나며 남긴 50만 달러 넘는 유산으로 학교는 3층짜리 몽고메리 도서관을 지었다. 이름은 형제인 제임스를 기려 붙였다."
+        ],
+        "en": [
+          "On 29 December 1947 Paul Woolley of Westminster Theological Seminary wrote to Marguerite Montgomery, concerned that her usual gifts had dropped. Born in 1861, she was a founding member of the Orthodox Presbyterian Church in 1936 and had given the seminary more than $24,000 since 1939. She also provided a manse for a pastor’s family who had lost their pension by joining the new church. At her death in 1958 she left Westminster over half a million dollars. It built the three-story Montgomery Library, named in honour of her brother James."
+        ]
+      },
+      "source": {
+        "name": "OPC",
+        "url": "https://www.opc.org/today.html?history_id=1132",
+        "date": "2026-12-29"
+      }
+    },
+    "myanmar": {
+      "kicker": {
+        "ko": "미얀마 친주",
+        "en": "Chin State, Myanmar"
+      },
+      "title": {
+        "ko": "성탄을 앞두고 교회 네 곳이 공습을 받았다",
+        "en": "Four Churches Bombed in the Week Before Christmas"
+      },
+      "deck": {
+        "ko": "친주에서 두 사람이 숨졌다는 보고",
+        "en": "Two people are reported killed in Chin State"
+      },
+      "body": {
+        "ko": [
+          "미얀마 서부 친주 민닷 타운십에서 12월 19일부터 22일까지 교회 네 곳이 공습을 받았다. 버마연구소와 바나바스에이드가 같은 수를 전했다.",
+          "두 단체에 따르면 득임누 마을의 연합감리교회에서 교인 두 사람이 숨지고 다섯 사람이 다쳤다. 120명쯤이 모여 성탄을 준비하던 때였다. 교회 건물과 집 17채가 무너졌고, 주민들은 숲으로 피했다. 챗 마을과 핑링 마을의 교회도 피해를 입었으며, 22일에는 민닷 시내의 연합감리교회가 공습을 받았다. 두 사람이 숨진 날을 20일로 전한 매체도 있고, 이 보고들을 따로 확인한 곳은 아직 없다.",
+          "군부의 민 아웅 흘라잉은 23일 기독교인들의 성탄을 위해 24일 저녁부터 26일 아침까지 36시간 동안 공격을 멈추겠다고 발표했다. 자위를 위한 대응은 예외로 두었다. 교회 공습에 대한 군부의 설명은 기사들에 나오지 않는다.",
+          "버마연구소는 2021년 쿠데타부터 2025년 말까지 교회와 기독교 건물 343곳이 부서지거나 상했다고 추산한다."
+        ],
+        "en": [
+          "Four churches in Mindat Township, in the western Chin State of Myanmar, were hit by air strikes between 19 and 22 December. The Burma Research Institute and Barnabas Aid both give that number.",
+          "In the village of Duk Imnu, by their account, two members of a United Methodist church were killed and five were hurt while about 120 people were getting ready for Christmas. The church and 17 houses were destroyed, and villagers fled to the forest. Churches in Chat and Ping Ring were hit as well, and a United Methodist church in Mindat town on the 22nd. One news agency dates the two deaths to 20 December, and the reports have not been independently verified.",
+          "On 23 December the head of the military government, Min Aung Hlaing, announced a pause of 36 hours for Christmas, from the evening of the 24th to the morning of the 26th. Troops could still act in self-defence. The reports carry no statement from the military on the churches.",
+          "The institute estimates that 343 churches and Christian buildings were damaged or destroyed between the coup of 2021 and the end of 2025."
+        ]
+      },
+      "source": {
+        "name": "크리스천투데이 · Latin Times",
+        "url": "https://www.christiantoday.co.kr/news/379609",
+        "date": "2026-12-28"
+      },
+      "art": {
+        "type": "figure",
+        "value": "343",
+        "label": {
+          "ko": "곳의 교회와 기독교 건물이 다섯 해 동안 상했다 (버마연구소 추산)",
+          "en": "churches and Christian buildings hit in five years, by one estimate"
+        }
+      },
+      "reporter": "asia"
+    },
+    "nicaragua": {
+      "kicker": {
+        "ko": "니카라과",
+        "en": "Nicaragua"
+      },
+      "title": {
+        "ko": "유엔 실무그룹, 갇힌 목사를 풀어 주라고 하다",
+        "en": "UN Panel Calls for a Jailed Pastor’s Release"
+      },
+      "deck": {
+        "ko": "유죄 여부는 판단하지 않았다",
+        "en": "It did not rule on the question of guilt"
+      },
+      "body": {
+        "ko": [
+          "유엔 자의적구금실무그룹이 니카라과의 개신교 목사 에프렌 빌체스 로페스의 구금이 자의적이라고 판단하고, 곧 풀어 주고 배상하라고 요청했다. 그는 2022년 5월에 체포되어 그해 9월 성폭행죄로 징역 23년을 선고받았고, 이듬해 항소심도 판결을 유지했다.",
+          "실무그룹은 체포영장이 체포 뒤에 만들어진 것으로 보이며, 사흘 동안 판사 앞에 세우지 않은 일도 불법이라고 했다. 종교 지도자로서 한 일과 정치적 견해 때문에 형사절차가 쓰였다고도 보았다. 다만 유죄인지 무죄인지는 판단하지 않았다. 정부는 실무그룹의 질의에 답하지 않았다. 인권단체 CSW는 그가 정부를 비판해 온 목사라며 석방을 요구한다."
+        ],
+        "en": [
+          "The UN Working Group on Arbitrary Detention has found that Nicaragua is holding the Protestant pastor Efrén Vílchez López arbitrarily, and asks for his immediate release and for compensation. He was arrested in May 2022 and sentenced that September to 23 years for rape. An appeal court upheld the verdict in 2023.",
+          "The panel said that the warrant seemed to have been drawn up after the arrest, and that holding him for three days without a hearing was unlawful. It concluded that criminal proceedings had been used against him for his religious leadership and political views. It did not rule on whether he was guilty. The government sent no reply to its questions. The rights group CSW describes him as a critic of the government and calls for his release."
+        ]
+      },
+      "source": {
+        "name": "Christian Post · 크리스천투데이",
+        "url": "https://www.christianpost.com/news/nicaragua-jailed-evangelical-pastor-over-faith-un-says.html",
+        "date": "2026-12-21"
+      },
+      "reporter": "latam"
+    },
+    "whyking": {
+      "kicker": {
+        "ko": "구약 · 기고",
+        "en": "Old Testament · Opinion"
+      },
+      "title": {
+        "ko": "이스라엘은 왜 왕을 원했을까",
+        "en": "Why Israel Wanted a King"
+      },
+      "deck": {
+        "ko": "사무엘상 8장, 이미 왕이 계신 백성의 요구",
+        "en": "First Samuel 8 and a people who already had one"
+      },
+      "body": {
+        "ko": [
+          "이스라엘에는 늘 왕이 있었다. 웨스트민스터신학교에서 구약을 가르치는 스티븐 콜먼 교수가 「테이블톡」 12월호 글에서 하는 말이다. 시내산에서 자신을 나타내신 여호와가 그 왕이시다. 「아퀼라 리포트」가 28일 이 글을 소개했다.",
+          "사람을 왕으로 세우는 일이 그 자체로 죄는 아니었다. 하나님은 유다에게서 규가 떠나지 않으리라고 하셨고(창 49:10), 신명기 17장에서는 왕이 말과 아내와 은금을 많이 두지 말고 날마다 율법을 읽으라고 명하셨다. 문제는 백성이 “모든 나라와 같이” 되려고 왕을 구했다는 데 있다. 열방의 빛이 되라고 부르신 뜻과 반대쪽이었다. 하나님은 사무엘에게 그들이 자신을 버렸다고 말씀하셨다(삼상 8:7).",
+          "사울은 백성이 바라던 왕이었으나 실패했고, 다윗도 사무엘이 경고한 잘못에 빠졌다. 콜먼은 때로 하나님이 주실 수 있는 가장 나쁜 것이 죄로 어두워진 우리 마음이 바라는 그것이라고 적는다. 그래도 반역이 마지막 말이 되지는 않는다. 하나님은 백성의 잘못된 요구까지 쓰셔서 섬기시는 왕, 예수 그리스도를 보내셨다."
+        ],
+        "en": [
+          "“Israel had always had a king,” writes Stephen M. Coleman, who teaches Old Testament at Westminster Theological Seminary in Philadelphia, in the December issue of Tabletalk. That king was the Lord, who had revealed himself at Sinai. The Aquila Report carried the article on 28 December.",
+          "To have a human king was no sin in itself. God had promised that the scepter would not depart from Judah (Genesis 49:10), and Deuteronomy 17 told the king to keep few horses, wives and riches and to read the law every day. The trouble was that the people wanted to be “like all the nations,” when God had called them to be a light to the nations. They had rejected him, God told Samuel (1 Samuel 8:7).",
+          "Saul was the king they had wished for, and he failed. David too fell into the abuses of which Samuel had warned. “Sometimes the worst thing that God can give us is what our sin-darkened hearts desire,” Coleman writes. Yet rebellion does not have the last word. God used even this request to give his people Jesus, the king who serves."
+        ]
+      },
+      "source": {
+        "name": "Tabletalk · The Aquila Report",
+        "url": "https://tabletalkmagazine.com/article/2026/12/why-israel-wanted-a-king/",
+        "date": "2026-12"
+      }
+    },
+    "sermon": {
+      "kicker": {
+        "ko": "설교 · 기고",
+        "en": "Preaching · Opinion"
+      },
+      "title": {
+        "ko": "AI에 묻기 전에 신앙고백서를 펴라",
+        "en": "Ask the Confession, Not the Machine"
+      },
+      "body": {
+        "ko": [
+          "박창원 목사(포항장로교회)는 「개혁정론」에 실은 글에서 설교자가 설교의 길을 AI가 아니라 장로교 표준문서에서 찾아야 한다고 말한다. AI가 온갖 방법을 내놓는 때에 신앙고백서를 펴는 일이 시대에 뒤떨어져 보인다는 것도 그는 안다.",
+          "웨스트민스터 대교리문답 159문은 바른 교리를 전하라고 가르친다. 설교는 하나님에 대해 믿을 것과 하나님이 요구하시는 것을 함께 말해야 하며, 죄를 책망하고 회개를 전해야 한다. 예배지침은 성령의 조명을 구하고, 도입은 짧고 분명하게 하며, 예화는 진리를 전하는 데 필요한 만큼만 쓰라고 이른다. 그는 사람의 귀를 즐겁게 하는 설교보다 영혼을 변화시키는 말씀을 전하자고 권한다."
+        ],
+        "en": [
+          "Preachers should look for guidance to the Presbyterian standards and not to AI, writes Rev. Park Chang-won of Pohang Presbyterian Church for the Korean Reformed web journal 개혁정론. Park admits that this can look out of date when AI offers every kind of method.",
+          "Question 159 of the Westminster Larger Catechism tells preachers to preach sound doctrine. A sermon should say both what we are to believe about God and what God requires of us, Park argues, and it must reprove sin and call to repentance. The Directory for Public Worship asks the preacher to pray for the Spirit’s light, to keep the introduction short and clear, and to use illustrations only as far as they serve the truth. Better a word that changes souls, Park concludes, than one that pleases the ear."
+        ]
+      },
+      "source": {
+        "name": "개혁정론",
+        "url": "https://www.reformedjr.com/board02/2144277",
+        "date": "2026-12-29"
       }
     }
   }

@@ -40,7 +40,22 @@ Length follows weight. The old rule of 2 to 5 sentences for every story is void.
 **Following it up.** A deep story stays while it is news. When the figures move, correct the figures in every part. A new report on the same matter says what is new and does not start from nothing.
 
 ## Pages
-`pages` says where each story stands: `front` (lead and three teasers), `korea`, `northAmerica`, `europe`, `world`, `theology`, `journals`, `culture`. Every id used there exists in `stories`, and every story is placed once. Sizes: `l` opens a page, `m` follows, `s` in rows of two.
+`pages` says where each story stands: `front` (lead and teasers), `news` (pages 2 to 5), `theology`, `journals`, `culture`. Every id used there exists in `stories`, and every story is placed once; `file_edition.py` stops if not. Sizes: `l` opens a page, `m` follows, `s` in rows of two.
+
+### The order of the news (Adam, 2026-12-31: "북미 신문 먼저들어가고, 그다음 남미, 그다음 아시아, 유럽, 전세계")
+Pages 2 to 5 follow this order in every edition, dawn and noon:
+
+1. `northAmerica`: the United States and Canada.
+2. `latinAmerica`: Mexico, Central America, the Caribbean and South America. Its name in Korean is 중남미.
+3. `asia`: all of Asia as one region: Korea, Japan, China, Taiwan, Mongolia, Southeast Asia, South and Central Asia. Korea has no section of its own ("굳이 한국만 따로 하는게 아니라"). Within Asia weight decides the order, not the country.
+4. `europe`.
+5. `world`: Africa, the Middle East, Oceania, and stories about the whole world.
+
+- `pages.news` is a list of four pages; each page is a list of `{"region": ..., "stories": [...]}`. The regions run on from one page to the next: a short one shares its page with its neighbour, a long one goes on to the next page (the same `region` again). Move the page breaks to balance the heights, never the order. Pages are named after the regions they hold by themselves.
+- A region without real news that day is left out. Never write or stretch a story to fill one.
+- Asia is not Korea alone: look at the Japanese, Chinese, Taiwanese and Southeast Asian sources too, and do not let small Korean items crowd out real news from the rest of Asia.
+- The lead on the front page is still chosen by weight, whatever its region. It stands on the front page only.
+- `file_edition.py` refuses a paper whose regions are out of order. Papers up to 30 December 2026 keep the old pages.
 
 Keep the id of a story that stays from one day to the next only if its text stays the same.
 

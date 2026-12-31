@@ -418,6 +418,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 
 /* ---- Theology: Calvin and Bavinck ----------------------------------- */
 .bp-section { margin-top: 2.4cqw; padding-top: 1.4cqw; border-top: 3px double var(--rule); font-family: var(--head); font-weight: 400; font-size: max(20px, 3.4cqw); text-align: center; }
+.bp-page > .bp-running + .bp-section { margin-top: 0; padding-top: 0; border-top: 0; }
 .bp-page > .bp-section + .bp-row { margin-top: 1cqw !important; padding-top: 0; border-top: 0; }
 .bp-voice { margin-top: 2cqw; }
 .bp-voice + .bp-voice { padding-top: 2cqw; border-top: 3px double var(--rule); }

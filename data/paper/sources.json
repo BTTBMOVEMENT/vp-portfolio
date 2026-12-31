@@ -490,9 +490,59 @@
    "kind": "교단",
    "confession": "Westminster Standards",
    "tie": "",
-   "url": "https://rcj.gr.jp/",
+   "url": "https://rcj-net.org/news/",
+   "read": "daily",
+   "note": "일본어. 교회 누리집 안내는 rcj.gr.jp에 따로 있음"
+  },
+  {
+   "name": "Kobe Reformed Theological Seminary (神戸改革派神学校)",
+   "region": "일본",
+   "kind": "신학교",
+   "confession": "Westminster Standards",
+   "tie": "일본그리스도개혁파교회",
+   "url": "https://www.krts.net/",
    "read": "weekly",
-   "note": "일본어"
+   "note": "일본어. 학술지 『개혁파신학』을 냄"
+  },
+  {
+   "name": "China Reformed Theological Seminary (改革宗神學院)",
+   "region": "대만",
+   "kind": "신학교",
+   "confession": "Westminster Standards, 하이델베르크 요리문답",
+   "tie": "퓨리턴리폼드신학교(PRTS)와 협력",
+   "url": "https://crts.edu/",
+   "read": "daily",
+   "note": "중국어. 교단에 속하지 않은 재단법인"
+  },
+  {
+   "name": "China Partnership",
+   "region": "중국",
+   "kind": "선교 단체",
+   "confession": "협력 교회가 Westminster Standards나 복음연합(TGC) 문서에 서명",
+   "tie": "2001년 PCA 선교부(MTW), 리디머 시티투시티, PCA 교회들이 시작. 2016년부터 독립 이사회",
+   "url": "https://chinapartnership.org/blog/",
+   "read": "daily",
+   "note": "신앙고백 단체는 아님. 중국 가정교회 소식과 기도 제목"
+  },
+  {
+   "name": "STT Reformed Injili Internasional",
+   "region": "인도네시아",
+   "kind": "신학교",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "인도네시아 개혁복음교회(GRII)",
+   "url": "https://sttrii.ac.id/",
+   "read": "weekly",
+   "note": "인도네시아어. 소식지가 반년마다 나옴"
+  },
+  {
+   "name": "ICRC 아시아 회원 교회 (인도, 인도네시아)",
+   "region": "인도·인도네시아",
+   "kind": "교단",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "ICRC",
+   "url": "https://icrconline.com/member-churches/",
+   "read": "blocked",
+   "note": "대부분 누리집이 없거나 새 소식이 없어 검색으로 확인"
   },
   {
    "name": "AP (Australian Presbyterian)",

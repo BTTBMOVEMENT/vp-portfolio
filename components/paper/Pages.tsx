@@ -98,6 +98,9 @@ function Article({ id, size, columns = 1, art, film }: Setting) {
   const body = (
     <div className="bp-body" data-columns={columns}>
       {!(art && story.art?.type === "books") && story.body[lang].map((p) => <p key={p}>{p}</p>)}
+      {story.more && (
+        <button type="button" className="bp-film" onClick={() => open(id)}>{words.readOn}</button>
+      )}
       {story.video && !film && (
         <button type="button" className="bp-film" onClick={() => play(story.video!)}>
           <span aria-hidden>▶</span> {words.film}

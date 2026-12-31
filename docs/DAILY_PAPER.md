@@ -35,6 +35,8 @@ Length follows weight. The old rule of 2 to 5 sentences for every story is void.
 
 **How it is set.** The report stands on the front page as the lead (300 to 350 words, `columns` 3, no `art`). Its parts, each a story with its own id, title and source, stand on the story's own page (`size` m, `columns` 3), and the lead's last sentence names that page. Together they fit under 1,400 px (tested 2026-12-30: 340 words on page 1, 800 on page 3). Make room by dropping the oldest and the lightest stories, never by cutting the deep one. The model is the edition of 2026-12-30: `bcovotes`, `bcoitem5`, `bcoitems`.
 
+**The full report.** A story may carry `more`: a list of `{head: {ko, en}, body: {ko: [], en: []}}`. The page prints `body` with a button under it, and the clipping opens the whole story, part after part. Use it when the parts would push other good stories off their page.
+
 **Following it up.** A deep story stays while it is news. When the figures move, correct the figures in every part. A new report on the same matter says what is new and does not start from nothing.
 
 ## Pages

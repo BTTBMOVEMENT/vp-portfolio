@@ -603,6 +603,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-clipping iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
 .bp-clipping-body { font-size: 18px; line-height: 1.8; }
 .bp-clipping-body p + p { margin-top: 0.7em; }
+.bp-clipping-body h3 { margin: 1.5em 0 0.4em; padding-top: 0.8em; border-top: 1px solid var(--rule); font-family: var(--head); font-weight: 400; font-size: 1.4em; line-height: 1.25; word-break: keep-all; }
 .bp-close { position: absolute; top: clamp(16px, 4vw, 40px); right: clamp(16px, 4vw, 44px); padding: 0.3em 0.9em; border: 1px solid var(--ink); font-size: 14px; }
 .bp-close:hover { background: var(--ink); color: var(--sheet); }
 .bp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 26px; font-size: 14px; }

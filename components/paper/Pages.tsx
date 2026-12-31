@@ -35,14 +35,14 @@ export function useDesk() {
   return desk;
 }
 
-function Source({ story }: { story: Story }) {
+export function Source({ of: source }: { of: Story["source"] }) {
   const { lang, words } = useDesk();
   return (
     <p className="bp-source">
-      <a href={story.source.url} target="_blank" rel="noopener noreferrer">
-        {words.source}: {story.source.name}
+      <a href={source.url} target="_blank" rel="noopener noreferrer">
+        {words.source}: {source.name}
       </a>
-      <span>{shortDate(story.source.date, lang)}</span>
+      <span>{shortDate(source.date, lang)}</span>
     </p>
   );
 }
@@ -106,7 +106,7 @@ function Article({ id, size, columns = 1, art, film }: Setting) {
           <span aria-hidden>▶</span> {words.film}
         </button>
       )}
-      <Source story={story} />
+      <Source of={story.source} />
     </div>
   );
   return (

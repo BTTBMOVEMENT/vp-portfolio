@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { PhotoBlock, useDesk } from "./Pages";
+import { PhotoBlock, Source, useDesk } from "./Pages";
 import { shortDate } from "./words";
 
 /** A story cut out of the paper and held up close, with its film and the way to the original. */
@@ -30,6 +30,7 @@ export default function StoryDialog({ id, onClose }: { id: string; onClose: () =
             <section key={part.head.en}>
               <h3>{part.head[lang]}</h3>
               {part.body[lang].map((p) => <p key={p}>{p}</p>)}
+              {part.source && <Source of={part.source} />}
             </section>
           ))}
         </div>

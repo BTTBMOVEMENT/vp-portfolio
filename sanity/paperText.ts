@@ -63,6 +63,7 @@ export const PAPER_TEXT = [
   ["story", "fullOn", "1면 칼럼 알림 ({n} 자리에 숫자)", "Page {n}", "{n}면에 전문"],
   ["story", "film", "영상 버튼", "Watch the film", "영상 보기"],
   ["story", "close", "닫기 버튼", "Close", "닫기"],
+  ["story", "readOn", "긴 기사 끝 버튼", "Read the full report", "기사 전문 읽기"],
   ["story", "readColumn", "긴 칼럼 끝 버튼", "Read the whole column", "칼럼 전체 읽기"],
   ["player", "playlist", "재생 목록 제목", "Playlist", "재생 목록"],
   ["player", "play", "재생 버튼", "Play", "재생"],

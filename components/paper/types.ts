@@ -17,6 +17,8 @@ export type Story = {
   title: Text;
   deck?: Text;
   body: Record<Lang, string[]>;
+  /** The rest of a long story: opened from the page and read in the clipping. */
+  more?: { head: Text; body: Record<Lang, string[]>; source?: Story["source"] }[];
   source: { name: string; url: string; date: string };
   art?: Art;
   /** The large type was put in from the Studio, so it is shown even where the page did not plan for any. */

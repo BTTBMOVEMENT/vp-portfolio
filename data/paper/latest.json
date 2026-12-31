@@ -1,22 +1,25 @@
 {
- "date": "2026-12-30",
- "number": 6,
+ "date": "2026-12-31",
+ "number": 7,
  "pages": {
   "front": {
    "lead": {
-    "id": "bcovotes",
+    "id": "manlia",
     "size": "xl",
     "columns": 3
    },
    "teasers": [
-    "youthwsc",
-    "jiaquan",
-    "kosinyear"
+    "jungseoul",
+    "extra",
+    "cuba",
+    "bfbest",
+    "chongshinpres",
+    "books2026"
    ]
   },
   "korea": [
    {
-    "id": "kosinyear",
+    "id": "jungseoul",
     "size": "l",
     "columns": 2
    },
@@ -29,30 +32,27 @@
       "columns": 2
      },
      {
-      "id": "sfcbusan",
+      "id": "bujeon",
       "size": "s"
      }
     ]
    },
    {
-    "row": 2,
-    "items": [
-     {
-      "id": "gmswives",
-      "size": "s"
-     },
-     {
-      "id": "bujeon",
-      "size": "s"
-     }
-    ]
+    "id": "chongshinpres",
+    "size": "m",
+    "columns": 2
    }
   ],
   "northAmerica": [
    {
-    "id": "pca15",
+    "id": "bcovotes",
     "size": "l",
-    "art": "beside"
+    "columns": 2
+   },
+   {
+    "id": "bfbest",
+    "size": "m",
+    "columns": 2
    },
    {
     "row": "wide",
@@ -63,7 +63,7 @@
       "columns": 2
      },
      {
-      "id": "luzerne",
+      "id": "black",
       "size": "s"
      }
     ]
@@ -110,24 +110,33 @@
   ],
   "world": [
    {
-    "id": "jiaquan",
+    "id": "cuba",
     "size": "l",
     "columns": 2
    },
    {
-    "id": "myanmar",
-    "size": "m",
-    "art": "beside"
+    "row": "wide",
+    "items": [
+     {
+      "id": "jiaquan",
+      "size": "m",
+      "columns": 2
+     },
+     {
+      "id": "mindat",
+      "size": "s"
+     }
+    ]
    }
   ],
   "theology": [
    {
-    "id": "youthwsc",
+    "id": "extra",
     "size": "l",
     "columns": 2
    },
    {
-    "id": "heidelcalvin",
+    "id": "youthwsc",
     "size": "m",
     "columns": 2
    },
@@ -180,12 +189,12 @@
     "row": "wide",
     "items": [
      {
-      "id": "magigifts",
+      "id": "books2026",
       "size": "m",
       "columns": 2
      },
      {
-      "id": "plan2027",
+      "id": "carols",
       "size": "s"
      }
     ]
@@ -194,7 +203,7 @@
     "row": 2,
     "items": [
      {
-      "id": "kosindesign",
+      "id": "plan2027",
       "size": "s"
      },
      {
@@ -495,66 +504,6 @@
     "date": "2026-12-18"
    }
   },
-  "magigifts": {
-   "kicker": {
-    "ko": "성탄 문화 · 서울",
-    "en": "Christmas customs · Seoul"
-   },
-   "title": {
-    "ko": "새벽 다섯 시, 인력시장에 온 동방박사",
-    "en": "The Magi at a Labour Market"
-   },
-   "deck": {
-    "ko": "황금은 건빵, 유향은 핫팩, 몰약은 달고나",
-    "en": "Biscuits for gold, a hand warmer for frankincense, candy for myrrh"
-   },
-   "body": {
-    "ko": [
-     "성탄 전날 새벽 5시, 서울 남구로역 근처 건설 인력시장에서 일용직 노동자들에게 성탄 선물 500개가 전해졌다. 30분 만에 모두 나갔다. 동방박사가 드린 세 예물을 본떠 황금은 건빵, 유향은 핫팩, 몰약은 달고나 사탕으로 담았다.",
-     "1982년에 세워진 기독교 문화용품 회사 ‘동방박사’가 벌인 캠페인이다. 손으로 쓴 성탄 카드를 나누고, 사라져 가는 새벽송을 다시 부르자는 운동도 함께했다. 준비한 카드 7천 장이 모두 나갔다. 박은철 대표는 선물이 금세 나간 것은 그만큼 위로와 격려가 필요하다는 뜻이라며, 나눔의 주인공은 함께한 교회와 선교단체, 기업, 성도들이라고 말했다."
-    ],
-    "en": [
-     "At five in the morning on Christmas Eve, day labourers at a construction labour market near Namguro Station in Seoul were given 500 Christmas presents. All were gone in 30 minutes. Each kit followed the gifts of the Magi: hardtack biscuits for the gold, a hand warmer for the frankincense and dalgona candy for the myrrh.",
-     "The campaign was the work of Dongbangbaksa, “the Magi,” a Christian gift company founded in 1982. It also gave out 7,000 cards for handwritten greetings and encouraged churches to take up again the fading custom of carols at dawn. The company’s head, Park Eun-cheol, said that the presents went so fast because people need comfort, and that the real givers were the churches, missions, businesses and believers who joined in."
-    ]
-   },
-   "source": {
-    "name": "고신뉴스",
-    "url": "https://www.kosinnews.com/news/articleView.html?idxno=38609",
-    "date": "2026-12-25"
-   },
-   "art": {
-    "type": "figure",
-    "value": "500",
-    "label": {
-     "ko": "개의 선물이 30분 만에",
-     "en": "presents, gone in half an hour"
-    }
-   }
-  },
-  "kosindesign": {
-   "kicker": {
-    "ko": "디자인 · 부산",
-    "en": "Design · Busan"
-   },
-   "title": {
-    "ko": "고신대 학생 20명, 디자인 공모전 수상",
-    "en": "Twenty Kosin Students Win Design Prizes"
-   },
-   "body": {
-    "ko": [
-     "고신대학교 시각디자인학과 학생 20명이 한국디자인트렌드학회가 연 2026 국제사이버디자인트렌드공모전에서 상을 받았다. 24명이 40점을 냈고, 지난해 수상자는 15명이었다. 4학년 임해인 학생은 개인 맞춤형 바디케어 브랜드 ‘BANIQUE’로 동상을 받았다."
-    ],
-    "en": [
-     "Twenty students of visual design at Kosin University won prizes in an international competition held by the Korea Design Trend Society. Twenty-four had entered 40 works; last year 15 won. Im Hae-in, in the fourth year, took a bronze prize for BANIQUE, a brand of body care made to each customer’s needs."
-    ]
-   },
-   "source": {
-    "name": "고신뉴스",
-    "url": "https://www.kosinnews.com/news/articleView.html?idxno=38607",
-    "date": "2026-12-25"
-   }
-  },
   "missionyear": {
    "kicker": {
     "ko": "네덜란드 · CGK",
@@ -630,48 +579,6 @@
     "date": "2026-12-29"
    }
   },
-  "myanmar": {
-   "kicker": {
-    "ko": "미얀마 친주",
-    "en": "Chin State, Myanmar"
-   },
-   "title": {
-    "ko": "성탄을 앞두고 교회 네 곳이 공습을 받았다",
-    "en": "Four Churches Bombed in the Week Before Christmas"
-   },
-   "deck": {
-    "ko": "친주에서 두 사람이 숨졌다는 보고",
-    "en": "Two people are reported killed in Chin State"
-   },
-   "body": {
-    "ko": [
-     "미얀마 서부 친주 민닷 타운십에서 12월 19일부터 22일까지 교회 네 곳이 공습을 받았다. 버마연구소와 바나바스에이드가 같은 수를 전했다.",
-     "두 단체에 따르면 득임누 마을의 연합감리교회에서 교인 두 사람이 숨지고 다섯 사람이 다쳤다. 120명쯤이 모여 성탄을 준비하던 때였다. 교회 건물과 집 17채가 무너졌고, 주민들은 숲으로 피했다. 챗 마을과 핑링 마을의 교회도 피해를 입었으며, 22일에는 민닷 시내의 연합감리교회가 공습을 받았다. 두 사람이 숨진 날을 20일로 전한 매체도 있고, 이 보고들을 따로 확인한 곳은 아직 없다.",
-     "군부의 민 아웅 흘라잉은 23일 기독교인들의 성탄을 위해 24일 저녁부터 26일 아침까지 36시간 동안 공격을 멈추겠다고 발표했다. 자위를 위한 대응은 예외로 두었다. 교회 공습에 대한 군부의 설명은 기사들에 나오지 않는다.",
-     "버마연구소는 2021년 쿠데타부터 2025년 말까지 교회와 기독교 건물 343곳이 부서지거나 상했다고 추산한다."
-    ],
-    "en": [
-     "Four churches in Mindat Township, in the western Chin State of Myanmar, were hit by air strikes between 19 and 22 December. The Burma Research Institute and Barnabas Aid both give that number.",
-     "In the village of Duk Imnu, by their account, two members of a United Methodist church were killed and five were hurt while about 120 people were getting ready for Christmas. The church and 17 houses were destroyed, and villagers fled to the forest. Churches in Chat and Ping Ring were hit as well, and a United Methodist church in Mindat town on the 22nd. One news agency dates the two deaths to 20 December, and the reports have not been independently verified.",
-     "On 23 December the head of the military government, Min Aung Hlaing, announced a pause of 36 hours for Christmas, from the evening of the 24th to the morning of the 26th. Troops could still act in self-defence. The reports carry no statement from the military on the churches.",
-     "The institute estimates that 343 churches and Christian buildings were damaged or destroyed between the coup of 2021 and the end of 2025."
-    ]
-   },
-   "source": {
-    "name": "크리스천투데이 · Latin Times",
-    "url": "https://www.christiantoday.co.kr/news/379609",
-    "date": "2026-12-28"
-   },
-   "art": {
-    "type": "figure",
-    "value": "343",
-    "label": {
-     "ko": "곳의 교회와 기독교 건물이 다섯 해 동안 상했다 (버마연구소 추산)",
-     "en": "churches and Christian buildings hit in five years, by one estimate"
-    }
-   },
-   "reporter": "asia"
-  },
   "engage": {
    "kicker": {
     "ko": "스코틀랜드 · 기도",
@@ -695,29 +602,6 @@
     "date": "2026-12-28"
    }
   },
-  "gmswives": {
-   "kicker": {
-    "ko": "선교 · 예장합동",
-    "en": "Mission · Hapdong"
-   },
-   "title": {
-    "ko": "선교사 사모들, 내년 4월 오키나와에 모인다",
-    "en": "Missionaries’ Wives to Meet in Okinawa"
-   },
-   "body": {
-    "ko": [
-     "예장합동 총회세계선교회(GMS) 여성위원회가 2027년 4월 20일부터 23일까지 일본 오키나와에서 사모선교사회 선교대회를 연다. 위원회는 28일 월문리 선교본부에서 모였다. 주제는 로마서 8장 28절의 ‘합력하여 선을 이루자’이다. 선교 현장에서 남편과 함께 일하는 사모들을 위로하려고 격년으로 여는 대회이며, 위원장 조상용 목사는 전국 교회에 기도와 후원을 부탁했다."
-    ],
-    "en": [
-     "Global Mission Society, the mission agency of the Hapdong denomination, will hold a conference for missionaries’ wives in Okinawa, Japan, on 20–23 April 2027. Its women’s committee met on 28 December to plan it. The theme comes from Romans 8:28. The conference is held every other year to encourage wives who serve on the field with their husbands, and Rev. Cho Sang-yong, who chairs the committee, asked churches for prayer and gifts."
-    ]
-   },
-   "source": {
-    "name": "기독신문",
-    "url": "https://www.kidok.com/news/articleView.html?idxno=509981",
-    "date": "2026-12-29"
-   }
-  },
   "bcovotes": {
    "kicker": {
     "ko": "미국장로교회(PCA)",
@@ -734,19 +618,13 @@
    "body": {
     "en": [
      "Seven amendments to the Book of Church Order (BCO), the constitution by which the Presbyterian Church in America governs its courts and congregations, are before its presbyteries. By the count byFaith published on 30 December, 26 of 87 have voted. None of the seven has yet been approved or defeated.",
-     "The seven were sent down by the 53rd General Assembly, which met in Louisville in June. Four concern church courts and trials: when the Assembly may try a minister whose own presbytery has not charged him, what goes into the record of a case, when the time for an appeal begins, and who may lobby a court. Three concern the local church: the minutes of congregational meetings, a yearly list of elders and deacons, and the make-up of a session’s commissions.",
      "Item 5, on trying ministers, stands at 19 to 7. Item 2, the list of officers, is at 21 to 5, and Item 1, the congregational minutes, at 23 to 3. Items 3, 4 and 7 each have 25 for and one against. All 26 presbyteries approved Item 6, on filing deadlines.",
-     "A change to the BCO must pass three times. One Assembly approves it by a majority and sends it down. Two-thirds of the presbyteries must then consent. Last, a later Assembly must approve it by a majority, and only then does it take effect. These seven would go to the 54th General Assembly.",
-     "The official sources differ on what two-thirds means this year. byFaith counts 87 presbyteries and puts the mark at 58, so that 30 votes against would defeat an item. The Administrative Committee’s own tracker says 60 are needed, and the page does not explain the figure. By either count every item has a long way to go.",
-     "The last stage is a real vote. Of thirteen amendments sent down in 2025, ten won enough presbyteries, and the Assembly in June approved nine of the ten. The full report sets out what each item would change, and the argument over Item 5."
+     "A change to the BCO must pass three times: at one General Assembly, in two-thirds of the presbyteries, and at a later Assembly, by a majority. byFaith puts two-thirds at 58 of 87 presbyteries; the Administrative Committee’s own tracker says 60 and does not explain the figure. The full report sets out what each item would change, and the argument over Item 5."
     ],
     "ko": [
      "미국장로교회(PCA)의 노회들이 교회정치 규범(BCO) 개정안 일곱 건을 두고 투표하고 있다. BCO는 이 교단의 치리회와 지교회를 다스리는 헌법이다. 「바이페이스」가 30일 실은 집계로는 노회 87곳 가운데 26곳이 투표를 마쳤다. 통과되거나 부결된 안은 아직 없다.",
-     "일곱 안은 지난 6월 루이빌에서 모인 제53차 총회가 노회로 내려보냈다. 넷은 치리회와 재판에 관한 것이다. 노회가 기소하지 않은 목사를 총회가 언제 재판할 수 있는지, 소송 기록에 무엇을 넣는지, 상소 기한이 언제 시작되는지, 재판할 치리회에 미리 글을 돌려도 되는지를 다룬다. 나머지 셋은 지교회의 일로, 공동의회 회의록과 해마다 적는 직분자 명단, 당회 전권위원회의 구성이다.",
      "목사 재판을 다룬 5안은 찬성 19, 반대 7이다. 직분자 명단을 다룬 2안은 21대 5, 공동의회 회의록을 다룬 1안은 23대 3이다. 3안과 4안, 7안은 저마다 25대 1이다. 서류 제출 기한을 다룬 6안에는 26곳이 모두 찬성했다.",
-     "BCO를 고치려면 세 번 통과해야 한다. 먼저 한 총회가 과반수로 승인해 노회로 내려보내고, 노회 3분의 2가 동의해야 한다. 그다음 총회가 다시 과반수로 승인하면 그때부터 효력이 생긴다. 이번 일곱 안의 마지막 관문은 제54차 총회다.",
-     "올해의 3분의 2가 몇 곳인지는 교단 자료끼리도 다르다. 「바이페이스」는 노회를 87곳으로 세어 58곳이 찬성해야 하고, 30곳이 반대하면 부결된다고 적었다. 총회 행정위원회의 집계 화면에는 60곳이 필요하다고 나오는데, 까닭은 적혀 있지 않다. 어느 쪽으로 세어도 아직 갈 길이 멀다.",
-     "마지막 총회에서 부결되는 일도 있다. 2025년에 내려간 열세 안 가운데 열이 노회의 문턱을 넘었고, 지난 6월 총회는 그중 아홉만 승인했다. 안마다 무엇이 바뀌는지, 5안을 두고 어떤 말이 오가는지는 전문에 실었다."
+     "BCO를 고치려면 세 번 통과해야 한다. 한 총회가 승인해 내려보내고, 노회 3분의 2가 동의하고, 그다음 총회가 다시 과반수로 승인해야 한다. 3분의 2를 「바이페이스」는 87곳 가운데 58곳으로 세는데, 총회 행정위원회의 집계 화면에는 60곳으로 나오고 까닭은 적혀 있지 않다. 안마다 무엇이 바뀌는지, 5안을 두고 어떤 말이 오가는지는 전문에 실었다."
     ]
    },
    "source": {
@@ -818,62 +696,6 @@
     }
    ]
   },
-  "kosinyear": {
-   "kicker": {
-    "ko": "예장고신 · 2026년",
-    "en": "Korea · Kosin"
-   },
-   "title": {
-    "ko": "고신총회가 돌아본 한 해",
-    "en": "The Kosin Church Looks Back on Its Year"
-   },
-   "deck": {
-    "ko": "29년 만에 한국에서 열린 ICRC 총회부터 세례교인 헌금까지",
-    "en": "From the ICRC in Incheon to the end of a levy"
-   },
-   "body": {
-    "ko": [
-     "「고신뉴스」가 올해 고신총회의 열 가지 소식을 뽑았다. 첫째는 10월 14일부터 21일까지 인천에서 열린 국제개혁교회협의회(ICRC) 제11차 총회다. 38개 회원 교단에서 120여 명이 왔다. 한국에서 열린 것은 1997년 뒤로 29년 만이다. 이 총회에서 고신대 배아론 교수가 의장으로 뽑혔다. 한국인 의장은 허순길 박사에 이어 두 번째다.",
-     "9월 제76회 총회의 결정도 여럿 들었다. 세례교인 한 사람에 2,000원씩 내던 의무 헌금을 없애고, 해마다 9월 둘째 주간에 1만 원 이상을 스스로 내게 했다. 개척·전도훈련원을 세우기로 했고, 순장총회와 통합을 논의하는 위원회도 이어 간다.",
-     "총회는 인천사랑침례교회 정동수 목사를 이단으로 규정하고 교인들의 참여와 교류를 금지했다. 손현보 목사의 설교 네 편을 다룬 보고서는 정식으로 채택하지 않고 참고 자료로 남겼다. 두 목사의 말은 기사에 나오지 않는다."
-    ],
-    "en": [
-     "Kosin News has chosen ten events of the year in the Kosin denomination. First comes the 11th assembly of the International Conference of Reformed Churches (ICRC), held in Incheon from 14 to 21 October. About 120 delegates came from its 38 member churches. Korea had last been the host in 1997. The assembly elected Prof. Bae A-ron of Kosin University as its chair, the second Korean to hold the office after Dr. Hur Soon-gil.",
-     "Several decisions of the denomination’s own General Assembly in September are on the list. It ended a compulsory levy of 2,000 won for each baptized member, and asks instead for a free gift of 10,000 won or more in the second week of September. It will open a training center for church planting and evangelism, and its talks on union with the Soonjang church go on.",
-     "The assembly also declared Rev. Jung Dong-su of Incheon Sarang Baptist Church a heretic and forbade members to take part in his ministry. A report on four sermons by Rev. Son Hyun-bo was not adopted, only kept for reference. The article carries no comment from either pastor."
-    ]
-   },
-   "source": {
-    "name": "고신뉴스",
-    "url": "https://www.kosinnews.com/news/articleView.html?idxno=38562",
-    "date": "2026-12-26"
-   },
-   "reporter": "korea"
-  },
-  "sfcbusan": {
-   "kicker": {
-    "ko": "학생신앙운동(SFC)",
-    "en": "Student For Christ · Korea"
-   },
-   "title": {
-    "ko": "부산과 제주의 대학생들, 사사기를 읽는 겨울",
-    "en": "Students in Busan Turn to Deborah and Gideon"
-   },
-   "body": {
-    "ko": [
-     "학생신앙운동(SFC)의 부산·제주 학원연합대회가 28일부터 31일까지 고신대학교 영도캠퍼스에서 열린다. 학생 175명을 비롯해 180여 명이 모였다. 저녁에는 숭실대 김회권 교수가 드보라와 기드온, 사무엘을 차례로 전한다. 김 교수는 고난 앞에서 저마다 살길을 찾기보다 공동체의 책임을 함께 지는 신앙인이 되자고 했다. 같은 날 수원에서 시작한 수도권 대회도 주제가 같다. ‘흩어진 성도여, 연합하여 교회로’(엡 2:21~22)이다."
-    ],
-    "en": [
-     "The Busan and Jeju conference of Student For Christ (SFC) runs from 28 to 31 December at Kosin University’s Yeongdo campus. About 180 people have come, 175 of them students. In the evenings Prof. Kim Hoe-gwon of Soongsil University preaches on Deborah, Gideon and Samuel. Kim asks believers to carry the burdens of the community together in hard times instead of each looking for a way out alone. The Seoul-area conference, which opened in Suwon on the same day, shares the theme from Ephesians 2:21–22: scattered saints, joined together into the church."
-    ]
-   },
-   "source": {
-    "name": "고신뉴스",
-    "url": "https://www.kosinnews.com/news/articleView.html?idxno=38624",
-    "date": "2026-12-30"
-   },
-   "reporter": "korea"
-  },
   "jiaquan": {
    "kicker": {
     "ko": "중국 베이징",
@@ -938,32 +760,6 @@
    },
    "reporter": "theology"
   },
-  "heidelcalvin": {
-   "kicker": {
-    "ko": "요리문답 · 연재",
-    "en": "Catechisms · Series"
-   },
-   "title": {
-    "ko": "하이델베르크 요리문답은 칼빈에게서 멀어졌는가",
-    "en": "Did the Heidelberg Catechism Leave Calvin Behind?"
-   },
-   "body": {
-    "ko": [
-     "교회사를 가르치는 이금석 교수(수도국제대학원대학교)는 「크리스천투데이」 연재에서 칼빈의 제네바 요리문답과 1563년의 하이델베르크 요리문답을 나란히 읽는다. 스무 번째 글의 답은 ‘멀어지지 않았다’이다.",
-     "제네바 1문은 하나님을 아는 일에서, 하이델베르크 1문은 유일한 위로에서 시작한다. 그러나 두 문서 모두 하나님을 모르는 사람은 비참하다고 말하고, 믿음을 요구하며, 믿을 내용을 사도신경으로 간추려 삼위 하나님을 따라 풀어 간다. 이 교수는 제네바의 특징을 하나님을 아는 ‘인식’에서, 하이델베르크의 특징을 ‘비참·위로·감사’에서 찾는다. 강조하는 말은 달라도 신학의 뼈대는 같다는 것이 그의 결론이다."
-    ],
-    "en": [
-     "Lee Geum-seok, who teaches church history at a graduate school in Korea, has been reading Calvin’s Geneva Catechism beside the Heidelberg Catechism of 1563 in a series for Christian Today. The twentieth part asks whether Heidelberg left Calvin behind, and answers no.",
-     "Geneva begins with the knowledge of God, Heidelberg with our only comfort. Yet both say that people who do not know God are wretched, both call for faith, and both sum up what is to be believed in the Apostles’ Creed and follow its order of Father, Son and Holy Spirit. Lee finds Geneva’s own mark in the theme of knowing God, and Heidelberg’s in misery, comfort and gratitude. The accents differ, the essay concludes, but the frame of the theology is the same."
-    ]
-   },
-   "source": {
-    "name": "크리스천투데이",
-    "url": "https://www.christiantoday.co.kr/news/379646",
-    "date": "2026-12-30"
-   },
-   "reporter": "theology"
-  },
   "swale": {
    "kicker": {
     "ko": "책 · 서평",
@@ -1020,50 +816,6 @@
    },
    "reporter": "culture"
   },
-  "pca15": {
-   "kicker": {
-    "ko": "미국장로교회(PCA)",
-    "en": "Presbyterian Church in America"
-   },
-   "title": {
-    "ko": "PCA, 올해 교회 열다섯 곳을 맞다",
-    "en": "Fifteen Churches Join the PCA"
-   },
-   "deck": {
-    "ko": "열한 곳은 선교교회에서 자라 조직되었다",
-    "en": "Eleven of them grew out of mission churches"
-   },
-   "body": {
-    "ko": [
-     "미국장로교회(PCA)에 올해 교회 열다섯 곳이 새로 들어왔다. 교단 소식지 「바이페이스」가 28일 그 이름과 자리한 도시, 속한 노회를 모두 실었다.",
-     "열한 곳은 선교교회로 있다가 지교회로 조직되었다. 세 곳은 다른 교단에서 옮겨 왔고, 한 곳은 독립교회였다. PCA에서 선교교회는 아직 자기 당회가 없어 다른 이들의 감독을 받는 교회를 가리킨다.",
-     "플로리다에 세 곳이 있다. 플랜트시티의 그레이스포인트, 마운트도라의 레이크사이드 커버넌트, 그리고 그레이스 빌리지스다. 노스캐롤라이나에는 윌밍턴의 다운타운 교회와 하이포인트의 임마누엘 교회가, 텍사스에는 우들랜즈의 우들랜즈 리폼드와 오스틴의 레저렉션 교회가 있다.",
-     "나머지 여덟 곳은 여덟 주에 흩어져 있다. 뉴욕주 고셴, 오하이오주 파크먼, 아이다호주 코들레인, 매사추세츠주 박스퍼드, 펜실베이니아주 랭커스터, 버지니아주 버지니아비치, 인디애나주 엘크하트, 유타주 파크시티다.",
-     "기사를 쓴 메건 파울러는 어떤 길로 들어왔든 교회를 주신 하나님께 감사할 일이라고 적었다. 지난해와 견준 수나 문을 닫은 교회의 수는 기사에 나오지 않는다."
-    ],
-    "en": [
-     "Fifteen churches joined the Presbyterian Church in America (PCA) this year. The denomination’s magazine, byFaith, printed the whole list on 28 December, with the town and presbytery of each.",
-     "Eleven of them were mission churches that have now been organized as particular churches. Three came from other denominations, and one had been independent. In the PCA a mission church is one that has no permanent governing body of its own yet and is overseen by others.",
-     "Three are in Florida: GracePoint in Plant City, Lakeside Covenant in Mt. Dora, and Grace Villages. North Carolina has Downtown in Wilmington and Immanuel in High Point. Texas has The Woodlands Reformed in The Woodlands and Resurrection in Austin.",
-     "The other eight are spread over eight states: in Goshen, New York; Parkman, Ohio; Coeur d’Alene, Idaho; Boxford, Massachusetts; Lancaster, Pennsylvania; Virginia Beach, Virginia; Elkhart, Indiana; and Park City, Utah.",
-     "By whatever road a church comes in, writes Megan Fowler, it is a reason to thank God. The article gives no figure for earlier years and none for churches that closed."
-    ]
-   },
-   "source": {
-    "name": "byFaith",
-    "url": "https://byfaithonline.com/pca-adds-15-new-churches-in-2026/",
-    "date": "2026-12-28"
-   },
-   "art": {
-    "type": "figure",
-    "value": "15",
-    "label": {
-     "ko": "곳이 올해 새로 들어왔다",
-     "en": "churches added in 2026"
-    }
-   },
-   "reporter": "namerica"
-  },
   "compton": {
    "kicker": {
     "ko": "로스앤젤레스 · RCUS",
@@ -1097,29 +849,399 @@
     }
    }
   },
-  "luzerne": {
+  "manlia": {
    "kicker": {
-    "ko": "55년 전 오늘 · 미국 OPC",
-    "en": "Fifty-five years ago today · OPC"
+    "ko": "모잠비크 니아사주",
+    "en": "Niassa, Mozambique"
    },
    "title": {
-    "ko": "하비 콘에게 사도행전을 배운 청년들",
-    "en": "A Hundred Young People and the Book of Acts"
+    "en": "Gunmen Kill 34 Worshippers in Mozambique",
+    "ko": "모잠비크 교회 습격, 끌려간 교인 34명 숨진 채 발견"
+   },
+   "deck": {
+    "en": "About 50 men were led away from Sunday prayers. Sixteen are still missing",
+    "ko": "주일 기도 중에 문을 닫아걸고 남자 50명쯤을 끌고 갔다. 16명은 아직 행방을 모른다"
    },
    "body": {
-    "ko": [
-     "1971년 12월 30일, 뉴욕주 레이크루전에서 사흘 동안 열린 겨울 성경수련회가 끝났다. 정통장로교회(OPC) 뉴욕·뉴잉글랜드 노회가 연 모임이다. 청년 100명쯤이 한국 선교사 하비 콘에게서 사도행전에 나타난 성령의 일을 배웠다. 메인주 뱅고어와 뉴욕주 로체스터 같은 곳의 교회에서 왔다. 진행을 맡은 목사들은 전도를 더 충실히 하고 싶다며 소그룹 성경공부를 시작하는 법을 묻는 이들이 있었다고 전했다."
-    ],
     "en": [
-     "On 30 December 1971 a three-day winter Bible conference came to an end at Lake Luzerne, New York. The Orthodox Presbyterian Church’s Presbytery of New York and New England had arranged it. About 100 young people, from churches as far apart as Bangor, Maine, and Rochester, New York, heard Harvie Conn, a missionary to Korea, teach on the work of the Holy Spirit in Acts. The pastors in charge reported that some of them wanted to be more faithful witnesses and asked how to begin a small Bible study."
+     "Armed men entered a church in the village of Manlia, in the north of Mozambique, on Sunday 20 December while the people were at prayer. They closed the doors, killed two worshippers in front of the others, let the women go and led away about 50 men. Thirty-four of those men have since been found beheaded.",
+     "Bishop António Juliasse, who administers the diocese of Pemba, told the story in a homily on 27 December, and the Catholic charity Aid to the Church in Need (ACN) made it public the next day. The congregation was Roman Catholic. A deputy commander of the national police, Aquilasse Manda, has confirmed 34 dead and 16 missing.",
+     "Manlia lies in the district of Nipepe, in Niassa Province. It was the third attack in just over two weeks on the chapels of one parish. Those at Nambuaram and Muluku were burned on 5 and 9 December.",
+     "About 700 people fled. More than 600 of them, most of them women and children, are staying in a chapel and a school kept by Comboni missionaries at Lalaua, in the next province. The bishop of Lichinga, Atanásio Canira, asked the authorities to protect the people and the world not to abandon them. “No one should be persecuted, abducted or killed because of their faith,” Canira said.",
+     "The insurgents of northern Mozambique have fought since 2017 and profess loyalty to the Islamic State. A security source told Reuters that the group had claimed the raid; the agency could not verify this. On 30 December the defence ministry called the attacks on religious communities “particularly serious” and said that its forces were pursuing those responsible.",
+     "The full report sets out where the accounts differ, how the war came to Niassa, and what the churches there are asking for."
+    ],
+    "ko": [
+     "모잠비크 북부 만리아 마을의 교회에 12월 20일 주일 무장한 사람들이 들이닥쳤다. 교인들이 기도하던 때였다. 이들은 문을 닫아걸고 모두가 보는 앞에서 두 사람을 죽인 뒤, 여자들은 풀어 주고 남자 50명쯤을 끌고 갔다. 그 가운데 34명이 참수된 시신으로 발견되었다.",
+     "펨바 교구를 맡고 있는 안토니우 줄리아세 주교가 27일 강론에서 이 일을 전했고, 가톨릭 구호단체 고통받는 교회 돕기(ACN)가 이튿날 세상에 알렸다. 습격을 당한 곳은 로마 가톨릭 공동체다. 아킬라스 만다 경찰 부사령관은 34명이 숨지고 16명이 실종되었다고 확인했다.",
+     "만리아는 니아사주 니페페 지역에 있다. 한 본당에 딸린 예배 처소들이 보름 남짓한 사이에 세 번째로 당한 공격이다. 5일에는 남부아람, 9일에는 물루쿠의 예배당이 불탔다.",
+     "주민 700명쯤이 마을을 떠났다. 그 가운데 600명 넘는 사람이 이웃한 남풀라주 랄라우아에서 콤보니 선교회의 예배당과 학교에 머문다. 여자와 아이가 대부분이다. 리싱가 교구의 아타나시우 카니라 주교는 당국에 주민을 지켜 달라고, 국제사회에는 피해자들을 버려두지 말라고 호소했다. 그는 “누구도 믿음 때문에 박해받거나 납치되거나 죽임을 당해서는 안 된다”고 말했다.",
+     "모잠비크 북부의 반군은 2017년부터 싸워 왔으며 이슬람국가(IS)에 충성한다고 밝혀 왔다. 한 안보 소식통은 이 조직이 이번 습격을 자기들이 했다고 주장했다고 로이터에 말했으나, 로이터는 확인하지 못했다. 국방부는 30일 종교 공동체에 대한 공격이 “특히 심각하다”며 책임 있는 자들을 뒤쫓고 있다고 밝혔다.",
+     "전문에는 서로 엇갈리는 증언, 전쟁이 니아사까지 번진 과정, 현지 교회의 호소를 실었다."
+    ]
+   },
+   "source": {
+    "name": "Aid to the Church in Need",
+    "url": "https://acninternational.org/mozambique-new-massacre-as-34-christians-beheaded-in-niassa/",
+    "date": "2026-12-28"
+   },
+   "reporter": "africa",
+   "more": [
+    {
+     "head": {
+      "en": "What Is Known, and What Is Not",
+      "ko": "확인된 것과 확인되지 않은 것"
+     },
+     "body": {
+      "en": [
+       "The first reports were smaller. A day after the raid the police spokesman in Niassa, Nelson de Sousa, said there was no record of deaths or abductions. On 22 December ACN spoke of at least three dead and up to 50 kidnapped. Father Alverino Afonso, the priest of the parish, warned then that the toll could be much higher and said of the captives: “We do not know if they are dead or alive.”",
+       "The figures still differ. Archbishop Inácio Saúre of Nampula, who presides over the country’s Catholic bishops, spoke of 32 dead before Christmas and called the raid a “massacre of civilians”. Bishop Juliasse and the police now give 34. ACN counts the beheaded among the men who were led away. Whether the two people killed in the church are part of the police figure is not clear from the reports. Barnabas Aid, a British charity, says the attackers also burned 41 homes.",
+       "Bishop Canira says that the final number is not known. Nipepe is some 600 kilometres from the seat of the diocese, and the parish priest and staff have moved to a safer town.",
+       "Officials and churchmen read the event differently. Manda told reporters that the forces had counter-attacked and rejected talk of weakness: “On the contrary, we are stronger.” Canira’s statement asks for more: “We cannot continue to sit back and watch defenseless populations suffer.”",
+       "President Daniel Chapo expressed solidarity with the victims in a New Year message. The United Nations Secretary-General, António Guterres, condemned the attacks. We looked for a statement from the Protestant and Reformed churches of Mozambique and found none so far."
+      ],
+      "ko": [
+       "처음 알려진 피해는 이보다 작았다. 습격 이튿날 니아사주 경찰 대변인 넬손 드 소자는 사망이나 납치 기록이 없다고 했다. ACN은 22일에 적어도 3명이 숨지고 많게는 50명이 납치되었다고 전했다. 본당 사제 알베리누 아폰수 신부는 그때 이미 희생자가 훨씬 많을 수 있다며, 끌려간 이들이 “살았는지 죽었는지 모른다”고 말했다.",
+       "숫자는 지금도 엇갈린다. 모잠비크 주교회의 의장인 이나시우 사우레 남풀라 대주교는 성탄 전에 32명이 숨졌다고 전하고 이 일을 “민간인 학살”이라고 불렀다. 줄리아세 주교와 경찰이 말하는 수는 34명이다. ACN은 참수된 이들이 끌려간 남자들 가운데 있었다고 전한다. 교회 안에서 숨진 두 사람이 경찰 집계에 들어 있는지는 보도만으로 알 수 없다. 영국의 구호단체 바나바스에이드는 집 41채도 불탔다고 전한다.",
+       "카니라 주교는 마지막 희생자 수를 아직 모른다고 한다. 니페페는 교구청이 있는 도시에서 600킬로미터쯤 떨어져 있고, 본당 사제와 직원들은 더 안전한 도시로 옮겼다.",
+       "당국과 교회의 말도 다르다. 만다 부사령관은 군경이 반격했다고 밝히고, 허점이 드러났다는 말에는 “오히려 우리는 더 강하다”고 맞섰다. 카니라 주교는 “힘없는 주민들이 고통받는 것을 더는 앉아서 지켜볼 수 없다”고 호소했다.",
+       "다니엘 샤푸 대통령은 새해 메시지에서 피해자들에게 연대의 뜻을 전했다. 안토니우 구테흐스 유엔 사무총장도 공격을 규탄했다. 모잠비크의 개신교회와 개혁교회가 낸 성명은 찾아보았으나 아직 나오지 않았다."
+      ]
+     },
+     "source": {
+      "name": "Clash Report · Club of Mozambique · Vatican News",
+      "url": "https://clashreport.com/world/articles/mozambique-s-insurgency-reaches-niassa-as-police-confirm-34-beheaded-in-nipepe-q7fuwintr5l",
+      "date": "2026-12-30"
+     }
+    },
+    {
+     "head": {
+      "en": "A War in Its Tenth Year Reaches Niassa",
+      "ko": "니아사까지 번진 전쟁"
+     },
+     "body": {
+      "en": [
+       "The insurgency began in October 2017 in Cabo Delgado, the province on the coast to the east, where large gas fields lie. People there call the fighters al-Shabab, though they are not the Somali group of that name. ACN puts the dead since then at more than 6,600 and those driven from home at about 1.2 million. It counts about 1,000 Christians among the dead up to October 2026, before these attacks.",
+       "Muslims are the majority in the north, and they have suffered too. The Christian Post, drawing on the conflict monitor ACLED, notes that raids on villages of mixed faith have killed many of them, among them moderates who oppose the extremists. ACLED also ties the war to old quarrels between ethnic groups and over political power.",
+       "Rwandan soldiers have fought beside the army since July 2021. ACLED says that most operations have stayed in one district, Macomia, and that this left the insurgents free to strike farther south and west. In December it passed on unconfirmed reports that fighters might be moving toward Niassa.",
+       "Between 8 and 21 December the UN migration agency counted 6,298 people who had newly arrived at places of refuge in Niassa and Nampula. Sixty-four in every hundred were children. On Christmas Day gunmen attacked a market in Muidumbe, in Cabo Delgado, and killed at least eight people, four of them members of the security forces.",
+       "The bishops ask for protection, for food and shelter for the displaced, and for prayer. The governor of Nampula, Eduardo Abdula, has promised aid, and ACN says it will help the families of the dead. Sister Ermelinda Singua, who leads a Catholic order, asks that Christians may practise their faith “without fear of being killed”."
+      ],
+      "ko": [
+       "반란은 2017년 10월 동쪽 바닷가의 카보델가두주에서 시작되었다. 큰 가스전이 있는 곳이다. 주민들은 이 무장세력을 알샤바브라고 부르지만, 소말리아의 같은 이름을 가진 조직과는 다르다. ACN은 그동안 6,600명 넘게 숨지고 120만 명쯤이 집을 떠났다고 본다. 이번 공격 전인 2026년 10월까지 숨진 이들 가운데 기독교인은 1,000명쯤으로 센다.",
+       "북부에는 무슬림이 더 많고, 그들도 피해를 입었다. 「크리스천포스트」는 분쟁 감시단체 ACLED의 자료를 들어, 여러 종교가 섞여 사는 마을이 습격당할 때 무슬림도 많이 숨졌다고 전한다. 극단주의에 반대한 온건한 무슬림도 있었다. ACLED는 종족 사이의 묵은 갈등과 정치권력을 둘러싼 다툼도 전쟁의 원인으로 든다.",
+       "2021년 7월부터는 르완다 군대가 모잠비크군과 함께 싸우고 있다. ACLED는 작전이 대부분 마코미아 한 지역에 머물러서 반군이 남쪽과 서쪽을 칠 틈을 얻었다고 본다. 12월에는 이들이 니아사 쪽으로 옮겨 갈 수 있다는, 확인되지 않은 보고도 전했다.",
+       "유엔 국제이주기구는 12월 8일부터 21일 사이에 니아사와 남풀라의 피란처로 새로 들어온 사람을 6,298명으로 집계했다. 100명 가운데 64명이 아이들이다. 성탄절에는 카보델가두주 무이둠브의 시장이 습격을 받아 적어도 8명이 숨졌고, 그 가운데 넷은 군경이었다.",
+       "주교들은 주민을 지켜 달라고, 피란민에게 먹을 것과 머물 곳을 달라고, 기도해 달라고 부탁한다. 에두아르두 압둘라 남풀라 주지사는 구호를 약속했고, ACN도 유가족을 돕겠다고 했다. 한 가톨릭 수녀회를 이끄는 에르멜린다 싱구아 수녀는 기독교인들이 “죽임을 당할 두려움 없이” 신앙생활을 하게 해 달라고 말한다."
+      ]
+     },
+     "source": {
+      "name": "The Christian Post · ACN · IOM",
+      "url": "https://www.christianpost.com/news/islamists-behead-34-christians-in-mozambique-as-attacks-mount.html",
+      "date": "2026-12-29"
+     }
+    }
+   ]
+  },
+  "jungseoul": {
+   "kicker": {
+    "ko": "예장합신",
+    "en": "Korea · Hapshin"
+   },
+   "title": {
+    "en": "A Presbytery Takes Its General Assembly to Court",
+    "ko": "중서울노회, 총회를 상대로 소송을 내다"
+   },
+   "deck": {
+    "en": "Hearings are set for 20 and 27 January in the dispute over Gippeum Church",
+    "ko": "기쁨의교회 영입을 둘러싼 다툼, 1월 20일과 27일에 심문"
+   },
+   "body": {
+    "en": [
+     "Jungseoul Presbytery of the Hapshin denomination has sued its own General Assembly. The denomination’s newspaper, the Christian Reformed News, reported on 28 December that the Assembly had received the complaint on the 16th. The presbytery asks the court to void a resolution of September that put its administration in the hands of a commission, and to recognize the moderator it elected itself.",
+     "Gippeum (“Joy”) Church in Yongin has brought a second suit, against the presbytery and the Assembly together. It asks to be recognized as a congregation of the denomination. In September the Assembly declared the church and its pastor, Rev. Jung Ui-ho, heretical because of ties to the New Apostolic movement.",
+     "Requests for interim orders have been filed as well, and hearings are to be held on 20 and 27 January. The Assembly holds that the presbytery has no officers at present, since the church’s judicial commission declared its spring meeting void. A committee of the Assembly resolved on 22 December to contest the suits.",
+     "The report does not carry the arguments of the presbytery or of the church. It points to 1 Corinthians 6, where Paul warns believers against taking one another to court, and asks congregations to pray. The full report tells how the two sides came to this point."
+    ],
+    "ko": [
+     "예장합신 중서울노회가 총회를 상대로 소송을 냈다. 교단지 「기독교개혁신보」는 총회가 16일 소장을 받았다고 28일 보도했다. 노회는 지난 9월 총회가 노회 행정을 전권위원회에 맡긴 결의가 무효임을 확인하고, 노회가 스스로 뽑은 노회장의 지위를 인정해 달라고 청구했다.",
+     "용인 기쁨의교회도 중서울노회와 총회를 함께 상대로 소송을 냈다. 합신 교단에 속한 지교회임을 확인해 달라는 것이다. 9월 총회는 신사도운동과 관련이 있다는 이유로 이 교회와 정의호 목사를 이단으로 규정했다.",
+     "판결이 날 때까지 지위를 임시로 인정해 달라는 가처분도 신청되어, 1월 20일과 27일에 심문이 열린다. 총회는 상설재판국이 봄 정기노회를 무효로 판결했으므로 이 노회에 지금 임원이 없다고 본다. 총회치리협력위원회는 22일 소송에 적극 대응하기로 결의했다.",
+     "기사에 노회와 교회의 반론은 실리지 않았다. 신문은 성도 사이의 송사를 경계한 고린도전서 6장을 들어 전국 교회의 관심과 기도를 부탁했다. 두 쪽이 여기까지 온 과정은 전문에 실었다."
+    ]
+   },
+   "source": {
+    "name": "기독교개혁신보",
+    "url": "https://www.repress.kr/news/articleView.html?idxno=33412",
+    "date": "2026-12-28"
+   },
+   "reporter": "korea",
+   "more": [
+    {
+     "head": {
+      "en": "From a Year’s Delay to a Year of Rulings",
+      "ko": "1년 유예에서 소송까지"
+     },
+     "body": {
+      "en": [
+       "The church left Hapshin in 2014, when questions were first raised about the New Apostolic movement, whose teachers claim that God still gives new revelation through apostles and prophets. In September 2025 the denomination’s committee on heresy reported serious problems. The church admitted fault and promised to accept guidance, and the 110th Assembly put off its judgment for a year.",
+       "On 5 January 2026 Jungseoul Presbytery received the church. Two of its ministers complained to the Assembly’s judicial commission, and 127 people, former moderators among them, signed in support. On 23 March the commission annulled the reception. It found that the presbytery had acted while the matter was still before the Assembly, had taken in a church outside its own bounds, and had left out questions that must be put to incoming ministers.",
+       "The presbytery did not accept the ruling. In September the commission barred its delegates from the coming Assembly. The presbytery went to the Seoul Central District Court, which dismissed the request on 14 September. The 111th Assembly met in Gyeongju the next day. It declared the church and Jung heretical, forbade fellowship with them, and named a commission of seven ministers and two elders to investigate, discipline and restore order in the presbytery."
+      ],
+      "ko": [
+       "기쁨의교회는 2014년 신사도운동 의혹이 불거졌을 때 합신을 떠났다. 신사도운동은 하나님이 오늘도 사도와 선지자를 세워 새 계시를 주신다고 가르치는 흐름을 말한다. 2025년 9월 총회 이단대책위원회는 이 교회에 심각한 문제가 있다고 보고했다. 교회가 잘못을 인정하고 지도를 받겠다고 하자, 제110회 총회는 판단을 1년 미루었다.",
+       "2026년 1월 5일 중서울노회가 이 교회를 받아들였다. 노회의 목사 두 사람이 총회 상설재판국에 재판을 청구했고, 전 총회장들을 비롯한 127명이 지지 서명을 했다. 재판국은 3월 23일 가입 승인을 취소했다. 총회에서 끝나지 않은 일을 노회가 먼저 결정했고, 노회 지역 밖의 교회를 받았으며, 영입할 때 꼭 해야 할 문답을 빠뜨렸다는 것이다.",
+       "노회는 판결을 받아들이지 않았다. 9월에 재판국은 이 노회의 총대 파송을 정지했다. 노회가 서울중앙지방법원에 낸 효력정지 가처분 신청은 9월 14일 각하되었다. 이튿날 경주에서 모인 제111회 총회는 기쁨의교회와 정 목사를 이단으로 규정하고 교류를 금지했다. 또 목사 일곱과 장로 둘로 전권위원회를 꾸려 진상조사와 치리, 회복을 맡겼다."
+      ]
+     },
+     "source": {
+      "name": "뉴스앤조이 · 기독신문",
+      "url": "https://www.kidok.com/news/articleView.html?idxno=508809",
+      "date": "2026-09-16"
+     }
+    },
+    {
+     "head": {
+      "en": "What Each Side Says",
+      "ko": "두 쪽의 주장"
+     },
+     "body": {
+      "en": [
+       "The presbytery says that it obeyed the Assembly. In its reading, the amendment that passed in 2025 let the church join a presbytery and be guided there for a year. It says that its own examiners went through sermons and books by Jung and found no fault with regard to the New Apostolic movement, salvation by works or generational curses.",
+       "In August it went further and called the 2025 resolution void. Only 36 of 157 elder delegates were in the room, it said, far short of the 79 needed. By its account a motion to declare heresy had failed with 50 votes, and the amendment had passed with 63.",
+       "The Assembly’s officers answer that the resolution postponed the judgment and did nothing else: it did not clear the church, and it did not permit any presbytery to receive it. They stand by the minutes, and they say that a presbytery which disagrees with a ruling should ask for a retrial under the constitution.",
+       "Jung wrote to the committee that they had attended meetings on spiritual gifts, but broke off contact on learning that some of the people belonged to the movement. Jung put misunderstandings down to theological immaturity. The committee told the 2026 Assembly that it had seen no real change. It cited sermons that repeated claims of direct revelation, generational curses and the loss of salvation."
+      ],
+      "ko": [
+       "노회는 총회 결의를 따랐다고 말한다. 2025년에 통과된 개의안은 교회를 노회에 들이고 1년 동안 지도하라는 뜻이었다는 것이다. 영입위원들이 정 목사의 설교와 책을 살폈으나 신사도운동이나 행위구원, 가계저주론과 관련해 문제를 찾지 못했다고도 했다.",
+       "8월에는 2025년 결의 자체가 무효라고 주장했다. 장로 총대 157명 가운데 36명만 참석해 정족수 79명에 크게 못 미쳤다는 것이다. 노회의 설명으로는 이단 규정 원안이 50표로 부결되고 개의안이 63표로 가결되었다.",
+       "총회 임원회는 그 결의가 판단을 1년 미룬 것일 뿐이라고 답한다. 이단성이 풀렸다는 뜻도, 노회 가입을 허락한다는 뜻도 아니라는 것이다. 회의록은 왜곡되지 않았으며, 판결에 이의가 있으면 교단 헌법대로 재심을 청구해야 한다고 했다.",
+       "정 목사는 이단대책위원회에 낸 답변서에서 은사 집회에 참석한 적은 있으나, 일부가 신사도에 속한다는 것을 안 뒤로는 교제를 끊었다고 했다. 오해가 생긴 것은 신학적으로 미숙했기 때문이라고 했다. 위원회는 올해 총회에 실질적인 변화가 없었다고 보고했다. 설교에서 직통계시와 가계저주론, 구원이 취소된다는 주장이 되풀이되었다는 것이다."
+      ]
+     },
+     "source": {
+      "name": "크리스천투데이 · CBS노컷뉴스 · 국민일보",
+      "url": "https://www.christiantoday.co.kr/news/376566",
+      "date": "2026-08-03"
+     }
+    }
+   ]
+  },
+  "chongshinpres": {
+   "kicker": {
+    "ko": "총신대학교",
+    "en": "Chongshin University · Seoul"
+   },
+   "title": {
+    "en": "Three Names in the Race for Chongshin",
+    "ko": "총신대 총장 선출 시작, 세 사람이 나섰다"
+   },
+   "body": {
+    "en": [
+     "Chongshin University in Seoul, the school of the Hapdong denomination, has begun to look for its 23rd president. The nominating committee holds its first meeting on 7 January and expects to give the trustees three finalists in early March. The new term runs for four years from 25 May 2027.",
+     "Three have said they will stand. Rev. Park Sung-kyu, the president since 2023, points to four years of experience. Prof. Kang Ung-san, who has taught systematic theology there for 23 years, wants a president from within the school. Prof. Moon Byung-ho, 22 years in the same field, offers scholarship together with skill in management. The report gives the committee 23 members, though the groups it lists add up to 27."
+    ],
+    "ko": [
+     "예장합동의 총신대학교가 제23대 총장을 뽑는 절차를 시작했다. 총장후보추천위원회가 1월 7일 첫 회의를 열고, 3월 초순에 최종 후보 세 사람을 이사회에 보고할 예정이다. 새 총장의 임기는 2027년 5월 25일부터 4년이다.",
+     "세 사람이 뜻을 밝혔다. 현 총장 박성규 목사는 4년 동안 직무를 맡은 경험을 내세운다. 23년 동안 조직신학을 가르친 강웅산 교수는 학교 안에서 총장이 나와야 한다고 말한다. 22년 동안 조직신학을 가르친 문병호 교수는 학문과 경영 능력을 함께 갖추었다고 말한다. 기사는 위원이 모두 23명이라고 적었는데, 함께 적은 내역을 더하면 27명이다."
+    ]
+   },
+   "source": {
+    "name": "기독신문",
+    "url": "https://www.kidok.com/news/articleView.html?idxno=509976",
+    "date": "2026-12-29"
+   },
+   "reporter": "korea"
+  },
+  "bfbest": {
+   "kicker": {
+    "ko": "PCA · 「바이페이스」",
+    "en": "PCA · byFaith"
+   },
+   "title": {
+    "en": "What PCA Readers Turned to Most in 2026",
+    "ko": "「바이페이스」 독자들이 올해 가장 많이 읽은 글"
+   },
+   "body": {
+    "en": [
+     "The editors of byFaith, the magazine of the Presbyterian Church in America, have named their ten favourite articles of the year. One was also the most read: “Resisting the Lure of Catholicism and Orthodoxy”, published in February.",
+     "Its author, Jonathan Clark, is a campus minister with Reformed University Fellowship in Colorado Springs. Many students, young men above all, are drawn to these churches by their history, beauty and seeming stability. Clark thinks that a consumer’s habit lies beneath this: worship is judged by the experience it gives, and one experience is exchanged for another. Clark’s answer is to show the comfort of justification by faith alone and Christ’s presence among his people.",
+     "The list also holds Tess Merrell’s report on a congregation of Sudanese refugees in North Carolina that joined the PCA."
+    ],
+    "ko": [
+     "미국장로교회(PCA)의 소식지 「바이페이스」 편집자들이 올해 실은 글 가운데 마음에 든 열 편을 뽑았다. 그 가운데 2월에 실린 「가톨릭과 정교회의 끌림을 이겨 내기」는 올해 가장 많이 읽힌 글이기도 하다.",
+     "글쓴이 조너선 클라크는 콜로라도스프링스에서 개혁주의 대학선교회(RUF)의 캠퍼스 사역자로 일한다. 많은 학생이, 특히 젊은 남성이 역사와 아름다움, 흔들리지 않는 듯한 모습에 끌려 이 교회들을 찾는다. 클라크는 그 밑에 소비자의 습관이 있다고 본다. 예배를 거기서 얻는 경험으로 재고, 한 경험을 다른 경험으로 바꾼다는 것이다. 그는 오직 믿음으로 의롭다 하심을 받는 위로와 자기 백성 가운데 계신 그리스도를 보여 주어야 한다고 답한다.",
+     "목록에는 PCA에 들어온 노스캐롤라이나주 수단 난민 교회를 다룬 테스 메럴의 기사도 들어 있다."
+    ]
+   },
+   "source": {
+    "name": "byFaith",
+    "url": "https://byfaithonline.com/our-ten-favorite-articles-from-2026/",
+    "date": "2026-12-31"
+   },
+   "reporter": "namerica"
+  },
+  "black": {
+   "kicker": {
+    "ko": "1942년 섣달그믐 · 미국 OPC",
+    "en": "New Year’s Eve, 1942 · OPC"
+   },
+   "title": {
+    "en": "The Flying Home Missionary",
+    "ko": "비행기로 다닌 국내 선교사"
+   },
+   "body": {
+    "en": [
+     "Glenn and Carmen Black were married on New Year’s Eve 1942, on Glenn’s one day off from military training. Two years later Glenn, a pilot, was wounded in North Africa, and one arm stayed more than four inches shorter than the other. Ordained in the Orthodox Presbyterian Church in 1958, Glenn served as pastor and home missionary in Illinois, Oregon, Colorado and Texas, and was called the “flying home missionary” for taking ministers to church meetings by plane. The two served together for about 67 years."
+    ],
+    "ko": [
+     "글렌 블랙과 카먼은 1942년 12월 31일, 글렌이 군사훈련에서 하루 쉬는 날에 결혼했다. 조종사였던 글렌은 두 해 뒤 북아프리카에서 다쳐 한쪽 팔이 10센티미터 넘게 짧아졌다. 1958년 정통장로교회(OPC) 목사가 되어 일리노이와 오리건, 콜로라도, 텍사스에서 목회자와 국내 선교사로 일했다. 총회와 노회에 가는 목사들을 비행기로 태워 날라 ‘하늘을 나는 국내 선교사’로 불렸다. 부부는 67년쯤 함께 섬겼다."
     ]
    },
    "source": {
     "name": "OPC",
-    "url": "https://www.opc.org/today.html?history_id=1297",
-    "date": "2026-12-30"
+    "url": "https://www.opc.org/today.html?history_id=266",
+    "date": "2026-12-31"
    },
    "reporter": "namerica"
+  },
+  "cuba": {
+   "kicker": {
+    "ko": "쿠바 아바나",
+    "en": "Havana, Cuba"
+   },
+   "title": {
+    "en": "Cuban Presbyterians Ask for Prayer After U.S. Strikes",
+    "ko": "미국의 공습 뒤, 쿠바 장로교회가 기도를 청하다"
+   },
+   "deck": {
+    "en": "Churches and pastors abroad are divided over the use of force",
+    "ko": "나라 밖 교회와 목회자들은 무력 사용을 두고 의견이 갈린다"
+   },
+   "body": {
+    "en": [
+     "The United States struck a military facility and shipyard in the port of Havana early on 28 December. President Donald Trump said the aim was to destroy a programme of attack drones and missiles that could threaten America. Cuba’s president, Miguel Díaz-Canel, denied having such weapons and reported one person wounded. The Associated Press wrote that U.S. officials had offered little evidence of the threat. Cuba has broken off its remaining diplomatic ties.",
+     "Rev. Reile Elier Marrero Ruiz, moderator of the Presbyterian-Reformed Church in Cuba, asked for prayer for the nation and its families, and urged people to keep the peace and not to spread rumours. “Let us raise our prayers to the God of life for our nation,” the moderator said.",
+     "The World Council of Churches, the World Communion of Reformed Churches and the Presbyterian Church (U.S.A.) joined in an open letter against the strikes. It calls for direct talks and an end to the embargo. The American pastor Douglas Wilson argued from Romans 13 that force can be justified if the reports of a real threat are accurate. Franklin Graham asked for prayer that Cuba will let in food aid. A Cuban-born pastor, Rainier Martinez, hopes for the end of communist rule but knows that change may bring suffering. Cuba’s Catholic bishops asked both governments to put the welfare of the people first."
+    ],
+    "ko": [
+     "미국이 12월 28일 새벽 아바나 항구의 군사시설과 조선소를 공습했다. 도널드 트럼프 대통령은 미국을 위협할 수 있는 공격용 드론과 미사일 계획을 없애려 했다고 밝혔다. 쿠바의 미겔 디아스카넬 대통령은 그런 무기가 없다고 부인하고 한 사람이 다쳤다고 전했다. AP통신은 미국 당국이 위협의 근거를 거의 내놓지 않았다고 썼다. 쿠바는 남아 있던 외교 관계를 끊었다.",
+     "쿠바장로교개혁교회 의장 레일레 엘리에르 마레로 루이스 목사는 나라와 가정들을 위해 기도해 달라고 부탁했다. 평화를 지키고 두려움을 키우는 소문을 퍼뜨리지 말자고도 했다. 그는 “우리나라를 위해 생명의 하나님께 기도를 올리자”고 말했다.",
+     "세계교회협의회(WCC)와 세계개혁교회커뮤니언(WCRC), 미국장로교 PC(USA)는 공습에 반대하는 공개서한에 함께 이름을 올려 직접 대화와 금수조치 해제를 요구했다. 미국의 더글러스 윌슨 목사는 로마서 13장을 들어, 위협이 실제라는 정보가 정확하다면 무력을 정당화할 수 있다고 말했다. 프랭클린 그레이엄 목사는 쿠바 정부가 식량 구호를 받아들이도록 기도를 청했다. 쿠바 출신 레이니어 마르티네스 목사는 공산 통치가 끝나기를 바라면서도 변화에 고통이 따를 수 있음을 인정했다. 쿠바 가톨릭 주교들은 두 정부에 국민의 안녕을 먼저 생각해 달라고 했다."
+    ]
+   },
+   "source": {
+    "name": "WCC · AP · 크리스천투데이",
+    "url": "https://www.oikoumene.org/news/churches-share-messages-of-solidarity-with-cuba",
+    "date": "2026-12-29"
+   },
+   "reporter": "latam"
+  },
+  "extra": {
+   "kicker": {
+    "ko": "교리 · 기고",
+    "en": "Doctrine · Essay"
+   },
+   "title": {
+    "en": "The Child Who Held Up His Mother",
+    "ko": "어머니 품에서 세상을 붙드신 아기"
+   },
+   "deck": {
+    "en": "An elder at a deathbed on an old Reformed teaching",
+    "ko": "임종을 지킨 한 장로가 풀어 쓴 개혁파의 오랜 가르침"
+   },
+   "body": {
+    "en": [
+     "When Simeon took the infant Jesus in his arms, who was holding whom? Anthony Faggiano, an elder in a United Reformed congregation, asks the question after sitting at the deathbed of his wife’s mother. The Aquila Report carried the essay on 31 December.",
+     "The answer rests on a teaching with a forbidding name, the extra Calvinisticum. Extra is Latin for “beyond”. When the Son of God became man, he did not cease to fill heaven and earth. As man he lay in one place; as God he upheld all things, Mary among them. Question 48 of the Heidelberg Catechism teaches this, and so does Article 19 of the Belgic Confession, which says that his deity “never ceased to be in him” even when he was a little child.",
+     "Faggiano draws three comforts from it. Christ knows what it is to depend on another’s care, and he sustains both the one who is nursed and the one who nurses. He is never absent: his human nature is in heaven, but by his deity and Spirit he stays in the hospital room after the visitor has gone home. And in the Lord’s Supper the Spirit unites believers on earth with the Christ who is in heaven. The weakest believer receives the same Christ as the strongest."
+    ],
+    "ko": [
+     "시므온이 아기 예수를 안았을 때, 누가 누구를 붙들고 있었을까. 연합개혁교회(URC)의 장로 앤서니 파지아노가 장모의 임종을 지킨 뒤에 던진 물음이다. 「아퀼라 리포트」가 31일 이 글을 소개했다.",
+     "답은 ‘엑스트라 칼비니스티쿰’이라는 어려운 이름의 가르침에 있다. 엑스트라는 라틴어로 ‘넘어서’라는 뜻이다. 하나님의 아들은 사람이 되셨을 때에도 하늘과 땅에 충만하시기를 그치지 않으셨다. 사람으로서는 한 곳에 누워 계셨지만, 하나님으로서는 마리아를 비롯한 만물을 붙들고 계셨다. 하이델베르크 요리문답 48문이 이것을 가르치고, 벨기에 신앙고백서 19조도 그분이 어린아이였을 때조차 신성이 그분을 떠난 적이 없다고 고백한다.",
+     "파지아노는 여기서 세 가지 위로를 찾는다. 그리스도는 남의 돌봄에 기대어 사는 것이 무엇인지 아시며, 돌봄을 받는 이와 돌보는 이를 함께 붙드신다. 그분은 떠나 계신 적이 없다. 인성은 하늘에 있으나, 신성과 성령으로는 문병 온 이가 돌아간 병실에도 함께 계신다. 성찬에서는 성령이 땅의 신자를 하늘에 계신 그리스도와 하나 되게 하신다. 가장 약한 신자도 가장 강한 신자와 똑같은 그리스도를 받는다."
+    ]
+   },
+   "source": {
+    "name": "Reformed Dogmatika · The Aquila Report",
+    "url": "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts/",
+    "date": "2026-12-19"
+   },
+   "reporter": "theology"
+  },
+  "books2026": {
+   "kicker": {
+    "ko": "책 · 올해의 책",
+    "en": "Books · Korea"
+   },
+   "title": {
+    "en": "Hodge in Korean Heads a List of the Year’s Books",
+    "ko": "올해의 책에 오른 찰스 핫지"
+   },
+   "body": {
+    "en": [
+     "Christian Today in Seoul has chosen fifteen Christian books published in Korea between December 2025 and November 2026. First on its list is a new translation of Charles Hodge’s Systematic Theology in three volumes. Moon Byung-ho and three others spent two years on the work and added notes.",
+     "A volume of fifteen letters that Calvin wrote as a young man is there as well, with Tim Keller’s sermons on sin, Matthew Henry on daily communion with God, and a judge, Cheon Jong-ho, on the Ten Commandments. The paper’s book staff made the choice, with advice from people in Christian publishing."
+    ],
+    "ko": [
+     "「크리스천투데이」가 2025년 12월부터 2026년 11월까지 나온 기독교 책 가운데 ‘올해의 책’ 열다섯 권을 뽑았다. 목록의 맨 앞에는 세 권으로 새로 옮긴 찰스 핫지의 『조직신학』(생명의말씀사)이 있다. 문병호 교수를 비롯한 네 사람이 두 해 동안 옮기고 해설을 붙였다.",
+     "칼빈이 젊은 시절에 쓴 편지 열다섯 통으로 엮은 『청년 칼뱅』, 팀 켈러의 설교를 담은 『팀 켈러, 죄를 말하다』, 매튜 헨리의 『하나님은 나의 일상에 계신다』, 현직 판사가 쓴 『천종호 판사가 들려주는 십계명』도 들어 있다. 신문의 출판팀이 기독교 출판계의 추천을 받아 골랐다."
+    ]
+   },
+   "source": {
+    "name": "크리스천투데이",
+    "url": "https://www.christiantoday.co.kr/news/379637",
+    "date": "2026-12-30"
+   },
+   "reporter": "culture"
+  },
+  "carols": {
+   "kicker": {
+    "ko": "성탄 문화 · 군포",
+    "en": "Christmas customs · Gunpo"
+   },
+   "title": {
+    "en": "Carols at 1,141 Doors",
+    "ko": "1,141가정에 울린 새벽송"
+   },
+   "body": {
+    "en": [
+     "Gunpo Jeil Church in Korea kept its custom of Christmas carols by night for the 49th year. On the night of Christmas Eve, after a service, 94 groups set out from the car park and sang at 1,141 homes, leaving a church calendar for the new year at each. Gifts gathered by members went to local welfare centres and to children. The church says that some who had long stayed away have come back after such a visit."
+    ],
+    "ko": [
+     "군포제일교회가 49년째 성탄 새벽송을 이어 갔다. 성탄 전날 밤 예배를 마친 뒤 94개 조가 주차장을 떠나 1,141가정을 찾아 찬송을 부르고 새해 교회 달력을 전했다. 교인들이 모은 선물은 지역 복지기관과 어린이들에게 갔다. 오래 교회를 떠났던 이가 새벽송을 계기로 돌아온 일도 있다고 한다."
+    ]
+   },
+   "source": {
+    "name": "크리스천투데이",
+    "url": "https://www.christiantoday.co.kr/news/379671",
+    "date": "2026-12-31"
+   },
+   "reporter": "culture"
+  },
+  "mindat": {
+   "kicker": {
+    "ko": "미얀마 친주",
+    "en": "Chin State, Myanmar"
+   },
+   "title": {
+    "en": "Four Churches Bombed Before Christmas",
+    "ko": "성탄을 앞두고 교회 네 곳이 공습을 받았다"
+   },
+   "body": {
+    "en": [
+     "Four churches in Mindat Township were hit by air strikes between 19 and 22 December, according to the Burma Research Institute and Barnabas Aid. In the village of Duk Imnu two members of a United Methodist church were killed and five hurt while about 120 people prepared for Christmas. The church and 17 houses were destroyed. The reports have not been independently verified, and they carry no statement from the military."
+    ],
+    "ko": [
+     "12월 19일부터 22일까지 민닷 타운십의 교회 네 곳이 공습을 받았다고 버마연구소와 바나바스에이드가 전했다. 득임누 마을의 연합감리교회에서는 120명쯤이 모여 성탄을 준비하다가 교인 두 사람이 숨지고 다섯 사람이 다쳤다. 교회 건물과 집 17채가 무너졌다. 이 보고들을 따로 확인한 곳은 아직 없고, 군부의 설명도 기사에 나오지 않는다."
+    ]
+   },
+   "source": {
+    "name": "크리스천투데이 · Latin Times",
+    "url": "https://www.christiantoday.co.kr/news/379609",
+    "date": "2026-12-28"
+   },
+   "reporter": "asia"
   }
  }
 }

@@ -30,13 +30,20 @@ export type Story = {
 /** How a story is set on its page. */
 export type Setting = { id: string; size: "xl" | "l" | "m" | "s"; columns?: 1 | 2 | 3; art?: "above" | "beside"; film?: "above" | "beside" };
 export type Placed = Setting | { row: 2 | "wide"; items: Setting[] };
-export type NewsPage = "korea" | "northAmerica" | "europe" | "world" | "theology" | "journals" | "culture";
+export type NewsPage = "theology" | "journals" | "culture";
+/** The regions of the news, always in this order. Korea had a page of its own until 31 December 2026; it is part of Asia now. */
+export type Region = "northAmerica" | "latinAmerica" | "asia" | "europe" | "world" | "korea";
+export type NewsSection = { region: Region; stories: Placed[] };
 
 /** One day's paper: its stories, and where each one stands. The daily job writes this file. */
 export type Edition = {
   date: string;
   number: number;
-  pages: Record<NewsPage, Placed[]> & { front: { lead: Setting; teasers: string[] } };
+  pages: Record<NewsPage, Placed[]> & {
+    front: { lead: Setting; teasers: string[] };
+    /** Pages 2 to 5. The regions follow one another; a page may hold several, and a region may run on to the next page. */
+    news?: NewsSection[][];
+  } & Partial<Record<Region, Placed[]>>;
   stories: Record<string, Story>;
 };
 

@@ -1,4 +1,5 @@
 import type { Ad, Art, Edition, Group, StudyDay, StudyWeek, Voice } from "../components/paper/types";
+import { placedStories } from "../components/paper/layout";
 import ads from "../data/paper/ads.json";
 import groups from "../data/paper/groups.json";
 import latest from "../data/paper/latest.json";
@@ -34,10 +35,9 @@ const artForm = (art?: Art) => {
 
 /** The stories whose page has a place for their large type. */
 const WITH_ART = new Set(
-  Object.values(PAPER_DEFAULTS.edition.pages)
-    .flatMap((page) => (Array.isArray(page) ? page.flatMap((p) => ("row" in p ? p.items : [p])) : [page.lead]))
-    .filter((setting) => setting.art)
-    .map((setting) => setting.id),
+  placedStories(PAPER_DEFAULTS.edition)
+    .filter(({ setting }) => setting.art)
+    .map(({ setting }) => setting.id),
 );
 
 export const PAPER_PIECES: Record<string, PaperPiece[]> = {

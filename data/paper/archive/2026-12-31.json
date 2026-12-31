@@ -17,117 +17,144 @@
     "books2026"
    ]
   },
-  "korea": [
-   {
-    "id": "jungseoul",
-    "size": "l",
-    "columns": 2
-   },
-   {
-    "row": "wide",
-    "items": [
-     {
-      "id": "sarang",
-      "size": "m",
-      "columns": 2
-     },
-     {
-      "id": "bujeon",
-      "size": "s"
-     }
-    ]
-   },
-   {
-    "id": "chongshinpres",
-    "size": "m",
-    "columns": 2
-   }
-  ],
-  "northAmerica": [
-   {
-    "id": "bcovotes",
-    "size": "l",
-    "columns": 2
-   },
-   {
-    "id": "bfbest",
-    "size": "m",
-    "columns": 2
-   },
-   {
-    "row": "wide",
-    "items": [
-     {
-      "id": "compton",
-      "size": "m",
-      "columns": 2
-     },
-     {
-      "id": "black",
-      "size": "s"
-     }
-    ]
-   }
-  ],
-  "europe": [
-   {
-    "id": "girona",
-    "size": "l",
-    "art": "beside"
-   },
-   {
-    "id": "engage",
-    "size": "m",
-    "columns": 2
-   },
-   {
-    "row": "wide",
-    "items": [
-     {
-      "id": "etsseminar",
-      "size": "m",
-      "columns": 2
-     },
-     {
-      "id": "fcyouth",
-      "size": "s"
-     }
-    ]
-   },
-   {
-    "row": 2,
-    "items": [
-     {
-      "id": "moderator",
-      "size": "s"
-     },
-     {
-      "id": "missionyear",
-      "size": "s"
-     }
-    ]
-   }
-  ],
-  "world": [
-   {
-    "id": "cuba",
-    "size": "l",
-    "columns": 2
-   },
-   {
-    "row": "wide",
-    "items": [
-     {
-      "id": "jiaquan",
-      "size": "m",
-      "columns": 2
-     },
-     {
-      "id": "mindat",
-      "size": "s"
-     }
-    ]
-   }
+  "news": [
+   [
+    {
+     "region": "northAmerica",
+     "stories": [
+      {
+       "id": "bcovotes",
+       "size": "l",
+       "columns": 2
+      },
+      {
+       "id": "bfbest",
+       "size": "m",
+       "columns": 2
+      },
+      {
+       "row": "wide",
+       "items": [
+        {
+         "id": "compton",
+         "size": "m",
+         "columns": 2
+        },
+        {
+         "id": "black",
+         "size": "s"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "region": "latinAmerica",
+     "stories": [
+      {
+       "id": "cuba",
+       "size": "l",
+       "columns": 2
+      }
+     ]
+    },
+    {
+     "region": "asia",
+     "stories": [
+      {
+       "id": "jungseoul",
+       "size": "l",
+       "columns": 2
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "region": "asia",
+     "stories": [
+      {
+       "id": "jiaquan",
+       "size": "l",
+       "columns": 2
+      },
+      {
+       "row": "wide",
+       "items": [
+        {
+         "id": "sarang",
+         "size": "m",
+         "columns": 2
+        },
+        {
+         "id": "mindat",
+         "size": "s"
+        }
+       ]
+      },
+      {
+       "row": "wide",
+       "items": [
+        {
+         "id": "chongshinpres",
+         "size": "m",
+         "columns": 2
+        },
+        {
+         "id": "bujeon",
+         "size": "s"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "region": "europe",
+     "stories": [
+      {
+       "id": "girona",
+       "size": "l",
+       "art": "beside"
+      },
+      {
+       "id": "engage",
+       "size": "m",
+       "columns": 2
+      },
+      {
+       "row": "wide",
+       "items": [
+        {
+         "id": "etsseminar",
+         "size": "m",
+         "columns": 2
+        },
+        {
+         "id": "fcyouth",
+         "size": "s"
+        }
+       ]
+      },
+      {
+       "row": 2,
+       "items": [
+        {
+         "id": "moderator",
+         "size": "s"
+        },
+        {
+         "id": "missionyear",
+         "size": "s"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   ],
   "theology": [
    {
@@ -554,7 +581,8 @@
     "name": "기독신문",
     "url": "https://www.kidok.com/news/articleView.html?idxno=509980",
     "date": "2026-12-29"
-   }
+   },
+   "reporter": "korea"
   },
   "bujeon": {
    "kicker": {
@@ -577,7 +605,8 @@
     "name": "기독신문",
     "url": "https://www.kidok.com/news/articleView.html?idxno=509977",
     "date": "2026-12-29"
-   }
+   },
+   "reporter": "korea"
   },
   "engage": {
    "kicker": {

@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, memo, useContext, useState, type CSSProperties, type ReactNode } from "react";
+import { createContext, Fragment, memo, useContext, useState, type CSSProperties, type ReactNode } from "react";
 import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
 import FilmFrame from "./FilmFrame";
-import type { Ad, Column, ColumnDesk, Film, Group, Lang, Lesson, NewsPage, Paper, Photo, Setting, Story, StudyWord, Term, VerseWording, Voice } from "./types";
+import { placedStories, regionsOn } from "./layout";
+import type { Ad, Column, ColumnDesk, Edition, Film, Group, Lang, Lesson, NewsPage, Paper, Photo, Placed, Region, Setting, Story, StudyWord, Term, VerseWording, Voice } from "./types";
 import { fill, longDate, shortDate, type Words } from "./words";
 
 type Desk = Paper & {
@@ -145,16 +146,22 @@ function Teaser({ id, page }: { id: string; page: number }) {
   );
 }
 
-/** Without a column its page is given to Calvin and Bavinck. */
-export const pageName = (words: Words, n: number, withColumn: boolean) =>
-  n === COLUMN_PAGE && !withColumn ? words.page8Teachers : words[`page${n}` as keyof Words];
+const REGION_NAME: Record<Region, keyof Words> = {
+  northAmerica: "regionNorthAmerica", latinAmerica: "regionLatinAmerica", asia: "regionAsia", europe: "regionEurope", world: "regionWorld", korea: "regionKorea",
+};
+
+/** A news page is named after the regions it holds that day. Without a column its page is given to Calvin and Bavinck. */
+export function pageName(words: Words, n: number, withColumn: boolean, edition: Edition) {
+  if (n >= 2 && n <= 5) return regionsOn(edition, n).map(({ region }) => words[REGION_NAME[region]]).join(" · ") || words.barNews;
+  return n === COLUMN_PAGE && !withColumn ? words.page8Teachers : words[`page${n}` as keyof Words];
+}
 
 function RunningHead({ n }: { n: number }) {
-  const { today, lang, words, ownColumn } = useDesk();
+  const { edition, today, lang, words, ownColumn } = useDesk();
   return (
     <header className="bp-running">
       <span>{fill(words.pageLabel, { n })} · BTTB MOVEMENT</span>
-      <strong>{pageName(words, n, Boolean(ownColumn))}</strong>
+      <strong>{pageName(words, n, Boolean(ownColumn), edition)}</strong>
       <span>{longDate(today, lang)}</span>
     </header>
   );
@@ -176,14 +183,7 @@ function ColumnNotice() {
 
 export const COLUMN_PAGE = 8;
 
-/** The inside pages that are filled by the day's file, with their numbers. */
-const NEWS: Record<number, NewsPage> = { 2: "korea", 3: "northAmerica", 4: "europe", 5: "world", 6: "theology", 7: "journals", 9: "culture" };
-
-function pageOf(edition: Paper["edition"], id: string) {
-  const found = Object.entries(NEWS).find(([, name]) =>
-    edition.pages[name].some((p) => ("row" in p ? p.items.some((i) => i.id === id) : p.id === id)));
-  return Number(found?.[0] ?? 1);
-}
+const pageOf = (edition: Edition, id: string) => placedStories(edition).find(({ setting }) => setting.id === id)?.page ?? 1;
 
 function Front() {
   const { archived, edition, today, lang, words, openArchive } = useDesk();
@@ -211,20 +211,37 @@ function Front() {
   );
 }
 
-function Stories({ page }: { page: NewsPage }) {
-  const { edition } = useDesk();
-  return edition.pages[page].map((placed, i) => "row" in placed ? (
+function Stories({ of: stories }: { of: Placed[] }) {
+  return stories.map((placed, i) => "row" in placed ? (
     <div key={i} className={`bp-row bp-row-${placed.row}`}>
       {placed.items.map((item) => <Article key={item.id} {...item} />)}
     </div>
   ) : <Article key={placed.id} {...placed} />);
 }
 
-const news = (n: number) => function NewsPageOf() {
+/** The regions of a news page, each under its own name where the page holds more than one. */
+const news = (n: number) => function RegionsPage() {
+  const { edition, words } = useDesk();
+  const regions = regionsOn(edition, n);
   return (
     <>
       <RunningHead n={n} />
-      <Stories page={NEWS[n]} />
+      {regions.map(({ region, stories }) => (
+        <Fragment key={region}>
+          {regions.length > 1 && <h2 className="bp-section">{words[REGION_NAME[region]]}</h2>}
+          <Stories of={stories} />
+        </Fragment>
+      ))}
+    </>
+  );
+};
+
+const filled = (n: number, name: NewsPage) => function FilledPage() {
+  const { edition } = useDesk();
+  return (
+    <>
+      <RunningHead n={n} />
+      <Stories of={edition.pages[name]} />
     </>
   );
 };
@@ -441,13 +458,13 @@ function Teachers() {
 }
 
 function Journals() {
-  const { voices, today, words } = useDesk();
+  const { edition, voices, today, words } = useDesk();
   return (
     <>
       <RunningHead n={7} />
       <VoiceBlock voice={voices[voiceOfWeek(today, voices.length)]} kicker={words.voices} />
       <h2 className="bp-section">{words.fromJournals}</h2>
-      <Stories page="journals" />
+      <Stories of={edition.pages.journals} />
     </>
   );
 }
@@ -613,8 +630,8 @@ function Back() {
 
 /** Memoised: a page is drawn again only when what it shows changes, not each time a sheet is taken up. */
 export const PAGES = [
-  Front, news(2), news(3), news(4), news(5), news(6), Journals, PageEight,
-  news(9), Groups, Ads, Catechism, Confession, Hebrew, Greek, Back,
+  Front, news(2), news(3), news(4), news(5), filled(6, "theology"), Journals, PageEight,
+  filled(9, "culture"), Groups, Ads, Catechism, Confession, Hebrew, Greek, Back,
 ].map((page) => memo(page));
 
 /** The names on the bar, and the page each part begins on. */

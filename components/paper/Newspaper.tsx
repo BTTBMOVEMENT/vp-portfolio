@@ -537,7 +537,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
                 <div key={i} className="bp-cut" data-side={i % 2 ? "left" : "right"} data-lies={shown ? "open" : waiting.includes(i) ? "under" : undefined}>
                   <div className="bp-uncut">
                     <section className="bp-page" data-page={i} data-side={i % 2 ? "left" : "right"} data-shown={shown ? "" : undefined}
-                      aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1, Boolean(ownColumn))}`} inert={!shown}>
+                      aria-label={`${fill(words.pageLabel, { n: i + 1 })} ${pageName(words, i + 1, Boolean(ownColumn), paper.edition)}`} inert={!shown}>
                       <Page />
                     </section>
                   </div>
@@ -573,7 +573,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
             ))}
           </ol>
           <PageSlider page={(turning?.goal ?? page) + 1} count={COUNT} name={words.slider}
-            label={(n) => `${fill(words.pageLabel, { n })} · ${pageName(words, n, Boolean(ownColumn))}`}
+            label={(n) => `${fill(words.pageLabel, { n })} · ${pageName(words, n, Boolean(ownColumn), paper.edition)}`}
             onPick={(n) => go(viewOf(n - 1, wide), n - 1)} />
           <button type="button" className="bp-contents-button" aria-expanded={contents} onClick={() => setContents(!contents)}>
             {contents ? words.close : words.contents}
@@ -589,7 +589,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
               <li key={i}>
                 <button type="button" aria-current={i === left || i === right ? "page" : undefined}
                   onClick={() => { setContents(false); go(viewOf(i, wide)); }}>
-                  <b>{i + 1}</b> {pageName(words, i + 1, Boolean(ownColumn))}
+                  <b>{i + 1}</b> {pageName(words, i + 1, Boolean(ownColumn), paper.edition)}
                 </button>
               </li>
             ))}

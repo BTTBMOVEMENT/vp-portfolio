@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-01",
+  "lead": "machen",
+  "title": {
+   "ko": "메이첸의 마지막 전언, 오늘로 90년",
+   "en": "Machen’s Last Message, Ninety Years On"
+  }
+ },
+ {
   "date": "2026-12-31",
   "lead": "ipbcode",
   "title": {

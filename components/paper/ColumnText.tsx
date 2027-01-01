@@ -6,6 +6,9 @@ import type { Column, ColumnText as Written, Lang } from "./types";
 
 const has = (t?: Written) => Boolean(t && (t.title || t.body?.length));
 
+/** Whether the column can be read in either language. */
+export const inBoth = (column: Column) => has(column.ko) && has(column.en);
+
 /** The column in the reader's language, or in the one it was written in. */
 export function columnText(column: Column, lang: Lang): Written & { lang: Lang } {
   const other: Lang = lang === "en" ? "ko" : "en";

@@ -507,6 +507,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
   useEffect(() => { latestGo.current = go; }, [go]);
   const desk = useMemo(() => ({
     ...paper, today, lang, words, columnDesk, columns: dated, ownColumn, verses, play, film: film ?? undefined,
+    switchLang: () => setLang(chosenLang = lang === "ko" ? "en" : "ko"),
     openColumn: (id: string) => setColumn(id),
     openArchive: () => setArchive(true),
     open: (id: string) => setStory(id),
@@ -579,7 +580,7 @@ export default function Newspaper({ build, paper, text, columnDesk, columns, ask
             {contents ? words.close : words.contents}
           </button>
           <button type="button" className="bp-step" onClick={() => go(view + 1)} disabled={view === last} aria-label={words.next}>→</button>
-          <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={() => setLang(chosenLang = lang === "ko" ? "en" : "ko")}>
+          <button type="button" className="bp-lang" lang={lang === "ko" ? "en" : "ko"} onClick={desk.switchLang}>
             {lang === "ko" ? "English" : "한국어"}
           </button>
         </nav>

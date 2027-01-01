@@ -23,7 +23,9 @@ export const client = createClient({
   projectId,
   dataset,
   apiVersion,
-  useCdn: false,
+  // The cached API: every reader counts against the plan's monthly requests, and the uncached
+  // API has the smaller allowance (used up on 2026-12-25, which cut the site off from the Studio's text)
+  useCdn: true,
   stega: {
     studioUrl: '/studio',
     filter: (props) => {

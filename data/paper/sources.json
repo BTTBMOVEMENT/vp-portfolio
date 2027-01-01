@@ -12,7 +12,8 @@
    "tie": "PCA (NAPARC)",
    "url": "https://byfaithonline.com/feed",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "New Horizons · Ordained Servant",
@@ -22,7 +23,8 @@
    "tie": "OPC (NAPARC, ICRC)",
    "url": "https://www.opc.org",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "theology"
   },
   {
    "name": "Reformed Theological Seminary",
@@ -32,7 +34,8 @@
    "tie": "PCA 등에서 목회자를 보내는 신학교",
    "url": "https://rts.edu/news",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "theology"
   },
   {
    "name": "Reformed Faith & Practice",
@@ -42,7 +45,8 @@
    "tie": "RTS",
    "url": "https://journal.rts.edu",
    "read": "daily",
-   "note": "전문 무료"
+   "note": "전문 무료",
+   "desk": "theology"
   },
   {
    "name": "Westminster Theological Seminary",
@@ -52,7 +56,8 @@
    "tie": "필라델피아",
    "url": "https://www.wts.edu/news",
    "read": "blocked",
-   "note": "소식란이 자동으로 읽히지 않아 검색으로 확인"
+   "note": "소식란이 자동으로 읽히지 않아 검색으로 확인",
+   "desk": "theology"
   },
   {
    "name": "Westminster Theological Journal",
@@ -62,7 +67,8 @@
    "tie": "WTS",
    "url": "https://wtj.wts.edu",
    "read": "daily",
-   "note": "공개된 글만"
+   "note": "공개된 글만",
+   "desk": "theology"
   },
   {
    "name": "Westminster Seminary California",
@@ -72,7 +78,8 @@
    "tie": "",
    "url": "https://www.wscal.edu",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "theology"
   },
   {
    "name": "Ligonier Ministries",
@@ -82,7 +89,8 @@
    "tie": "고 R. C. 스프롤(PCA) 설립",
    "url": "https://learn.ligonier.org/articles",
    "read": "daily",
-   "note": "글에 날짜가 없음"
+   "note": "글에 날짜가 없음",
+   "desk": "theology"
   },
   {
    "name": "The Aquila Report",
@@ -92,7 +100,8 @@
    "tie": "장로교·개혁교회 소식",
    "url": "https://theaquilareport.com",
    "read": "daily",
-   "note": "기고가 많아 의견으로 표시"
+   "note": "다른 곳의 글을 모아 싣는 곳. 글쓴이나 처음 실은 매체가 기준에 맞는 글만 쓰고, 그 원문을 출처로 적는다",
+   "desk": "theology"
   },
   {
    "name": "Reformed Forum",
@@ -102,7 +111,8 @@
    "tie": "OPC 목회자들",
    "url": "https://reformedforum.org",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "theology"
   },
   {
    "name": "Knowing Scripture",
@@ -112,7 +122,8 @@
    "tie": "",
    "url": "https://knowingscripture.com",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "culture"
   },
   {
    "name": "The Banner",
@@ -122,7 +133,8 @@
    "tie": "CRCNA",
    "url": "https://www.thebanner.org/news",
    "read": "daily",
-   "note": "NAPARC 회원은 아님(아래 기준 참고)"
+   "note": "NAPARC 회원은 아님(아래 기준 참고)",
+   "desk": "news"
   },
   {
    "name": "Calvin Theological Journal",
@@ -132,7 +144,8 @@
    "tie": "칼빈신학교(CRCNA)",
    "url": "https://digitalcommons.calvin.edu/ctj/",
    "read": "daily",
-   "note": "최신호는 유료"
+   "note": "최신호는 유료",
+   "desk": "theology"
   },
   {
    "name": "Bavinck Institute",
@@ -142,7 +155,8 @@
    "tie": "칼빈신학교",
    "url": "https://bavinckinstitute.org",
    "read": "daily",
-   "note": "새 글이 드묾"
+   "note": "새 글이 드묾",
+   "desk": "theology"
   },
   {
    "name": "Protestant Reformed Theological Journal",
@@ -152,7 +166,8 @@
    "tie": "PRCA 신학교",
    "url": "https://www.prcts.org",
    "read": "daily",
-   "note": "NAPARC 밖의 작은 교단"
+   "note": "NAPARC 밖의 작은 교단",
+   "desk": "theology"
   },
   {
    "name": "URCNA",
@@ -162,7 +177,8 @@
    "tie": "NAPARC, ICRC",
    "url": "https://www.urcna.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Canadian Reformed Churches",
@@ -172,7 +188,8 @@
    "tie": "NAPARC, ICRC",
    "url": "https://canrc.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "RPCNA",
@@ -182,7 +199,8 @@
    "tie": "NAPARC, ICRC · 시편 찬송",
    "url": "https://rpcna.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "ARP Church",
@@ -192,7 +210,8 @@
    "tie": "NAPARC, ICRC",
    "url": "https://arpchurch.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Heritage Reformed Congregations",
@@ -202,7 +221,8 @@
    "tie": "NAPARC, ICRC",
    "url": "https://heritagereformed.com",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Free Reformed Churches of N.A.",
@@ -212,7 +232,8 @@
    "tie": "NAPARC, ICRC",
    "url": "https://frcna.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "RCUS",
@@ -222,7 +243,8 @@
    "tie": "NAPARC, ICRC",
    "url": "https://rcus.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Presbyterian Reformed Church",
@@ -232,7 +254,8 @@
    "tie": "NAPARC",
    "url": "https://presbyterianreformed.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Reformed Church of Quebec",
@@ -242,7 +265,8 @@
    "tie": "NAPARC",
    "url": "https://erq.qc.ca",
    "read": "weekly",
-   "note": "프랑스어"
+   "note": "프랑스어",
+   "desk": "news"
   },
   {
    "name": "미주한인예수교장로회 KAPC",
@@ -252,7 +276,8 @@
    "tie": "NAPARC",
    "url": "https://kapc.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "재미고신 KPCA",
@@ -262,7 +287,8 @@
    "tie": "NAPARC",
    "url": "http://kosinusa.org",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "기독교보 · 고신뉴스",
@@ -272,7 +298,8 @@
    "tie": "예장고신 (ICRC)",
    "url": "https://www.kosinnews.com",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "개혁정론",
@@ -280,9 +307,10 @@
    "kind": "신학 매체",
    "confession": "Westminster Standards",
    "tie": "고신 계열",
-   "url": "https://www.reformedjr.com · https://repress.kr",
+   "url": "https://www.reformedjr.com",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "theology"
   },
   {
    "name": "기독신문",
@@ -292,7 +320,19 @@
    "tie": "예장합동(총신)",
    "url": "https://www.kidok.com",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "news"
+  },
+  {
+   "name": "기독교개혁신보",
+   "region": "한국",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards",
+   "tie": "예장합신",
+   "url": "https://repress.kr",
+   "read": "daily",
+   "note": "신학정론 소개도 이 누리집에 실린다",
+   "desk": "news"
   },
   {
    "name": "신학정론",
@@ -302,17 +342,8 @@
    "tie": "합동신학대학원대학교",
    "url": "https://repress.kr",
    "read": "daily",
-   "note": "본지는 유료, 목차 소개로 확인"
-  },
-  {
-   "name": "한국개혁신학회 · 한국카이퍼학회",
-   "region": "한국",
-   "kind": "학회",
-   "confession": "",
-   "tie": "학회(신앙고백 단체는 아님)",
-   "url": "https://www.christiantoday.co.kr",
-   "read": "daily",
-   "note": "일반 교계 신문의 보도로 확인"
+   "note": "본지는 유료, 기독교개혁신보의 목차 소개로 확인하므로 뉴스부가 함께 본다",
+   "desk": "news"
   },
   {
    "name": "개혁주의학술원",
@@ -322,7 +353,8 @@
    "tie": "고신대학교",
    "url": "https://kirs.kr",
    "read": "blocked",
-   "note": "로봇 접근을 막음"
+   "note": "로봇 접근을 막음",
+   "desk": "theology"
   },
   {
    "name": "Christelijke Gereformeerde Kerken",
@@ -332,7 +364,8 @@
    "tie": "ICRC",
    "url": "https://cgk.nl/nieuws",
    "read": "daily",
-   "note": "네덜란드어"
+   "note": "네덜란드어",
+   "desk": "news"
   },
   {
    "name": "Theologische Universiteit Utrecht",
@@ -342,7 +375,8 @@
    "tie": "네덜란드개혁교회(NGK)",
    "url": "https://tuu.nl/nieuws",
    "read": "daily",
-   "note": "NGK의 전신은 여성 안수 문제로 2022년 ICRC를 떠남"
+   "note": "NGK의 전신은 여성 안수 문제로 2022년 ICRC를 떠남",
+   "desk": "theology"
   },
   {
    "name": "Theologische Universiteit Apeldoorn",
@@ -352,17 +386,19 @@
    "tie": "CGK",
    "url": "https://www.tua.nl",
    "read": "blocked",
-   "note": "접근 거부"
+   "note": "접근 거부",
+   "desk": "theology"
   },
   {
-   "name": "Nederlands Dagblad · Reformatorisch Dagblad",
+   "name": "Reformatorisch Dagblad",
    "region": "네덜란드",
    "kind": "일간지",
    "confession": "Three Forms of Unity",
    "tie": "",
-   "url": "https://www.nd.nl · https://www.rd.nl",
+   "url": "https://www.rd.nl",
    "read": "blocked",
-   "note": "로봇 접근을 막음"
+   "note": "로봇 접근을 막음",
+   "desk": "news"
   },
   {
    "name": "Free Church of Scotland",
@@ -372,7 +408,8 @@
    "tie": "ICRC",
    "url": "https://freechurch.org/news",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Edinburgh Theological Seminary",
@@ -382,7 +419,8 @@
    "tie": "스코틀랜드 자유교회",
    "url": "https://ets.ac.uk/news",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "theology"
   },
   {
    "name": "Free Presbyterian Church of Scotland",
@@ -392,7 +430,8 @@
    "tie": "",
    "url": "https://www.fpchurch.org.uk",
    "read": "daily",
-   "note": "ICRC 밖의 보수 교단"
+   "note": "ICRC 밖의 보수 교단",
+   "desk": "news"
   },
   {
    "name": "Free Church of Scotland (Continuing)",
@@ -400,9 +439,10 @@
    "kind": "교단",
    "confession": "Westminster Standards",
    "tie": "ICRC",
-   "url": "",
+   "url": "https://www.freechurchcontinuing.org/",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Evangelical Presbyterian Church in England & Wales",
@@ -410,9 +450,10 @@
    "kind": "교단",
    "confession": "Westminster Standards",
    "tie": "ICRC",
-   "url": "",
+   "url": "https://www.epcew.org.uk/",
    "read": "weekly",
-   "note": ""
+   "note": "첫 화면에 날짜 있는 소식이 없음",
+   "desk": "news"
   },
   {
    "name": "ICRC",
@@ -422,7 +463,8 @@
    "tie": "",
    "url": "https://icrconline.com/news/",
    "read": "weekly",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "NAPARC",
@@ -432,7 +474,8 @@
    "tie": "",
    "url": "https://naparc.org",
    "read": "daily",
-   "note": ""
+   "note": "",
+   "desk": "news"
   },
   {
    "name": "Reformed Churches in South Africa (GKSA)",
@@ -442,7 +485,8 @@
    "tie": "ICRC",
    "url": "https://eng.gksa.org.za/news_from_admin_bureau/",
    "read": "weekly",
-   "note": "현지 신문 보도와 함께 확인"
+   "note": "현지 신문 보도와 함께 확인",
+   "desk": "news"
   },
   {
    "name": "Mission to the World",
@@ -452,7 +496,8 @@
    "tie": "PCA 선교부",
    "url": "https://www.mtw.org/stories/read",
    "read": "weekly",
-   "note": "지역별 현장 글. 날짜를 꼭 확인"
+   "note": "지역별 현장 글. 날짜를 꼭 확인",
+   "desk": "news"
   },
   {
    "name": "OPC Foreign Missions",
@@ -462,7 +507,8 @@
    "tie": "OPC (NAPARC, ICRC)",
    "url": "https://opc.org/committee_fm.html",
    "read": "weekly",
-   "note": ""
+   "note": "opc.org 첫 화면을 여는 신학부가 함께 본다",
+   "desk": "theology"
   },
   {
    "name": "Igreja Presbiteriana do Brasil",
@@ -472,7 +518,8 @@
    "tie": "WRF 회원, 2006년 세계개혁교회연맹 탈퇴",
    "url": "https://www.ipb.org.br",
    "read": "blocked",
-   "note": "소식 목록이 자동으로 읽히지 않아 검색과 현지 보도로 확인. 포르투갈어"
+   "note": "소식 목록은 비어 있으나 글 하나하나와 결의문 PDF는 열림. 새 글은 아래 두 출처와 검색으로 찾는다. 포르투갈어",
+   "desk": "news"
   },
   {
    "name": "Middle East Reformed Fellowship",
@@ -482,7 +529,8 @@
    "tie": "키프로스 라르나카",
    "url": "https://www.merf.org",
    "read": "weekly",
-   "note": "첫 화면에 날짜 있는 소식이 없어 MERF News로 확인"
+   "note": "첫 화면에 날짜 있는 소식이 없어 MERF News로 확인",
+   "desk": "news"
   },
   {
    "name": "Reformed Church in Japan (日本キリスト改革派教会)",
@@ -492,7 +540,8 @@
    "tie": "",
    "url": "https://rcj-net.org/news/",
    "read": "daily",
-   "note": "일본어. 교회 누리집 안내는 rcj.gr.jp에 따로 있음"
+   "note": "일본어. 교회 누리집 안내는 rcj.gr.jp에 따로 있음",
+   "desk": "news"
   },
   {
    "name": "Kobe Reformed Theological Seminary (神戸改革派神学校)",
@@ -502,7 +551,8 @@
    "tie": "일본그리스도개혁파교회",
    "url": "https://www.krts.net/",
    "read": "weekly",
-   "note": "일본어. 학술지 『개혁파신학』을 냄"
+   "note": "일본어. 학술지 『개혁파신학』을 냄",
+   "desk": "theology"
   },
   {
    "name": "China Reformed Theological Seminary (改革宗神學院)",
@@ -512,17 +562,8 @@
    "tie": "퓨리턴리폼드신학교(PRTS)와 협력",
    "url": "https://crts.edu/",
    "read": "daily",
-   "note": "중국어. 교단에 속하지 않은 재단법인"
-  },
-  {
-   "name": "China Partnership",
-   "region": "중국",
-   "kind": "선교 단체",
-   "confession": "협력 교회가 Westminster Standards나 복음연합(TGC) 문서에 서명",
-   "tie": "2001년 PCA 선교부(MTW), 리디머 시티투시티, PCA 교회들이 시작. 2016년부터 독립 이사회",
-   "url": "https://chinapartnership.org/blog/",
-   "read": "daily",
-   "note": "신앙고백 단체는 아님. 중국 가정교회 소식과 기도 제목"
+   "note": "중국어. 교단에 속하지 않은 재단법인",
+   "desk": "theology"
   },
   {
    "name": "STT Reformed Injili Internasional",
@@ -532,7 +573,8 @@
    "tie": "인도네시아 개혁복음교회(GRII)",
    "url": "https://sttrii.ac.id/",
    "read": "weekly",
-   "note": "인도네시아어. 소식지가 반년마다 나옴"
+   "note": "인도네시아어. 소식지가 반년마다 나옴",
+   "desk": "theology"
   },
   {
    "name": "ICRC 아시아 회원 교회 (인도, 인도네시아)",
@@ -542,7 +584,8 @@
    "tie": "ICRC",
    "url": "https://icrconline.com/member-churches/",
    "read": "blocked",
-   "note": "대부분 누리집이 없거나 새 소식이 없어 검색으로 확인"
+   "note": "대부분 누리집이 없거나 새 소식이 없어 검색으로 확인",
+   "desk": "news"
   },
   {
    "name": "AP (Australian Presbyterian)",
@@ -552,7 +595,8 @@
    "tie": "호주장로교회",
    "url": "https://ap.org.au/",
    "read": "daily",
-   "note": "소식보다 글과 논평이 많음"
+   "note": "소식보다 글과 논평이 많음",
+   "desk": "news"
   },
   {
    "name": "Faith in Focus",
@@ -562,7 +606,159 @@
    "tie": "뉴질랜드 개혁교회 (ICRC)",
    "url": "https://faithinfocus.org.nz/",
    "read": "weekly",
-   "note": "월간, 1월 휴간"
+   "note": "월간, 1월 휴간",
+   "desk": "news"
+  },
+  {
+   "name": "IPB Secretaria Executiva",
+   "region": "브라질",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "브라질장로교회(IPB) 사무국",
+   "url": "https://www.executivaipb.com.br/",
+   "read": "daily",
+   "note": "공고와 소집장 PDF. 첫 화면에 날짜가 없으니 PDF의 날짜를 본다. 포르투갈어",
+   "desk": "news"
+  },
+  {
+   "name": "Brasil Presbiteriano",
+   "region": "브라질",
+   "kind": "교단 매체",
+   "confession": "Westminster Standards",
+   "tie": "IPB 공식 월간지",
+   "url": "https://www.hermisten.com.br/brasil-presbiteriano-dezembro-2026/",
+   "read": "weekly",
+   "note": "매달 새 호. 이 주소는 2026년 12월호(865호)이며 다음 호는 같은 누리집에서 검색으로 찾는다. 다음 호가 나올 때까지 그 호의 기사를 쓸 수 있다. 포르투갈어",
+   "desk": "news"
+  },
+  {
+   "name": "APMT",
+   "region": "브라질·세계",
+   "kind": "선교 단체",
+   "confession": "Westminster Standards",
+   "tie": "IPB 타문화 선교부",
+   "url": "https://apmt.org.br/noticias/",
+   "read": "weekly",
+   "note": "포르투갈어. 이름을 가린 선교사를 밝히지 않는다",
+   "desk": "news"
+  },
+  {
+   "name": "Fides Reformata",
+   "region": "브라질",
+   "kind": "학술지",
+   "confession": "Westminster Standards",
+   "tie": "마켄지 안드루 점퍼 대학원(IPB)",
+   "url": "https://cpaj.mackenzie.br/fides-reformata",
+   "read": "weekly",
+   "note": "포르투갈어. 목차는 호마다 검색으로 확인",
+   "desk": "theology"
+  },
+  {
+   "name": "Igrejas Reformadas do Brasil",
+   "region": "브라질",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "ICRC",
+   "url": "https://igrejasreformadasdobrasil.com/",
+   "read": "weekly",
+   "note": "회의록이 주로 올라온다. 포르투갈어",
+   "desk": "news"
+  },
+  {
+   "name": "Iglesia Nacional Presbiteriana de México",
+   "region": "멕시코",
+   "kind": "교단",
+   "confession": "Westminster Standards, 하이델베르크 요리문답, 도르트 신조",
+   "tie": "멕시코국립장로교회 총회",
+   "url": "https://www.iglesianacionalpresbiteriana.com/blog",
+   "read": "weekly",
+   "note": "새 글이 드묾(가장 새 글 4월). 스페인어",
+   "desk": "news"
+  },
+  {
+   "name": "Seminario Teológico Reformado de México",
+   "region": "멕시코",
+   "kind": "신학교",
+   "confession": "Westminster Standards, Three Forms of Unity",
+   "tie": "멕시코장로교개혁교회",
+   "url": "https://strmexico.net/",
+   "read": "blocked",
+   "note": "소식란이 없어 검색으로 확인. 스페인어",
+   "desk": "theology"
+  },
+  {
+   "name": "Reformed Perspective",
+   "region": "캐나다",
+   "kind": "잡지",
+   "confession": "Three Forms of Unity",
+   "tie": "개혁교회 교인들이 운영하는 재단",
+   "url": "https://reformedperspective.ca/category/news/",
+   "read": "weekly",
+   "note": "논평과 서평이 많아 의견으로 표시",
+   "desk": "culture"
+  },
+  {
+   "name": "Free Reformed Churches of Australia",
+   "region": "호주",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "캐나다개혁교회, 뉴질랜드개혁교회의 자매 교회",
+   "url": "https://frca.org.au/",
+   "read": "weekly",
+   "note": "",
+   "desk": "news"
+  },
+  {
+   "name": "Reformed Presbyterian Church of Ireland",
+   "region": "아일랜드",
+   "kind": "교단",
+   "confession": "Westminster Standards",
+   "tie": "ICRC",
+   "url": "https://www.rpc.org/",
+   "read": "weekly",
+   "note": "",
+   "desk": "news"
+  },
+  {
+   "name": "Evangelical Presbyterian Church (Ireland)",
+   "region": "아일랜드",
+   "kind": "교단",
+   "confession": "",
+   "tie": "ICRC",
+   "url": "https://epcni.org.uk/",
+   "read": "weekly",
+   "note": "누리집 첫 화면에는 신앙고백 이름이 나오지 않음. ICRC 회원으로 확인",
+   "desk": "news"
+  },
+  {
+   "name": "Hersteld Hervormde Kerk",
+   "region": "네덜란드",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "",
+   "url": "https://www.hersteldhervormdekerk.nl/hhk/nieuws",
+   "read": "weekly",
+   "note": "세 고백서가 누리집에 걸려 있음. 네덜란드어",
+   "desk": "news"
+  },
+  {
+   "name": "Gereformeerde Gemeenten",
+   "region": "네덜란드",
+   "kind": "교단",
+   "confession": "Three Forms of Unity",
+   "tie": "",
+   "url": "https://www.gergeminfo.nl/nieuwsberichten",
+   "read": "blocked",
+   "note": "소식 목록이 자동으로 읽히지 않아 검색으로 확인. 네덜란드어",
+   "desk": "news"
   }
- ]
+ ],
+ "rule": {
+  "ko": "기사의 출처는 반드시 이 기준에 맞는 곳이어야 한다. 기준에 맞지 않는 매체는 사실 하나를 맞추어 볼 때만 열 수 있고, 기사의 출처가 되거나 그곳에만 있는 내용을 싣게 하지는 않는다. (2027-01-01)",
+  "en": "The source of every story meets this criterion. Any other outlet may be opened only to check a fact; it is never the source of a story or of a statement in it. (2027-01-01)"
+ },
+ "desk": {
+  "ko": "낮판에서 그 출처를 여는 단 한 부서.",
+  "en": "The one department that opens this source in the noon run."
+ }
 }

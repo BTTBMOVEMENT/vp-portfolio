@@ -8,7 +8,7 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 | `desks/` id | Department | Pages |
 | --- | --- | --- |
 | `editor` | Editor's office and press: the lead story, the whole paper, putting it on the site | 1 |
-| `news` | News: Korea, North America, Europe, Africa, Latin America, Middle East, Asia, Oceania | 2–5 |
+| `news` | News: North America, Latin America, Asia (with Korea), Europe, the rest of the world | 2–5 |
 | `theology` | Theology, journals, Calvin and Bavinck, Westminster Standards | 6–7, 12–13 |
 | `translation` | Counter for the owner's column and translation room (the newsroom page, not the runs) | 8 |
 | `culture` | Culture, groups and advertisements | 9–11 |
@@ -24,7 +24,7 @@ The owner joined the departments to these six on 25 December 2026. The older doc
    - When a beat is done, add one document to `work/` with an id such as `YYYY-MM-DD-africa`: `{at, date, desk, reporter, line, read: [{name, url}], wrote: [{title, url}]}`. `at` is the real time in milliseconds, `date` the paper's date, `line` one or two Korean sentences on what was really done, `read` the sources really opened, `wrote` the stories written, with their originals.
    - Write only what happened. A reporter who found nothing new says so ("새 소식을 찾지 못했습니다"); one whose sources were not due that day gets no document. Never write a record to fill a room.
    - Say who really worked. `run: "morning"` marks a record of the run in which one Claude makes the whole paper and sorts the records by beat. Work of a department's own agent at noon is one document, `YYYY-MM-DD-noon-<desk>`, with `run: "noon"` and no `reporter`.
-   - Every beat outside Korea and North America is read at least on Mondays, and a story from any of them goes on page 4 (Europe) or 5 (the rest).
+   - Every beat outside Korea and North America is read at least on Mondays. A story goes under its region ("The order of the news" below); the Korea and the Asia reporter both write for `asia`, so give each story there its `reporter` (`korea` or `asia`).
 5. After `file_edition.py`, run `python3 scripts/paper/newsroom_stories.py OUT` and write each file it names to its path in the database (`set`), so that the owner can read a story beside the reporter who wrote it and talk about it. Give a story `"reporter"` in `latest.json` where its page does not say whose it is. When a printed story is corrected, write its document again.
 6. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`). To one who took an order in the chat, add the answer to `reporters/<id>/talk/<date>-report`: `{at, who: "them", text}`, a sentence or two in Korean on what was done with it, or why not. Never touch `reporters/<id>/memory`.
 7. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
@@ -32,7 +32,7 @@ The owner joined the departments to these six on 25 December 2026. The older doc
 Theological terms in both languages follow `settings/glossary` in the same database.
 
 ## Sources
-`data/paper/sources.json` lists them with the rule for what belongs. `daily` is read every day, `weekly` once a week (Mondays), `blocked` only through search. When a source outside the list is used, check it against the rule first. Correct the list when a source stops working.
+`data/paper/sources.json` lists them with the rule for what belongs. The source of every story is Reformed: it holds the Westminster Standards or the Three Forms of Unity (the owner, 2027-01-01: "그 출처가 반드시 개혁주의 기반이어야해"). Another outlet may be opened only to check a fact that the Reformed source already gives; it is never the source of a story or of anything in it. Reformed sources are gathered widely, in every region. What has been read once is not read again, and each source has one `desk`, the only department that opens it at noon. `daily` is read every day, `weekly` once a week (Mondays), `blocked` only through search. A source outside the list is checked against the rule first and then added to it. Correct the list when a source stops working.
 
 ## The clock
 The owner reads the paper at 9:00 in the morning, US Central time. Work starts at 5:13 there (`America/Chicago`, so it follows summer time), and the paper should be on the site by 8:15. If time runs short, print fewer stories, all of them checked; the deep story is the last to go. The paper's `date`, and which day is a Monday, go by that clock: `TZ=America/Chicago date +%F`, never by UTC or Korea.
@@ -44,7 +44,7 @@ The owner reads the paper at 9:00 in the morning, US Central time. Work starts a
 - An opinion piece or a review says so in its kicker, and the text says whose view it is.
 - Report disputes with both sides. Take no side for a church, a party or a politician.
 - Plain full sentences. Korean news in 한다체. No pictures or films made with AI. Large type (`art`) stands in for a picture; its figure must come from the story.
-- `video.id` only for a film on the publisher's own YouTube channel, checked to exist.
+- `video.id` only for a film on the publisher's own YouTube channel, checked to exist. English-language films only, from Reformed bodies only (RUN_RULES.md, "Films").
 - Stories older than two weeks leave, except journals, which stay until the next issue. If there is little news, print less; do not fill.
 
 ## How long a story is (Adam, 2026-12-31: "이런 중요한 정보는 짧게 하지말고 길고 자세히 다뤄야돼")
@@ -81,6 +81,8 @@ Pages 2 to 5 follow this order in every edition, dawn and noon:
 5. `world`: Africa, the Middle East, Oceania, and stories about the whole world.
 
 - `pages.news` is a list of four pages; each page is a list of `{"region": ..., "stories": [...]}`. The regions run on from one page to the next: a short one shares its page with its neighbour, a long one goes on to the next page (the same `region` again). Move the page breaks to balance the heights, never the order. Pages are named after the regions they hold by themselves.
+- **Latin America has a page of its own, page 3, whenever it can fill one** (Adam, 2027-01-01: "근데 중남미랑 아시아가 왜 하나야?"): about 450 words or more in several stories. The model is the edition of 2026-12-31: page 2 North America, 3 Latin America, 4 Asia, 5 Europe and the rest of the world. On a day when its real news does not fill a page it shares one with its neighbour, and the reply to Adam says so in one line. With no news at all it is left out. Look at its sources first (IPB, Brasil Presbiteriano, APMT, Igrejas Reformadas do Brasil, Mexico), and never stretch or invent.
+- **Monthly church papers** (Brasil Presbiteriano and the like): items carry the month of the issue as their date and may stay until the next issue comes, like journals. Print them over several days and do not use them all at once.
 - A region without real news that day is left out. Never write or stretch a story to fill one.
 - Asia is not Korea alone: look at the Japanese, Chinese, Taiwanese and Southeast Asian sources too, and do not let small Korean items crowd out real news from the rest of Asia.
 - The lead on the front page is still chosen by weight, whatever its region. It stands on the front page only.

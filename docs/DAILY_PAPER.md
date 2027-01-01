@@ -35,11 +35,11 @@ Theological terms in both languages follow `settings/glossary` in the same datab
 `data/paper/sources.json` lists them with the rule for what belongs. `daily` is read every day, `weekly` once a week (Mondays), `blocked` only through search. When a source outside the list is used, check it against the rule first. Correct the list when a source stops working.
 
 ## The clock
-The owner reads the paper at 9:00 in the morning, US Central time. Work starts at 5:13 there (`America/Chicago`, so it follows summer time), and the paper should be on the site by 8:15. If time runs short, print fewer stories, all of them checked. The paper's `date`, and which day is a Monday, go by that clock: `TZ=America/Chicago date +%F`, never by UTC or Korea.
+The owner reads the paper at 9:00 in the morning, US Central time. Work starts at 5:13 there (`America/Chicago`, so it follows summer time), and the paper should be on the site by 8:15. If time runs short, print fewer stories, all of them checked; the deep story is the last to go. The paper's `date`, and which day is a Monday, go by that clock: `TZ=America/Chicago date +%F`, never by UTC or Korea.
 
 ## Stories
 - Read the original before writing. Every fact in the summary must be in it. Leave a story out when the original cannot be read.
-- Write in our own words, 2 to 5 sentences in each language, English and Korean. Quote a short phrase at most. Never copy a paragraph, never use a source's photograph.
+- Write in our own words, in English and Korean, at the length the story deserves (see "How long a story is"). Quote a short phrase at most. Never copy a paragraph, never use a source's photograph.
 - `source.url` is the article itself, `source.date` its own date (`2026-09` when only the month is known).
 - An opinion piece or a review says so in its kicker, and the text says whose view it is.
 - Report disputes with both sides. Take no side for a church, a party or a politician.
@@ -47,8 +47,44 @@ The owner reads the paper at 9:00 in the morning, US Central time. Work starts a
 - `video.id` only for a film on the publisher's own YouTube channel, checked to exist.
 - Stories older than two weeks leave, except journals, which stay until the next issue. If there is little news, print less; do not fill.
 
+## How long a story is (Adam, 2026-12-31: "이런 중요한 정보는 짧게 하지말고 길고 자세히 다뤄야돼")
+Length follows weight. The old rule of 2 to 5 sentences for every story is void.
+
+| Kind | Words in English, Korean to match | What it is |
+| --- | --- | --- |
+| Deep story | 700 to 1,200 over its parts | The weightiest news of the day |
+| Page opener | 150 to 300 | The first story of each news page |
+| Brief | 40 to 90 | Real news with little behind it |
+
+**Which story goes deep.** Before writing, the editor ranks the day's new items by what they change for churches. These go deep unless there is a stated reason not to: a change to a church's constitution or confession and every vote on it; decisions of a general assembly or synod; union, division or discipline; a judicial ruling of a church; persecution or arrest; a major report on doctrine. The PCA is Adam's own denomination: its constitutional news always goes deep. One deep story a day is the aim, two at most. A day with none has none: say so in the reply, never stretch a small story.
+
+**What it must answer.** What happened, with every figure. What exactly would change, item by item, in the terms of the document, each term explained once. Why it was proposed and by whom. The strongest argument on each side, with names. How it stands now. What must happen next and when it takes effect. What it means for an ordinary congregation, where a source says so. What the sources do not say.
+
+**How it is read.** The news report is where the work starts. Open the primary documents behind it (overture, text of the amendment, minutes, ruling, the body's own tracker) and at least one serious voice on each side; the limits on reading in RUN_RULES.md do not apply to it, up to about 20 documents. Compare the figures between sources; where they differ, print both and say who says which. WebFetch answers with a summary, so ask again with exact questions, and quote only words it gave as a quotation. A document that cannot be read is named as unread. If only one side has published, say that no other was found. Depth comes from more sources, never from a longer paraphrase of one article.
+
+**How it is set.** The report stands on the front page as the lead (300 to 350 words, `columns` 3, no `art`). Its further parts go into `more` (below), so no other story has to leave (Adam's choice, 2026-12-31). The lead's last sentence says what the full report holds. A deep story that moves inside on a later day keeps its `more`; shorten only its `body` there. The model is `bcovotes` in the edition of 2026-12-30.
+
+**The full report.** A story may carry `more`: a list of `{head: {ko, en}, body: {ko: [], en: []}, source: {name, url, date}}`. The page prints `body` with a button under it ("Read the full report"), and the clipping opens the whole story, part after part, each with its own source.
+
+**Following it up.** A deep story stays while it is news. When the figures move, correct the figures in every part. A new report on the same matter says what is new and does not start from nothing.
+
 ## Pages
-`pages` says where each story stands: `front` (lead and three teasers), `korea`, `northAmerica`, `europe`, `world`, `theology`, `journals`, `culture`. Every id used there exists in `stories`, and every story is placed once. Sizes: `l` opens a page, `m` follows, `s` in rows of two.
+`pages` says where each story stands: `front` (lead and teasers), `news` (pages 2 to 5), `theology`, `journals`, `culture`. Every id used there exists in `stories`, and every story is placed once; `file_edition.py` stops if not. Sizes: `l` opens a page, `m` follows, `s` in rows of two.
+
+### The order of the news (Adam, 2026-12-31: "북미 신문 먼저들어가고, 그다음 남미, 그다음 아시아, 유럽, 전세계")
+Pages 2 to 5 follow this order in every edition, dawn and noon:
+
+1. `northAmerica`: the United States and Canada.
+2. `latinAmerica`: Mexico, Central America, the Caribbean and South America. Its name in Korean is 중남미.
+3. `asia`: all of Asia as one region: Korea, Japan, China, Taiwan, Mongolia, Southeast Asia, South and Central Asia. Korea has no section of its own ("굳이 한국만 따로 하는게 아니라"). Within Asia weight decides the order, not the country.
+4. `europe`.
+5. `world`: Africa, the Middle East, Oceania, and stories about the whole world.
+
+- `pages.news` is a list of four pages; each page is a list of `{"region": ..., "stories": [...]}`. The regions run on from one page to the next: a short one shares its page with its neighbour, a long one goes on to the next page (the same `region` again). Move the page breaks to balance the heights, never the order. Pages are named after the regions they hold by themselves.
+- A region without real news that day is left out. Never write or stretch a story to fill one.
+- Asia is not Korea alone: look at the Japanese, Chinese, Taiwanese and Southeast Asian sources too, and do not let small Korean items crowd out real news from the rest of Asia.
+- The lead on the front page is still chosen by weight, whatever its region. It stands on the front page only.
+- `file_edition.py` refuses a paper whose regions are out of order. Papers up to 30 December 2026 keep the old pages.
 
 Keep the id of a story that stays from one day to the next only if its text stays the same.
 

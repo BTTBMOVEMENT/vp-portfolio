@@ -419,6 +419,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 
 /* ---- Theology: Calvin and Bavinck ----------------------------------- */
 .bp-section { margin-top: 2.4cqw; padding-top: 1.4cqw; border-top: 3px double var(--rule); font-family: var(--head); font-weight: 400; font-size: max(20px, 3.4cqw); text-align: center; }
+.bp-page > .bp-running + .bp-section { margin-top: 0; padding-top: 0; border-top: 0; }
 .bp-page > .bp-section + .bp-row { margin-top: 1cqw !important; padding-top: 0; border-top: 0; }
 .bp-voice { margin-top: 2cqw; }
 .bp-voice + .bp-voice { padding-top: 2cqw; border-top: 3px double var(--rule); }
@@ -604,6 +605,7 @@ html:has(.bp-desk) { overscroll-behavior-y: none; }
 .bp-clipping iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
 .bp-clipping-body { font-size: 18px; line-height: 1.8; }
 .bp-clipping-body p + p { margin-top: 0.7em; }
+.bp-clipping-body h3 { margin: 1.5em 0 0.4em; padding-top: 0.8em; border-top: 1px solid var(--rule); font-family: var(--head); font-weight: 400; font-size: 1.4em; line-height: 1.25; word-break: keep-all; }
 .bp-close { position: absolute; top: clamp(16px, 4vw, 40px); right: clamp(16px, 4vw, 44px); padding: 0.3em 0.9em; border: 1px solid var(--ink); font-size: 14px; }
 .bp-close.bp-c-lang { right: calc(clamp(16px, 4vw, 44px) + 5.4em); }
 .bp-clipping .bp-c-lang ~ .bp-kicker { min-height: 2.4em; padding-right: 11em; }

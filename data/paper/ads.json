@@ -18,6 +18,42 @@
     "house": true
   },
   {
+    "key": "group-thirdmill",
+    "size": "half",
+    "title": {
+      "en": "Thirdmill",
+      "ko": "서드밀"
+    },
+    "text": {
+      "en": "It makes a free seminary course in several languages to train church leaders. It belongs to no denomination, and for its teaching it points to the Westminster Confession and its Catechisms.",
+      "ko": "교회 지도자를 가르치는 신학 강좌를 여러 언어로 만들어 무료로 나눕니다. 어느 교단에도 속하지 않으며, 믿는 교리는 웨스트민스터 신앙고백과 대·소요리문답에 있다고 밝힙니다."
+    },
+    "button": {
+      "en": "Visit Thirdmill",
+      "ko": "서드밀 누리집"
+    },
+    "url": "https://thirdmill.org",
+    "house": true
+  },
+  {
+    "key": "group-indeliblegrace",
+    "size": "half",
+    "title": {
+      "en": "Indelible Grace Music",
+      "ko": "인델리블 그레이스"
+    },
+    "text": {
+      "en": "Kevin Twit, a campus minister of the PCA’s Reformed University Fellowship, set old hymns to new tunes for his students. The first album came out in 2000, the tenth in 2024.",
+      "ko": "미국장로교회(PCA)의 대학 사역 RUF에서 일하는 케빈 트윗 목사가 학생들과 부르려고 옛 찬송시에 새 곡을 붙였습니다. 2000년에 첫 음반을, 2024년에 열 번째 음반을 냈습니다."
+    },
+    "button": {
+      "en": "Hear the hymns",
+      "ko": "찬송 들으러 가기"
+    },
+    "url": "https://igracemusic.com",
+    "house": true
+  },
+  {
     "key": "space",
     "size": "half",
     "title": {
@@ -39,12 +75,12 @@
     "key": "groups",
     "size": "half",
     "title": {
-      "en": "Tell us about your work",
-      "ko": "하시는 일을 알려 주세요"
+      "en": "Whom should we introduce next?",
+      "ko": "다음에는 어느 단체를 소개할까요?"
     },
     "text": {
-      "en": "Do you know a group working in film, painting or music in the Reformed churches? We introduce them on page 10 without charge.",
-      "ko": "개혁교회 안에서 영상이나 미술, 음악으로 일하는 단체를 아십니까? 10면에 무료로 소개합니다."
+      "en": "We add new groups every week, without charge. If you know one that serves the Reformed churches in mission, film, painting or music, tell us its name and website.",
+      "ko": "매주 새 단체를 더하며, 소개에는 돈을 받지 않습니다. 선교나 영상, 미술, 음악으로 개혁교회를 섬기는 단체를 아시면 이름과 누리집을 알려 주세요."
     },
     "button": {
       "en": "Send us a note",

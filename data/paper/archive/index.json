@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-31",
+  "lead": "manlia",
+  "title": {
+   "en": "Gunmen Kill 34 Worshippers in Mozambique",
+   "ko": "모잠비크 교회 습격, 끌려간 교인 34명 숨진 채 발견"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "lead": "bcovotes",
+  "title": {
+   "en": "PCA Presbyteries Weigh Seven Changes to Church Order",
+   "ko": "PCA 노회들, 헌법 개정안 일곱을 저울질하다"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "lead": "pca15",
+  "title": {
+   "ko": "PCA, 올해 교회 열다섯 곳을 맞다",
+   "en": "Fifteen Churches Join the PCA"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "lead": "birthgift",
+  "title": {
+   "ko": "아기 2,000명째, 교회가 축하금을 전하다",
+   "en": "A Church’s Gift Reaches Its 2,000th Child"
+  }
+ },
+ {
   "date": "2026-12-27",
   "lead": "samil",
   "title": {

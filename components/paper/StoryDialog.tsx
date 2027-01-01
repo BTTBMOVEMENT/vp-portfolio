@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { PhotoBlock, useDesk } from "./Pages";
+import { PhotoBlock, Source, useDesk } from "./Pages";
 import { shortDate } from "./words";
 
 /** A story cut out of the paper and held up close, with its film and the way to the original. */
@@ -24,7 +24,16 @@ export default function StoryDialog({ id, onClose }: { id: string; onClose: () =
         <h2>{story.title[lang]}</h2>
         {story.deck && <p className="bp-deck">{story.deck[lang]}</p>}
         <PhotoBlock photo={story.photo} />
-        <div className="bp-clipping-body">{story.body[lang].map((p) => <p key={p}>{p}</p>)}</div>
+        <div className="bp-clipping-body">
+          {story.body[lang].map((p) => <p key={p}>{p}</p>)}
+          {story.more?.map((part) => (
+            <section key={part.head.en}>
+              <h3>{part.head[lang]}</h3>
+              {part.body[lang].map((p) => <p key={p}>{p}</p>)}
+              {part.source && <Source of={part.source} />}
+            </section>
+          ))}
+        </div>
         <div className="bp-actions">
           {story.video && (
             <button type="button" onClick={() => { ref.current?.close(); play(story.video!); }}><span aria-hidden>▶</span> {words.film}</button>

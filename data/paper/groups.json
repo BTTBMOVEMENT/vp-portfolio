@@ -1,5 +1,59 @@
 [
   {
+    "key": "thirdmill",
+    "name": {
+      "en": "Thirdmill",
+      "ko": "서드밀"
+    },
+    "place": {
+      "en": "Casselberry, Florida",
+      "ko": "미국 플로리다 캐슬베리"
+    },
+    "about": {
+      "en": "It makes a free seminary course in several languages to train church leaders. It belongs to no denomination, and for its teaching it points to the Westminster Confession and its Catechisms.",
+      "ko": "교회 지도자를 가르치는 신학 강좌를 여러 언어로 만들어 무료로 나눕니다. 어느 교단에도 속하지 않으며, 믿는 교리는 웨스트민스터 신앙고백과 대·소요리문답에 있다고 밝힙니다."
+    },
+    "give": {
+      "en": "Gifts are taken under “Donate” on its website",
+      "ko": "누리집의 ‘Donate’에서 후원할 수 있습니다"
+    },
+    "email": "",
+    "phone": "+1 407-830-0222",
+    "address": {
+      "en": "Casselberry, FL 32707",
+      "ko": "Casselberry, FL 32707"
+    },
+    "url": "https://thirdmill.org",
+    "giveUrl": ""
+  },
+  {
+    "key": "indeliblegrace",
+    "name": {
+      "en": "Indelible Grace Music",
+      "ko": "인델리블 그레이스"
+    },
+    "place": {
+      "en": "Nashville, United States",
+      "ko": "미국 내슈빌"
+    },
+    "about": {
+      "en": "Kevin Twit, a campus minister of the PCA’s Reformed University Fellowship, set old hymns to new tunes for his students. The first album came out in 2000, the tenth in 2024.",
+      "ko": "미국장로교회(PCA)의 대학 사역 RUF에서 일하는 케빈 트윗 목사가 학생들과 부르려고 옛 찬송시에 새 곡을 붙였습니다. 2000년에 첫 음반을, 2024년에 열 번째 음반을 냈습니다."
+    },
+    "give": {
+      "en": "Supported through its albums",
+      "ko": "음반을 사는 것이 곧 후원입니다"
+    },
+    "email": "",
+    "phone": "",
+    "address": {
+      "en": "",
+      "ko": ""
+    },
+    "url": "https://igracemusic.com",
+    "giveUrl": ""
+  },
+  {
     "key": "labri",
     "name": {
       "en": "L’Abri Korea",

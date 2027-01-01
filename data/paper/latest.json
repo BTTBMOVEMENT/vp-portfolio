@@ -13,7 +13,7 @@
     "bcovotes",
     "rutherford",
     "ipbcode",
-    "geumsan",
+    "crcclassis",
     "books2027"
    ]
   },
@@ -28,23 +28,14 @@
        "columns": 2
       },
       {
-       "id": "bfbest",
+       "id": "crcclassis",
        "size": "m",
        "columns": 2
       },
       {
-       "row": "wide",
-       "items": [
-        {
-         "id": "compton",
-         "size": "m",
-         "columns": 2
-        },
-        {
-         "id": "opcforms",
-         "size": "s"
-        }
-       ]
+       "id": "compton",
+       "size": "m",
+       "columns": 2
       }
      ]
     }
@@ -165,6 +156,11 @@
   ],
   "journals": [
    {
+    "id": "nhjan",
+    "size": "m",
+    "columns": 2
+   },
+   {
     "id": "osfarewell",
     "size": "m",
     "art": "beside"
@@ -178,19 +174,6 @@
      },
      {
       "id": "prtj",
-      "size": "s"
-     }
-    ]
-   },
-   {
-    "row": 2,
-    "items": [
-     {
-      "id": "rfp",
-      "size": "s"
-     },
-     {
-      "id": "capitalism",
       "size": "s"
      }
     ]
@@ -300,52 +283,6 @@
     "name": "PRCTS",
     "url": "https://www.prcts.org/post/the-fall-2026-issue-of-prt-journal-is-now-available",
     "date": "2026-11-30"
-   }
-  },
-  "rfp": {
-   "kicker": {
-    "en": "Reformed Theological Seminary · U.S.",
-    "ko": "미국 리폼드신학교(RTS)"
-   },
-   "title": {
-    "en": "Reformed Faith & Practice 10/2",
-    "ko": "리폼드 페이스 앤 프랙티스 10권 2호"
-   },
-   "body": {
-    "en": [
-     "The Fall 2026 issue is about faith and daily work. Peter Lee, Nicholas Reid, Mark Futato, Scott Redd and William Fullilove trace the theme through the Old Testament, from the Pentateuch to the Wisdom books. All of it can be read free."
-    ],
-    "ko": [
-     "2026년 가을호는 신앙과 일을 다룬다. 피터 리, 니컬러스 리드, 마크 푸타토, 스콧 레드, 윌리엄 풀러러브가 모세오경부터 지혜서까지 구약 전체에서 이 주제를 따라간다. 전문을 무료로 읽을 수 있다."
-    ]
-   },
-   "source": {
-    "name": "RTS",
-    "url": "https://journal.rts.edu/issue/volume-10-issue-2/",
-    "date": "2026-09"
-   }
-  },
-  "capitalism": {
-   "kicker": {
-    "en": "Theological University Utrecht",
-    "ko": "네덜란드 위트레흐트신학대학교"
-   },
-   "title": {
-    "en": "Neo-Calvinism and Capitalism",
-    "ko": "신칼빈주의와 자본주의"
-   },
-   "body": {
-    "en": [
-     "Marinus de Jong and Joost Hengstmengel have written a book on the uneasy relation of neo-Calvinism to capitalism, from Kuyper and Bavinck to the economist Bob Goudzwaard."
-    ],
-    "ko": [
-     "마리뉘스 더용과 요스트 헹스트멩얼이 신칼빈주의가 자본주의를 어떻게 보아 왔는지 다룬 책을 냈다. 카이퍼와 바빙크에서 경제학자 밥 하우즈바르트까지 살핀다."
-    ]
-   },
-   "source": {
-    "name": "TUU",
-    "url": "https://tuu.nl/nieuws/nieuw-uitgave-neocalvinism-and-capitalism/",
-    "date": "2026-12-16"
    }
   },
   "girona": {
@@ -742,34 +679,6 @@
     }
    ]
   },
-  "bfbest": {
-   "kicker": {
-    "ko": "PCA · 「바이페이스」",
-    "en": "PCA · byFaith"
-   },
-   "title": {
-    "en": "What PCA Readers Turned to Most in 2026",
-    "ko": "「바이페이스」 독자들이 2026년에 가장 많이 읽은 글"
-   },
-   "body": {
-    "en": [
-     "The editors of byFaith, the magazine of the Presbyterian Church in America, have named their ten favourite articles of 2026. One was also the most read: “Resisting the Lure of Catholicism and Orthodoxy”, published in February.",
-     "Its author, Jonathan Clark, is a campus minister with Reformed University Fellowship in Colorado Springs. Many students, young men above all, are drawn to these churches by their history, beauty and seeming stability. Clark thinks that a consumer’s habit lies beneath this: worship is judged by the experience it gives, and one experience is exchanged for another. Clark’s answer is to show the comfort of justification by faith alone and Christ’s presence among his people.",
-     "The list also holds Tess Merrell’s report on a congregation of Sudanese refugees in North Carolina that joined the PCA."
-    ],
-    "ko": [
-     "미국장로교회(PCA)의 소식지 「바이페이스」 편집자들이 2026년에 실은 글 가운데 마음에 든 열 편을 뽑았다. 그 가운데 2월에 실린 「가톨릭과 정교회의 끌림을 이겨 내기」는 그해 가장 많이 읽힌 글이기도 하다.",
-     "글쓴이 조너선 클라크는 콜로라도스프링스에서 개혁주의 대학선교회(RUF)의 캠퍼스 사역자로 일한다. 많은 학생이, 특히 젊은 남성이 역사와 아름다움, 흔들리지 않는 듯한 모습에 끌려 이 교회들을 찾는다. 클라크는 그 밑에 소비자의 습관이 있다고 본다. 예배를 거기서 얻는 경험으로 재고, 한 경험을 다른 경험으로 바꾼다는 것이다. 그는 오직 믿음으로 의롭다 하심을 받는 위로와 자기 백성 가운데 계신 그리스도를 보여 주어야 한다고 답한다.",
-     "목록에는 PCA에 들어온 노스캐롤라이나주 수단 난민 교회를 다룬 테스 메럴의 기사도 들어 있다."
-    ]
-   },
-   "source": {
-    "name": "byFaith",
-    "url": "https://byfaithonline.com/our-ten-favorite-articles-from-2026/",
-    "date": "2026-12-31"
-   },
-   "reporter": "namerica"
-  },
   "ipbcode": {
    "kicker": {
     "ko": "브라질장로교회(IPB)",
@@ -1061,30 +970,6 @@
     }
    ]
   },
-  "opcforms": {
-   "kicker": {
-    "ko": "미국 정통장로교회(OPC)",
-    "en": "Orthodox Presbyterian Church"
-   },
-   "title": {
-    "ko": "OPC, 2026년 교세 통계를 모은다",
-    "en": "OPC Gathers Its Figures for 2026"
-   },
-   "body": {
-    "en": [
-     "The Orthodox Presbyterian Church has sent out the forms for its yearly statistics. Every congregation and mission work is asked to return the report for 2026 by 1 March to the church’s statistician, Mike Hammons, with a copy to the stated clerk of its presbytery."
-    ],
-    "ko": [
-     "정통장로교회(OPC)가 2026년 통계 보고서 양식을 내려보냈다. 모든 교회와 개척지는 3월 1일까지 교단 통계 담당 마이크 해먼스에게 보고서를 보내고, 소속 노회 서기에게도 사본을 보내야 한다."
-    ]
-   },
-   "source": {
-    "name": "OPC",
-    "url": "https://www.opc.org/news.html?news_id=499",
-    "date": "2027-01-01"
-   },
-   "reporter": "namerica"
-  },
   "arim": {
    "kicker": {
     "ko": "서울 상계동 · 평안노회",
@@ -1332,6 +1217,64 @@
     "date": "2027-01-01"
    },
    "reporter": "culture"
+  },
+  "crcclassis": {
+   "kicker": {
+    "ko": "북미주개혁교회(CRC) · 노회",
+    "en": "Christian Reformed Church · Classes"
+   },
+   "title": {
+    "en": "CRC Regions Begin to Merge as Churches Leave",
+    "ko": "CRC, 교회 여덟 곳이 떠나고 노회 둘은 합치기로"
+   },
+   "body": {
+    "en": [
+     "Eight congregations have left the Christian Reformed Church in North America (CRC), and two of its regional assemblies have voted to become one. The Banner, the denomination’s magazine, published its report on the fall 2026 meetings on 1 January. The CRC calls these assemblies classes; in Presbyterian churches they are presbyteries.",
+     "Five of the eight congregations are in Michigan: in Wyoming, Holland, Grosse Pointe, East Lansing and Grand Rapids. Two are in Ontario, in Chatham and Sarnia, and one is in Mill Creek, Washington. The report gives no reason for any of them. The magazine’s list had 20 names in its fall 2025 report and 15 in April 2026. In 2024 it reported that some churches were leaving over that year’s synod rulings on sexual ethics and discipline, while others had different reasons. Five more congregations have now closed. One has joined: Grace Korean Church in Nanaimo, British Columbia.",
+     "Classes Columbia and Yellowstone voted unanimously, in a joint meeting, to go ahead with a merger. The new body has the working name Classis Mountain West. Columbia had set up a committee on the question in September 2025. Classis Kalamazoo will pursue a merger with Classis Lake Erie over one to two years, and Classis Georgetown meets this month to discuss new boundaries or a merger.",
+     "Other classes spent their time on growth. Classis Grandville set up a fund of $20,000 to support church plants, and Classis Illiana wants each of its churches to begin a discipleship program by the end of 2027."
+    ],
+    "ko": [
+     "북미주개혁교회(CRC)에서 교회 여덟 곳이 떠났고, 노회 두 곳은 하나로 합치기로 했다. 교단 잡지 「더 배너」가 2026년 가을 노회 소식을 모아 1월 1일에 실었다. CRC에서는 노회를 ‘클래시스’라고 부른다.",
+     "떠난 여덟 곳 가운데 다섯 곳은 미시간주의 와이오밍, 홀랜드, 그로스포인트, 이스트랜싱, 그랜드래피즈에 있다. 두 곳은 캐나다 온타리오주의 채텀과 사니아, 한 곳은 워싱턴주 밀크리크에 있다. 기사는 떠난 까닭을 밝히지 않았다. 이 잡지가 이름을 올린 탈퇴 교회는 2025년 가을 보도에서 20곳, 2026년 4월 보도에서 15곳이었다. 2024년 보도에 따르면 그해 총회가 성 윤리와 권징을 두고 내린 결정 때문에 떠난 교회들이 있었고, 사정이 다른 교회도 있었다. 이번에 문을 닫은 교회는 다섯 곳이다. 새로 들어온 교회는 브리티시컬럼비아주 나나이모의 그레이스 한인교회(Grace Korean Church) 한 곳이다.",
+     "컬럼비아 노회와 옐로스톤 노회는 함께 모인 자리에서 합병 절차를 밟기로 만장일치로 결의했다. 새 노회는 우선 ‘마운틴웨스트 노회’로 부른다. 컬럼비아 노회는 2025년 9월에 이 문제를 살필 위원회를 꾸렸다. 캘러머주 노회는 한두 해에 걸쳐 레이크이리 노회와 합치는 길을 찾기로 했다. 조지타운 노회는 이달에 모여 노회 경계를 다시 정할지, 다른 노회와 합칠지를 의논한다.",
+     "교회를 세우는 일에 힘을 쏟은 노회도 있다. 그랜드빌 노회는 개척 교회를 돕는 기금 2만 달러를 마련했다. 일리아나 노회는 2027년 말까지 모든 교회가 제자훈련을 시작하게 하겠다는 목표를 세웠다."
+    ]
+   },
+   "source": {
+    "name": "The Banner",
+    "url": "https://www.thebanner.org/news/2027/01/classis-watch-fall-2026",
+    "date": "2027-01-01"
+   },
+   "reporter": "namerica"
+  },
+  "nhjan": {
+   "kicker": {
+    "ko": "「뉴 호라이즌스」 2027년 1월호 · OPC",
+    "en": "New Horizons, January 2027 · OPC"
+   },
+   "title": {
+    "en": "Four Writers on the Catechism’s First Answer",
+    "ko": "소요리문답 1문을 네 사람이 풀다"
+   },
+   "body": {
+    "en": [
+     "New Horizons, the magazine of the Orthodox Presbyterian Church (OPC), opens the year with four articles on the first answer of the Shorter Catechism: “Man’s chief end is to glorify God, and to enjoy him forever.”",
+     "Andrew J. Miller, a regional home missionary in Pennsylvania, calls this the letter A in the Christian’s ABCs and dwells on its second half. Joy in God, he writes, gives strength to obey. J. V. Fesko of Reformed Theological Seminary in Jackson turns to small things. By his estimate a person eats about 82,000 meals in 75 years, and Paul says that eating and drinking too are to be done to God’s glory.",
+     "Jonathan Landry Cruse, a PCA pastor in Georgia, writes on Sunday worship as a foretaste of heaven. A visitor once found the church “too harsh” for speaking of sin. Cruse answers that it speaks of sins forgiven: “This is not harsh. It is heaven.” Camden Bucey of Reformed Forum takes up Nietzsche and the sense that life is empty. Bucey hears in that emptiness a call from God, which the church answers each Lord’s Day when it is summoned to worship."
+    ],
+    "ko": [
+     "정통장로교회(OPC)의 잡지 「뉴 호라이즌스」가 새해 첫 호에 소요리문답 1문의 답을 다룬 글 네 편을 실었다. 사람의 첫째가는 목적은 하나님을 영화롭게 하고 영원토록 그분을 즐거워하는 것이라는 답이다.",
+     "펜실베이니아에서 국내선교사로 일하는 앤드루 J. 밀러는 이 답을 그리스도인이 배우는 ABC의 첫 글자 A라고 부른다. 그는 답의 뒷부분인 ‘즐거워하는 것’에 오래 머문다. 하나님을 기뻐하는 데서 순종할 힘이 나온다는 것이다. 잭슨 리폼드신학교의 J. V. 페스코는 작은 일을 살핀다. 페스코의 셈으로 사람은 75년 동안 8만 2천 끼쯤 먹는데, 바울은 먹고 마시는 일도 하나님의 영광을 위해 하라고 했다.",
+     "조지아주의 PCA 목사 조너선 랜드리 크루즈는 주일 예배를 천국을 미리 맛보는 시간으로 그린다. 죄를 말하는 것이 “너무 가혹하다”고 한 방문자가 있었다. 크루즈는 교회가 말하는 것은 용서받은 죄라며 “이것은 가혹하지 않다. 천국이다”라고 답한다. 리폼드 포럼의 캠던 부시는 니체와 삶이 텅 빈 듯한 느낌을 다룬다. 부시는 그 빈자리에서 하나님의 부르심을 듣는다. 교회는 주일마다 예배로 부르시는 말씀을 듣고 그 부르심에 응답한다."
+    ]
+   },
+   "source": {
+    "name": "New Horizons",
+    "url": "https://www.opc.org/nh.html?issue_id=360",
+    "date": "2027-01"
+   },
+   "reporter": "theology"
   }
  }
 }

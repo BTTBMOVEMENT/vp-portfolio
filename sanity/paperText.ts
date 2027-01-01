@@ -82,6 +82,7 @@ export const PAPER_TEXT = [
   ["theology", "fromJournals", "7면 학술지 묶음 제목", "From the journals", "새로 나온 학술지와 책"],
   ["theology", "voices", "7면 칼빈·바빙크 난 이름", "From Calvin and Bavinck", "칼빈과 바빙크에게 배우기"],
   ["groups", "groupsIntro", "10면 첫 줄", "We introduce these groups without charge and take no part of any gift. Contact details come from their own pages.", "신문이 비용을 받지 않고 소개하며, 후원금에 관여하지 않습니다. 연락처는 각 단체의 공식 누리집에서 옮겼습니다."],
+  ["groups", "moreGroups", "10면 앞서 소개한 단체 묶음 제목", "Introduced before", "앞서 소개한 단체"],
   ["groups", "visit", "누리집 링크", "Website", "누리집"],
   ["groups", "give", "후원 버튼", "Give", "후원하기"],
   ["groups", "giving", "후원 안내 앞", "Giving", "후원"],

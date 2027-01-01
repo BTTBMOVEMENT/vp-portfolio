@@ -8,7 +8,7 @@ The owner directs the paper from the newsroom page, "BTTB 편집국": https://cl
 | `desks/` id | Department | Pages |
 | --- | --- | --- |
 | `editor` | Editor's office and press: the lead story, the whole paper, putting it on the site | 1 |
-| `news` | News: Korea, North America, Europe, Africa, Latin America, Middle East, Asia, Oceania | 2–5 |
+| `news` | News: North America, Latin America, Asia (with Korea), Europe, the rest of the world | 2–5 |
 | `theology` | Theology, journals, Calvin and Bavinck, Westminster Standards | 6–7, 12–13 |
 | `translation` | Counter for the owner's column and translation room (the newsroom page, not the runs) | 8 |
 | `culture` | Culture, groups and advertisements | 9–11 |
@@ -24,7 +24,7 @@ The owner joined the departments to these six on 25 December 2026. The older doc
    - When a beat is done, add one document to `work/` with an id such as `YYYY-MM-DD-africa`: `{at, date, desk, reporter, line, read: [{name, url}], wrote: [{title, url}]}`. `at` is the real time in milliseconds, `date` the paper's date, `line` one or two Korean sentences on what was really done, `read` the sources really opened, `wrote` the stories written, with their originals.
    - Write only what happened. A reporter who found nothing new says so ("새 소식을 찾지 못했습니다"); one whose sources were not due that day gets no document. Never write a record to fill a room.
    - Say who really worked. `run: "morning"` marks a record of the run in which one Claude makes the whole paper and sorts the records by beat. Work of a department's own agent at noon is one document, `YYYY-MM-DD-noon-<desk>`, with `run: "noon"` and no `reporter`.
-   - Every beat outside Korea and North America is read at least on Mondays, and a story from any of them goes on page 4 (Europe) or 5 (the rest).
+   - Every beat outside Korea and North America is read at least on Mondays. A story goes under its region ("The order of the news" below); the Korea and the Asia reporter both write for `asia`, so give each story there its `reporter` (`korea` or `asia`).
 5. After `file_edition.py`, run `python3 scripts/paper/newsroom_stories.py OUT` and write each file it names to its path in the database (`set`), so that the owner can read a story beside the reporter who wrote it and talk about it. Give a story `"reporter"` in `latest.json` where its page does not say whose it is. When a printed story is corrected, write its document again.
 6. In each desk that had work, write `last: {date, line}`, and empty `next` once it is carried out (merge these fields only; keep `standing`). To one who took an order in the chat, add the answer to `reporters/<id>/talk/<date>-report`: `{at, who: "them", text}`, a sentence or two in Korean on what was done with it, or why not. Never touch `reporters/<id>/memory`.
 7. Once the paper is on the live site (see "Going live"), set the edition's `state` to `"live"`. If a check failed and the paper stayed off the site, set it to `"held"` with `why`: one Korean sentence.
@@ -44,7 +44,7 @@ The owner reads the paper at 9:00 in the morning, US Central time. Work starts a
 - An opinion piece or a review says so in its kicker, and the text says whose view it is.
 - Report disputes with both sides. Take no side for a church, a party or a politician.
 - Plain full sentences. Korean news in 한다체. No pictures or films made with AI. Large type (`art`) stands in for a picture; its figure must come from the story.
-- `video.id` only for a film on the publisher's own YouTube channel, checked to exist.
+- `video.id` only for a film on the publisher's own YouTube channel, checked to exist. English-language films only, from Reformed bodies only (RUN_RULES.md, "Films").
 - Stories older than two weeks leave, except journals, which stay until the next issue. If there is little news, print less; do not fill.
 
 ## How long a story is (Adam, 2026-12-31: "이런 중요한 정보는 짧게 하지말고 길고 자세히 다뤄야돼")

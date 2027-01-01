@@ -5,7 +5,7 @@
 
 Writes one JSON file a story into the folder OUT and prints, for each, the path of its document
 (`stories/<id>`) and the file. A story belongs to the reporter of its section; give it `"reporter": "africa"`
-in latest.json where the section does not say who wrote it (the lead, the world page).
+in latest.json where the section does not say who wrote it (the lead, Asia, the rest of the world).
 """
 import json
 import sys
@@ -24,14 +24,15 @@ def read(name):
 paper, voices, groups = read("latest.json"), read("voices.json"), read("groups.json")
 weeks, days = read("study/weeks.json"), read("study/days.json")
 day = date.fromisoformat(paper["date"])
-SECTIONS = {"korea": ("korea", 2), "northAmerica": ("namerica", 3), "europe": ("europe", 4), "world": (None, 5), "theology": ("theology", 6), "journals": ("journals", 7), "culture": ("culture", 9)}
+REGIONS = {"northAmerica": "namerica", "latinAmerica": "latam", "asia": None, "europe": "europe", "world": None}
+SECTIONS = {"theology": ("theology", 6), "journals": ("journals", 7), "culture": ("culture", 9)}
 DESKS = {"korea": "news", "namerica": "news", "theology": "theology", "journals": "theology", "culture": "culture", "groups": "culture", "westminster": "theology", "hebrew": "languages", "greek": "languages", "editor": "editor"}
 # the words of a kicker that tell where a story of the front or the world page comes from
 PLACES = {
-    "africa": ["Africa", "Kenya", "Uganda", "Congo", "Sudan", "Nigeria", "Malawi", "Ethiopia"], "latam": ["Brazil", "Mexico", "Colombia", "Chile", "Peru", "Argentina", "Latin America"],
-    "mideast": ["Middle East", "Egypt", "Lebanon", "Israel", "Iran", "Iraq", "Syria", "Turkey", "Cyprus"], "asia": ["Japan", "India", "Indonesia", "Philippines", "Taiwan", "China", "Asia"],
+    "africa": ["Africa", "Kenya", "Uganda", "Congo", "Sudan", "Nigeria", "Malawi", "Ethiopia"], "latam": ["Brazil", "Mexico", "Colombia", "Chile", "Peru", "Argentina", "Latin America", "Cuba"],
+    "mideast": ["Middle East", "Egypt", "Lebanon", "Israel", "Iran", "Iraq", "Syria", "Turkey", "Cyprus"], "asia": ["Japan", "India", "Indonesia", "Philippines", "Taiwan", "China", "Myanmar", "Asia"],
     "oceania": ["Australia", "New Zealand"], "europe": ["Scotland", "Highlands", "England", "Wales", "Ireland", "Netherlands", "Hungary", "Ukraine", "Spain", "Germany", "France"],
-    "korea": ["Korea"], "namerica": ["United States", "Canada", "U.S."],
+    "korea": ["Korea", "Seoul", "Busan"], "namerica": ["United States", "Canada", "U.S."],
 }
 
 
@@ -64,14 +65,14 @@ for file in (ROOT / "archive").glob("????-??-??.json"):
         before |= {(k, s["title"]["en"]) for k, s in json.loads(file.read_text(encoding="utf-8"))["stories"].items()}
 
 pages, front = paper["pages"], paper["pages"]["front"]["lead"]["id"]
-where = {front: (None, 1), **{k: SECTIONS[name] for name, rows in pages.items() if name in SECTIONS for k in ids(rows)}}
+where = {front: (None, 1), **{k: (REGIONS[s["region"]], n) for n, page in enumerate(pages["news"], 2) for s in page for k in ids(s["stories"])}, **{k: SECTIONS[name] for name, rows in pages.items() if name in SECTIONS for k in ids(rows)}}
 for key, (reporter, page) in where.items():
     story = paper["stories"][key]
     if not everything and (key, story["title"]["en"]) in before:
         continue
     said = " ".join([story["kicker"]["en"], story["source"]["name"], *story["body"]["en"]])
     reporter = story.get("reporter") or reporter or next((r for hay in (story["kicker"]["en"], said) for r, names in PLACES.items() if any(n in hay for n in names)), "editor")
-    text = {lang: {"kicker": story["kicker"][lang], "title": story["title"][lang], "deck": story.get("deck", {}).get(lang, ""), "body": story["body"][lang]} for lang in ("ko", "en")}
+    text = {lang: {"kicker": story["kicker"][lang], "title": story["title"][lang], "deck": story.get("deck", {}).get(lang, ""), "body": story["body"][lang] + [p for part in story.get("more", []) for p in (part["head"][lang], *part["body"][lang])]} for lang in ("ko", "en")}
     put(key, reporter, page, "story", text, story["source"])
 
 sunday = (day - date(2026, 12, 27)).days

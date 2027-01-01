@@ -1,0 +1,1337 @@
+{
+ "date": "2027-01-01",
+ "number": 8,
+ "pages": {
+  "front": {
+   "lead": {
+    "id": "machen",
+    "size": "xl",
+    "columns": 3
+   },
+   "teasers": [
+    "arim",
+    "bcovotes",
+    "rutherford",
+    "ipbcode",
+    "geumsan",
+    "books2027"
+   ]
+  },
+  "news": [
+   [
+    {
+     "region": "northAmerica",
+     "stories": [
+      {
+       "id": "bcovotes",
+       "size": "l",
+       "columns": 2
+      },
+      {
+       "id": "bfbest",
+       "size": "m",
+       "columns": 2
+      },
+      {
+       "row": "wide",
+       "items": [
+        {
+         "id": "compton",
+         "size": "m",
+         "columns": 2
+        },
+        {
+         "id": "opcforms",
+         "size": "s"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "region": "latinAmerica",
+     "stories": [
+      {
+       "id": "ipbcode",
+       "size": "l",
+       "columns": 2
+      },
+      {
+       "id": "rionegro",
+       "size": "m",
+       "columns": 2
+      },
+      {
+       "row": 2,
+       "items": [
+        {
+         "id": "evangconf",
+         "size": "s"
+        },
+        {
+         "id": "livramento",
+         "size": "s"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "region": "asia",
+     "stories": [
+      {
+       "id": "arim",
+       "size": "l",
+       "columns": 2
+      },
+      {
+       "id": "geumsan",
+       "size": "m",
+       "columns": 2
+      },
+      {
+       "id": "jungseoul",
+       "size": "m",
+       "columns": 2
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "region": "europe",
+     "stories": [
+      {
+       "id": "girona",
+       "size": "l",
+       "art": "beside"
+      },
+      {
+       "id": "engage",
+       "size": "m",
+       "columns": 2
+      },
+      {
+       "row": "wide",
+       "items": [
+        {
+         "id": "etsseminar",
+         "size": "m",
+         "columns": 2
+        },
+        {
+         "id": "fcyouth",
+         "size": "s"
+        }
+       ]
+      },
+      {
+       "id": "missionyear",
+       "size": "m",
+       "columns": 2
+      }
+     ]
+    }
+   ]
+  ],
+  "theology": [
+   {
+    "id": "rutherford",
+    "size": "l",
+    "columns": 2
+   },
+   {
+    "id": "youthwsc",
+    "size": "m",
+    "columns": 2
+   },
+   {
+    "row": 2,
+    "items": [
+     {
+      "id": "hodge",
+      "size": "s"
+     },
+     {
+      "id": "rftop",
+      "size": "s"
+     }
+    ]
+   }
+  ],
+  "journals": [
+   {
+    "id": "osfarewell",
+    "size": "m",
+    "art": "beside"
+   },
+   {
+    "row": 2,
+    "items": [
+     {
+      "id": "hapshin",
+      "size": "s"
+     },
+     {
+      "id": "prtj",
+      "size": "s"
+     }
+    ]
+   },
+   {
+    "row": 2,
+    "items": [
+     {
+      "id": "rfp",
+      "size": "s"
+     },
+     {
+      "id": "capitalism",
+      "size": "s"
+     }
+    ]
+   }
+  ],
+  "culture": [
+   {
+    "id": "books2027",
+    "size": "l",
+    "columns": 2
+   },
+   {
+    "id": "dumas",
+    "size": "m",
+    "columns": 2
+   },
+   {
+    "row": 2,
+    "items": [
+     {
+      "id": "plan2027",
+      "size": "s"
+     },
+     {
+      "id": "pioneers",
+      "size": "s"
+     }
+    ]
+   }
+  ]
+ },
+ "stories": {
+  "osfarewell": {
+   "kicker": {
+    "ko": "미국 정통장로교회(OPC)",
+    "en": "Orthodox Presbyterian Church · U.S."
+   },
+   "title": {
+    "ko": "『오데인드 서번트』 편집자의 작별 인사",
+    "en": "An Editor Says Farewell"
+   },
+   "body": {
+    "ko": [
+     "그레고리 레이놀즈 목사가 21년 동안 맡아 온 OPC의 목회자 잡지 『오데인드 서번트』 편집을 2026년 말로 마쳤다. 그는 마지막 글에서 섬기는 지도력은 십자가에 뿌리내린 마음가짐이며, 권위를 깎는 것이 아니라 세운다고 했다. 교회와 가정에서 거칠게 다스리는 태도를 경계하라고 당부했다.",
+     "11~12월호에는 J. 그레셤 메이첸의 「우리 주님의 동정녀 탄생」, 랜슬럿 앤드루스가 1616년 성탄절에 한 시편 85편 설교, 성찬에서 떡을 떼는 일을 다룬 T. 데이비드 고든의 글도 실렸다. 무료로 읽을 수 있다."
+    ],
+    "en": [
+     "Rev. Gregory Reynolds has laid down the editorship of Ordained Servant, the OPC’s journal for church officers, at the end of 2026 after 21 years. In his last essay he writes that servant leadership is a mindset rooted in the cross, and that it strengthens authority and does not weaken it. He warns against harsh rule in church and home.",
+     "The November–December issue also prints J. Gresham Machen on the virgin birth, the sermon on Psalm 85 that Lancelot Andrewes preached on Christmas Day 1616, and T. David Gordon on the breaking of bread in the Lord’s Supper. It can be read free."
+    ]
+   },
+   "source": {
+    "name": "Ordained Servant",
+    "url": "https://www.opc.org/os.html?issue_id=221",
+    "date": "2026-11"
+   },
+   "art": {
+    "type": "figure",
+    "value": "21",
+    "label": {
+     "ko": "년의 편집",
+     "en": "years as editor"
+    }
+   }
+  },
+  "hapshin": {
+   "kicker": {
+    "en": "Hapdong Theological Seminary · Suwon",
+    "ko": "합동신학대학원대학교"
+   },
+   "title": {
+    "en": "신학정론 44/2",
+    "ko": "신학정론 44권 2호"
+   },
+   "body": {
+    "en": [
+     "The new issue takes the covenant love of God as its theme. It includes Lee Seung-goo on when common grace begins according to Kuyper, Park Sang-bong on Bullinger’s letters, and Kwon Ho on redemptive-historical preaching in Calvin and Bryan Chapell."
+    ],
+    "ko": [
+     "특집은 ‘하나님의 언약적 사랑’이다. 이승구는 일반 은총이 언제 시작되는지에 대한 카이퍼의 견해를, 박상봉은 불링거의 서신 교류를, 권호는 칼빈과 브라이언 채플의 구속사적 설교를 다루었다."
+    ]
+   },
+   "source": {
+    "name": "개혁정론",
+    "url": "https://www.repress.kr/news/articleView.html?idxno=33376",
+    "date": "2026-12-17"
+   }
+  },
+  "prtj": {
+   "kicker": {
+    "en": "Protestant Reformed Churches · U.S.",
+    "ko": "미국 개신개혁교회(PRCA)"
+   },
+   "title": {
+    "en": "Protestant Reformed Theological Journal",
+    "ko": "프로테스탄트 리폼드 신학저널"
+   },
+   "body": {
+    "en": [
+     "In the Fall 2026 issue Cory Griess studies confession and absolution in Calvin’s theology and practice, and argues for their return to public worship. Aaron Van Dyke writes on supralapsarianism and the relation of election and reprobation."
+    ],
+    "ko": [
+     "2026년 가을호에서 코리 그리스는 칼빈의 신학과 목회에 나타난 죄 고백과 사죄 선언을 살피고, 이를 공예배에 되살리자고 제안한다. 에런 밴다이크는 타락 전 선택설에서 선택과 유기가 어떤 관계인지 다룬다."
+    ]
+   },
+   "source": {
+    "name": "PRCTS",
+    "url": "https://www.prcts.org/post/the-fall-2026-issue-of-prt-journal-is-now-available",
+    "date": "2026-11-30"
+   }
+  },
+  "rfp": {
+   "kicker": {
+    "en": "Reformed Theological Seminary · U.S.",
+    "ko": "미국 리폼드신학교(RTS)"
+   },
+   "title": {
+    "en": "Reformed Faith & Practice 10/2",
+    "ko": "리폼드 페이스 앤 프랙티스 10권 2호"
+   },
+   "body": {
+    "en": [
+     "The Fall 2026 issue is about faith and daily work. Peter Lee, Nicholas Reid, Mark Futato, Scott Redd and William Fullilove trace the theme through the Old Testament, from the Pentateuch to the Wisdom books. All of it can be read free."
+    ],
+    "ko": [
+     "2026년 가을호는 신앙과 일을 다룬다. 피터 리, 니컬러스 리드, 마크 푸타토, 스콧 레드, 윌리엄 풀러러브가 모세오경부터 지혜서까지 구약 전체에서 이 주제를 따라간다. 전문을 무료로 읽을 수 있다."
+    ]
+   },
+   "source": {
+    "name": "RTS",
+    "url": "https://journal.rts.edu/issue/volume-10-issue-2/",
+    "date": "2026-09"
+   }
+  },
+  "capitalism": {
+   "kicker": {
+    "en": "Theological University Utrecht",
+    "ko": "네덜란드 위트레흐트신학대학교"
+   },
+   "title": {
+    "en": "Neo-Calvinism and Capitalism",
+    "ko": "신칼빈주의와 자본주의"
+   },
+   "body": {
+    "en": [
+     "Marinus de Jong and Joost Hengstmengel have written a book on the uneasy relation of neo-Calvinism to capitalism, from Kuyper and Bavinck to the economist Bob Goudzwaard."
+    ],
+    "ko": [
+     "마리뉘스 더용과 요스트 헹스트멩얼이 신칼빈주의가 자본주의를 어떻게 보아 왔는지 다룬 책을 냈다. 카이퍼와 바빙크에서 경제학자 밥 하우즈바르트까지 살핀다."
+    ]
+   },
+   "source": {
+    "name": "TUU",
+    "url": "https://tuu.nl/nieuws/nieuw-uitgave-neocalvinism-and-capitalism/",
+    "date": "2026-12-16"
+   }
+  },
+  "girona": {
+   "kicker": {
+    "ko": "스페인 카탈루냐",
+    "en": "Catalonia, Spain"
+   },
+   "title": {
+    "ko": "지로나의 카탈루냐어 교회, 이제 매주 모인다",
+    "en": "In Girona, Catalan Worship Every Week"
+   },
+   "deck": {
+    "ko": "호텔 방이 좁아져 새 예배 처소를 찾는다",
+    "en": "The hotel room is too small, and the church needs a new home"
+   },
+   "body": {
+    "ko": [
+     "스페인 지로나에서 카탈루냐어로 예배하는 교회가 9월부터 매주 예배를 드리고 있다. 네덜란드 기독개혁교회(CGK)가 전한 소식이다. 모이는 수는 주마다 다르지만 공동체는 자라고 있다.",
+     "지난 3년 동안 쓰던 호텔 방은 이제 좁고, 호텔의 큰 방은 매주 빌리기에 비싸다. 그래서 시내 한가운데에서 눈에 잘 띄고 찾아오기 쉬우며 값도 감당할 만한 자리를 찾고 있다. 교회는 공동체 없는 건물보다 건물 없는 공동체가 낫다고 말한다. 성탄 찬양의 밤도 3년째 열었다."
+    ],
+    "en": [
+     "A church in Girona, Spain, that worships in Catalan has held a service every week since September, according to the Christelijke Gereformeerde Kerken (CGK) in the Netherlands. Numbers vary from Sunday to Sunday, but the community is growing.",
+     "The hotel room it has used for three years is now too small, and the larger hall costs too much to rent each week. The church is looking for a place in the centre that people can see, reach and afford. It would rather be a community without a building, it says, than a building without a community. Its Christmas evening of song took place for the third year."
+    ]
+   },
+   "source": {
+    "name": "CGK",
+    "url": "https://cgk.nl/zending/iedere-week-een-catalaanse-dienst-in-girona/",
+    "date": "2026-12-18"
+   },
+   "art": {
+    "type": "figure",
+    "value": "3",
+    "label": {
+     "ko": "년 동안 호텔 방에서 예배했다",
+     "en": "years of worship in a hotel room"
+    }
+   }
+  },
+  "etsseminar": {
+   "kicker": {
+    "ko": "에든버러 · 선교학",
+    "en": "Edinburgh · Missions"
+   },
+   "title": {
+    "ko": "J. H. 바빙크가 본 귀신의 세력",
+    "en": "J. H. Bavinck on the Powers of Darkness"
+   },
+   "body": {
+    "ko": [
+     "에든버러신학교가 2027년 1월 5일 오후 2시 15분(영국 시각) 대학원 세미나를 연다. 미국 메릴랜드주 로즈브룩장로교회의 모지스 리 목사가 선교학자 J. H. 바빙크의 귀신론과 그것이 선교에 주는 뜻을 발표한다. 리 목사는 에든버러대학교 박사과정에서 헤르만 바빙크와 J. H. 바빙크, 하비 콘을 연구한다. 누구나 현장이나 온라인으로 참석할 수 있다."
+    ],
+    "en": [
+     "Edinburgh Theological Seminary holds a postgraduate seminar on 5 January 2027 at 2:15 p.m. British time. Rev. Moses Lee of Rosebrook Presbyterian Church in Rockville, Maryland, will speak on the demonology of the missiologist J. H. Bavinck and what it means for missions. Lee is a doctoral candidate at the University of Edinburgh and studies Herman Bavinck, J. H. Bavinck and Harvie Conn. Anyone may attend, in the room or online."
+    ]
+   },
+   "source": {
+    "name": "Edinburgh Theological Seminary",
+    "url": "https://ets.ac.uk/postgraduate-seminar-with-rev-moses-lee-under-the-dominion-of-demons-the-dogmatic-foundation-of-j-h-bavincks-demonology-and-its-missiological-implications/",
+    "date": "2026-12-19"
+   }
+  },
+  "fcyouth": {
+   "kicker": {
+    "ko": "스코틀랜드 자유교회",
+    "en": "Free Church of Scotland"
+   },
+   "title": {
+    "ko": "청년들, 3월에 호세아서를 편다",
+    "en": "Young Adults Will Study Hosea"
+   },
+   "body": {
+    "ko": [
+     "스코틀랜드 자유교회가 청년 수련회 신청을 받고 있다. 18세부터 30세까지를 위한 모임으로, 2027년 3월 19일부터 21일까지 렌드릭 뮤어에서 열린다. 이네스 맥스윈 목사가 호세아서를 강해한다."
+    ],
+    "en": [
+     "The Free Church of Scotland has opened booking for its youth conference, for those aged 18 to 30. It meets at Lendrick Muir on 19–21 March 2027, and Rev. Innes Macsween will give talks on the book of Hosea."
+    ]
+   },
+   "source": {
+    "name": "Free Church of Scotland",
+    "url": "https://freechurch.org/free-church-youth-conference/",
+    "date": "2026-12-18"
+   }
+  },
+  "missionyear": {
+   "kicker": {
+    "ko": "네덜란드 · CGK",
+    "en": "Netherlands · CGK"
+   },
+   "title": {
+    "ko": "한 해 동안 한 주제로 전도를 배운다",
+    "en": "One Mission Theme for a Whole Year"
+   },
+   "body": {
+    "ko": [
+     "네덜란드 기독개혁교회(CGK)가 2027–2028년에 한 해 동안 선교 주제 하나를 함께 다룰 교회를 찾는다. 신앙과 일, 시민으로 사는 신자, 기도에 대한 대화, 믿음을 말로 전하기 같은 주제가 있다. 교회가 미리 주제를 고르지 않아도 된다. 먼저 상담하면서 맞는 주제를 함께 정하고, 교단의 상담자가 그 과정을 돕는다. 신청은 2027년 3월 1일까지 받는다."
+    ],
+    "en": [
+     "The Christelijke Gereformeerde Kerken (CGK) in the Netherlands invites congregations to spend the 2027–2028 season on one missionary theme. Among the examples are faith and work, believers as citizens, talking about prayer, and finding words for faith. A church does not have to choose in advance. The theme is settled together in a first conversation, and a consultant then guides the congregation. Churches can sign up until 1 March 2027."
+    ]
+   },
+   "source": {
+    "name": "CGK",
+    "url": "https://cgk.nl/evangelisatie/kies-een-missionair-jaarthema-voor-2027-2028/",
+    "date": "2026-12-21"
+   }
+  },
+  "engage": {
+   "kicker": {
+    "ko": "스코틀랜드 · 기도",
+    "en": "Scotland · Prayer"
+   },
+   "title": {
+    "ko": "열 사람을 정해 기도한 한 해",
+    "en": "A Year of Praying for Ten"
+   },
+   "body": {
+    "ko": [
+     "스코틀랜드 자유교회가 2026년 초에 시작한 기도 운동 ‘인게이지 2026’을 돌아보았다. 그리스도인 1만 명이 저마다 열 사람을 정해, 모두 10만 명을 위해 기도하자는 목표였다. 실제로 몇 명이 참여했는지는 글에 나오지 않는다. 댄 패터슨 목사가 섬기는 교회는 주일예배에서 기도 책갈피를 나누어 주었고, 한 주가 지나기 전에 기도가 응답되었다는 이야기를 들었다. 숀 앵커스 목사는 여러 사람이 함께 기도해 온 한 사람이 여름에 신앙을 고백했다고 전했다."
+    ],
+    "en": [
+     "The Free Church of Scotland has looked back on Engage 2026, which it launched at the start of 2026. It hoped that 10,000 Christians would each pray for ten people, so that 100,000 would be prayed for. The report does not say how many took part. Rev. Dan Paterson’s congregation handed out prayer bookmarks on a Sunday and heard of answered prayers within a week. Rev. Sean Ankers tells of someone he and others had prayed for who professed faith in the summer."
+    ]
+   },
+   "source": {
+    "name": "Free Church of Scotland",
+    "url": "https://freechurch.org/engage-2026-encouragements/",
+    "date": "2026-12-28"
+   }
+  },
+  "bcovotes": {
+   "kicker": {
+    "ko": "미국장로교회(PCA)",
+    "en": "Presbyterian Church in America"
+   },
+   "title": {
+    "en": "PCA Presbyteries Weigh Seven Changes to Church Order",
+    "ko": "PCA 노회들, 헌법 개정안 일곱을 저울질하다"
+   },
+   "deck": {
+    "en": "Twenty-six have voted. All seven lead, but the item on trying ministers has drawn seven votes against",
+    "ko": "26곳이 투표했다. 일곱 안 모두 찬성이 앞서지만, 목사 재판에 관한 안에는 반대가 7표 나왔다"
+   },
+   "body": {
+    "en": [
+     "Seven amendments to the Book of Church Order (BCO), the constitution by which the Presbyterian Church in America governs its courts and congregations, are before its presbyteries. By the count byFaith published on 30 December, 26 of 87 have voted. None of the seven has yet been approved or defeated.",
+     "Item 5, on trying ministers, stands at 19 to 7. Item 2, the list of officers, is at 21 to 5, and Item 1, the congregational minutes, at 23 to 3. Items 3, 4 and 7 each have 25 for and one against. All 26 presbyteries approved Item 6, on filing deadlines.",
+     "A change to the BCO must pass three times: at one General Assembly, in two-thirds of the presbyteries, and at a later Assembly, by a majority. byFaith puts two-thirds at 58 of 87 presbyteries; the Administrative Committee’s own tracker says 60 and does not explain the figure. The full report sets out what each item would change, and the argument over Item 5."
+    ],
+    "ko": [
+     "미국장로교회(PCA)의 노회들이 교회정치 규범(BCO) 개정안 일곱 건을 두고 투표하고 있다. BCO는 이 교단의 치리회와 지교회를 다스리는 헌법이다. 「바이페이스」가 12월 30일에 실은 집계로는 노회 87곳 가운데 26곳이 투표를 마쳤다. 통과되거나 부결된 안은 아직 없다.",
+     "목사 재판을 다룬 5안은 찬성 19, 반대 7이다. 직분자 명단을 다룬 2안은 21대 5, 공동의회 회의록을 다룬 1안은 23대 3이다. 3안과 4안, 7안은 저마다 25대 1이다. 서류 제출 기한을 다룬 6안에는 26곳이 모두 찬성했다.",
+     "BCO를 고치려면 세 번 통과해야 한다. 한 총회가 승인해 내려보내고, 노회 3분의 2가 동의하고, 그다음 총회가 다시 과반수로 승인해야 한다. 3분의 2를 「바이페이스」는 87곳 가운데 58곳으로 세는데, 총회 행정위원회의 집계 화면에는 60곳으로 나오고 까닭은 적혀 있지 않다. 안마다 무엇이 바뀌는지, 5안을 두고 어떤 말이 오가는지는 전문에 실었다."
+    ]
+   },
+   "source": {
+    "name": "byFaith",
+    "url": "https://byfaithonline.com/an-update-on-presbytery-voting-on-bco-amendments/",
+    "date": "2026-12-30"
+   },
+   "reporter": "namerica",
+   "more": [
+    {
+     "head": {
+      "en": "What Each Item Would Change",
+      "ko": "일곱 안은 무엇을 바꾸나"
+     },
+     "body": {
+      "en": [
+       "Item 1 (23–3). Minutes of congregational meetings would have to be kept in the session’s records, which the presbytery reviews each year. South Texas Presbytery notes that these meetings elect officers and call pastors, yet the rule is now found only “by implication”. Joshua Torrey, a ruling elder in Austin who defends the item, answers critics who call it a solution without a problem and a new law. In the Assembly’s Overtures Committee it had the narrowest margin of the seven, 82 to 50.",
+       "Item 2 (21–5). Each session would list its elders and deacons in its minutes once a year. The Presbytery of the Ascension wants presbyteries to see whether churches have deacons, an office it holds to be necessary by Christ’s appointment. It first asked that a church without deacons also explain why; the committee cut that and passed the rest, 85 to 42. In 2025 a like proposal won a majority of the Assembly, 929 to 730, but needed two-thirds.",
+       "Item 3 (25–1). The BCO does not say who may sit on a session’s commission. Great Lakes Presbytery feared that the rule for presbyteries, two ministers and two ruling elders, might be applied by analogy. The new text asks for at least two elders of either kind, with a quorum of two or of half the commission, whichever is greater.",
+       "Item 4 (25–1). When a case is appealed, the clerk sends up the record of the case. Southwest Florida Presbytery says the duties are scattered over several paragraphs. The record would be defined in one place, BCO 42-5, and would no longer name the lower court’s response, the reasons for appeal or “the evidence” as separate parts. Papers admitted before the trial ended stay in.",
+       "Item 6 (26–0). An appeal or complaint must reach the higher court within 30 days. Some count from the day a censure is spoken in the room, others from written notice. The court would have to give its decision in writing, and the days would run from that notice.",
+       "Item 7 (25–1). “Circularizing” a court means trying to sway its members before a case is heard. The ban now stands where a complaint is first made to the very court that acted, and Southwest Florida says it stifles open discussion there. It would move to the next stage and protect the higher court.",
+       "We found no published case against Items 2, 3, 4, 6 and 7, and the reports of the count do not say why presbyteries voted no."
+      ],
+      "ko": [
+       "1안(23대 3). 공동의회 회의록을 당회 기록에 넣게 한다. 당회 기록은 노회가 해마다 검사한다. 안을 낸 사우스텍사스 노회는 공동의회가 직분자를 뽑고 목사를 청빙하는데도 지금 규정으로는 회의록을 내야 한다는 것을 미루어 알 수 있을 뿐이라고 했다. 이 안을 옹호하는 오스틴의 장로 조슈아 토리는, 있지도 않은 문제를 풀려 한다거나 새 법을 보탠다는 비판에 하나씩 답했다. 총회 헌의위원회에서는 82대 50으로 일곱 안 가운데 표 차가 가장 작았다.",
+       "2안(21대 5). 당회가 해마다 한 번 장로와 집사의 명단을 당회록에 적게 한다. 어센션 노회는 집사직을 그리스도께서 세우신, 교회에 꼭 있어야 할 직분으로 보고, 교회마다 집사가 있는지 노회가 알 수 있기를 바란다. 본디 집사가 없는 교회는 까닭도 적게 하자고 했으나, 위원회가 그 대목을 빼고 85대 42로 통과시켰다. 2025년 총회에서는 비슷한 안이 929대 730으로 과반을 얻고도 3분의 2에 미치지 못했다.",
+       "3안(25대 1). BCO에는 당회 전권위원회를 누구로 꾸리는지가 나오지 않는다. 그레이트레이크스 노회는 목사 둘과 장로 둘을 두라는 노회 전권위원회의 규정이 당회에도 적용될까 염려했다. 새 문구는 목사든 장로든 두 사람 이상이면 되게 하고, 정족수는 두 사람과 위원 절반 가운데 큰 쪽으로 한다.",
+       "4안(25대 1). 상소가 들어오면 서기는 소송 기록을 상회로 보낸다. 사우스웨스트플로리다 노회는 서기가 할 일이 여러 조항에 흩어져 있다고 지적했다. 개정안은 소송 기록의 정의를 42장 5조 한곳에 모은다. 하회의 답변과 상소 이유, ‘증거’는 따로 적은 항목에서 빠진다. 재판이 끝나기 전에 받아들인 서류는 그대로 남는다.",
+       "6안(26대 0). 상소나 소원은 30일 안에 상회에 내야 한다. 그 30일을 시벌을 말로 선고한 날부터 세는 이도 있고, 서면 통지부터 세는 이도 있다. 개정안은 치리회가 결정을 서면으로 알리게 하고, 그 통지부터 날을 센다.",
+       "7안(25대 1). 심리하기 전에 치리회 회원들에게 글을 돌려 마음을 움직이려는 일을 막는 규정이다. 지금은 결정을 내린 바로 그 치리회에 처음 소원을 내는 단계에 이 금지가 붙어 있다. 사우스웨스트플로리다 노회는 그 때문에 하회에서 터놓고 토론하기 어렵다고 한다. 개정안은 금지를 다음 단계로 옮겨 상회에 적용한다.",
+       "2·3·4·6·7안에 반대하는 이유를 밝힌 글은 찾지 못했다. 집계 기사에도 노회들이 왜 반대했는지는 나오지 않는다."
+      ]
+     },
+     "source": {
+      "name": "PCA Administrative Committee",
+      "url": "https://www.pcaac.org/wp-content/uploads/2025/05/2026_BCO_Amendments_Sent_Down.pdf",
+      "date": "2026-06"
+     }
+    },
+    {
+     "head": {
+      "en": "When May the Whole Church Try a Minister?",
+      "ko": "총회는 언제 목사를 직접 재판할 수 있나"
+     },
+     "body": {
+      "en": [
+       "In the PCA a minister answers to his own presbytery. BCO 34-1 allows one exception. If the presbytery “refuses to act” in a case of doctrine or public scandal, and two other presbyteries ask, the General Assembly must take the case itself. This is called original jurisdiction.",
+       "Item 5 changes both conditions. The words “refuses to act” give way to a presbytery that finds no strong presumption of guilt “or otherwise declines to indict”. The two presbyteries become 20 percent of the others, about 18 today. Once that many ask, the Assembly still “shall” take the case.",
+       "The proposal began with Westminster Presbytery. Its overture counts eleven earlier attempts to amend the rule, none of them ratified. Two presbyteries, it says, were about 12.5 percent of the church when it was founded and are about 2.3 percent now. Westminster asked for three, and would have let the Assembly decline. The Assembly raised the figure to 20 percent before sending the item down; the committee vote was 123 to 10.",
+       "The other difficulty is what “refuses to act” means. Thomas Rickard, writing in November, reviews rulings of the church’s highest judicial body, including one on Louisiana Presbytery in 2006. They held that a presbytery which investigates and decides not to indict has acted, so the request falls. Read in that way, the rule seldom applies. Item 5 would reach such cases.",
+       "Rickard, who is also stated clerk of Westminster, the presbytery that first asked for a change, urges a no vote on Item 5 in its final form. He agrees that the church needs a remedy when a presbytery fails. But “declines to indict”, he argues, may miss the presbytery that simply does nothing. A grave sin committed in private may never count as public scandal, and an injured person might have to publicize it to win over 18 presbyteries. The 20 percent rule, he writes, “risks turning a judicial remedy into a denominational campaign”.",
+       "Howard Donahoe, a ruling elder who dissented from the court’s reading in an earlier case, answered beneath the essay. He holds that the present wording cannot be put into practice and that this is the best chance in 25 years to mend it. Pass it now, he says, and improve it later."
+      ],
+      "ko": [
+       "PCA에서 목사는 자기 노회의 재판을 받는다. BCO 34장 1조는 예외를 하나 둔다. 교리 문제나 공공 추문에서 노회가 ‘행동하기를 거부’하고 다른 노회 두 곳이 요청하면, 총회가 그 사건을 직접 맡아야 한다. 이를 최초 관할권이라고 한다.",
+       "5안은 두 조건을 다 바꾼다. ‘행동하기를 거부’한다는 말 대신, 노회가 유죄로 볼 만한 뚜렷한 근거가 없다고 판단하거나 달리 기소하지 않기로 한 때라고 적는다. 노회 두 곳은 다른 노회의 20퍼센트로 올린다. 지금으로는 18곳쯤이다. 그만큼이 요청하면 총회는 지금처럼 반드시 사건을 맡아야 한다.",
+       "처음 안을 낸 곳은 웨스트민스터 노회다. 헌의안은 이 조항을 고치려는 시도가 전에 열한 번 있었으나 한 번도 비준되지 않았다고 적었다. 또 노회 두 곳은 교단이 설 때 전체의 12.5퍼센트쯤이었으나 지금은 2.3퍼센트쯤이라고 한다. 이 노회는 세 곳으로 올리자고 했고, 총회가 요청을 거절할 수도 있게 했다. 총회는 이를 20퍼센트로 고쳐 노회로 내려보냈다. 헌의위원회 표결은 123대 10이었다.",
+       "‘행동하기를 거부’한다는 말의 뜻도 문제다. 토머스 리카드는 11월에 쓴 글에서 2006년 루이지애나 노회 사건을 비롯한 총회 상설사법위원회(SJC)의 판정을 살폈다. 노회가 조사한 뒤 기소하지 않기로 했다면 이미 행동한 것이므로 요청이 성립하지 않는다는 판정이다. 그렇게 읽으면 이 조항을 쓸 일은 거의 없다. 5안은 그런 사건에도 길을 연다.",
+       "그런데도 리카드는 5안에 반대표를 권한다. 그는 처음 안을 낸 웨스트민스터 노회의 서기이지만, 고쳐진 문구는 받아들이지 않는다. 노회가 제 할 일을 하지 않을 때 바로잡을 길이 있어야 한다는 데는 그도 동의한다. 다만 ‘기소하지 않기로 한 때’라고 쓰면 아무 일도 하지 않고 내버려 두는 노회는 빠질 수 있다고 본다. 은밀히 저지른 무거운 죄는 공공 추문으로 다뤄지지 않을 수 있고, 피해자가 18곳을 설득하려고 자기 일을 세상에 알려야 할지도 모른다. 20퍼센트 규정은 재판으로 바로잡을 일을 교단 전체의 운동으로 바꿀 위험이 있다고 그는 썼다.",
+       "예전 사건에서 SJC의 해석에 반대 의견을 냈던 장로 하워드 도너호는 그 글 아래에 답을 달았다. 지금 문구로는 이 조항을 실행할 수 없고, 이번이 25년 만에 가장 좋은 기회라는 것이다. 먼저 통과시키고 나중에 다듬자고 그는 말한다."
+      ]
+     },
+     "source": {
+      "name": "Soul Shepherd",
+      "url": "https://thomasrickard.substack.com/p/item-5-formally-known-as-overture",
+      "date": "2026-08-11"
+     }
+    }
+   ]
+  },
+  "youthwsc": {
+   "kicker": {
+    "ko": "교회 교육 · 기고",
+    "en": "Youth ministry · Opinion"
+   },
+   "title": {
+    "ko": "청소년부를 소요리문답으로 재어 본다면",
+    "en": "Measuring Youth Ministry by the Shorter Catechism"
+   },
+   "deck": {
+    "ko": "게임보다 말씀과 성례와 기도를 앞에 두자는 한 목사의 제안",
+    "en": "A PCA youth pastor puts Word, sacrament and prayer before games"
+   },
+   "body": {
+    "ko": [
+     "게임과 수련회가 없으면 청소년부는 안 되는 것일까. 미국 사우스캐롤라이나주 그린빌의 우드러프로드 장로교회(PCA)에서 청소년을 맡은 테일러 킹 목사는 웨스트민스터 표준문서로 청소년 사역을 재어 보자고 한다. 글은 「가스펠 리포메이션 네트워크」에 실렸고, 「아퀼라 리포트」가 30일에 소개했다.",
+     "소요리문답 1문은 사람의 제일 되는 목적이 하나님을 영화롭게 하고 그를 영원히 즐거워하는 것이라고 가르친다. 킹 목사는 재미만 있는 모임은 이 목적을 가르치지 못한다고 본다. 방법도 ‘잘되는 것’에서 찾지 말고 성경에서 찾아야 한다(2~3문). 부르심은 하나님의 영이 하시는 일이므로(31문) 억지로 결단의 순간을 만들 까닭이 없다. 거룩하게 하심도 하나님의 은혜여서(35문) 프로그램이나 캠프가 만들어 낼 수 없다.",
+     "주일 예배는 게임하는 밤보다 앞선다(57~62문). 자녀를 가르칠 첫 책임은 부모에게 있고(63~64문), 청소년부는 그 곁에서 돕는다. 그가 권하는 토대는 말씀과 성례와 기도다(88~90문). 열매는 모인 수가 아니라 예배에 꾸준히 나오고 부모에게 순종하며 끝까지 견디는 데서 살피자고 한다."
+    ],
+    "en": [
+     "Can a youth group do without constant games and retreats? Rev. Taylor King, who serves the youth of Woodruff Road Presbyterian Church (PCA) in Greenville, South Carolina, proposes to test youth ministry by the Westminster Standards. The essay appeared at the Gospel Reformation Network, and The Aquila Report carried it on 30 December.",
+     "The first answer of the Shorter Catechism says that man’s chief end is to glorify God and to enjoy him forever. Meetings that offer only fun, King argues, do not teach that end. Methods should come from Scripture and not from whatever seems to work (Questions 2–3). Effectual calling is the work of God’s Spirit (Question 31), so leaders have no need to manufacture a crisis. Sanctification is God’s free grace (Question 35), and no program or camp can produce it.",
+     "Lord’s Day worship comes before game night (Questions 57–62). Parents are the first teachers of their children, and the youth group works beside them (Questions 63–64). The foundation King recommends is the Word, the sacraments and prayer (Questions 88–90). A ministry should look for its fruit in steady worship, obedience to parents and perseverance, and not in attendance figures."
+    ]
+   },
+   "source": {
+    "name": "Gospel Reformation Network · The Aquila Report",
+    "url": "https://gospelreformation.net/evaluating-youth-ministry-with-the-westminster-standards/",
+    "date": "2026-12-18"
+   },
+   "reporter": "theology"
+  },
+  "plan2027": {
+   "kicker": {
+    "ko": "성경 읽기 · 2027년",
+    "en": "Bible reading · 2027"
+   },
+   "title": {
+    "ko": "한 주에 닷새, 한 해에 성경 한 번",
+    "en": "The Whole Bible in Five Days a Week"
+   },
+   "body": {
+    "ko": [
+     "팔머 로버트슨 교수의 온라인 소식지 「엘더 투 엘더」가 2027년 성경 읽기표를 무료로 내놓았다. 조애나 라일리 로버트슨이 만든 28쪽 소책자다. 한 주에 닷새를 읽고 이틀은 밀린 곳을 읽거나 쉰다. 구약과 신약을 날마다 함께, 일이 일어난 차례대로 읽는다. 복음서는 석 달에 한 권씩이고, 그날 본문마다 한 줄 설명이 붙는다. 인쇄해서 나누어도 된다."
+    ],
+    "en": [
+     "Elder to Elder, the online letter of O. Palmer Robertson, offers a free plan for reading the Bible in 2027. The 28-page booklet is the work of Joanna Reilly Robertson. It asks for five days a week and leaves two to catch up or rest. Old and New Testament are read side by side each day in the order of events, with one Gospel every three months and a one-line note on each day’s reading. Readers may print it and give it away."
+    ]
+   },
+   "source": {
+    "name": "Elder to Elder",
+    "url": "https://elder2elder.substack.com/p/5-days-per-week-redemptive-historical",
+    "date": "2026-12-20"
+   },
+   "reporter": "culture"
+  },
+  "compton": {
+   "kicker": {
+    "ko": "로스앤젤레스 · RCUS",
+    "en": "Los Angeles · RCUS"
+   },
+   "title": {
+    "ko": "컴프턴에 뿌리내리려는 교회",
+    "en": "A Church Puts Down Roots in Compton"
+   },
+   "body": {
+    "ko": [
+     "미국개혁교회(RCUS)가 전한 소식이다. 로스앤젤레스 남부의 리폼드 처치 LA(Reformed Church LA)가 오래된 교회 건물과 주차장을 사게 됐다. 교회는 하나님이 컴프턴시에 뿌리내릴 큰 문을 여셨다고 감사했다.",
+     "이 교회는 린우드 파크의 세인트프랜시스 병원 바로 뒤에서 시작했고, 몇 달 뒤부터 가까운 루터교회 건물을 빌려 썼다. 주일 예배 말고는 건물을 쓰기가 어려워 답을 몇 주씩 기다렸고, 주중에 모이는 곳은 안전하지 않았다. 지금은 차를 10대에서 12대 댈 수 있지만 새 주차장에는 40대가 들어간다. 한 달에 두 번 스페인어 성경공부도 하며, 스페인어 예배를 함께 시작할 사람들을 모으고 있다."
+    ],
+    "en": [
+     "Reformed Church LA, in the south of Los Angeles, is buying an old church building and its car park. The news comes from the Reformed Church in the United States (RCUS). The congregation gives thanks that God has opened “a giant door” for it to put down roots in the city of Compton.",
+     "The church began in Lynwood Park, directly behind St. Francis Medical Center, and a few months later rented space from a Lutheran church nearby. Outside Sunday worship it could seldom use the building and waited weeks for an answer. Its midweek meeting place was not safe. Today there is room for 10 to 12 cars; the new car park holds 40. A Bible study in Spanish meets twice a month, with a Spanish service in view."
+    ]
+   },
+   "source": {
+    "name": "RCUS News",
+    "url": "https://rcus.org/straight-into-compton/",
+    "date": "2026-12-23"
+   },
+   "art": {
+    "type": "figure",
+    "value": "40",
+    "label": {
+     "ko": "대를 댈 수 있는 새 주차장",
+     "en": "cars will fit, up from a dozen"
+    }
+   }
+  },
+  "jungseoul": {
+   "kicker": {
+    "ko": "예장합신",
+    "en": "Korea · Hapshin"
+   },
+   "title": {
+    "en": "A Presbytery Takes Its General Assembly to Court",
+    "ko": "중서울노회, 총회를 상대로 소송을 내다"
+   },
+   "deck": {
+    "en": "Hearings are set for 20 and 27 January in the dispute over Gippeum Church",
+    "ko": "기쁨의교회 영입을 둘러싼 다툼, 1월 20일과 27일에 심문"
+   },
+   "body": {
+    "en": [
+     "Jungseoul Presbytery of the Hapshin denomination has sued its own General Assembly. The denomination’s newspaper, the Christian Reformed News, reported on 28 December that the Assembly had received the complaint on the 16th. The presbytery asks the court to void a resolution of September that put its administration in the hands of a commission, and to recognize the moderator it elected itself.",
+     "Gippeum (“Joy”) Church in Yongin has brought a second suit, against the presbytery and the Assembly together. It asks to be recognized as a congregation of the denomination. In September the Assembly declared the church and its pastor, Rev. Jung Ui-ho, heretical because of ties to the New Apostolic movement.",
+     "Hearings on requests for interim orders are set for 20 and 27 January. The Assembly holds that the presbytery has no officers at present and has resolved to contest the suits. The report does not carry the arguments of the presbytery or of the church. The full report tells how the two sides came to this point."
+    ],
+    "ko": [
+     "예장합신 중서울노회가 총회를 상대로 소송을 냈다. 교단지 「기독교개혁신보」는 총회가 12월 16일 소장을 받았다고 28일 보도했다. 노회는 지난 9월 총회가 노회 행정을 전권위원회에 맡긴 결의가 무효임을 확인하고, 노회가 스스로 뽑은 노회장의 지위를 인정해 달라고 청구했다.",
+     "용인 기쁨의교회도 중서울노회와 총회를 함께 상대로 소송을 냈다. 합신 교단에 속한 지교회임을 확인해 달라는 것이다. 9월 총회는 신사도운동과 관련이 있다는 이유로 이 교회와 정의호 목사를 이단으로 규정했다.",
+     "가처분 신청도 들어가 1월 20일과 27일에 심문이 열린다. 총회는 이 노회에 지금 임원이 없다고 보며, 소송에 적극 대응하기로 했다. 기사에 노회와 교회의 반론은 실리지 않았다. 두 쪽이 여기까지 온 과정은 전문에 실었다."
+    ]
+   },
+   "source": {
+    "name": "기독교개혁신보",
+    "url": "https://www.repress.kr/news/articleView.html?idxno=33412",
+    "date": "2026-12-28"
+   },
+   "reporter": "korea",
+   "more": [
+    {
+     "head": {
+      "ko": "1년 유예에서 소송까지",
+      "en": "From a Year’s Delay to a Year of Rulings"
+     },
+     "body": {
+      "ko": [
+       "2025년 9월 제110회 총회에서 이단사이비대책위원회는 기쁨의교회에 심각한 이단성이 있다고 보고했다. 신사도운동은 하나님이 오늘도 사도와 선지자를 세워 새 계시를 주신다고 가르치는 흐름을 말한다. 교회가 지적을 인정하고 지도를 받겠다고 하자 총회는 보고를 1년 유예하기로 했다.",
+       "2026년 1월 5일 중서울노회가 이 교회와 정의호·손인규 목사의 가입을 승인했다. 총회 상설재판국은 3월 23일 그 승인을 취소했다. 9월 3일에는 봄 정기노회와 뒤이은 결의들을 무효로 판단하고, 이 노회의 총대 파송을 정지했다. 노회가 서울중앙지방법원에 낸 효력정지 가처분 신청은 9월 14일 각하되었다.",
+       "이튿날 경주에서 모인 제111회 총회는 기쁨의교회를 이단으로 규정하고 정 목사와 이 교회와의 교류를 금지했다. 또 아홉 사람으로 전권위원회를 꾸려 진상조사와 고소, 회복, 재발 방지를 맡겼다."
+      ],
+      "en": [
+       "In September 2025 the denomination’s committee on heresy told the 110th General Assembly that it had found serious heresy in the church. It linked the church with the New Apostolic movement, whose teachers claim that God still gives new revelation through apostles and prophets. The church accepted the criticism and promised to take guidance, and the Assembly put off the report for a year.",
+       "On 5 January 2026 Jungseoul Presbytery received the church with two of its ministers, Jung Ui-ho and Son In-gyu. On 23 March the Assembly’s judicial commission annulled the reception. On 3 September it declared the presbytery’s spring meeting and what followed from it void, and barred the presbytery’s delegates from the coming Assembly. The Seoul Central District Court dismissed the presbytery’s request for an injunction on 14 September.",
+       "The 111th Assembly met in Gyeongju the next day. It declared the church heretical, forbade fellowship with it and with Jung, and gave a commission of nine the task of finding out the facts, bringing charges, restoring order and preventing a repetition."
+      ]
+     },
+     "source": {
+      "name": "기독신문 · 기독교개혁신보",
+      "url": "https://www.kidok.com/news/articleView.html?idxno=508809",
+      "date": "2026-09-16"
+     }
+    },
+    {
+     "head": {
+      "ko": "두 쪽의 주장",
+      "en": "What Each Side Says"
+     },
+     "body": {
+      "ko": [
+       "다툼의 중심에는 2025년 결의가 있다. 노회는 교회를 노회에 들인 뒤 지도하고 치리하자는 개의안이 통과되었다고 말한다. 상설재판국의 판결은 ‘원천 무효’라고 반발했다.",
+       "총회 임원회는 이단성 판단을 1년 미룬 결의였을 뿐 노회 가입을 허락한 것이 아니라고 답한다. 기독교개혁신보에 실린 그해 결의문에는 보고를 1년 유예한다고 적혀 있고, 노회 가입에 관한 말은 없다.",
+       "정 목사는 신사도운동과 관련된 활동을 인정하고 그 교리를 더는 가르치지 않겠다고 밝혔다. 이단사이비대책위원회는 그 뒤에도 실질적인 변화가 없었다고 보고했다. 설교에서 직통계시와 가계저주론, 구원이 취소될 수 있다는 주장이 되풀이되었다는 것이다.",
+       "개혁주의 신문들의 보도에는 정 목사가 직접 쓴 해명이나 총회에서 오간 찬반 발언이 실리지 않았다."
+      ],
+      "en": [
+       "The quarrel turns on the resolution of 2025. The presbytery says that an amended motion passed, under which the church was to enter a presbytery and be guided and disciplined there. It calls the judicial commission’s ruling void from the start.",
+       "The Assembly’s officers answer that the resolution put off the judgment for a year and allowed no one to receive the church. The text of that year’s resolutions, as the denomination’s paper printed it, says that the report is deferred for a year. It says nothing of joining a presbytery.",
+       "Jung admitted activities connected with the movement and said that its doctrines would no longer be taught. The committee reported that nothing of substance had changed. It cited sermons that repeated claims of direct revelation, generational curses and the possibility of losing salvation.",
+       "The Reformed papers print neither Jung’s own written answer nor the speeches for and against at the Assembly."
+      ]
+     },
+     "source": {
+      "name": "기독신문 · 기독교개혁신보",
+      "url": "https://www.kidok.com/news/articleView.html?idxno=508809",
+      "date": "2026-09-16"
+     }
+    }
+   ]
+  },
+  "bfbest": {
+   "kicker": {
+    "ko": "PCA · 「바이페이스」",
+    "en": "PCA · byFaith"
+   },
+   "title": {
+    "en": "What PCA Readers Turned to Most in 2026",
+    "ko": "「바이페이스」 독자들이 2026년에 가장 많이 읽은 글"
+   },
+   "body": {
+    "en": [
+     "The editors of byFaith, the magazine of the Presbyterian Church in America, have named their ten favourite articles of 2026. One was also the most read: “Resisting the Lure of Catholicism and Orthodoxy”, published in February.",
+     "Its author, Jonathan Clark, is a campus minister with Reformed University Fellowship in Colorado Springs. Many students, young men above all, are drawn to these churches by their history, beauty and seeming stability. Clark thinks that a consumer’s habit lies beneath this: worship is judged by the experience it gives, and one experience is exchanged for another. Clark’s answer is to show the comfort of justification by faith alone and Christ’s presence among his people.",
+     "The list also holds Tess Merrell’s report on a congregation of Sudanese refugees in North Carolina that joined the PCA."
+    ],
+    "ko": [
+     "미국장로교회(PCA)의 소식지 「바이페이스」 편집자들이 2026년에 실은 글 가운데 마음에 든 열 편을 뽑았다. 그 가운데 2월에 실린 「가톨릭과 정교회의 끌림을 이겨 내기」는 그해 가장 많이 읽힌 글이기도 하다.",
+     "글쓴이 조너선 클라크는 콜로라도스프링스에서 개혁주의 대학선교회(RUF)의 캠퍼스 사역자로 일한다. 많은 학생이, 특히 젊은 남성이 역사와 아름다움, 흔들리지 않는 듯한 모습에 끌려 이 교회들을 찾는다. 클라크는 그 밑에 소비자의 습관이 있다고 본다. 예배를 거기서 얻는 경험으로 재고, 한 경험을 다른 경험으로 바꾼다는 것이다. 그는 오직 믿음으로 의롭다 하심을 받는 위로와 자기 백성 가운데 계신 그리스도를 보여 주어야 한다고 답한다.",
+     "목록에는 PCA에 들어온 노스캐롤라이나주 수단 난민 교회를 다룬 테스 메럴의 기사도 들어 있다."
+    ]
+   },
+   "source": {
+    "name": "byFaith",
+    "url": "https://byfaithonline.com/our-ten-favorite-articles-from-2026/",
+    "date": "2026-12-31"
+   },
+   "reporter": "namerica"
+  },
+  "ipbcode": {
+   "kicker": {
+    "ko": "브라질장로교회(IPB)",
+    "en": "Presbyterian Church of Brazil"
+   },
+   "title": {
+    "ko": "브라질장로교회, 권징조례 개정 총회를 2028년으로 미루다",
+    "en": "Brazilian Church Delays Its Discipline Code"
+   },
+   "deck": {
+    "ko": "노회 402곳 가운데 339곳이 개정에 찬성했다. 2027년 7월에 열려던 회의는 비용과 일정 때문에 한 해 늦춰진다",
+    "en": "Of 402 presbyteries, 339 want the reform. Cost and a crowded calendar move the deciding assembly from 2027 to 2028"
+   },
+   "body": {
+    "en": [
+     "The Presbyterian Church of Brazil (IPB) has put off the assembly that is to rewrite its Code of Discipline, the law by which the church tries members, officers and courts. The board of its Supreme Council met on 18 December and agreed unanimously to move the meeting from July 2027 to 2028, “possibly” in July. The executive secretary, Rev. Robinson Grangeiro Monteiro, announced it the next day.",
+     "The board named cost, a crowded calendar and an uncertain economy among its reasons. The reform itself is not in question: of 402 presbyteries 339 were in favour, 33 against and 30 abstained. At least 302 were needed. The full report explains how the code can be changed, what one minister objected to, and what the published papers leave out."
+    ],
+    "ko": [
+     "브라질장로교회(IPB)가 권징조례를 새로 쓸 회의를 미루었다. 권징조례는 교인과 직분자, 치리회를 재판하는 교회법이다. 대회(Supremo Concílio) 임원회는 12월 18일에 모여 2027년 7월로 잡았던 회의를 2028년으로 옮기기로 만장일치로 결정했다. 시기는 ‘아마도’ 7월이라고 했다. 사무총장 호빈손 그랑제이루 몬테이루 목사가 이튿날 이를 알렸다.",
+     "임원회는 비용과 겹치는 일정, 불안한 경제를 까닭으로 들었다. 개정하자는 결정은 그대로다. 노회 402곳 가운데 339곳이 찬성하고 33곳이 반대했으며 30곳이 기권했다. 302곳이 찬성하면 되는 일이었다. 권징조례를 어떻게 고치는지, 한 목사가 무엇에 반대했는지, 공개된 문서에 무엇이 빠졌는지는 전문에 실었다."
+    ]
+   },
+   "source": {
+    "name": "IPB Executive Secretariat",
+    "url": "https://www.executivaipb.com.br/comunicado_sc.pdf",
+    "date": "2026-12-19"
+   },
+   "reporter": "latam",
+   "more": [
+    {
+     "head": {
+      "ko": "권징조례는 어떻게 고치나",
+      "en": "How the Code Can Be Changed"
+     },
+     "body": {
+      "en": [
+       "The code says of itself, in Article 135, that it can be reformed only by the steps laid down for the constitution. The constitution knows two roads. An amendment alters a part. It goes to the presbyteries, needs two-thirds of them, and is then adopted at a regular meeting of the Supreme Council. A reform alters the whole or a large part, and the road is harder.",
+       "For a reform a special commission writes a draft, and the presbyteries send in their opinions. If three-quarters favour the reform in principle, the Supreme Council is called together as a Constituent Assembly. Delegates of at least three-quarters of the presbyteries must be there. That assembly writes the final text, adopts it and puts it into force.",
+       "So the 339 votes approved no text. They opened the door to the assembly, where articles can still be changed. Until it has met, the present code remains the law of the church."
+      ],
+      "ko": [
+       "권징조례 135조는 헌법을 고치는 절차로만 이 법을 개정할 수 있다고 정한다. 헌법에는 길이 둘 있다. 일부를 고치는 수정은 노회들에 보내 3분의 2가 찬성하면 대회 정기회에서 확정한다. 전체나 많은 부분을 고치는 개정은 절차가 더 까다롭다.",
+       "개정하려면 특별위원회가 초안을 쓰고 노회들이 의견을 낸다. 노회 4분의 3이 개정이라는 큰 방향에 찬성하면 대회를 제헌회의로 소집한다. 이 회의에는 적어도 노회 4분의 3에서 총대가 와야 한다. 마지막 조문을 쓰고 의결하고 공포하는 일은 제헌회의가 맡는다.",
+       "따라서 339표로 새 조문이 통과된 것은 아니다. 제헌회의를 열 길이 생겼고, 조문은 거기서 다시 바뀔 수 있다. 그때까지는 지금의 권징조례가 그대로 교회법이다."
+      ]
+     },
+     "source": {
+      "name": "Constituição da IPB, Art. 139–141",
+      "url": "https://www.executivaipb.com.br/site/constituicao/constituicao.pdf",
+      "date": "1950"
+     }
+    },
+    {
+     "head": {
+      "ko": "지금의 권징조례",
+      "en": "The Code as It Stands"
+     },
+     "body": {
+      "en": [
+       "The Supreme Council enacted the code in 1951. The published copy marks one amendment, of 2006, which added a sentence to Article 107.",
+       "Article 1 begins with conscience, of which “only God is Judge”. Article 2 describes discipline as the spiritual jurisdiction of the church over its members, used according to the Word of God. Its aim is to build up God’s people and to correct scandals, errors and faults, and the good of the guilty is part of that aim.",
+       "There are four censures: admonition; suspension from communion or from office until the person repents; exclusion, kept for those who cannot be corrected and persist; and, for officers, deposition. The session tries members, elders and deacons. The presbytery tries ministers. Synods and the Supreme Council judge the courts below them, and appeals go to tribunals of four ministers and three elders."
+      ],
+      "ko": [
+       "지금의 권징조례는 1951년에 대회가 제정했다. 공개된 본문에 표시된 수정은 107조에 한 문장을 더한 2006년의 한 번이다.",
+       "1조는 양심에서 시작한다. 양심의 일은 ‘하나님만이 재판장’이시라고 했다. 2조는 권징을 교회가 하나님의 말씀에 따라 교인에게 행사하는 영적 재판권이라고 풀이한다. 하나님의 백성을 세우고 추문과 오류와 허물을 바로잡는 것이 목적이며, 잘못한 사람의 유익도 그 안에 들어 있다.",
+       "시벌은 넷이다. 권계가 있고, 회개할 때까지 성찬이나 직무를 멈추게 하는 정지가 있다. 출교는 고칠 길이 없고 끝내 고집하는 사람에게만 내린다. 직분자에게는 면직이 있다. 교인과 장로, 집사는 당회가 재판하고 목사는 노회가 재판한다. 시노드와 대회는 저마다 아래 치리회를 재판한다. 상소는 목사 넷과 장로 셋으로 꾸린 재판국이 맡는다."
+      ]
+     },
+     "source": {
+      "name": "Código de Disciplina da IPB",
+      "url": "https://www.executivaipb.com.br/arquivos/codigo_de_disciplina.pdf",
+      "date": "1951"
+     }
+    },
+    {
+     "head": {
+      "ko": "고쳐 쓰기에 반대한 목소리",
+      "en": "A Voice Against a Full Rewrite"
+     },
+     "body": {
+      "en": [
+       "The question came up at the Supreme Council of 2022, in Cuiabá. Three synods, Costa do Sol, Guanabara and Leste Fluminense, had asked for changes to the code, and the majority chose a reform. Rev. Marcello Gomes de Oliveira Costa had a protest entered in the minutes.",
+       "No one had asked for a reform, Costa wrote. The synods wanted amendments, and no proposal to rewrite the code had come up from the presbyteries. A reform needs three-quarters of the presbyteries and a costly special assembly. Amendments need two-thirds and can pass at a regular meeting. What the synods had asked for, in Costa’s view, would already have met the needs of the churches.",
+       "Cost is now among the reasons for the delay. The notice of December does not mention the protest."
+      ],
+      "ko": [
+       "이 문제는 2022년 쿠이아바에서 모인 대회에 올라왔다. 코스타두솔, 과나바라, 레스치플루미넨시 세 시노드가 권징조례의 일부를 고쳐 달라고 했고, 다수는 개정을 택했다. 마르셀루 고미스 지 올리베이라 코스타 목사는 반대 의견을 회의록에 남겼다.",
+       "코스타 목사는 개정을 청한 사람이 없었다고 적었다. 시노드들이 바란 것은 수정이었고, 전체를 다시 쓰자는 안은 노회에서 올라온 적이 없다는 것이다. 개정에는 노회 4분의 3의 찬성과 돈이 많이 드는 특별 회의가 필요하다. 수정은 3분의 2의 찬성으로 정기회에서 끝낼 수 있다. 세 시노드가 청한 것만으로도 교회들의 필요를 채울 수 있다고 코스타 목사는 보았다.",
+       "이번에 회의를 미룬 까닭에도 비용이 들어 있다. 12월 공고는 이 반대 의견을 언급하지 않는다."
+      ]
+     },
+     "source": {
+      "name": "Ata do SC/IPB, sexta sessão regular",
+      "url": "https://se.icalvinus.app/php/pdfata_app.php?reuniaoid=18&ataid=138",
+      "date": "2022-07-30"
+     }
+    },
+    {
+     "head": {
+      "ko": "무엇이 바뀌는지는 아직 알 수 없다",
+      "en": "What the Papers Do Not Say"
+     },
+     "body": {
+      "en": [
+       "The Supreme Council recorded the presbyteries’ vote in Manaus, where it met from 26 July to 2 August 2026, and ordered that the assembly be called “on a convenient date”. The introduction to the resolutions spoke of 2027.",
+       "We did not find the draft itself. The resolutions do not say what it would change, who wrote it, or why 33 presbyteries said no. One trace remains. The Synod of Costa do Sol asked that Articles 30, 31 and 44, paragraph 3, be struck from the draft. The Council declined to consider this because it was too early; the record does not say what those articles contain.",
+       "The church’s Executive Commission meets in Brasília from 13 to 16 April 2027. Papers for that meeting are due by 15 March. The notice gives no exact date for 2028."
+      ],
+      "ko": [
+       "대회는 2026년 7월 26일부터 8월 2일까지 마나우스에서 모여 노회들의 투표 결과를 받고, ‘적당한 날에’ 제헌회의를 소집하라고 결의했다. 결의문 머리말에는 2027년이라고 적혀 있었다.",
+       "초안은 찾지 못했다. 결의문에는 초안이 무엇을 바꾸는지, 누가 썼는지, 노회 33곳이 왜 반대했는지가 나오지 않는다. 실마리는 하나다. 코스타두솔 시노드가 초안에서 30조와 31조, 44조 3항을 빼 달라고 청했다. 대회는 아직 이르다며 다루지 않았고, 그 조항에 무엇이 담겼는지는 기록에 없다.",
+       "교단 실행위원회는 2027년 4월 13일부터 16일까지 브라질리아에서 모인다. 안건은 3월 15일까지 내야 한다. 공고에 2028년의 정확한 날짜는 없다."
+      ]
+     },
+     "source": {
+      "name": "Resoluções do SC/IPB 2026",
+      "url": "https://www.ipb.org.br/content/conteudos/12a7276c-25fb-4848-b4ee-ad863e2e220b_Unknown-4.pdf",
+      "date": "2026-11-05"
+     }
+    }
+   ]
+  },
+  "rionegro": {
+   "kicker": {
+    "ko": "브라질 아마조나스",
+    "en": "Amazonas, Brazil"
+   },
+   "title": {
+    "ko": "가뭄 든 네그루강으로 세 번 떠난 교회",
+    "en": "A Church Goes Up a River in Drought"
+   },
+   "deck": {
+    "ko": "마나우스장로교회가 강가 마을 열세 곳에 약과 식량을 나르고 예배를 드렸다",
+    "en": "Presbyterians from Manaus take medicine, food and worship to thirteen villages on the Rio Negro"
+   },
+   "body": {
+    "en": [
+     "Three times during the drought the Presbyterian Church of Manaus has sent teams to the villages along the Rio Negro. They reached thirteen communities, among them Verdural, Araras, Terra Preta and Tatuyo. Civil Defence counts 54 of the 62 municipalities of Amazonas in a state of emergency and the other eight on alert.",
+     "The teams gave out 1,358 medicines and 320 food kits. Dentists carried out 1,360 procedures, and health workers saw people 397 times. Forty-one had their eyes examined and 62 pairs of glasses were handed over. They called at 112 homes, held twelve services and celebrated the Lord’s Supper.",
+     "Three partners worked with the church: Christ Community Church, Northland and Calvary Bible Church. Chad Randich, a missionary of the first, said they want to bring people to the table and share the gospel there, as Jesus did. Rev. Raimundo Wilson Ferreira Canto, who coordinated the trips, told the villagers that God remains in control. The report comes from the church itself and does not date the trips."
+    ],
+    "ko": [
+     "마나우스장로교회가 가뭄이 이어지는 동안 네그루강 가의 마을들에 세 번 사람을 보냈다. 베르두랄과 아라라스, 테하프레타, 타투유를 비롯해 모두 열세 마을을 찾았다. 아마조나스주 민방위 당국에 따르면 주의 시군 62곳 가운데 54곳이 비상사태이고 나머지 8곳에는 경보가 내려졌다.",
+     "방문단은 의약품 1,358점과 식량 꾸러미 320개를 나누어 주었다. 치과 진료는 1,360건, 건강 진료는 397건이었다. 41명이 눈 검사를 받았고 안경 62개를 전했다. 집 112곳을 찾아갔고 예배를 열두 번 드렸으며 성찬도 나누었다.",
+     "크라이스트 커뮤니티 교회, 노스랜드, 갈보리 바이블 교회가 함께했다. 크라이스트 커뮤니티 교회의 선교사 채드 랜디치는 예수님이 하신 대로 사람들을 식탁으로 불러 복음을 나누려 한다고 말했다. 방문을 맡아 이끈 하이문두 윌송 페헤이라 칸투 목사는 하나님이 여전히 다스리신다고 주민들에게 전했다. 이 소식은 교회가 직접 쓴 것이며, 방문한 날짜는 나오지 않는다."
+    ]
+   },
+   "source": {
+    "name": "Brasil Presbiteriano, p. 14",
+    "url": "https://www.hermisten.com.br/edicoes/2026/BP-865-Dezembro-2026.pdf",
+    "date": "2026-12"
+   },
+   "reporter": "latam"
+  },
+  "pioneers": {
+   "kicker": {
+    "ko": "책 · 브라질 교회사",
+    "en": "Books · Brazil"
+   },
+   "title": {
+    "ko": "브라질 장로교를 일군 214명의 이야기",
+    "en": "The Lives of 214 Brazilian Pioneers"
+   },
+   "body": {
+    "en": [
+     "The historian Alderi Souza de Matos has finished the third volume of a biographical history of Presbyterianism in Brazil. Desbravadores de novas fronteiras (“Pioneers of New Frontiers”, Editora Cultura Cristã, 2026) tells of 214 people, Brazilian pastors and missionaries from North America, who began their work between 1921 and 1940. Matos draws on minutes, letters and periodicals.",
+     "Rev. Vagner Paiva and Elder Marcelo Barreto review it in Brasil Presbiteriano, the church’s monthly. They praise it for showing weakness and conflict beside faithful service, and the price of long journeys on little money. The paper notes that Barreto is married to an assistant editor at the publishing house."
+    ],
+    "ko": [
+     "역사가 아우데리 소자 지 마투스가 브라질 장로교 인물사의 셋째 권을 냈다. 『Desbravadores de novas fronteiras』(새 땅을 연 사람들, 쿨투라 크리스탕, 2026)는 1921년에서 1940년 사이에 일을 시작한 브라질 목사와 북미 선교사 214명을 다룬다. 회의록과 편지, 정기간행물을 자료로 삼았다.",
+     "교단 월간지 「브라질 프레스비테리아누」에 바그네르 파이바 목사와 마르셀루 바헤투 장로가 서평을 썼다. 충성스러운 섬김 곁에 약함과 갈등도 함께 적은 점, 적은 돈으로 먼 길을 다닌 수고를 보여 준 점을 좋게 평가한다. 신문은 바헤투 장로의 배우자가 이 출판사의 편집자라는 사실도 밝혔다."
+    ]
+   },
+   "source": {
+    "name": "Brasil Presbiteriano, p. 16",
+    "url": "https://www.hermisten.com.br/edicoes/2026/BP-865-Dezembro-2026.pdf",
+    "date": "2026-12"
+   },
+   "reporter": "culture"
+  },
+  "machen": {
+   "kicker": {
+    "ko": "1937년 1월 1일 · 정통장로교회(OPC)",
+    "en": "1 January 1937 · Orthodox Presbyterian Church"
+   },
+   "title": {
+    "ko": "메이첸의 마지막 전언, 오늘로 90년",
+    "en": "Machen’s Last Message, Ninety Years On"
+   },
+   "deck": {
+    "ko": "눈 덮인 노스다코타로 떠난 마지막 길과, 병상에서 동료에게 남긴 한마디",
+    "en": "A winter journey to North Dakota, and one sentence sent to a friend from the sickbed"
+   },
+   "body": {
+    "en": [
+     "Ninety years ago today, on 1 January 1937, J. Gresham Machen died of pneumonia in a hospital in Bismarck, North Dakota. He was 55. That day he had dictated a message to his nurse for John Murray, a colleague at Westminster Theological Seminary: “I’m so thankful for active obedience of Christ: no hope without it.”",
+     "Machen had taught at Princeton Seminary and had written Christianity and Liberalism, which argued that liberal theology was a different religion and no mere modern form of Christianity. He left Princeton and, with others, founded Westminster in Philadelphia. He also founded an independent board for foreign missions, and refused when the church ordered him to give it up. The Presbytery of New Brunswick suspended him from the ministry, and the General Assembly of the Presbyterian Church in the U.S.A. upheld the sentence in the spring of 1936.",
+     "On 11 June 1936 a new church was formed in Philadelphia, and its first General Assembly chose Machen as moderator. It was called the Presbyterian Church of America. The older church threatened a lawsuit over the name, and in February 1939 the new one became the Orthodox Presbyterian Church (OPC).",
+     "It was for this church, not yet seven months old, that Machen travelled to North Dakota in the last week of 1936. He was ill before he set out. On 29 December he spoke at two meetings, the second in great pain, and he never left Bismarck again.",
+     "The full report follows the journey day by day from the church papers of January 1937. It explains what the message to Murray means, and it gives the words of three writers who rejected Machen’s teaching and honoured him all the same."
+    ],
+    "ko": [
+     "90년 전 오늘, 1937년 1월 1일에 J. 그레셤 메이첸이 미국 노스다코타주 비즈마크의 병원에서 폐렴으로 숨을 거두었다. 55세였다. 그날 그는 간호사에게 짧은 글을 받아 적게 했다. 웨스트민스터신학교 동료 존 머리에게 보내는 말이었다. “그리스도의 능동적 순종이 참으로 감사합니다. 그것 없이는 소망이 없습니다.”",
+     "메이첸은 프린스턴신학교에서 가르쳤고 『기독교와 자유주의』를 썼다. 자유주의 신학은 기독교의 현대판이 아니라 아예 다른 종교라고 주장한 책이다. 그는 프린스턴을 떠나 동료들과 함께 필라델피아에 웨스트민스터신학교를 세웠다. 독립 해외선교부도 세웠는데, 교단이 그 일에서 손을 떼라고 명령했지만 따르지 않았다. 뉴브런즈윅 노회는 그의 목사직을 정지했고, 미국북장로교회 총회는 1936년 봄에 그 판결을 확정했다.",
+     "1936년 6월 11일 필라델피아에서 새 교회가 섰고, 첫 총회는 메이첸을 총회장으로 뽑았다. 처음 이름은 ‘미국장로교회(Presbyterian Church of America)’였다. 지금의 PCA와는 다른 교회다. 옛 교단이 이름을 두고 소송을 걸겠다고 하자 1939년 2월에 정통장로교회(OPC)로 이름을 바꾸었다.",
+     "메이첸이 1936년 마지막 주에 노스다코타로 떠난 것은 세워진 지 일곱 달도 안 된 이 교회를 위해서였다. 떠나기 전부터 몸이 아팠다. 12월 29일에 두 곳에서 말씀을 전했는데, 두 번째 집회 때는 통증이 심했다. 그는 비즈마크를 다시 떠나지 못했다.",
+     "전문에서는 1937년 1월의 교회 신문을 따라 그 여정을 날짜대로 살핀다. 머리에게 남긴 말이 무슨 뜻인지 풀고, 메이첸의 신학을 받아들이지 않으면서도 그를 존경한 세 사람의 글도 소개한다."
+    ]
+   },
+   "source": {
+    "name": "OPC · Today in OPC History",
+    "url": "https://www.opc.org/today.html?history_id=1",
+    "date": "2027-01-01"
+   },
+   "reporter": "namerica",
+   "more": [
+    {
+     "head": {
+      "ko": "마지막 여정",
+      "en": "The Last Journey"
+     },
+     "body": {
+      "en": [
+       "Rev. Samuel J. Allen, who lived in Carson, North Dakota, had asked Machen to come and speak for the new church. A friend, Allan MacRae, had noticed Machen’s “very evident severe cold” in the middle of December. Machen left Philadelphia on Sunday 27 December all the same. MacRae wrote afterwards that it was four degrees above zero Fahrenheit in Dakota, after warm Christmas weather at home.",
+       "Allen met him in Bismarck at eleven on Tuesday morning and drove him 75 miles to Leith, where a small crowd had gathered in a hot, stuffy room. Right after the address Machen was seized by the pain of pleurisy. On the way back Allen offered to stop. “We can’t do it,” Machen said. “Wait until we get to Bismarck.” A doctor bandaged him at half past seven. At about a quarter past eight he walked into the hall, spoke to 150 people and answered questions for a quarter of an hour. “Sam, it went across,” he told Allen; “they didn’t know I was sick.”",
+       "On Wednesday the doctors found lobar pneumonia, and he was placed in an oxygen tent at St. Alexius’ Hospital. At one point he told Allen: “I can’t die now, I have so much work to do.” On Thursday evening, after Allen had prayed with him, he spoke of a vision: “Sam, it was glorious, it was glorious.” By the morning of New Year’s Day both lungs were infected. At four in the afternoon he was conscious and said, “Sam, old boy, everything is all right.”",
+       "The church paper, The Presbyterian Guardian, gave the hour of death as 7:30 in the evening. Allen wrote 7:45, as the train of Machen’s brother Arthur was pulling into Bismarck. The funeral was held in Philadelphia on 5 January. The printed order lists readings, hymns, a solo and prayers, and no eulogy. Machen was buried in Greenmount Cemetery, Baltimore."
+      ],
+      "ko": [
+       "메이첸을 부른 사람은 노스다코타주 카슨에 살던 새뮤얼 앨런 목사였다. 새 교회를 위해 와서 말씀을 전해 달라는 청이었다. 친구 앨런 맥레이는 12월 중순에 이미 메이첸의 감기가 눈에 띄게 심하다고 편지에 적었다. 그래도 메이첸은 12월 27일 주일에 필라델피아를 떠났다. 맥레이가 뒤에 쓴 글을 보면 동부의 성탄절은 따뜻했는데 다코타는 화씨 4도, 섭씨로 영하 16도쯤이었다.",
+       "앨런은 화요일 오전 11시에 비즈마크에서 메이첸을 만나 120킬로미터 떨어진 리스까지 차로 데려갔다. 덥고 답답한 방에 적은 수가 모여 있었다. 말씀을 마치자마자 늑막염 통증이 덮쳤다. 돌아오는 길에 앨런이 쉬었다 가자고 하자 메이첸은 “그럴 수 없네. 비즈마크에 닿을 때까지 기다리게”라고 했다. 7시 반에 의사가 붕대를 감아 주었다. 8시 15분쯤 그는 집회장에 걸어 들어가 150명 앞에서 말씀을 전하고 15분 동안 질문에 답했다. 나중에 앨런에게 말했다. “샘, 잘 전해졌어. 사람들은 내가 아픈 줄 몰랐네.”",
+       "수요일에 대엽성 폐렴이라는 진단이 나왔고, 메이첸은 세인트알렉시우스 병원의 산소 텐트에 들어갔다. 그는 “지금 죽을 수는 없네. 할 일이 아주 많아”라고 말했다. 목요일 저녁 앨런이 함께 기도한 뒤에는 환상을 보았다고 했다. “샘, 영광스러웠네, 영광스러웠어.” 새해 아침에는 두 폐가 모두 감염되어 있었다. 오후 4시에 의식이 맑았던 그는 “샘, 이 친구야, 다 괜찮네”라고 말했다.",
+       "교회 신문 「프레스비테리언 가디언」은 숨진 시각을 저녁 7시 30분으로 적었다. 앨런은 형제 아서가 탄 기차가 비즈마크에 들어오던 7시 45분이라고 썼다. 장례는 1월 5일 필라델피아에서 치렀다. 인쇄된 순서에는 성경 봉독과 찬송, 독창, 기도가 있고 추모사는 없다. 메이첸은 볼티모어의 그린마운트 묘지에 묻혔다."
+      ]
+     },
+     "source": {
+      "name": "The Presbyterian Guardian · PCA Historical Center",
+      "url": "https://www.opc.org/cfh/guardian/Volume_3/1937-01-23.pdf",
+      "date": "1937-01-23"
+     }
+    },
+    {
+     "head": {
+      "ko": "능동적 순종이란 무엇인가",
+      "en": "What “Active Obedience” Means"
+     },
+     "body": {
+      "en": [
+       "Murray explained the message in the Guardian three weeks later. One of the last conversations the two had held was on this very subject. Reformed theology speaks of the obedience of Christ in two ways. His passive obedience is all that he did in his people’s place to satisfy the claims of the law against their sins. His active obedience is his perfect keeping of God’s law for them. It is counted as theirs, and it gives them the title to everlasting life.",
+       "Why should forgiveness not be enough? Machen had answered on the radio less than two weeks before he died. Brian De Jong, an OPC pastor in Wisconsin, retold the address in New Horizons in 2006. If Christ had only paid the penalty, believers would be “back in the probation again”, where Adam stood in the garden. Eternal life would hang on their own obedience, and their prospects would be worse than Adam’s. But Christ has stood that test for them. “He has earned the reward.”",
+       "The two are never separated. The Westminster Confession joins them when it says that God justifies “by imputing the obedience and satisfaction of Christ” to those who believe (11.1)."
+      ],
+      "ko": [
+       "머리는 3주 뒤 「가디언」에 이 말의 뜻을 풀어 썼다. 두 사람이 마지막으로 나눈 대화 가운데 하나가 바로 이 주제였다. 개혁주의 신학은 그리스도의 순종을 두 면으로 나누어 말한다. 수동적 순종은 자기 백성의 죄를 두고 율법이 요구하는 것을 그분이 대신 다 치르신 일이다. 능동적 순종은 그들을 위해 하나님의 율법을 온전히 지키신 일이다. 이 의가 신자의 것으로 여겨지고, 신자는 그 의 때문에 영생을 얻을 자격을 가진다.",
+       "죄를 용서받는 것으로는 왜 모자란가. 메이첸은 숨지기 두 주가 채 안 되어 라디오에서 이 물음에 답했다. 위스콘신주의 OPC 목사 브라이언 드 영이 2006년 「뉴 호라이즌스」에서 그 방송을 소개했다. 그리스도께서 형벌만 대신 받으셨다면 신자는 “다시 시험 기간으로” 돌아간다. 에덴동산의 아담이 섰던 자리다. 영생은 자기 순종에 달리게 되고, 형편은 아담보다 못하다. 그러나 그리스도께서 그 시험을 대신 통과하셨다. “그분이 상을 얻으셨다.”",
+       "두 순종은 떨어지지 않는다. 웨스트민스터 신앙고백서도 둘을 묶어, 하나님이 믿는 자들에게 “그리스도의 순종과 속상을 전가하심으로” 의롭다 하신다고 고백한다(11장 1항)."
+      ]
+     },
+     "source": {
+      "name": "The Presbyterian Guardian · Banner of Truth",
+      "url": "https://banneroftruth.org/us/?p=2569",
+      "date": "2006-06"
+     }
+    },
+    {
+     "head": {
+      "ko": "그를 반대한 사람들이 쓴 추모글",
+      "en": "What His Opponents Wrote"
+     },
+     "body": {
+      "en": [
+       "In February 1937 the Guardian reprinted tributes from writers who did not share Machen’s faith. H. L. Mencken of Baltimore, Machen’s own city, called himself “a friendly neutral” in such matters. “I could not yield to his reasoning”, Mencken wrote, yet he praised Machen’s “remarkable clarity and cogency as an apologist”.",
+       "The novelist Pearl S. Buck, a former missionary to China, wrote: “I admired Dr. Machen very much while I disagreed with him on every point.” To Buck he was “a glorious enemy because he was completely open and direct”. In the Boston Evening Transcript Albert C. Dieffenbach wrote: “Differ from him as one will, he was a Christian of apostolic ardor.”",
+       "His friends spoke of loss. Ned B. Stonehouse, who edited the Guardian with him, wrote that he “was a father in Israel and we have become orphans”. R. B. Kuiper, in a radio tribute on 10 January, asked listeners to follow Machen by “holding fast the truth which he believed and taught” and by showing the same courage in defending it."
+      ],
+      "ko": [
+       "「가디언」은 1937년 2월 호에 메이첸과 믿음이 다른 사람들의 추모글을 옮겨 실었다. 메이첸의 고향 볼티모어에서 활동한 H. L. 멩켄은 이런 문제에서 자신은 “호의를 품은 중립”이라고 했다. “그의 논증에 설득되지는 못했다”고 쓰면서도, 변증가로서 “놀랄 만큼 명료하고 설득력 있다”고 칭찬했다.",
+       "중국 선교사였던 소설가 펄 벅은 이렇게 썼다. “나는 메이첸 박사의 의견에 하나도 동의하지 않았지만 그를 매우 존경했다.” 벅에게 그는 “완전히 솔직하고 곧았기에 영광스러운 적”이었다. 앨버트 디펜바흐는 「보스턴 이브닝 트랜스크립트」에 “그와 생각이 얼마나 다르든, 그는 사도의 열정을 지닌 그리스도인이었다”고 적었다.",
+       "친구들은 상실을 말했다. 「가디언」을 함께 편집한 네드 스톤하우스는 그가 “이스라엘의 아버지였고 우리는 고아가 되었다”고 썼다. R. B. 카이퍼는 1월 10일 라디오 추모사에서 “그가 믿고 가르친 진리를 굳게 붙들고” 같은 용기로 그 진리를 지키는 것이 메이첸의 믿음을 본받는 길이라고 말했다."
+      ]
+     },
+     "source": {
+      "name": "The Presbyterian Guardian",
+      "url": "https://www.opc.org/cfh/guardian/Volume_3/1937-02-13.pdf",
+      "date": "1937-02-13"
+     }
+    }
+   ]
+  },
+  "opcforms": {
+   "kicker": {
+    "ko": "미국 정통장로교회(OPC)",
+    "en": "Orthodox Presbyterian Church"
+   },
+   "title": {
+    "ko": "OPC, 2026년 교세 통계를 모은다",
+    "en": "OPC Gathers Its Figures for 2026"
+   },
+   "body": {
+    "en": [
+     "The Orthodox Presbyterian Church has sent out the forms for its yearly statistics. Every congregation and mission work is asked to return the report for 2026 by 1 March to the church’s statistician, Mike Hammons, with a copy to the stated clerk of its presbytery."
+    ],
+    "ko": [
+     "정통장로교회(OPC)가 2026년 통계 보고서 양식을 내려보냈다. 모든 교회와 개척지는 3월 1일까지 교단 통계 담당 마이크 해먼스에게 보고서를 보내고, 소속 노회 서기에게도 사본을 보내야 한다."
+    ]
+   },
+   "source": {
+    "name": "OPC",
+    "url": "https://www.opc.org/news.html?news_id=499",
+    "date": "2027-01-01"
+   },
+   "reporter": "namerica"
+  },
+  "arim": {
+   "kicker": {
+    "ko": "서울 상계동 · 평안노회",
+    "en": "Sanggye-dong, Seoul · Pyeongan Presbytery"
+   },
+   "title": {
+    "ko": "서울 아림교회, 불로 예배당을 잃다",
+    "en": "Fire Destroys a Small Church in Seoul"
+   },
+   "deck": {
+    "ko": "다친 사람은 없지만, 어르신 40여 명이 예배할 곳을 잃었다",
+    "en": "No one was hurt, but some 40 mostly elderly members have lost their place of worship"
+   },
+   "body": {
+    "en": [
+     "Arim Church in Sanggye-dong, in the north of Seoul, lost its sanctuary to a fire shortly after midnight on 30 December. No one was hurt. The congregation has about 40 members, most of them elderly.",
+     "According to the report, a fan fixed to the wall fell at about ten past twelve, and its sparks caught the panel wall. Lee Samuel, the pastor’s eldest son, was next door preparing a film for the New Year’s Eve service. Hearing something fall, Lee opened the door and found the room full of smoke. More than ten fire engines came. The fire was under control at about two and did not reach the neighbouring buildings, but the sanctuary of some 66 square metres cannot be saved. Pews, tables, a piano and broadcasting equipment were lost or damaged.",
+     "The church was founded in 2006. Its pastor, Rev. Lee Gwang-seok, is the moderator of Pyeongan Presbytery. Rev. Im Su-gil and others helped the congregation find a place for worship in a restaurant across the road. Ministers of the presbytery came on New Year’s Day to pray with Lee, who asks the churches of Korea for their concern and prayers. The members say that they cannot bear the cost of rebuilding."
+    ],
+    "ko": [
+     "서울 상계동 아림교회가 12월 30일 자정을 막 넘긴 시각에 난 불로 예배당을 잃었다. 다친 사람은 없다. 교인은 40여 명이고 대부분 어르신이다.",
+     "기사에 따르면 0시 10분쯤 벽에 달린 선풍기가 떨어지면서 불꽃이 판넬 벽에 옮겨 붙었다. 담임목사의 큰아들 이사무엘 씨는 옆 식당에서 송구영신예배에 쓸 영상을 만들고 있었다. 무언가 떨어지는 소리를 듣고 예배당 문을 열었을 때는 이미 연기가 가득했다. 소방차 10여 대가 와서 새벽 2시쯤 불길을 잡았다. 옆 건물로는 번지지 않았지만 20평 예배당은 다시 쓸 수 없게 됐다. 장의자와 테이블, 피아노, 방송 장비도 타거나 망가졌다.",
+     "아림교회는 2006년에 세워졌고, 담임 이광석 목사는 평안노회장이다. 임수길 목사 등의 도움으로 길 건너 식당에 임시 예배 처소를 마련했다. 새해 첫날에는 노회 목회자들이 찾아와 함께 기도했다. 교인들은 복구 비용을 감당하기 어렵다고 말한다. 이 목사는 한국 교회에 관심과 기도를 부탁했다."
+    ]
+   },
+   "source": {
+    "name": "기독신문",
+    "url": "https://www.kidok.com/news/articleView.html?idxno=509993",
+    "date": "2027-01-01"
+   },
+   "reporter": "korea"
+  },
+  "geumsan": {
+   "kicker": {
+    "ko": "전북 김제 · 교회사",
+    "en": "Gimje, Korea · Heritage"
+   },
+   "title": {
+    "ko": "ㄱ자 예배당 금산교회, 세계유산을 꿈꾼다",
+    "en": "An L-Shaped Church Seeks World Heritage Status"
+   },
+   "body": {
+    "en": [
+     "Scholars met on 16 December in Geumsan Church in Gimje, in the southwest of Korea, to ask whether its old building could stand among the world’s heritage. The frame of the wooden hall was raised in 1908. It is shaped like the letter L: men sat in one wing and women in the other, at right angles, with a single pulpit where the wings meet.",
+     "Prof. Song Hyeon-gang traced the church to 1905, when the missionary Lewis Tate met Jo Deok-sam, a wealthy man of the place. Prof. Kim Sang-tae judged the building older than the L-shaped enlargement of Jeonju Seomun Church, made in 1911. Prof. Heo Eun-cheol of Chongshin University linked the election of elders to the early experience of democracy among Korean Protestants.",
+     "The church is not yet on Korea’s tentative list, the first step towards UNESCO. The city, its council and the church plan to apply together. Seo Man-cheol, who chairs the society that ran the meeting, proposes eight mission stations as one joint candidate."
+    ],
+    "ko": [
+     "전북 김제 금산교회의 옛 예배당을 세계유산으로 올릴 수 있는지를 살피는 학술회의가 12월 16일 이 교회에서 열렸다. 1908년에 상량한 한옥 예배당이다. ㄱ자로 꺾인 두 채에 남자와 여자가 따로 앉았고, 꺾이는 자리에 강단 하나를 두어 함께 썼다.",
+     "송현강 교수는 1905년 루이스 테이트 선교사가 이 지역의 부자 조덕삼을 만난 일에서 교회가 시작됐다고 설명했다. 김상태 교수는 이 건물이 1911년 ㄱ자로 늘려 지은 전주서문교회보다 앞선다고 평가했다. 허은철 총신대 교수는 장로를 투표로 뽑은 일을 초기 한국 개신교의 민주주의 경험과 이어서 풀었다.",
+     "금산교회는 아직 유네스코로 가는 첫 단계인 잠정목록에 오르지 않았다. 김제시와 시의회, 교회가 함께 등재를 추진할 계획이다. 회의를 맡은 한국선교유적연구회의 서만철 회장은 서울 정동과 공주, 청주, 대구, 전주·김제, 목포, 광주, 순천의 선교기지 여덟 곳을 한데 묶어 올리자고 제안했다."
+    ]
+   },
+   "source": {
+    "name": "기독신문",
+    "url": "https://www.kidok.com/news/articleView.html?idxno=509988",
+    "date": "2026-12-31"
+   },
+   "reporter": "korea"
+  },
+  "evangconf": {
+   "kicker": {
+    "ko": "상파울루 · 2월 19~20일",
+    "en": "São Paulo · 19–20 February"
+   },
+   "title": {
+    "ko": "전도와 양육을 한 선교로",
+    "en": "Evangelism and Discipleship Together"
+   },
+   "body": {
+    "en": [
+     "The Presbyterian Church of Brazil (IPB) will hold its second Conference on Evangelism and Discipleship on 19 and 20 February at Mackenzie Presbyterian University in São Paulo. Pastors, elders and other leaders are invited. The church’s paper argues that the two belong to one mission, and that members must be prepared and accompanied for it. The conference also opens the evangelism campaign of 2027, whose theme is “Reaching Brazil with the Great Hope”."
+    ],
+    "ko": [
+     "브라질장로교회(IPB)가 2월 19일과 20일 상파울루 마켄지장로교대학교에서 제2회 전도와 제자훈련 대회를 연다. 목사와 장로, 교회 지도자들이 대상이다. 교단 신문은 전도와 제자훈련은 한 선교이므로 따로 떼어 다루지 말고, 교인을 준비시키고 곁에서 도와야 한다고 적었다. 2027년 전국 전도 운동도 이 자리에서 시작한다. 주제는 ‘큰 소망으로 브라질에 다가가기’다."
+    ]
+   },
+   "source": {
+    "name": "Brasil Presbiteriano, p. 17",
+    "url": "https://www.hermisten.com.br/edicoes/2026/BP-865-Dezembro-2026.pdf",
+    "date": "2026-12"
+   },
+   "reporter": "latam"
+  },
+  "livramento": {
+   "kicker": {
+    "ko": "브라질 바이아",
+    "en": "Bahia, Brazil"
+   },
+   "title": {
+    "ko": "금을 찾던 마을에 교회를 심는다",
+    "en": "Planting a Church in an Old Gold Town"
+   },
+   "body": {
+    "en": [
+     "Livramento de Nossa Senhora, a town of about 46,000 people in the southwest of Bahia, grew up in the early 18th century when settlers came looking for gold. Presbyterian work began there in 2024 through the church in Piatã. The missionary Luzilene Baliza, sent by the National Mission Board, and Rev. Valdeli Baliza, a retired pastor who serves as a volunteer, arrived in January 2025. In August young people from Guanambi came to visit homes and hand out tracts at the traffic lights. Baliza asks churches to pray, to give and to send teams."
+    ],
+    "ko": [
+     "브라질 바이아주 남서부의 리브라멘투지노사세뇨라는 18세기 초 금을 찾아온 사람들이 세운 도시로, 4만 6천 명쯤이 산다. 2024년 피아탕장로교회가 이곳에서 장로교 사역을 시작했다. 2025년 1월에는 국내선교부가 보낸 루질레니 발리자 선교사가 남편 발델리 발리자 목사와 함께 왔다. 남편은 은퇴 뒤 자원해 섬기는 목사다. 8월에는 구아남비의 청년들이 와서 집집마다 찾아가고 신호등 앞에서 전도지를 나누었다. 발리자 선교사는 교회들에 기도와 헌금, 그리고 선교팀을 보내 달라고 부탁한다."
+    ]
+   },
+   "source": {
+    "name": "Brasil Presbiteriano, p. 7",
+    "url": "https://www.hermisten.com.br/edicoes/2026/BP-865-Dezembro-2026.pdf",
+    "date": "2026-12"
+   },
+   "reporter": "latam"
+  },
+  "rutherford": {
+   "kicker": {
+    "ko": "교회사 · 기고",
+    "en": "Church history · Essay"
+   },
+   "title": {
+    "ko": "귀양지에서 편지 220통을 쓴 목사",
+    "en": "The Pastor Who Wrote 220 Letters in Exile"
+   },
+   "deck": {
+    "ko": "이언 해밀턴이 쓴 새뮤얼 러더퍼드의 생애",
+    "en": "Ian Hamilton on the life of Samuel Rutherford"
+   },
+   "body": {
+    "en": [
+     "Who was Samuel Rutherford? Ian Hamilton, who teaches historical and pastoral theology at Westminster Presbyterian Theological Seminary in the United Kingdom, answers in an essay that Ligonier Ministries published on New Year’s Day.",
+     "Rutherford was born in the Scottish Borders, most probably in 1600, and became minister of Anwoth in 1627 without giving any pledge to the bishop. There he lost his first wife and two children, and Hamilton thinks that this grief shaped his care for others. In July 1636 a new bishop removed him from his church and sent him to Aberdeen. In some two years of exile he wrote 220 of the 365 letters that survive.",
+     "He went home in 1638, after the National Covenant was signed, taught divinity at St Andrews, and from 1643 was one of the Scottish commissioners at the Westminster Assembly. In Lex Rex (1644) he argued against the divine right of kings and held that a people may resist a tyrant. While he was in London two more of his children died.",
+     "Hamilton does not paint a saint without faults. “I am made of extremes”, Rutherford said of himself. A hearer said that when he spoke of Christ it seemed he would fly out of the pulpit. Near his death in 1661 he told his fellow ministers: “Pray for Christ. Preach for Christ.”"
+    ],
+    "ko": [
+     "새뮤얼 러더퍼드는 어떤 사람이었나. 영국 웨스트민스터장로교신학교에서 역사신학과 목회신학을 가르치는 이언 해밀턴이 이 물음에 답하는 글을 썼다. 리고니어 미니스트리가 새해 첫날 실었다.",
+     "러더퍼드는 1600년쯤 스코틀랜드 남부에서 태어나 1627년 앤워스의 목사가 되었다. 주교에게는 아무 서약도 하지 않았다. 그곳에서 첫 아내와 두 아이를 잃었는데, 해밀턴은 이 슬픔이 그의 목회를 빚었다고 본다. 1636년 7월 새 주교가 그를 교회에서 내보내 애버딘으로 귀양 보냈다. 지금 남은 편지 365통 가운데 220통을 이 두 해 남짓한 동안에 썼다.",
+     "1638년 국가언약이 체결된 뒤 집으로 돌아왔고, 세인트앤드루스에서 신학을 가르쳤다. 1643년부터는 웨스트민스터 총회에 스코틀랜드 대표로 참석했다. 1644년에 낸 『렉스 렉스』에서는 왕권신수설을 반박하고 백성은 폭군에게 저항할 수 있다고 썼다. 런던에 있는 동안 아이 둘이 더 세상을 떠났다.",
+     "해밀턴은 그를 흠 없는 성인으로 그리지 않는다. 러더퍼드는 스스로 “나는 극단으로 이루어진 사람”이라고 했다. 그의 설교를 들은 이는 그가 그리스도를 말할 때면 강단 밖으로 날아갈 것 같았다고 전했다. 1661년 숨을 거둘 무렵에는 동료 목사들에게 “그리스도를 위해 기도하고, 그리스도를 위해 설교하시오”라고 당부했다."
+    ]
+   },
+   "source": {
+    "name": "Ligonier Ministries",
+    "url": "https://learn.ligonier.org/articles/who-was-samuel-rutherford",
+    "date": "2027-01-01"
+   },
+   "reporter": "theology"
+  },
+  "hodge": {
+   "kicker": {
+    "ko": "세미나 · 전북 정읍",
+    "en": "Seminar · Jeongeup, Korea"
+   },
+   "title": {
+    "ko": "찰스 핫지를 우리말로 읽는 하루",
+    "en": "A Day with Charles Hodge in Korean"
+   },
+   "body": {
+    "en": [
+     "Prof. Moon Byung-ho of Chongshin Theological Seminary will lecture on 18 January at Ipyeong Juan Church in Jeongeup, on the introduction and the doctrine of the Trinity in Charles Hodge’s Systematic Theology. The textbook is the first volume of the first complete Korean translation, made by Moon and three others. The day costs 20,000 won, lunch included."
+    ],
+    "ko": [
+     "총신대 신학대학원 문병호 교수가 1월 18일 전북 정읍 이평주안교회에서 찰스 핫지의 『조직신학』을 강의한다. 신학 서론과 삼위일체론을 다룬다. 교재는 문 교수와 세 사람이 처음으로 완역한 한글판 1권이다. 참가비는 점심을 포함해 2만 원이다."
+    ]
+   },
+   "source": {
+    "name": "기독신문",
+    "url": "https://www.kidok.com/news/articleView.html?idxno=509985",
+    "date": "2026-12-31"
+   },
+   "reporter": "theology"
+  },
+  "rftop": {
+   "kicker": {
+    "ko": "방송",
+    "en": "Broadcast"
+   },
+   "title": {
+    "ko": "리폼드 포럼에서 가장 많이 들은 대담",
+    "en": "The Reformed Forum Talk Most Heard in 2026"
+   },
+   "body": {
+    "en": [
+     "Reformed Forum has counted down the ten most popular conversations of its programme Christ the Center in 2026. First came David Noe on Samuel Rutherford’s answer to Arminianism, then Kevin DeYoung on church history and Jared Poulton on Van Til and biblical counselling. Camden Bucey introduces an excerpt from each in an hour-long episode."
+    ],
+    "ko": [
+     "리폼드 포럼이 대담 프로그램 「크라이스트 더 센터」에서 2026년에 가장 인기 있던 열 편을 꼽았다. 1위는 데이비드 노가 새뮤얼 러더퍼드의 아르미니우스주의 반박을 다룬 편이다. 케빈 드영의 교회사, 재러드 폴턴의 반틸과 성경적 상담이 뒤를 이었다. 캠던 부시가 한 시간 동안 편마다 한 대목씩 들려준다."
+    ]
+   },
+   "source": {
+    "name": "Reformed Forum",
+    "url": "https://reformedforum.org/podcasts/ctc992",
+    "date": "2027-01-01"
+   },
+   "reporter": "theology"
+  },
+  "books2027": {
+   "kicker": {
+    "ko": "책 · 2027년",
+    "en": "Books · 2027"
+   },
+   "title": {
+    "ko": "새해에 나올 책, 보스의 강의부터 교회 음악까지",
+    "en": "Books to Wait For, from Vos to Church Music"
+   },
+   "deck": {
+    "ko": "「바이페이스」가 고른 2027년의 읽을거리",
+    "en": "A reading list for 2027 from byFaith"
+   },
+   "body": {
+    "en": [
+     "Andy Jones of byFaith, the magazine of the Presbyterian Church in America, has drawn up a list of books due in 2027. He has not read them yet and calls it a picky reader’s list, neither authoritative nor complete.",
+     "For readers of Reformed theology one title stands out. Geerhardus Vos’s Introduction to Dogmatics appears in English for the first time. The lectures were discovered in 2023, and Young Ho Kim has translated them. Richard Muller’s Calvin and His Contemporaries follows the growth of Calvin’s thought and the people who shaped it. Jay Sklar, a scholar of the Pentateuch, writes on the holiness of God in Knowing the Holy One, and Derek Rishmawy, host of byFaith’s podcast, takes up the same theme in The Fire of Glory.",
+     "In history, D. G. Hart’s Protestants and Patriots tells how Presbyterians moved from state churches towards civil liberty, and Thomas Kidd tells the story of the Second Great Awakening. Two books touch Sunday itself. In The Screen-Free Church Brad East warns of what screens do to church life, and in Songs for Sunday Ryan Kelly, a director of music in Pennsylvania, asks what our choice of music does in worship. The article gives neither publishers nor dates."
+    ],
+    "ko": [
+     "미국장로교회(PCA) 소식지 「바이페이스」에서 앤디 존스가 2027년에 나올 책을 골랐다. 아직 읽지 않은 책들이며, 까다로운 독자의 목록일 뿐 권위도 없고 완전하지도 않다고 미리 밝혔다.",
+     "개혁주의 신학을 읽는 독자라면 게할더스 보스의 『교의학 서론(Introduction to Dogmatics)』이 반가울 것이다. 2023년에 발견된 강의록을 Young Ho Kim이 옮긴 첫 영어판이다. 리처드 멀러의 『칼빈과 동시대인들』은 칼빈의 생각이 자란 과정과 그에게 영향을 준 사람들을 살핀다. 오경을 연구하는 제이 스클라는 『거룩하신 분을 아는 지식』에서, 「바이페이스」 팟캐스트 진행자 데릭 리시마위는 『영광의 불』에서 하나님의 거룩하심을 다룬다.",
+     "역사책으로는 장로교인들이 국가교회에서 시민의 자유로 옮겨 간 길을 쓴 D. G. 하트의 『개신교도와 애국자』, 2차 대각성을 다룬 토머스 키드의 책이 있다. 주일 예배와 맞닿은 책도 두 권 있다. 브래드 이스트는 『스크린 없는 교회』에서 화면이 교회 생활에 끼치는 해를 경고하고, 펜실베이니아의 교회 음악 감독 라이언 켈리는 『주일의 노래』에서 어떤 음악을 고르느냐가 예배에서 무슨 일을 하는지 묻는다. 기사에는 출판사와 출간일이 나오지 않는다. 우리말 제목은 편집부가 옮겼다."
+    ]
+   },
+   "source": {
+    "name": "byFaith",
+    "url": "https://byfaithonline.com/new-books-to-consider-reading-in-2027/",
+    "date": "2027-01-01"
+   },
+   "reporter": "culture"
+  },
+  "dumas": {
+   "kicker": {
+    "ko": "문학 · 위그노",
+    "en": "Literature · Huguenots"
+   },
+   "title": {
+    "ko": "뒤마의 소설로 만나는 위그노",
+    "en": "Meeting the Huguenots in Dumas"
+   },
+   "body": {
+    "en": [
+     "A wedding was meant to make peace between Catholics and Huguenots. Days later Paris saw the massacre of St Bartholomew, in August 1572. Cho Byeong-su, who heads a Korean institute for the study of the French Huguenots, turns to this story in the 92nd part of a series in the Hapshin church’s paper.",
+     "The book is Alexandre Dumas’s novel of 1845, Marguerite de Valois, known too as La Reine Margot, the first of three on the last Valois kings. The marriage of Marguerite and Henry of Navarre frames the friendship of a Huguenot count, La Mole, and a Catholic one, Coconnas, who die together on the scaffold. Cho notes that the Huguenots return in The Three Musketeers, at the siege of La Rochelle."
+    ],
+    "ko": [
+     "가톨릭과 위그노를 화해시키려고 올린 혼인이었다. 그러나 며칠 뒤 파리에서는 바르톨로메오 축일의 학살이 벌어졌다. 1572년 8월의 일이다. 프랑스위그노연구소 대표 조병수 박사가 「기독교개혁신보」 연재 ‘위그노 이야기’ 92회에서 이 사건을 그린 소설을 소개했다.",
+     "알렉상드르 뒤마가 1845년에 낸 『마르그리뜨 발루와』다. 『여왕 마고』로도 알려졌고, 발루아 왕가의 마지막을 다룬 3부작의 첫 권이다. 마르그리트와 나바르의 앙리가 맺은 정략결혼을 배경으로, 위그노 라몰 백작과 가톨릭 코코나 백작이 우정을 나누다 함께 처형된다. 조 박사는 『삼총사』에도 라로셸 포위전과 함께 위그노가 등장한다고 짚는다."
+    ]
+   },
+   "source": {
+    "name": "기독교개혁신보",
+    "url": "https://www.repress.kr/news/articleView.html?idxno=33425",
+    "date": "2027-01-01"
+   },
+   "reporter": "culture"
+  }
+ }
+}

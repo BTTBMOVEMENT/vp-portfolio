@@ -18,42 +18,6 @@
     "house": true
   },
   {
-    "key": "group-thirdmill",
-    "size": "half",
-    "title": {
-      "en": "Thirdmill",
-      "ko": "서드밀"
-    },
-    "text": {
-      "en": "It makes a free seminary course in several languages to train church leaders. It belongs to no denomination, and for its teaching it points to the Westminster Confession and its Catechisms.",
-      "ko": "교회 지도자를 가르치는 신학 강좌를 여러 언어로 만들어 무료로 나눕니다. 어느 교단에도 속하지 않으며, 믿는 교리는 웨스트민스터 신앙고백과 대·소요리문답에 있다고 밝힙니다."
-    },
-    "button": {
-      "en": "Visit Thirdmill",
-      "ko": "서드밀 누리집"
-    },
-    "url": "https://thirdmill.org",
-    "house": true
-  },
-  {
-    "key": "group-indeliblegrace",
-    "size": "half",
-    "title": {
-      "en": "Indelible Grace Music",
-      "ko": "인델리블 그레이스"
-    },
-    "text": {
-      "en": "Kevin Twit, a campus minister of the PCA’s Reformed University Fellowship, set old hymns to new tunes for his students. The first album came out in 2000, the tenth in 2024.",
-      "ko": "미국장로교회(PCA)의 대학 사역 RUF에서 일하는 케빈 트윗 목사가 학생들과 부르려고 옛 찬송시에 새 곡을 붙였습니다. 2000년에 첫 음반을, 2024년에 열 번째 음반을 냈습니다."
-    },
-    "button": {
-      "en": "Hear the hymns",
-      "ko": "찬송 들으러 가기"
-    },
-    "url": "https://igracemusic.com",
-    "house": true
-  },
-  {
     "key": "space",
     "size": "half",
     "title": {

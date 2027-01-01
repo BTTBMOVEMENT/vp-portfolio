@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, Fragment, memo, useContext, useState, type CSSProperties, type ReactNode } from "react";
+import { createContext, Fragment, memo, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { vercelStegaSplit } from "@vercel/stega";
 import { DAILY, todayIndex } from "../bible/daily";
 import { ColumnFrame, columnText } from "./ColumnText";
@@ -550,14 +550,47 @@ function GroupEntry({ group }: { group: Group }) {
   );
 }
 
+/** The newest groups stand in full; the ones before them by name, and open when touched. */
+const GROUPS_IN_FULL = 3;
+
 function Groups() {
-  const { groups, words } = useDesk();
+  const { groups, lang, words } = useDesk();
+  const [open, setOpen] = useState<string | null>(null);
+  const group = groups.find((g) => g.key === open);
   return (
     <>
       <RunningHead n={10} />
-      <ul className="bp-groups">{groups.map((g) => <GroupEntry key={g.key} group={g} />)}</ul>
+      <ul className="bp-groups">{groups.slice(0, GROUPS_IN_FULL).map((g) => <GroupEntry key={g.key} group={g} />)}</ul>
+      {groups.length > GROUPS_IN_FULL && (
+        <section className="bp-more-groups">
+          <h2>{words.moreGroups}</h2>
+          <ul>
+            {groups.slice(GROUPS_IN_FULL).map((g) => (
+              <li key={g.key}><button type="button" onClick={() => setOpen(g.key)}><b>{g.name[lang]}</b> <span>{g.place[lang]}</span></button></li>
+            ))}
+          </ul>
+        </section>
+      )}
       <p className="bp-small">{words.groupsIntro}</p>
+      {group && <GroupDialog group={group} onClose={() => setOpen(null)} />}
     </>
+  );
+}
+
+function GroupDialog({ group, onClose }: { group: Group; onClose: () => void }) {
+  const { lang, words } = useDesk();
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    if (ref.current && !ref.current.open) ref.current.showModal();
+  }, []);
+  return (
+    <dialog ref={ref} className="bp-dialog" onClose={onClose} aria-label={group.name[lang]}
+      onClick={(e) => e.target === e.currentTarget && ref.current?.close()}>
+      <div className="bp-clipping">
+        <button type="button" className="bp-close" onClick={() => ref.current?.close()}>{words.close}</button>
+        <ul className="bp-groups"><GroupEntry group={group} /></ul>
+      </div>
+    </dialog>
   );
 }
 
